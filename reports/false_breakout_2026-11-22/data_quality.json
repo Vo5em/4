@@ -1,0 +1,95 @@
+{
+  "source": "Bybit V5 linear GET /v5/market/kline interval=1; price OHLCV",
+  "documentation": "https://bybit-exchange.github.io/docs/v5/market/kline",
+  "downloaded_at_utc": "2026-11-22T15:33:34.604938+00:00",
+  "market_data_interval": "1m",
+  "trade_closed_count": 370,
+  "trade_path_available_count": 328,
+  "trade_path_unavailable_count": 42,
+  "same_minute_tp_sl_count": 0,
+  "entry_or_exit_partial_minute_count": 328,
+  "holdout_cutoff_opened_at_utc": "2026-11-19T21:36:50.818955+00:00",
+  "api_fetch": {
+    "1000PEPEUSDT": {
+      "requests": 0,
+      "candles": 6983,
+      "source": "cached Bybit download"
+    },
+    "ADAUSDT": {
+      "requests": 0,
+      "candles": 6330,
+      "source": "cached Bybit download"
+    },
+    "ARBUSDT": {
+      "requests": 0,
+      "candles": 7658,
+      "source": "cached Bybit download"
+    },
+    "AVAXUSDT": {
+      "requests": 0,
+      "candles": 7404,
+      "source": "cached Bybit download"
+    },
+    "BTCUSDT": {
+      "requests": 0,
+      "candles": 7656,
+      "source": "cached Bybit download"
+    },
+    "DOGEUSDT": {
+      "requests": 0,
+      "candles": 7464,
+      "source": "cached Bybit download"
+    },
+    "DOTUSDT": {
+      "requests": 0,
+      "candles": 6725,
+      "source": "cached Bybit download"
+    },
+    "LINKUSDT": {
+      "requests": 0,
+      "candles": 7421,
+      "source": "cached Bybit download"
+    },
+    "LTCUSDT": {
+      "requests": 0,
+      "candles": 6017,
+      "source": "cached Bybit download"
+    },
+    "NEARUSDT": {
+      "requests": 0,
+      "candles": 2079,
+      "source": "cached Bybit download"
+    },
+    "OPUSDT": {
+      "requests": 0,
+      "candles": 7663,
+      "source": "cached Bybit download"
+    },
+    "SOLUSDT": {
+      "requests": 0,
+      "candles": 713,
+      "source": "cached Bybit download"
+    },
+    "SUIUSDT": {
+      "requests": 0,
+      "candles": 6479,
+      "source": "cached Bybit download"
+    },
+    "XRPUSDT": {
+      "requests": 0,
+      "candles": 6719,
+      "source": "cached Bybit download"
+    }
+  },
+  "file_outputs": {
+    "candles": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\reports\\false_breakout_2026-11-22\\bybit_linear_1m_candles.csv.gz",
+    "mfe_mae": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\reports\\false_breakout_2026-11-22\\trade_mfe_mae_1m.csv"
+  },
+  "limitations": [
+    "The cached Bybit archive ends before 42 of the 370 closed trades; those lifecycles are excluded from MFE/MAE and alternate-exit results. A fresh Bybit API download failed because DNS resolution is unavailable in this environment.",
+    "1m OHLC cannot identify intrabar sequence; a candle touching both TP and SL is counted conservatively as SL in alternate-exit simulations.",
+    "Partial entry/exit minute bars can contain prices from outside the exact position interval and are flagged in row-level results.",
+    "In alternate exits, the partial entry minute is excluded; time stops use the last fully completed candle close before the horizon.",
+    "Bybit last-trade-price candles approximate the bot's lastPrice virtual fills; they are not a tick-exact replay of the bot feed."
+  ]
+}

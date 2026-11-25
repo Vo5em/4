@@ -183,6 +183,7 @@ class TradeManager:
             "take_profit_bps": getattr(signal, "take_profit_bps", None),
             "stop_loss_bps": getattr(signal, "stop_loss_bps", None),
             "tick_size": getattr(signal, "tick_size", None),
+            "strategy_metadata": getattr(signal, "strategy_metadata", None),
             "signal_id": f"{signal.strategy_id}:{signal.wall_id}",
         }
         signal_id = data.get("signal_id") or data["wall_id"]
@@ -339,7 +340,29 @@ class TradeManager:
             "close_reason": None,
             "profit_usdt": 0.0,
             "profit_percent": 0.0,
+            "strategy_metadata": data.get("strategy_metadata"),
         }
+        if data["strategy_id"] == "false_breakout":
+            metadata = data.get("strategy_metadata")
+            scenario = metadata.get("scenario") if isinstance(metadata, dict) else None
+            if isinstance(scenario, dict):
+                detected_at = scenario.get("level_detected_at")
+                if isinstance(detected_at, str):
+                    try:
+                        detected_at = datetime.fromisoformat(detected_at)
+                    except ValueError:
+                        detected_at = None
+                if not isinstance(detected_at, datetime) or detected_at.tzinfo is None:
+                    detected_at = None
+                # These are the scalar facts chosen at scenario formation.
+                # Never search current Trendln levels or backfill on restore.
+                trade.update(
+                    historical_level_price=scenario.get("level_price"),
+                    historical_level_type=scenario.get("level_type"),
+                    historical_level_status=scenario.get("level_status"),
+                    historical_level_detected_at=detected_at,
+                    wall_level_distance_bps=scenario.get("level_distance_bps"),
+                )
         if immediate:
             trade["entry_fee"] = position_notional * commission.applied_fee_rate
             trade["entry_fee_usdt"] = trade["entry_fee"]
@@ -546,6 +569,11 @@ class TradeManager:
             trade["entry_fee"] = entry_fee
             trade["entry_fee_usdt"] = entry_fee
             self.balance_usdt -= entry_fee
+            if isinstance(trade.get("strategy_metadata"), dict):
+                trade["strategy_metadata"].setdefault("events", []).append({
+                    "event": "ENTRY_ACTIVATED", "at": trade["opened_at"].isoformat(),
+                    "entry_fill_price": numeric_price, "entry_fee_usdt": entry_fee,
+                })
             events.append({
                 "event": "ENTRY_ACTIVATED", "trade": trade,
                 "trigger_price": numeric_price,
@@ -556,6 +584,13 @@ class TradeManager:
         for trade in self.trades:
             if not process_open or trade["symbol"] != symbol or trade["status"] != "open":
                 continue
+            metadata = trade.setdefault("strategy_metadata", {})
+            if metadata is not None:
+                direction = 1 if trade["side"] == "long" else -1
+                fill = float(trade.get("entry_fill_price") or trade["entry_price"])
+                excursion_bps = (numeric_price - fill) / fill * direction * 10000
+                metadata["mfe_bps"] = max(float(metadata.get("mfe_bps", 0)), excursion_bps)
+                metadata["mae_bps"] = min(float(metadata.get("mae_bps", 0)), excursion_bps)
             reason = self._exit_reason(trade, decimal_price)
             if reason is not None:
                 # The ticker event that crossed the boundary is the virtual fill.
@@ -756,6 +791,14 @@ class TradeManager:
             closed_at=datetime.now(timezone.utc),
             close_reason="MANUAL_CANCELLED",
         )
+        metadata = trade.get("strategy_metadata")
+        if isinstance(metadata, dict):
+            metadata.setdefault("events", []).append({
+                "event": "TRADE_CLOSED", "at": trade["closed_at"].isoformat(),
+                "exit_price": float(price), "reason": reason,
+                "gross_pnl_usdt": gross_pnl, "entry_fee_usdt": entry_fee,
+                "exit_fee_usdt": exit_fee, "net_pnl_usdt": net_pnl,
+            })
         self._manual_cancelled_wall_blocks[trade["signal_id"]] = (
             str(trade["symbol"]).upper(), str(trade["strategy_id"]),
             str(trade["wall_side"]), float(trade["wall_price"]),

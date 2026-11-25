@@ -1,14 +1,17 @@
 from dataclasses import dataclass
 from datetime import datetime, timezone
+import hashlib
 import re
 from typing import Protocol
 import logging
 
 from .settings import PairSettings
+from .adaptive_exits import plan_adaptive_exit
 from .trade_levels import (
     FALSE_BREAKOUT_PENDING_TIMEOUT_SECONDS,
     calculate_false_breakout_points, calculate_levels_from_entry,
 )
+from .strategy_journal import record_scenario_event
 
 DEFAULT_STRATEGY_ID = "stable_wall_v1"
 BOUNCE_STRATEGY_ID = "bounce"
@@ -28,6 +31,7 @@ class StrategyContext:
     now: float | None = None
     price_updated: bool = True
     historical_levels: tuple[dict, ...] = ()
+    closed_candles: tuple[dict, ...] = ()
     trade_states: tuple[dict, ...] = ()
     tick_size: float | None = None
     default_take_profit_bps: float = 5.0
@@ -54,6 +58,7 @@ class TradeSignal:
     stop_loss_bps: float | None = None
     false_breakout_phase: str | None = None
     tick_size: float | None = None
+    strategy_metadata: dict | None = None
 
 
 class TradingStrategy(Protocol):
@@ -193,6 +198,7 @@ class FalseBreakoutStrategy:
         self._scenarios: dict[str, dict[str, dict]] = {}
         self._previous_prices: dict[str, float] = {}
         self._counters: dict[str, dict[str, int]] = {}
+        self._active_rejections: dict[str, dict[str, str]] = {}
 
     def restore_symbol_state(self, symbol: str, state: dict | None) -> None:
         symbol = symbol.upper()
@@ -229,6 +235,7 @@ class FalseBreakoutStrategy:
         symbol = context.symbol.upper()
         scenarios = self._scenarios.setdefault(symbol, {})
         counters = self._counters.setdefault(symbol, {"created": 0, "cancelled": 0, "completed": 0})
+        rejected = self._active_rejections.setdefault(symbol, {})
         now = datetime.now(timezone.utc)
         previous_price = self._previous_prices.get(symbol)
         signals: list[TradeSignal] = []
@@ -251,17 +258,48 @@ class FalseBreakoutStrategy:
                     wall, context.historical_levels,
                     context.settings.max_wall_level_distance_bps,
                 )
-                filter_enabled = context.settings.historical_level_active_filter_enabled
                 level = nearest_matching_level(
                     wall, context.historical_levels,
                     context.settings.max_wall_level_distance_bps,
-                    active_only=filter_enabled,
-                ) if filter_enabled else raw_level
-                if filter_enabled and level is None and raw_level is not None:
+                    active_only=True,
+                )
+                if level is None and raw_level is not None:
                     # Existing OBSERVING/POINT_1/PENDING scenarios are handled
                     # below and are never invalidated by a later toggle.
+                    reason = (
+                        f"level rejected: status={raw_level.get('trading_status')}; "
+                        f"position={raw_level.get('price_position')}; "
+                        f"eligible={raw_level.get('trading_filter_eligible')}"
+                    )
+                    traces.append({
+                        "strategy_id": self.strategy_id, "wall_id": wall_id,
+                        "side": wall.get("side"), "price": wall.get("price"),
+                        "wall_passed": True, "evaluated": True,
+                        "signal_formed": False, "signal_accepted": False,
+                        "historical_level": {"price": raw_level.get("price"),
+                                              "type": raw_level.get("type"),
+                                              "status": raw_level.get("trading_status"),
+                                              "price_position": raw_level.get("price_position"),
+                                              "trading_filter_eligible": raw_level.get("trading_filter_eligible")},
+                        "conditions": [], "reasons": [reason],
+                    })
+                    if rejected.get(wall_id) != reason:
+                        record_scenario_event("SCENARIO_REJECTED", symbol=symbol,
+                                              wall_id=wall_id, wall_side=wall.get("side"),
+                                              wall_price=wall.get("price"), reason=reason,
+                                              historical_level=raw_level)
+                        rejected[wall_id] = reason
                     continue
-                if level is None or wall_id in scenarios:
+                if level is None:
+                    reason = "no matching historical level within configured wall-distance limit"
+                    if rejected.get(wall_id) != reason:
+                        record_scenario_event("SCENARIO_REJECTED", symbol=symbol,
+                                              wall_id=wall_id, wall_side=wall.get("side"),
+                                              wall_price=wall.get("price"), reason=reason)
+                        rejected[wall_id] = reason
+                    continue
+                rejected.pop(wall_id, None)
+                if wall_id in scenarios:
                     continue
                 try:
                     point_1, point_2 = calculate_false_breakout_points(
@@ -272,6 +310,13 @@ class FalseBreakoutStrategy:
                     )
                 except (ValueError, ArithmeticError):
                     continue
+                v3_share_bps = context.settings.false_breakout_v3_adaptive_share_bps
+                v2_share_bps = context.settings.false_breakout_v2_share_bps
+                cohort = int.from_bytes(hashlib.sha256(wall_id.encode()).digest()[:4], "big") % 10000
+                version = (
+                    "V3_ADAPTIVE" if cohort < v3_share_bps else
+                    "V2" if cohort < v3_share_bps + v2_share_bps else "V1"
+                )
                 scenario = {
                     "wall_id": wall_id, "wall_side": wall["side"],
                     "wall_price": float(wall["price"]),
@@ -281,6 +326,15 @@ class FalseBreakoutStrategy:
                     "level_type": level["type"], "touch_count": int(level["touch_count"]),
                     "timeframe": level.get("timeframe"),
                     "level_distance_bps": float(level["distance_bps"]),
+                    "level_status": level.get("trading_status"),
+                    # The adapter stamps the entire Trendln snapshot with this
+                    # calculation time. Capture it only for a NEW scenario;
+                    # never backfill restored scenarios from a later refresh.
+                    "level_detected_at": level.get("current_phase_calculated_at"),
+                    "level_phase_touch_count": level.get("phase_touch_count"),
+                    "level_price_position": level.get("price_position"),
+                    "trading_filter_eligible": level.get("trading_filter_eligible"),
+                    "strategy_version": version,
                     "point_1": float(point_1), "point_2": float(point_2),
                     "point_1_offset_bps": float(point_1_bps),
                     "point_2_distance_bps": float(point_2_bps),
@@ -290,7 +344,8 @@ class FalseBreakoutStrategy:
                 scenarios[wall_id] = scenario
                 created_this_update.add(wall_id)
                 counters["created"] = counters.get("created", 0) + 1
-                logger.info("%s false_breakout scenario=%s status=OBSERVING", symbol, wall_id)
+                logger.info("%s false_breakout scenario=%s version=%s status=OBSERVING", symbol, wall_id, version)
+                record_scenario_event("SCENARIO_CREATED", symbol=symbol, scenario=scenario)
 
         for wall_id, scenario in list(scenarios.items()):
             status = scenario.get("status")
@@ -300,6 +355,8 @@ class FalseBreakoutStrategy:
                     self._set_status(symbol, scenario, "OPEN")
                 elif trade.get("status") in {"closed", "cancelled"} and status not in {"COMPLETED", "CANCELLED"}:
                     terminal = "COMPLETED" if trade.get("status") == "closed" else "CANCELLED"
+                    scenario["terminal_reason"] = trade.get("close_reason")
+                    scenario["terminal_at"] = trade.get("closed_at")
                     self._set_status(symbol, scenario, terminal)
                     if terminal == "CANCELLED":
                         counters["cancelled"] = counters.get("cancelled", 0) + 1
@@ -313,7 +370,7 @@ class FalseBreakoutStrategy:
                 signal = self._pending_signal(context, scenario)
                 if signal is not None:
                     signals.append(signal)
-            if status in {"OBSERVING", "POINT_1_REACHED"}:
+            if status in {"OBSERVING", "POINT_1_REACHED", "POINT_2_REACHED"}:
                 timeout = scenario.get("observation_timeout_seconds")
                 try:
                     created_at = datetime.fromisoformat(scenario["created_at"])
@@ -322,11 +379,14 @@ class FalseBreakoutStrategy:
                 except (KeyError, TypeError, ValueError):
                     created_at, timeout = now, 0
                 if timeout is not None and (now - created_at).total_seconds() >= float(timeout):
+                    scenario["cancel_reason"] = "OBSERVATION_TIMEOUT"
                     self._set_status(symbol, scenario, "CANCELLED")
                     counters["cancelled"] = counters.get("cancelled", 0) + 1
                     continue
                 if context.price_updated and wall_id not in created_this_update:
                     self._advance_scenario(symbol, scenario, previous_price, context.last_price)
+                if scenario.get("status") == "POINT_2_REACHED" and scenario.get("strategy_version") == "V2":
+                    self._check_reclaim(symbol, scenario, context)
                 if scenario.get("status") == "PENDING":
                     signal = self._pending_signal(context, scenario)
                     if signal is not None:
@@ -338,6 +398,7 @@ class FalseBreakoutStrategy:
                 "evaluated": True, "signal_formed": scenario.get("status") == "PENDING",
                 "signal_accepted": scenario.get("status") == "PENDING",
                 "false_breakout_phase": scenario.get("status"),
+                "strategy_version": scenario.get("strategy_version", "V1"),
                 "historical_level": {
                     "price": scenario.get("level_price"), "type": scenario.get("level_type"),
                     "touch_count": scenario.get("touch_count"), "timeframe": scenario.get("timeframe"),
@@ -349,6 +410,9 @@ class FalseBreakoutStrategy:
         if context.price_updated:
             self._previous_prices[symbol] = float(context.last_price)
         self._prune_terminal(symbol, stable_by_id)
+        self._active_rejections[symbol] = {
+            key: value for key, value in rejected.items() if key in stable_by_id
+        }
         return signals, traces
 
     def diagnostics(self, symbol: str, trades: tuple[dict, ...] = ()) -> dict:
@@ -359,7 +423,7 @@ class FalseBreakoutStrategy:
         return {
             "observing": sum(status == "OBSERVING" for status in statuses),
             "point_1_reached": sum(status == "POINT_1_REACHED" for status in statuses),
-            "point_2_reached": sum(status == "PENDING" for status in statuses),
+            "point_2_reached": sum(status == "POINT_2_REACHED" for status in statuses),
             "pending": sum(trade.get("status") == "pending" for trade in symbol_trades),
             "open": sum(trade.get("status") == "open" for trade in symbol_trades),
             "cancelled_scenarios": self._counters.get(symbol.upper(), {}).get("cancelled", 0),
@@ -374,11 +438,64 @@ class FalseBreakoutStrategy:
         if scenario["status"] == "OBSERVING":
             crossed = (previous_price < p1 <= price) if side == "sell" else (previous_price > p1 >= price)
             if crossed:
+                scenario["point_1_reached_at"] = datetime.now(timezone.utc).isoformat()
                 self._set_status(symbol, scenario, "POINT_1_REACHED")
         elif scenario["status"] == "POINT_1_REACHED":
             crossed = (previous_price < p2 <= price) if side == "sell" else (previous_price > p2 >= price)
             if crossed:
+                if scenario.get("strategy_version") == "V2":
+                    scenario["point_2_reached_at"] = datetime.now(timezone.utc).isoformat()
+                    scenario["point_2_confirmation_reason"] = "Point 2 crossed; awaiting closed-candle reclaim"
+                    scenario["reclaim_checked_candles"] = []
+                    self._set_status(symbol, scenario, "POINT_2_REACHED")
+                else:
+                    scenario["point_2_reached_at"] = datetime.now(timezone.utc).isoformat()
+                    scenario["point_2_confirmation_reason"] = "Point 2 crossed (V1)"
+                    self._set_status(symbol, scenario, "PENDING")
+
+    def _check_reclaim(self, symbol, scenario, context):
+        """V2 confirms a closed-candle reclaim of the captured active level."""
+        try:
+            after = datetime.fromisoformat(scenario["point_2_reached_at"])
+        except (KeyError, TypeError, ValueError):
+            return
+        if after.tzinfo is None:
+            after = after.replace(tzinfo=timezone.utc)
+        threshold = float(context.settings.historical_level_break_confirm_bps)
+        level_price = float(scenario["level_price"])
+        side = scenario["wall_side"]
+        counted = set(scenario.get("reclaim_checked_candles", []))
+        eligible = []
+        for candle in context.closed_candles:
+            stamp = candle.get("start_time")
+            if isinstance(stamp, str):
+                try:
+                    stamp = datetime.fromisoformat(stamp)
+                except ValueError:
+                    continue
+            if not isinstance(stamp, datetime):
+                continue
+            if stamp.tzinfo is None:
+                stamp = stamp.replace(tzinfo=timezone.utc)
+            key = stamp.isoformat()
+            if stamp > after and key not in counted:
+                eligible.append((stamp, key, float(candle["close"])))
+        eligible.sort()
+        for _, key, close in eligible:
+            counted.add(key)
+            beyond = (close <= level_price * (1 - threshold / 10000)) if side == "sell" else (close >= level_price * (1 + threshold / 10000))
+            if not beyond:
+                scenario["reclaim_consecutive_candles"] = 0
+                scenario["reclaim_checked_candles"] = sorted(counted)[-10:]
+                continue
+            scenario["reclaim_consecutive_candles"] = int(scenario.get("reclaim_consecutive_candles", 0)) + 1
+            scenario["reclaim_checked_candles"] = sorted(counted)[-10:]
+            if scenario["reclaim_consecutive_candles"] >= context.settings.false_breakout_v2_reclaim_candles:
+                scenario["reclaim_confirmed_at"] = key
+                scenario["reclaim_close"] = close
+                scenario["reclaim_reason"] = f"{scenario['reclaim_consecutive_candles']} закр. свечи за уровнем ({threshold:g} б.п.)"
                 self._set_status(symbol, scenario, "PENDING")
+                return
 
     def _pending_signal(self, context, scenario):
         if not context.tick_size:
@@ -395,6 +512,22 @@ class FalseBreakoutStrategy:
             or context.settings.stop_loss_bps
             or context.default_stop_loss_bps
         )
+        adaptive = None
+        if scenario.get("strategy_version") == "V3_ADAPTIVE":
+            adaptive = plan_adaptive_exit(
+                side=side, entry_price=entry, base_tp_bps=float(tp_bps),
+                stop_loss_bps=float(sl_bps), tick_size=float(context.tick_size),
+                historical_levels=context.historical_levels,
+                closed_candles=context.closed_candles, settings=context.settings,
+            )
+            if not adaptive["accepted"]:
+                scenario["cancel_reason"] = "ADAPTIVE_MIN_SPACE"
+                scenario["adaptive_exit_decision"] = adaptive
+                self._set_status(context.symbol.upper(), scenario, "CANCELLED")
+                counters = self._counters.setdefault(context.symbol.upper(), {"created": 0, "cancelled": 0, "completed": 0})
+                counters["cancelled"] = counters.get("cancelled", 0) + 1
+                return None
+            tp_bps = adaptive["take_profit_bps"]
         try:
             levels = calculate_levels_from_entry(
                 side=side, entry_price=entry, tick_size=context.tick_size,
@@ -415,6 +548,16 @@ class FalseBreakoutStrategy:
             take_profit_bps=float(tp_bps), stop_loss_bps=float(sl_bps),
             false_breakout_phase="PENDING",
             tick_size=float(context.tick_size),
+            strategy_metadata={
+                "strategy_version": scenario.get("strategy_version", "V1"),
+                "adaptive_exit": adaptive,
+                "level_status": scenario.get("level_status"),
+                "phase_touch_count": scenario.get("level_phase_touch_count"),
+                "level_price_position": scenario.get("level_price_position"),
+                "trading_filter_eligible": scenario.get("trading_filter_eligible"),
+                "scenario": dict(scenario),
+                "events": [{"event": "PENDING_CREATED", "at": datetime.now(timezone.utc).isoformat(), "reason": scenario.get("reclaim_reason", "V1 Point 2 reached")}],
+            },
         )
 
     @staticmethod
@@ -425,6 +568,8 @@ class FalseBreakoutStrategy:
         scenario["status"] = status
         scenario["status_changed_at"] = datetime.now(timezone.utc).isoformat()
         logger.info("%s false_breakout scenario=%s status=%s->%s", symbol, scenario.get("wall_id"), previous, status)
+        record_scenario_event("SCENARIO_STATUS_CHANGED", symbol=symbol, scenario=scenario,
+                             previous_status=previous, new_status=status)
 
     def _prune_terminal(self, symbol, stable_by_id):
         scenarios = self._scenarios.get(symbol, {})

@@ -1,0 +1,181 @@
+[
+  {
+    "symbol": "1000PEPEUSDT",
+    "closed": 35,
+    "positive": 11,
+    "negative": 24,
+    "zero": 0,
+    "selected_ids": [
+      "3789",
+      "1364",
+      "14904"
+    ]
+  },
+  {
+    "symbol": "ADAUSDT",
+    "closed": 22,
+    "positive": 3,
+    "negative": 19,
+    "zero": 0,
+    "selected_ids": [
+      "1252",
+      "1981",
+      "42806"
+    ]
+  },
+  {
+    "symbol": "APTUSDT",
+    "closed": 2,
+    "positive": 1,
+    "negative": 1,
+    "zero": 0,
+    "selected_ids": [
+      "41889",
+      "39122"
+    ]
+  },
+  {
+    "symbol": "ARBUSDT",
+    "closed": 33,
+    "positive": 10,
+    "negative": 23,
+    "zero": 0,
+    "selected_ids": [
+      "165",
+      "3504",
+      "19515"
+    ]
+  },
+  {
+    "symbol": "AVAXUSDT",
+    "closed": 43,
+    "positive": 12,
+    "negative": 31,
+    "zero": 0,
+    "selected_ids": [
+      "1010",
+      "1569",
+      "13859"
+    ]
+  },
+  {
+    "symbol": "BTCUSDT",
+    "closed": 134,
+    "positive": 51,
+    "negative": 83,
+    "zero": 0,
+    "selected_ids": [
+      "10",
+      "280",
+      "21095"
+    ]
+  },
+  {
+    "symbol": "DOGEUSDT",
+    "closed": 8,
+    "positive": 3,
+    "negative": 5,
+    "zero": 0,
+    "selected_ids": [
+      "986",
+      "13462",
+      "43042"
+    ]
+  },
+  {
+    "symbol": "DOTUSDT",
+    "closed": 25,
+    "positive": 10,
+    "negative": 15,
+    "zero": 0,
+    "selected_ids": [
+      "487",
+      "1402",
+      "41178"
+    ]
+  },
+  {
+    "symbol": "LINKUSDT",
+    "closed": 58,
+    "positive": 21,
+    "negative": 37,
+    "zero": 0,
+    "selected_ids": [
+      "3523",
+      "1573",
+      "19513"
+    ]
+  },
+  {
+    "symbol": "LTCUSDT",
+    "closed": 9,
+    "positive": 2,
+    "negative": 7,
+    "zero": 0,
+    "selected_ids": [
+      "6505",
+      "13789",
+      "18520"
+    ]
+  },
+  {
+    "symbol": "NEARUSDT",
+    "closed": 3,
+    "positive": 1,
+    "negative": 2,
+    "zero": 0,
+    "selected_ids": [
+      "397",
+      "10461",
+      "34591"
+    ]
+  },
+  {
+    "symbol": "OPUSDT",
+    "closed": 27,
+    "positive": 8,
+    "negative": 19,
+    "zero": 0,
+    "selected_ids": [
+      "3687",
+      "163",
+      "43753"
+    ]
+  },
+  {
+    "symbol": "SOLUSDT",
+    "closed": 7,
+    "positive": 2,
+    "negative": 5,
+    "zero": 0,
+    "selected_ids": [
+      "2199",
+      "1626",
+      "2886"
+    ]
+  },
+  {
+    "symbol": "SUIUSDT",
+    "closed": 18,
+    "positive": 6,
+    "negative": 12,
+    "zero": 0,
+    "selected_ids": [
+      "4471",
+      "13836",
+      "14125"
+    ]
+  },
+  {
+    "symbol": "XRPUSDT",
+    "closed": 72,
+    "positive": 28,
+    "negative": 44,
+    "zero": 0,
+    "selected_ids": [
+      "1254",
+      "1577",
+      "25885"
+    ]
+  }
+]

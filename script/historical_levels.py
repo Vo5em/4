@@ -205,6 +205,7 @@ async def fetch_historical_level_snapshot(symbol: str, settings) -> dict:
         "candles_analyzed": len(candles),
         "settings": applied_settings,
         "calculated_at": calculated_at,
+        "candles": tuple(dict(candle) for candle in candles[-12:]),
     }
 
 

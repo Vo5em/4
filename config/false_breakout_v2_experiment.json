@@ -1,0 +1,11 @@
+{
+  "experiment": "false_breakout_active_level_reclaim_v2",
+  "status": "prepared_not_live",
+  "assignment": "deterministic_per_wall_hash",
+  "symbols": ["BTCUSDT", "LTCUSDT", "DOGEUSDT", "1000PEPEUSDT", "SOLUSDT", "XRPUSDT", "SUIUSDT", "ADAUSDT", "AVAXUSDT", "LINKUSDT", "DOTUSDT", "APTUSDT", "ARBUSDT", "OPUSDT", "NEARUSDT"],
+  "false_breakout_v2_share_bps": 5000,
+  "false_breakout_v2_reclaim_candles": 2,
+  "reclaim_threshold_bps": "historical_level_break_confirm_bps",
+  "unchanged_from_v1": ["Point 1", "Point 2", "TP", "SL", "scanner", "wall filters", "stake", "leverage"],
+  "rollback": "Set false_breakout_v2_share_bps=0 per pair. Existing scenarios retain stored strategy_version; do not cancel PENDING or close OPEN."
+}

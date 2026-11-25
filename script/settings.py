@@ -60,6 +60,12 @@ class PairSettings:
     false_breakout_observation_timeout_seconds: float | None = None
     false_breakout_take_profit_bps: float | None = None
     false_breakout_stop_loss_bps: float | None = None
+    false_breakout_v2_share_bps: int = 0
+    false_breakout_v2_reclaim_candles: int = 2
+    false_breakout_v3_adaptive_share_bps: int = 0
+    false_breakout_adaptive_offset_bps: float = 3.0
+    false_breakout_adaptive_min_take_profit_bps: float = 12.0
+    false_breakout_adaptive_min_net_rr: float = 0.75
 
     def __post_init__(self) -> None:
         object.__setattr__(self, "symbol", normalize_pair_symbol(self.symbol))
@@ -128,6 +134,34 @@ class PairSettings:
                 valid = False
             if not valid:
                 raise ValueError("false_breakout_observation_timeout_seconds must be positive or None")
+        if (
+            isinstance(self.false_breakout_v2_share_bps, bool)
+            or not isinstance(self.false_breakout_v2_share_bps, int)
+            or not 0 <= self.false_breakout_v2_share_bps <= 10000
+        ):
+            raise ValueError("false_breakout_v2_share_bps must be an integer in [0, 10000]")
+        if (
+            isinstance(self.false_breakout_v2_reclaim_candles, bool)
+            or not isinstance(self.false_breakout_v2_reclaim_candles, int)
+            or not 1 <= self.false_breakout_v2_reclaim_candles <= 10
+        ):
+            raise ValueError("false_breakout_v2_reclaim_candles must be an integer in [1, 10]")
+        if (
+            isinstance(self.false_breakout_v3_adaptive_share_bps, bool)
+            or not isinstance(self.false_breakout_v3_adaptive_share_bps, int)
+            or not 0 <= self.false_breakout_v3_adaptive_share_bps <= 10000
+            or self.false_breakout_v2_share_bps + self.false_breakout_v3_adaptive_share_bps > 10000
+        ):
+            raise ValueError("False Breakout V2 and V3 shares must be integers whose sum is at most 10000 bps")
+        for name in ("false_breakout_adaptive_offset_bps", "false_breakout_adaptive_min_take_profit_bps",
+                     "false_breakout_adaptive_min_net_rr"):
+            value = getattr(self, name)
+            if (isinstance(value, bool) or not isinstance(value, (int, float))
+                    or not isfinite(value) or value < 0):
+                raise ValueError(f"{name} must be a non-negative finite number")
+            object.__setattr__(self, name, float(value))
+        if self.false_breakout_adaptive_min_take_profit_bps <= 0 or self.false_breakout_adaptive_min_net_rr <= 0:
+            raise ValueError("adaptive minimum TP and net reward/risk must be positive")
         if not isinstance(self.historical_level_timeframe, str) or self.historical_level_timeframe not in {
             "1m", "3m", "5m", "15m", "30m", "1h", "2h", "4h", "6h", "12h", "1d", "1w", "1M"
         }:

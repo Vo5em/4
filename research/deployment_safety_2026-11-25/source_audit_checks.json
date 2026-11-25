@@ -1,0 +1,22 @@
+{
+  "migration_additive_check": "passed",
+  "five_columns": {
+    "historical_level_price": "NUMERIC",
+    "historical_level_type": "TEXT",
+    "historical_level_status": "TEXT",
+    "historical_level_detected_at": "TIMESTAMPTZ",
+    "wall_level_distance_bps": "NUMERIC"
+  },
+  "hashes": {
+    "database\\migrations\\20261125_virtual_trade_historical_level_columns.sql": "4843c8fda82a5f4bc49ab6a0d740eba0ae2d027b18695f30a7abad52bb331ea3",
+    "run.py": "bbd82d4e81acdfd33e102b143221ab96a7943fc29d753358ec3695baeb11edd8",
+    "app\\runtime.py": "46ad66d023630accb741471ad1321f77f027e22f791c7f92e73b76732d8dfaab",
+    "database\\models.py": "1faa618724374ce17f41e8bf51cd1b805d5740dd887142adb6e7a268a4451359",
+    "database\\request.py": "97bbd7ef74ca243198c42cb1c8227c47b91e79ef18dafa29093494dee0a7cc29",
+    "script\\engine.py": "042f028302f86a87c95f0df8c708ac813f25424eb94816bb23b7a02dde15c4fc",
+    "config.py": "a175af21d27da79497060b93c71e62f03709f98cf13d7039eed663f20ec5b167"
+  },
+  "production_actions_executed": false,
+  "restore_executed": false,
+  "backup_created": false
+}

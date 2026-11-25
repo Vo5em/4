@@ -1,0 +1,27 @@
+{
+  "experiment": "false_breakout_v3_adaptive_exit",
+  "status": "prepared_local_not_deployed",
+  "enabled": false,
+  "false_breakout_v3_adaptive_share_bps": 0,
+  "false_breakout_adaptive_offset_bps": 3.0,
+  "false_breakout_adaptive_min_take_profit_bps": 12.0,
+  "false_breakout_adaptive_min_net_rr": 0.75,
+  "stop_loss_policy": "keep_pair_configured_fixed_sl",
+  "no_eligible_active_level_policy": "fixed_tp_fallback",
+  "reject_if_space_insufficient": true,
+  "research_holdout": {
+    "cutoff_utc": "2026-11-19T12:30:13.445940+00:00",
+    "closed_trades": 65,
+    "best_tested_variant": "B+C offset 3 bps, min net RR 0.75",
+    "simulated_net_pnl_usdt": -28.7316,
+    "fixed_simulated_net_pnl_usdt": -30.7385,
+    "paired_difference_usdt": 2.0069,
+    "note": "Negative holdout; proxy levels, multiple tried variants and OHLC execution uncertainty. Not evidence of a proven edge."
+  },
+  "deployment_requires": [
+    "review additive migration 20261122_false_breakout_v3_adaptive_exits.sql",
+    "apply migration through approved deployment process",
+    "deploy code",
+    "configure a nonzero V3 share only after deployment and only for newly created scenarios"
+  ]
+}

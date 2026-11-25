@@ -12,7 +12,8 @@ from script.trade_manager import TradeManager
 SYMBOL = "ETHUSDT"
 WALL = {"side": "sell", "price": 1000.0, "first_seen_at": "fixed-wall",
         "current_size": 100_000.0, "wall_ratio": 900.0, "age": 60.0}
-LEVEL = {"price": 1000.0, "type": "RESISTANCE", "timeframe": "5m", "touch_count": 3}
+LEVEL = {"price": 1000.0, "type": "RESISTANCE", "timeframe": "5m", "touch_count": 3,
+         "trading_status": "ACTIVE", "trading_filter_eligible": True}
 
 
 def settings(**overrides):
@@ -26,6 +27,8 @@ def settings(**overrides):
 
 def context(price, pair_settings=None, *, wall=WALL, touch_count=3, price_updated=True):
     level = {**LEVEL, "touch_count": touch_count}
+    level["type"] = "SUPPORT" if wall and wall.get("side") == "buy" else "RESISTANCE"
+    level["price_position"] = "BELOW" if wall and wall.get("side") == "buy" else "ABOVE"
     return StrategyContext(
         symbol=SYMBOL, last_price=price,
         stable_walls=(wall,) if wall is not None else (), wall_events=(),
@@ -138,7 +141,7 @@ class CombinedFalseBreakoutInteractionTests(unittest.TestCase):
     def test_bid_false_breakout_is_mirrored(self):
         pair = settings()
         bid_wall = {**WALL, "side": "buy", "price": 1000.0}
-        support = {**LEVEL, "type": "SUPPORT"}
+        support = {**LEVEL, "type": "SUPPORT", "price_position": "BELOW"}
         strat = FalseBreakoutStrategy()
         def bid_context(price):
             return StrategyContext(SYMBOL, price, (bid_wall,), (), pair,
@@ -153,7 +156,7 @@ class CombinedFalseBreakoutInteractionTests(unittest.TestCase):
     def test_bid_combined_breakout_opens_short_on_downward_entry_cross(self):
         pair = settings()
         bid_wall = {**WALL, "side": "buy", "price": 1000.0}
-        support = {**LEVEL, "type": "SUPPORT"}
+        support = {**LEVEL, "type": "SUPPORT", "price_position": "BELOW"}
         ctx = StrategyContext(SYMBOL, 1000.20, (bid_wall,), (), pair,
                               historical_levels=(support,), tick_size=0.01)
         signal, = CombinedStrategy().evaluate(ctx)

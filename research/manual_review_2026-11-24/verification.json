@@ -1,0 +1,15 @@
+{
+  "unique_cards": 44,
+  "pairs": 15,
+  "net_pnl_reconciliation_tolerance_usdt": "0.00000003",
+  "net_pnl_mismatches": [],
+  "model_tables": [
+    "runtime_state",
+    "trading_pairs",
+    "pair_strategy_configs",
+    "strategy_change_events",
+    "market_prices",
+    "manual_plan_blocks",
+    "virtual_trades"
+  ]
+}

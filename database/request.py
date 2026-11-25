@@ -199,6 +199,12 @@ async def initialize_database(
                     false_breakout_observation_timeout_seconds=getattr(row, "false_breakout_observation_timeout_seconds", None),
                     false_breakout_take_profit_bps=getattr(row, "false_breakout_take_profit_bps", None),
                     false_breakout_stop_loss_bps=getattr(row, "false_breakout_stop_loss_bps", None),
+                    false_breakout_v2_share_bps=int(getattr(row, "false_breakout_v2_share_bps", 0) or 0),
+                    false_breakout_v2_reclaim_candles=int(getattr(row, "false_breakout_v2_reclaim_candles", 2) or 2),
+                    false_breakout_v3_adaptive_share_bps=int(getattr(row, "false_breakout_v3_adaptive_share_bps", 0) or 0),
+                    false_breakout_adaptive_offset_bps=float(getattr(row, "false_breakout_adaptive_offset_bps", 3.0) or 3.0),
+                    false_breakout_adaptive_min_take_profit_bps=float(getattr(row, "false_breakout_adaptive_min_take_profit_bps", 12.0) or 12.0),
+                    false_breakout_adaptive_min_net_rr=float(getattr(row, "false_breakout_adaptive_min_net_rr", 0.75) or 0.75),
                 )
                 for row in pair_rows
             },
@@ -314,6 +320,12 @@ def _pair_row(settings: PairSettings) -> TradingPairSetting:
         false_breakout_observation_timeout_seconds=settings.false_breakout_observation_timeout_seconds,
         false_breakout_take_profit_bps=settings.false_breakout_take_profit_bps,
         false_breakout_stop_loss_bps=settings.false_breakout_stop_loss_bps,
+        false_breakout_v2_share_bps=settings.false_breakout_v2_share_bps,
+        false_breakout_v2_reclaim_candles=settings.false_breakout_v2_reclaim_candles,
+        false_breakout_v3_adaptive_share_bps=settings.false_breakout_v3_adaptive_share_bps,
+        false_breakout_adaptive_offset_bps=settings.false_breakout_adaptive_offset_bps,
+        false_breakout_adaptive_min_take_profit_bps=settings.false_breakout_adaptive_min_take_profit_bps,
+        false_breakout_adaptive_min_net_rr=settings.false_breakout_adaptive_min_net_rr,
     )
 
 
@@ -358,6 +370,12 @@ def _trade_dict(row: VirtualTrade) -> dict:
         "take_profit_bps": getattr(row, "take_profit_bps", None),
         "stop_loss_bps": getattr(row, "stop_loss_bps", None),
         "level_policy_strategy_id": getattr(row, "level_policy_strategy_id", None),
+        "strategy_metadata": getattr(row, "strategy_metadata", None),
+        "historical_level_price": getattr(row, "historical_level_price", None),
+        "historical_level_type": getattr(row, "historical_level_type", None),
+        "historical_level_status": getattr(row, "historical_level_status", None),
+        "historical_level_detected_at": getattr(row, "historical_level_detected_at", None),
+        "wall_level_distance_bps": getattr(row, "wall_level_distance_bps", None),
         "tick_size": getattr(row, "tick_size", None),
         "stop_loss": row.stop_loss,
         "take_profit": row.take_profit,
@@ -371,6 +389,12 @@ def _trade_dict(row: VirtualTrade) -> dict:
     }
 
 
+_HISTORICAL_LEVEL_FIELDS = (
+    "historical_level_price", "historical_level_type", "historical_level_status",
+    "historical_level_detected_at", "wall_level_distance_bps",
+)
+
+
 _VIRTUAL_TRADE_FIELDS = (
     "signal_id", "strategy_id", "symbol", "side", "wall_side", "status",
     "wall_price", "wall_size", "wall_ratio", "stake_usdt", "entry_price",
@@ -379,15 +403,20 @@ _VIRTUAL_TRADE_FIELDS = (
     "commission_model", "fee_rate", "accounting_version", "stop_loss",
     "take_profit", "entry_fill_price", "wall_id", "entry_trigger_direction",
     "entry_armed", "take_profit_bps", "stop_loss_bps", "level_policy_strategy_id",
-    "tick_size",
+    "tick_size", "strategy_metadata",
     "exit_price", "profit_usdt", "close_reason",
     "profit_percent", "created_at", "opened_at", "closed_at",
-)
+) + _HISTORICAL_LEVEL_FIELDS
 
 
 def _virtual_trade_values(trade: dict, *, is_insert: bool = False) -> dict:
     """Build ORM values without turning an omitted partial field into NULL."""
     values = {key: trade[key] for key in _VIRTUAL_TRADE_FIELDS if key in trade}
+    if not is_insert:
+        # Capture once on INSERT. Lifecycle saves must neither rewrite the
+        # chosen level nor backfill historical/previously pending rows.
+        for key in _HISTORICAL_LEVEL_FIELDS:
+            values.pop(key, None)
     if values.get("accounting_version") is None:
         # `None` is not a valid accounting schema version. On UPDATE it means
         # the caller has no version to change; on INSERT use the current model.
@@ -612,6 +641,9 @@ async def save_pair_settings(settings: PairSettings) -> None:
                 "false_breakout_point_1_offset_bps", "false_breakout_point_2_distance_bps",
                 "false_breakout_observation_timeout_seconds", "false_breakout_take_profit_bps",
                 "false_breakout_stop_loss_bps",
+                "false_breakout_v2_share_bps", "false_breakout_v2_reclaim_candles",
+                "false_breakout_v3_adaptive_share_bps", "false_breakout_adaptive_offset_bps",
+                "false_breakout_adaptive_min_take_profit_bps", "false_breakout_adaptive_min_net_rr",
             ):
                 setattr(row, key, getattr(values, key))
         await session.commit()
@@ -753,6 +785,9 @@ async def save_pair_settings_with_trades(
                 "false_breakout_point_1_offset_bps", "false_breakout_point_2_distance_bps",
                 "false_breakout_observation_timeout_seconds", "false_breakout_take_profit_bps",
                 "false_breakout_stop_loss_bps",
+                "false_breakout_v2_share_bps", "false_breakout_v2_reclaim_candles",
+                "false_breakout_v3_adaptive_share_bps", "false_breakout_adaptive_offset_bps",
+                "false_breakout_adaptive_min_take_profit_bps", "false_breakout_adaptive_min_net_rr",
             ):
                 setattr(pair_row, key, getattr(values, key))
 

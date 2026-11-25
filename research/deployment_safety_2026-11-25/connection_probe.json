@@ -1,0 +1,23 @@
+{
+  "env": {
+    "host": "127.0.0.1",
+    "port": 5432,
+    "database": "cryptobase",
+    "connected": false,
+    "error_type": "ConnectionDoesNotExistError"
+  },
+  "pgadmin-vps": {
+    "host": "78.17.103.67",
+    "port": 5432,
+    "database": "cryptobase",
+    "connected": false,
+    "error_type": "TimeoutError"
+  },
+  "pgadmin-tunnel": {
+    "host": "127.0.0.1",
+    "port": 15432,
+    "database": "cryptobase",
+    "connected": false,
+    "error_type": "ConnectionRefusedError"
+  }
+}

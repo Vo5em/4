@@ -29,7 +29,7 @@ def run(coro):
 
 
 def make_context(*, strategy_settings=None, side="sell", price=100.0,
-                 levels=None, tick_size=0.01, price_updated=True, trades=()):
+                 levels=None, tick_size=0.01, price_updated=True, trades=(), closed_candles=()):
     settings = strategy_settings or PairSettings(
         "ETHUSDT", max_wall_distance_bps=1000,
         max_wall_level_distance_bps=13,
@@ -45,8 +45,12 @@ def make_context(*, strategy_settings=None, side="sell", price=100.0,
         historical_levels=tuple(levels or ({
             "price": 100.0, "type": "RESISTANCE" if side == "sell" else "SUPPORT",
             "timeframe": "5m", "touch_count": 2,
+            "trading_status": "ACTIVE",
+            "price_position": "ABOVE" if side == "sell" else "BELOW",
+            "trading_filter_eligible": True,
         },)),
         trade_states=tuple(trades), tick_size=tick_size,
+        closed_candles=tuple(closed_candles),
     )
 
 
@@ -227,7 +231,9 @@ class StrategyLevelFilterTests(unittest.TestCase):
         )
         old_context = make_context(
             strategy_settings=settings, price=100.0,
-            levels=({"price": 100.0, "type": "RESISTANCE", "touch_count": 2},),
+            levels=({"price": 100.0, "type": "RESISTANCE", "touch_count": 2,
+                     "trading_status": "ACTIVE", "price_position": "ABOVE",
+                     "trading_filter_eligible": True},),
         )
         strategy.evaluate(old_context)
         wall_id = next(iter(strategy._scenarios["ETHUSDT"]))
@@ -263,7 +269,8 @@ class StrategyLevelFilterTests(unittest.TestCase):
         )
         signals, traces = strategy.evaluate_with_diagnostics(context)
         self.assertEqual(signals, [])
-        self.assertEqual(traces, [])
+        self.assertEqual(len(traces), 1)
+        self.assertIn("status=BROKEN", traces[0]["reasons"][0])
         self.assertEqual(strategy.diagnostics("ETHUSDT")["observing"], 0)
 
     def test_bounce_accepts_one_touch_and_breakout_requires_two(self):
@@ -312,6 +319,60 @@ class FalseBreakoutTests(unittest.TestCase):
         self.assertEqual(signals, [])
         self.assertEqual(strategy.diagnostics("ETHUSDT")["observing"], 0)
 
+    def test_false_breakout_fails_closed_on_non_active_levels_even_if_setting_off(self):
+        strategy = FalseBreakoutStrategy()
+        settings = replace(self.configured_settings(), historical_level_active_filter_enabled=False)
+        for status in ("BROKEN", "INACTIVE", "UNCONFIRMED"):
+            context = make_context(strategy_settings=settings, levels=({
+                "price": 100.0, "type": "RESISTANCE", "touch_count": 2,
+                "trading_status": status, "price_position": "ABOVE",
+                "trading_filter_eligible": True,
+            },))
+            self.assertEqual(strategy.evaluate(context), [])
+        self.assertEqual(strategy.diagnostics("ETHUSDT")["observing"], 0)
+
+    def test_v2_requires_two_closed_candle_reclaims_before_pending(self):
+        settings = replace(self.configured_settings(), false_breakout_v2_share_bps=10000,
+                           false_breakout_v2_reclaim_candles=2)
+        strategy = FalseBreakoutStrategy()
+        strategy.evaluate(make_context(strategy_settings=settings, price=100.0))
+        strategy.evaluate(make_context(strategy_settings=settings, price=100.06))
+        self.assertEqual(strategy.evaluate(make_context(strategy_settings=settings, price=100.16)), [])
+        scenario = next(iter(strategy._scenarios["ETHUSDT"].values()))
+        self.assertEqual(scenario["status"], "POINT_2_REACHED")
+        point2_time = datetime.fromisoformat(scenario["point_2_reached_at"])
+        one = {"start_time": point2_time + timedelta(minutes=5), "close": 99.7}
+        two = {"start_time": point2_time + timedelta(minutes=10), "close": 99.7}
+        self.assertEqual(strategy.evaluate(make_context(strategy_settings=settings, price=100.10,
+            closed_candles=(one,))), [])
+        signal, = strategy.evaluate(make_context(strategy_settings=settings, price=100.10,
+            closed_candles=(one, two)))
+        self.assertEqual(scenario["status"], "PENDING")
+        self.assertEqual(signal.strategy_metadata["strategy_version"], "V2")
+
+    def test_v3_is_opt_in_and_keeps_fixed_exit_without_active_obstacle(self):
+        settings = replace(
+            self.configured_settings(), false_breakout_v3_adaptive_share_bps=10000,
+        )
+        strategy = FalseBreakoutStrategy()
+        self.assertEqual(strategy.evaluate(make_context(strategy_settings=settings, price=100.0)), [])
+        self.assertEqual(strategy.evaluate(make_context(strategy_settings=settings, price=100.06)), [])
+        signal, = strategy.evaluate(make_context(strategy_settings=settings, price=100.16))
+        self.assertEqual(signal.strategy_metadata["strategy_version"], "V3_ADAPTIVE")
+        self.assertEqual(
+            signal.strategy_metadata["adaptive_exit"]["policy"],
+            "FIXED_FALLBACK_NO_ACTIVE_OBSTACLE",
+        )
+        self.assertEqual(signal.take_profit_bps, settings.false_breakout_take_profit_bps)
+
+    def test_v3_zero_share_preserves_v1_assignment(self):
+        settings = replace(self.configured_settings(), false_breakout_v3_adaptive_share_bps=0)
+        strategy = FalseBreakoutStrategy()
+        strategy.evaluate(make_context(strategy_settings=settings, price=100.0))
+        strategy.evaluate(make_context(strategy_settings=settings, price=100.06))
+        signal, = strategy.evaluate(make_context(strategy_settings=settings, price=100.16))
+        self.assertEqual(signal.strategy_metadata["strategy_version"], "V1")
+
     def test_two_points_create_reverse_pending_only_at_point_two(self):
         strategy = FalseBreakoutStrategy()
         settings = self.configured_settings()
@@ -336,13 +397,19 @@ class FalseBreakoutTests(unittest.TestCase):
         )
         engine.instrument_tick_sizes["ETHUSDT"] = 0.01
         engine.set_historical_levels("ETHUSDT", (
-            {"price": 100.0, "type": "RESISTANCE", "timeframe": "5m", "touch_count": 1},
+            {"price": 100.0, "type": "RESISTANCE", "timeframe": "5m", "touch_count": 1,
+             "trading_status": "ACTIVE", "price_position": "ABOVE",
+             "trading_filter_eligible": True},
         ))
         engine.start()
         wall = dict(make_context(strategy_settings=settings).stable_walls[0])
-        engine.on_market_update("ETHUSDT", 100.0, [wall], (), [wall], price_updated=True)
-        engine.on_market_update("ETHUSDT", 100.06, [wall], (), [wall])
-        events = engine.on_market_update("ETHUSDT", 100.16, [wall], (), [wall])
+        active_level = {"price": 100.0, "type": "RESISTANCE", "timeframe": "5m", "touch_count": 1,
+                        "trading_status": "ACTIVE", "price_position": "ABOVE",
+                        "trading_filter_eligible": True}
+        with patch.object(engine, "_historical_levels_for_market", return_value=(active_level,)):
+            engine.on_market_update("ETHUSDT", 100.0, [wall], (), [wall], price_updated=True)
+            engine.on_market_update("ETHUSDT", 100.06, [wall], (), [wall])
+            events = engine.on_market_update("ETHUSDT", 100.16, [wall], (), [wall])
         pending, = engine.trade_manager.get_pending_trades()
         self.assertEqual([e["event"] for e in events if e["event"] == "TRADE_CREATED"], ["TRADE_CREATED"])
         self.assertEqual(pending["side"], "short")

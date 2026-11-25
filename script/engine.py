@@ -239,9 +239,15 @@ class TradingEngine:
         *, candles_analyzed: int | None = None,
         applied_settings: dict | None = None,
         diagnostic_levels: tuple[dict, ...] | None = None,
+        closed_candles: tuple[dict, ...] | None = None,
     ) -> None:
         symbol = symbol.upper()
         self.historical_levels[symbol] = tuple(dict(level) for level in levels)
+        if not hasattr(self, "historical_closed_candles"):
+            self.historical_closed_candles = {}
+        self.historical_closed_candles[symbol] = tuple(
+            dict(candle) for candle in (closed_candles or ())[-12:]
+        )
         self.historical_level_diagnostic_levels[symbol] = tuple(
             dict(level) for level in (diagnostic_levels if diagnostic_levels is not None else levels)
         )
@@ -1797,6 +1803,7 @@ class TradingEngine:
                 now=monotonic(),
                 price_updated=price_updated,
                 historical_levels=self._historical_levels_for_market(symbol, last_price),
+                closed_candles=getattr(self, "historical_closed_candles", {}).get(symbol, ()),
                 trade_states=tuple(dict(trade) for trade in self.trade_manager.trades),
                 tick_size=self.instrument_tick_sizes.get(symbol),
                 default_take_profit_bps=self.trading_settings.default_take_profit_bps,
@@ -2049,6 +2056,7 @@ class TradingEngine:
             now=monotonic(),
             price_updated=price_updated,
             historical_levels=self._historical_levels_for_market(symbol, last_price),
+            closed_candles=getattr(self, "historical_closed_candles", {}).get(symbol, ()),
             trade_states=tuple(dict(trade) for trade in self.trade_manager.trades),
             tick_size=self.instrument_tick_sizes.get(symbol),
             default_take_profit_bps=self.trading_settings.default_take_profit_bps,

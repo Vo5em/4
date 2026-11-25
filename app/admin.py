@@ -937,6 +937,12 @@ def pair_settings_card_text(runtime: RuntimeController, symbol: str, section: st
             ("false_breakout_point_1_offset_bps", settings.false_breakout_point_1_offset_bps),
             ("false_breakout_point_2_distance_bps", settings.false_breakout_point_2_distance_bps),
             ("false_breakout_observation_timeout_seconds", settings.false_breakout_observation_timeout_seconds),
+            ("false_breakout_v2_share_bps", settings.false_breakout_v2_share_bps),
+            ("false_breakout_v2_reclaim_candles", settings.false_breakout_v2_reclaim_candles),
+            ("false_breakout_v3_adaptive_share_bps", settings.false_breakout_v3_adaptive_share_bps),
+            ("false_breakout_adaptive_offset_bps", settings.false_breakout_adaptive_offset_bps),
+            ("false_breakout_adaptive_min_take_profit_bps", settings.false_breakout_adaptive_min_take_profit_bps),
+            ("false_breakout_adaptive_min_net_rr", settings.false_breakout_adaptive_min_net_rr),
         ),
     }
     lines = [
@@ -1783,6 +1789,9 @@ async def update_pair_settings(
         "false_breakout_point_1_offset_bps", "false_breakout_point_2_distance_bps",
         "false_breakout_observation_timeout_seconds", "false_breakout_take_profit_bps",
         "false_breakout_stop_loss_bps",
+        "false_breakout_v2_share_bps", "false_breakout_v2_reclaim_candles",
+        "false_breakout_v3_adaptive_share_bps", "false_breakout_adaptive_offset_bps",
+        "false_breakout_adaptive_min_take_profit_bps", "false_breakout_adaptive_min_net_rr",
     }
     nullable_fields = {
         "bounce_take_profit_bps", "bounce_stop_loss_bps",
@@ -1814,6 +1823,8 @@ async def update_pair_settings(
                     "historical_level_candle_count", "historical_level_min_touches",
                     "historical_level_accuracy", "historical_level_touch_min_separation_candles",
                     "historical_level_break_confirm_candles",
+                    "false_breakout_v2_share_bps", "false_breakout_v2_reclaim_candles",
+                    "false_breakout_v3_adaptive_share_bps",
                 }
                 else float(raw_value)
             )
@@ -1858,6 +1869,12 @@ async def update_pair_settings(
         "false_breakout_point_1_offset_bps": "false_breakout",
         "false_breakout_point_2_distance_bps": "false_breakout",
         "false_breakout_observation_timeout_seconds": "false_breakout",
+        "false_breakout_v2_share_bps": "false_breakout",
+        "false_breakout_v2_reclaim_candles": "false_breakout",
+        "false_breakout_v3_adaptive_share_bps": "false_breakout",
+        "false_breakout_adaptive_offset_bps": "false_breakout",
+        "false_breakout_adaptive_min_take_profit_bps": "false_breakout",
+        "false_breakout_adaptive_min_net_rr": "false_breakout",
     }
     section = parameter_sections.get(parameter, data.get("pair_section", "main"))
     if section not in _PAIR_SETTINGS_SECTIONS:

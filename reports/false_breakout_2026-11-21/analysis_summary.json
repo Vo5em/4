@@ -1,0 +1,746 @@
+{
+  "trade_export_reconciliation": {
+    "latest_file": "C:\\Users\\Egor\\Downloads\\virtual_trades1",
+    "latest_rows": 591,
+    "latest_unique_ids": 591,
+    "latest_closed": 328,
+    "latest_status_counts": {
+      "closed": 328,
+      "cancelled": 263
+    },
+    "older_file": "C:\\Users\\Egor\\Downloads\\virtual_trades.csv",
+    "older_rows": 310,
+    "overlap_ids": 260,
+    "old_only_status_counts": {
+      "cancelled": 49,
+      "pending": 1
+    },
+    "old_only_closed_ids": [],
+    "status_changed_ids": [
+      "24882"
+    ],
+    "latest_sha256": "b3aad7d1893af64b4ea4b80b8918b05290a55989cb46a8984f4f905c9c438883",
+    "older_sha256": "4e50adca88a02a42beaa9e1d8379d176e3ab22cecc82bf1c4849e441cff89184"
+  },
+  "closed_trade_summary": {
+    "ALL": {
+      "n": 328,
+      "wins": 124,
+      "losses": 204,
+      "win_rate": 0.3780487804878049,
+      "net_pnl_usdt": -117.98556021,
+      "gross_pnl_usdt": 58.71520221000001,
+      "fees_usdt": 176.70076226,
+      "gross_profit_factor": 1.091543325833435,
+      "net_profit_factor": 0.843001096279397,
+      "mfe_bps_p25_p50_p75_p90": [
+        15.453296703296093,
+        45.67157982146463,
+        64.87265737626258,
+        80.42296522451365
+      ],
+      "mae_bps_p25_p50_p75_p90": [
+        18.158960748706487,
+        28.081123244929618,
+        34.066274388355744,
+        41.207636027247304
+      ],
+      "duration_min_p25_p50_p75_p90": [
+        9.178327166666666,
+        20.69633746666667,
+        47.443876016666664,
+        94.40758882000002
+      ],
+      "first_5m_favorable_gt_10bps_pct": 0.600609756097561,
+      "immediate_5m_adverse_dominates_pct": 0.4695121951219512,
+      "both_tp_sl_same_minute": 0,
+      "partial_entry_or_exit_minute": 328,
+      "path_coverage_pct": 1.0
+    },
+    "LONG": {
+      "n": 177,
+      "wins": 60,
+      "losses": 117,
+      "win_rate": 0.3389830508474576,
+      "net_pnl_usdt": -148.11788786,
+      "gross_pnl_usdt": -52.91693789999999,
+      "fees_usdt": 95.20094987,
+      "gross_profit_factor": 0.862833452445012,
+      "net_profit_factor": 0.6699890177200151,
+      "mfe_bps_p25_p50_p75_p90": [
+        13.766571746467449,
+        43.265052762260225,
+        64.1830612529648,
+        79.72397251530738
+      ],
+      "mae_bps_p25_p50_p75_p90": [
+        22.331397945510865,
+        29.721079103796065,
+        36.32719528999129,
+        42.962252993328676
+      ],
+      "duration_min_p25_p50_p75_p90": [
+        8.675987516666668,
+        18.092547333333336,
+        44.316520116666666,
+        88.10501675666669
+      ],
+      "first_5m_favorable_gt_10bps_pct": 0.6214689265536724,
+      "immediate_5m_adverse_dominates_pct": 0.4858757062146893,
+      "both_tp_sl_same_minute": 0,
+      "partial_entry_or_exit_minute": 177,
+      "path_coverage_pct": 1.0
+    },
+    "SHORT": {
+      "n": 151,
+      "wins": 64,
+      "losses": 87,
+      "win_rate": 0.423841059602649,
+      "net_pnl_usdt": 30.13232765,
+      "gross_pnl_usdt": 111.63214011000001,
+      "fees_usdt": 81.49981239,
+      "gross_profit_factor": 1.436734415459439,
+      "net_profit_factor": 1.099552261896922,
+      "mfe_bps_p25_p50_p75_p90": [
+        19.34309935215539,
+        47.12919863709419,
+        67.32411517372388,
+        86.2372273109712
+      ],
+      "mae_bps_p25_p50_p75_p90": [
+        14.811078587854132,
+        26.41877794482328,
+        32.21898043550109,
+        40.69508691480306
+      ],
+      "duration_min_p25_p50_p75_p90": [
+        10.27412625,
+        24.302632366666668,
+        55.66927236666667,
+        104.57198718333333
+      ],
+      "first_5m_favorable_gt_10bps_pct": 0.5761589403973509,
+      "immediate_5m_adverse_dominates_pct": 0.4503311258278146,
+      "both_tp_sl_same_minute": 0,
+      "partial_entry_or_exit_minute": 151,
+      "path_coverage_pct": 1.0
+    },
+    "1000PEPEUSDT": {
+      "n": 27,
+      "wins": 10,
+      "losses": 17,
+      "win_rate": 0.37037037037037035,
+      "net_pnl_usdt": -5.618995359999996,
+      "gross_pnl_usdt": 8.937484640000003,
+      "fees_usdt": 14.55648002,
+      "gross_profit_factor": 1.107134277382789,
+      "net_profit_factor": 0.939310930678873,
+      "mfe_bps_p25_p50_p75_p90": [
+        32.762108766573036,
+        76.01572739187378,
+        112.30431952865439,
+        117.16280111815138
+      ],
+      "mae_bps_p25_p50_p75_p90": [
+        26.60204046131598,
+        48.11547714514752,
+        55.18340261569665,
+        58.17655146356593
+      ],
+      "duration_min_p25_p50_p75_p90": [
+        15.127339208333332,
+        45.28445048333333,
+        69.88433223333334,
+        119.89762536666666
+      ],
+      "first_5m_favorable_gt_10bps_pct": 0.7037037037037037,
+      "immediate_5m_adverse_dominates_pct": 0.37037037037037035,
+      "both_tp_sl_same_minute": 0,
+      "partial_entry_or_exit_minute": 27,
+      "path_coverage_pct": 1.0
+    },
+    "ADAUSDT": {
+      "n": 9,
+      "wins": 3,
+      "losses": 6,
+      "win_rate": 0.3333333333333333,
+      "net_pnl_usdt": -6.38750669,
+      "gross_pnl_usdt": -1.5294036800000002,
+      "fees_usdt": 4.858103,
+      "gross_profit_factor": 0.9132982945717504,
+      "net_profit_factor": 0.6940827190907503,
+      "mfe_bps_p25_p50_p75_p90": [
+        39.03708523096849,
+        52.01560468140354,
+        58.900523560210246,
+        71.14388655949111
+      ],
+      "mae_bps_p25_p50_p75_p90": [
+        20.080321285140812,
+        32.23726627981982,
+        32.53090435914041,
+        32.688293467474146
+      ],
+      "duration_min_p25_p50_p75_p90": [
+        18.111159233333336,
+        27.47826675,
+        35.51221923333333,
+        70.25415194666667
+      ],
+      "first_5m_favorable_gt_10bps_pct": 0.5555555555555556,
+      "immediate_5m_adverse_dominates_pct": 0.4444444444444444,
+      "both_tp_sl_same_minute": 0,
+      "partial_entry_or_exit_minute": 9,
+      "path_coverage_pct": 1.0
+    },
+    "ARBUSDT": {
+      "n": 13,
+      "wins": 7,
+      "losses": 6,
+      "win_rate": 0.5384615384615384,
+      "net_pnl_usdt": 19.12140105,
+      "gross_pnl_usdt": 26.146540639999998,
+      "fees_usdt": 7.02513962,
+      "gross_profit_factor": 2.309000820587766,
+      "net_profit_factor": 1.8236004106525674,
+      "mfe_bps_p25_p50_p75_p90": [
+        53.27930361698874,
+        74.32668765302574,
+        84.26742984338765,
+        90.48216426792789
+      ],
+      "mae_bps_p25_p50_p75_p90": [
+        21.825551484917494,
+        33.258426966291665,
+        40.418449833570236,
+        40.983086342818886
+      ],
+      "duration_min_p25_p50_p75_p90": [
+        15.006964516666667,
+        33.8290445,
+        58.13564151666667,
+        95.26296510333334
+      ],
+      "first_5m_favorable_gt_10bps_pct": 0.6923076923076923,
+      "immediate_5m_adverse_dominates_pct": 0.5384615384615384,
+      "both_tp_sl_same_minute": 0,
+      "partial_entry_or_exit_minute": 13,
+      "path_coverage_pct": 1.0
+    },
+    "AVAXUSDT": {
+      "n": 41,
+      "wins": 12,
+      "losses": 29,
+      "win_rate": 0.2926829268292683,
+      "net_pnl_usdt": -41.04321677,
+      "gross_pnl_usdt": -18.90935781,
+      "fees_usdt": 22.13385894,
+      "gross_profit_factor": 0.8046911381650454,
+      "net_profit_factor": 0.6350657406661603,
+      "mfe_bps_p25_p50_p75_p90": [
+        17.49463571551757,
+        50.43126869059555,
+        74.12729065167461,
+        79.23307197442342
+      ],
+      "mae_bps_p25_p50_p75_p90": [
+        28.088034965402798,
+        33.096630021633985,
+        36.81949155017461,
+        39.06670076136365
+      ],
+      "duration_min_p25_p50_p75_p90": [
+        7.8599573000000005,
+        22.465505,
+        50.20804945,
+        92.59443646666666
+      ],
+      "first_5m_favorable_gt_10bps_pct": 0.5853658536585366,
+      "immediate_5m_adverse_dominates_pct": 0.5121951219512195,
+      "both_tp_sl_same_minute": 0,
+      "partial_entry_or_exit_minute": 41,
+      "path_coverage_pct": 1.0
+    },
+    "BTCUSDT": {
+      "n": 81,
+      "wins": 32,
+      "losses": 49,
+      "win_rate": 0.3950617283950617,
+      "net_pnl_usdt": -49.6889989,
+      "gross_pnl_usdt": -6.305860619999999,
+      "fees_usdt": 43.38313824,
+      "gross_profit_factor": 0.9506748314514775,
+      "net_profit_factor": 0.6779792296207071,
+      "mfe_bps_p25_p50_p75_p90": [
+        14.609303606579193,
+        35.02590957694673,
+        47.12919863709419,
+        49.30311972903567
+      ],
+      "mae_bps_p25_p50_p75_p90": [
+        9.519602766759894,
+        24.381109725782892,
+        27.592663994589486,
+        29.315244950163912
+      ],
+      "duration_min_p25_p50_p75_p90": [
+        8.738826516666668,
+        21.126672733333333,
+        48.2361073,
+        114.18678129999999
+      ],
+      "first_5m_favorable_gt_10bps_pct": 0.5802469135802469,
+      "immediate_5m_adverse_dominates_pct": 0.4691358024691358,
+      "both_tp_sl_same_minute": 0,
+      "partial_entry_or_exit_minute": 81,
+      "path_coverage_pct": 1.0
+    },
+    "DOGEUSDT": {
+      "n": 6,
+      "wins": 3,
+      "losses": 3,
+      "win_rate": 0.5,
+      "net_pnl_usdt": 7.78736798,
+      "gross_pnl_usdt": 11.02894277,
+      "fees_usdt": 3.2415748,
+      "gross_profit_factor": 1.8899618477775069,
+      "net_profit_factor": 1.5557978317691723,
+      "mfe_bps_p25_p50_p75_p90": [
+        11.533342924757717,
+        56.57286698058539,
+        98.2520298847328,
+        98.8173648679469
+      ],
+      "mae_bps_p25_p50_p75_p90": [
+        13.20896369295166,
+        37.52702024723442,
+        47.67936081672836,
+        49.81210664239677
+      ],
+      "duration_min_p25_p50_p75_p90": [
+        12.0678297875,
+        17.645634683333334,
+        34.73979054166667,
+        151.8287929
+      ],
+      "first_5m_favorable_gt_10bps_pct": 0.5,
+      "immediate_5m_adverse_dominates_pct": 0.5,
+      "both_tp_sl_same_minute": 0,
+      "partial_entry_or_exit_minute": 6,
+      "path_coverage_pct": 1.0
+    },
+    "DOTUSDT": {
+      "n": 15,
+      "wins": 6,
+      "losses": 9,
+      "win_rate": 0.4,
+      "net_pnl_usdt": -1.3901189100000004,
+      "gross_pnl_usdt": 6.691043870000001,
+      "fees_usdt": 8.08116275,
+      "gross_profit_factor": 1.2348193049448122,
+      "net_profit_factor": 0.9583099972886332,
+      "mfe_bps_p25_p50_p75_p90": [
+        10.579281300386878,
+        34.76567932137353,
+        72.50780012861114,
+        75.9268241836033
+      ],
+      "mae_bps_p25_p50_p75_p90": [
+        5.562508691420165,
+        32.97156202775042,
+        36.226802466382,
+        38.73649739861573
+      ],
+      "duration_min_p25_p50_p75_p90": [
+        9.686167341666668,
+        20.7297534,
+        34.40293010833334,
+        52.18039082
+      ],
+      "first_5m_favorable_gt_10bps_pct": 0.6666666666666666,
+      "immediate_5m_adverse_dominates_pct": 0.4,
+      "both_tp_sl_same_minute": 0,
+      "partial_entry_or_exit_minute": 15,
+      "path_coverage_pct": 1.0
+    },
+    "LINKUSDT": {
+      "n": 39,
+      "wins": 15,
+      "losses": 24,
+      "win_rate": 0.38461538461538464,
+      "net_pnl_usdt": -5.892380840000002,
+      "gross_pnl_usdt": 15.163062960000001,
+      "fees_usdt": 21.05544374,
+      "gross_profit_factor": 1.2208803522758929,
+      "net_profit_factor": 0.9277950004354616,
+      "mfe_bps_p25_p50_p75_p90": [
+        22.887189994177383,
+        51.83098591549196,
+        65.54537493399238,
+        70.72558490264025
+      ],
+      "mae_bps_p25_p50_p75_p90": [
+        15.292225529995317,
+        28.621752531924336,
+        32.85511882103576,
+        35.34354614051761
+      ],
+      "duration_min_p25_p50_p75_p90": [
+        10.920742925,
+        21.112655683333333,
+        44.18206440833333,
+        67.91997747333336
+      ],
+      "first_5m_favorable_gt_10bps_pct": 0.717948717948718,
+      "immediate_5m_adverse_dominates_pct": 0.3333333333333333,
+      "both_tp_sl_same_minute": 0,
+      "partial_entry_or_exit_minute": 39,
+      "path_coverage_pct": 1.0
+    },
+    "LTCUSDT": {
+      "n": 7,
+      "wins": 1,
+      "losses": 6,
+      "win_rate": 0.14285714285714285,
+      "net_pnl_usdt": -14.667617759999999,
+      "gross_pnl_usdt": -10.88761251,
+      "fees_usdt": 3.78000523,
+      "gross_profit_factor": 0.3263497027234697,
+      "net_profit_factor": 0.24394579683075088,
+      "mfe_bps_p25_p50_p75_p90": [
+        2.40731824747209,
+        6.857142857142895,
+        12.50170728846478,
+        43.554698996731055
+      ],
+      "mae_bps_p25_p50_p75_p90": [
+        24.978376462247432,
+        27.11251694532235,
+        29.60311156369244,
+        31.313629648122678
+      ],
+      "duration_min_p25_p50_p75_p90": [
+        4.8618638999999995,
+        6.936010066666666,
+        8.83351155,
+        13.119410596666668
+      ],
+      "first_5m_favorable_gt_10bps_pct": 0.2857142857142857,
+      "immediate_5m_adverse_dominates_pct": 0.8571428571428571,
+      "both_tp_sl_same_minute": 0,
+      "partial_entry_or_exit_minute": 7,
+      "path_coverage_pct": 1.0
+    },
+    "NEARUSDT": {
+      "n": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_rate": 0.5,
+      "net_pnl_usdt": 2.4255159899999996,
+      "gross_pnl_usdt": 3.5042544600000003,
+      "fees_usdt": 1.07873846,
+      "gross_profit_factor": 2.1605371967089715,
+      "net_profit_factor": 1.6812103437543355,
+      "mfe_bps_p25_p50_p75_p90": [
+        24.061368744787703,
+        41.92886941896457,
+        59.79637009314143,
+        70.51687049764755
+      ],
+      "mae_bps_p25_p50_p75_p90": [
+        8.516568597088936,
+        17.033137194177872,
+        25.54970579126681,
+        30.65964694952017
+      ],
+      "duration_min_p25_p50_p75_p90": [
+        5.407999870833333,
+        7.084890808333333,
+        8.761781745833334,
+        9.767916308333334
+      ],
+      "first_5m_favorable_gt_10bps_pct": 0.5,
+      "immediate_5m_adverse_dominates_pct": 0.5,
+      "both_tp_sl_same_minute": 0,
+      "partial_entry_or_exit_minute": 2,
+      "path_coverage_pct": 1.0
+    },
+    "OPUSDT": {
+      "n": 22,
+      "wins": 7,
+      "losses": 15,
+      "win_rate": 0.3181818181818182,
+      "net_pnl_usdt": -18.045510049999997,
+      "gross_pnl_usdt": -6.170480929999998,
+      "fees_usdt": 11.87502914,
+      "gross_profit_factor": 0.8840928120555221,
+      "net_profit_factor": 0.705761632105851,
+      "mfe_bps_p25_p50_p75_p90": [
+        23.564085828506887,
+        50.55742805289087,
+        78.5540832793946,
+        84.13503163210879
+      ],
+      "mae_bps_p25_p50_p75_p90": [
+        33.27475542089231,
+        36.83693516699393,
+        42.86791261095324,
+        43.32315524127805
+      ],
+      "duration_min_p25_p50_p75_p90": [
+        6.929013925,
+        20.083112758333336,
+        41.07174096666667,
+        54.26529758333335
+      ],
+      "first_5m_favorable_gt_10bps_pct": 0.6818181818181818,
+      "immediate_5m_adverse_dominates_pct": 0.5454545454545454,
+      "both_tp_sl_same_minute": 0,
+      "partial_entry_or_exit_minute": 22,
+      "path_coverage_pct": 1.0
+    },
+    "SOLUSDT": {
+      "n": 3,
+      "wins": 2,
+      "losses": 1,
+      "win_rate": 0.6666666666666666,
+      "net_pnl_usdt": 7.02629921,
+      "gross_pnl_usdt": 8.64533834,
+      "fees_usdt": 1.61903912,
+      "gross_profit_factor": 3.747680642277013,
+      "net_profit_factor": 2.906584706046165,
+      "mfe_bps_p25_p50_p75_p90": [
+        35.61949993015845,
+        71.2389998603169,
+        74.40105401279817,
+        76.29828650428693
+      ],
+      "mae_bps_p25_p50_p75_p90": [
+        9.079480374353244,
+        18.158960748706487,
+        25.161147274087583,
+        29.362459189316237
+      ],
+      "duration_min_p25_p50_p75_p90": [
+        7.016620175,
+        11.810977383333332,
+        18.956380216666666,
+        23.243621916666665
+      ],
+      "first_5m_favorable_gt_10bps_pct": 0.6666666666666666,
+      "immediate_5m_adverse_dominates_pct": 0.3333333333333333,
+      "both_tp_sl_same_minute": 0,
+      "partial_entry_or_exit_minute": 3,
+      "path_coverage_pct": 1.0
+    },
+    "SUIUSDT": {
+      "n": 9,
+      "wins": 3,
+      "losses": 6,
+      "win_rate": 0.3333333333333333,
+      "net_pnl_usdt": -4.65836576,
+      "gross_pnl_usdt": 0.19844494000000035,
+      "fees_usdt": 4.8568107000000005,
+      "gross_profit_factor": 1.0085242474899472,
+      "net_profit_factor": 0.824342273288585,
+      "mfe_bps_p25_p50_p75_p90": [
+        7.11439954467874,
+        33.236393851266975,
+        89.21330089213365,
+        112.40630537205564
+      ],
+      "mae_bps_p25_p50_p75_p90": [
+        27.51872802323918,
+        34.621243595069906,
+        49.08835904628206,
+        57.363472792716145
+      ],
+      "duration_min_p25_p50_p75_p90": [
+        5.056791083333334,
+        13.7179055,
+        100.68934136666667,
+        119.01042775666667
+      ],
+      "first_5m_favorable_gt_10bps_pct": 0.3333333333333333,
+      "immediate_5m_adverse_dominates_pct": 0.6666666666666666,
+      "both_tp_sl_same_minute": 0,
+      "partial_entry_or_exit_minute": 9,
+      "path_coverage_pct": 1.0
+    },
+    "XRPUSDT": {
+      "n": 54,
+      "wins": 22,
+      "losses": 32,
+      "win_rate": 0.4074074074074074,
+      "net_pnl_usdt": -6.9534334,
+      "gross_pnl_usdt": 22.20280514,
+      "fees_usdt": 29.1562385,
+      "gross_profit_factor": 1.2542844885802344,
+      "net_profit_factor": 0.9335200026742013,
+      "mfe_bps_p25_p50_p75_p90": [
+        19.874476987447043,
+        49.94797086368297,
+        61.483951646519316,
+        64.48887143826077
+      ],
+      "mae_bps_p25_p50_p75_p90": [
+        16.520392359318237,
+        25.47900529963232,
+        30.360134003349913,
+        32.17368998709036
+      ],
+      "duration_min_p25_p50_p75_p90": [
+        11.5911400625,
+        21.402337583333335,
+        40.27081497083333,
+        71.40729834500003
+      ],
+      "first_5m_favorable_gt_10bps_pct": 0.5370370370370371,
+      "immediate_5m_adverse_dominates_pct": 0.48148148148148145,
+      "both_tp_sl_same_minute": 0,
+      "partial_entry_or_exit_minute": 54,
+      "path_coverage_pct": 1.0
+    }
+  },
+  "post_close_favorable_recovery": {
+    "STOP_LOSS": {
+      "n": 204,
+      "reach_original_tp_within_15m": 11,
+      "n_with_15m_coverage": 204,
+      "reach_original_tp_within_30m": 23,
+      "n_with_30m_coverage": 204,
+      "reach_original_tp_within_60m": 50,
+      "n_with_60m_coverage": 204,
+      "postclose_mfe_15m_bps_p25_p50_p75": [
+        0.0,
+        0.0,
+        3.3733716225872734
+      ]
+    },
+    "TAKE_PROFIT": {
+      "n": 124,
+      "reach_original_tp_within_15m": 117,
+      "n_with_15m_coverage": 124,
+      "reach_original_tp_within_30m": 120,
+      "n_with_30m_coverage": 124,
+      "reach_original_tp_within_60m": 121,
+      "n_with_60m_coverage": 124
+    }
+  },
+  "simulation_method": {
+    "tp_multipliers": [
+      0.5,
+      0.75,
+      1.0,
+      1.25
+    ],
+    "sl_multipliers": [
+      0.75,
+      1.0,
+      1.25
+    ],
+    "time_stops_min": [
+      30,
+      60,
+      120,
+      240,
+      360
+    ],
+    "fees": "actual trade entry fee plus modeled exit notional * recorded applied_fee_rate",
+    "intrabar_rule": "If both boundaries are touched in one fully-contained 1m candle, assume SL occurred first.",
+    "split": "Chronological 70/30 holdout by opened_at; cutoff shown in data_quality.json."
+  },
+  "data_quality": {
+    "source": "Bybit V5 linear GET /v5/market/kline interval=1; price OHLCV",
+    "documentation": "https://bybit-exchange.github.io/docs/v5/market/kline",
+    "downloaded_at_utc": "2026-11-21T18:51:31.831542+00:00",
+    "market_data_interval": "1m",
+    "trade_closed_count": 328,
+    "trade_path_available_count": 328,
+    "same_minute_tp_sl_count": 0,
+    "entry_or_exit_partial_minute_count": 328,
+    "holdout_cutoff_opened_at_utc": "2026-11-19T12:30:13.445940+00:00",
+    "api_fetch": {
+      "1000PEPEUSDT": {
+        "requests": 0,
+        "candles": 6983,
+        "source": "cached Bybit download"
+      },
+      "ADAUSDT": {
+        "requests": 0,
+        "candles": 6330,
+        "source": "cached Bybit download"
+      },
+      "ARBUSDT": {
+        "requests": 0,
+        "candles": 7658,
+        "source": "cached Bybit download"
+      },
+      "AVAXUSDT": {
+        "requests": 0,
+        "candles": 7404,
+        "source": "cached Bybit download"
+      },
+      "BTCUSDT": {
+        "requests": 0,
+        "candles": 7656,
+        "source": "cached Bybit download"
+      },
+      "DOGEUSDT": {
+        "requests": 0,
+        "candles": 7464,
+        "source": "cached Bybit download"
+      },
+      "DOTUSDT": {
+        "requests": 0,
+        "candles": 6725,
+        "source": "cached Bybit download"
+      },
+      "LINKUSDT": {
+        "requests": 0,
+        "candles": 7421,
+        "source": "cached Bybit download"
+      },
+      "LTCUSDT": {
+        "requests": 0,
+        "candles": 6017,
+        "source": "cached Bybit download"
+      },
+      "NEARUSDT": {
+        "requests": 0,
+        "candles": 2079,
+        "source": "cached Bybit download"
+      },
+      "OPUSDT": {
+        "requests": 0,
+        "candles": 7663,
+        "source": "cached Bybit download"
+      },
+      "SOLUSDT": {
+        "requests": 0,
+        "candles": 713,
+        "source": "cached Bybit download"
+      },
+      "SUIUSDT": {
+        "requests": 0,
+        "candles": 6479,
+        "source": "cached Bybit download"
+      },
+      "XRPUSDT": {
+        "requests": 0,
+        "candles": 6719,
+        "source": "cached Bybit download"
+      }
+    },
+    "file_outputs": {
+      "candles": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\reports\\false_breakout_2026-11-21\\bybit_linear_1m_candles.csv.gz",
+      "mfe_mae": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\reports\\false_breakout_2026-11-21\\trade_mfe_mae_1m.csv"
+    },
+    "limitations": [
+      "1m OHLC cannot identify intrabar sequence; a candle touching both TP and SL is counted conservatively as SL in alternate-exit simulations.",
+      "Partial entry/exit minute bars can contain prices from outside the exact position interval and are flagged in row-level results.",
+      "In alternate exits, the partial entry minute is excluded; time stops use the last fully completed candle close before the horizon.",
+      "Bybit last-trade-price candles approximate the bot's lastPrice virtual fills; they are not a tick-exact replay of the bot feed."
+    ]
+  }
+}

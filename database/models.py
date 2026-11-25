@@ -1,6 +1,6 @@
 from datetime import datetime, timezone
 
-from sqlalchemy import BigInteger, Boolean, DateTime, ForeignKey, Index, JSON, Numeric, String, text
+from sqlalchemy import BigInteger, Boolean, DateTime, ForeignKey, Index, JSON, Numeric, String, Text, text
 from sqlalchemy.ext.asyncio import AsyncAttrs, async_sessionmaker, create_async_engine
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 
@@ -26,7 +26,7 @@ class RuntimeState(Base):
     balance_usdt: Mapped[float] = mapped_column(Numeric(24, 8, asdecimal=False), nullable=False)
     initial_balance_usdt: Mapped[float] = mapped_column(Numeric(24, 8, asdecimal=False), nullable=False)
     stake_usdt: Mapped[float] = mapped_column(Numeric(24, 8, asdecimal=False), nullable=False)
-    max_open_trades: Mapped[int] = mapped_column(nullable=False, default=3)
+    max_open_trades: Mapped[int] = mapped_column(nullable=False, default=10)
     default_leverage: Mapped[float] = mapped_column(Numeric(10, 4, asdecimal=False), nullable=False, default=25.0)
     default_take_profit_bps: Mapped[float] = mapped_column(
         Numeric(18, 8, asdecimal=False), nullable=False, default=5.0, server_default=text("5.0")
@@ -134,6 +134,24 @@ class TradingPairSetting(Base):
     false_breakout_stop_loss_bps: Mapped[float | None] = mapped_column(
         Numeric(18, 8, asdecimal=False), nullable=True
     )
+    false_breakout_v2_share_bps: Mapped[int] = mapped_column(
+        nullable=False, default=0, server_default=text("0")
+    )
+    false_breakout_v2_reclaim_candles: Mapped[int] = mapped_column(
+        nullable=False, default=2, server_default=text("2")
+    )
+    false_breakout_v3_adaptive_share_bps: Mapped[int] = mapped_column(
+        nullable=False, default=0, server_default=text("0")
+    )
+    false_breakout_adaptive_offset_bps: Mapped[float] = mapped_column(
+        Numeric(18, 8, asdecimal=False), nullable=False, default=3.0, server_default=text("3.0")
+    )
+    false_breakout_adaptive_min_take_profit_bps: Mapped[float] = mapped_column(
+        Numeric(18, 8, asdecimal=False), nullable=False, default=12.0, server_default=text("12.0")
+    )
+    false_breakout_adaptive_min_net_rr: Mapped[float] = mapped_column(
+        Numeric(18, 8, asdecimal=False), nullable=False, default=0.75, server_default=text("0.75")
+    )
     updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False, default=utc_now, onupdate=utc_now)
 
 
@@ -226,6 +244,12 @@ class VirtualTrade(Base):
     take_profit_bps: Mapped[float | None] = mapped_column(Numeric(18, 8, asdecimal=False), nullable=True)
     stop_loss_bps: Mapped[float | None] = mapped_column(Numeric(18, 8, asdecimal=False), nullable=True)
     level_policy_strategy_id: Mapped[str | None] = mapped_column(String(60), nullable=True)
+    strategy_metadata: Mapped[dict | None] = mapped_column(JSON, nullable=True)
+    historical_level_price: Mapped[float | None] = mapped_column(Numeric(asdecimal=False), nullable=True)
+    historical_level_type: Mapped[str | None] = mapped_column(Text, nullable=True)
+    historical_level_status: Mapped[str | None] = mapped_column(Text, nullable=True)
+    historical_level_detected_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    wall_level_distance_bps: Mapped[float | None] = mapped_column(Numeric(asdecimal=False), nullable=True)
     tick_size: Mapped[float | None] = mapped_column(Numeric(30, 12, asdecimal=False), nullable=True)
     stop_loss: Mapped[float] = mapped_column(Numeric(30, 12, asdecimal=False), nullable=False)
     take_profit: Mapped[float] = mapped_column(Numeric(30, 12, asdecimal=False), nullable=False)
@@ -279,6 +303,12 @@ async def async_main() -> None:
             ("false_breakout_observation_timeout_seconds", "NUMERIC(18,8)"),
             ("false_breakout_take_profit_bps", "NUMERIC(18,8)"),
             ("false_breakout_stop_loss_bps", "NUMERIC(18,8)"),
+            ("false_breakout_v2_share_bps", "INTEGER NOT NULL DEFAULT 0"),
+            ("false_breakout_v2_reclaim_candles", "INTEGER NOT NULL DEFAULT 2"),
+            ("false_breakout_v3_adaptive_share_bps", "INTEGER NOT NULL DEFAULT 0"),
+            ("false_breakout_adaptive_offset_bps", "NUMERIC(18,8) NOT NULL DEFAULT 3.0"),
+            ("false_breakout_adaptive_min_take_profit_bps", "NUMERIC(18,8) NOT NULL DEFAULT 12.0"),
+            ("false_breakout_adaptive_min_net_rr", "NUMERIC(18,8) NOT NULL DEFAULT 0.75"),
         ):
             await connection.execute(text(
                 f"ALTER TABLE trading_pairs ADD COLUMN IF NOT EXISTS {column} {sql_type}"
@@ -286,6 +316,9 @@ async def async_main() -> None:
         await connection.execute(text(
             "ALTER TABLE pair_strategy_configs ADD COLUMN IF NOT EXISTS "
             "strategy_state JSON NOT NULL DEFAULT '{}'"
+        ))
+        await connection.execute(text(
+            "ALTER TABLE virtual_trades ADD COLUMN IF NOT EXISTS strategy_metadata JSON"
         ))
         await connection.execute(text("ALTER TABLE runtime_state ADD COLUMN IF NOT EXISTS default_leverage NUMERIC(10,4) NOT NULL DEFAULT 25.0"))
         await connection.execute(text(

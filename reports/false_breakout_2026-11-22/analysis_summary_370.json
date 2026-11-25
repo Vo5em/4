@@ -1,0 +1,54 @@
+{
+  "source": "C:\\Users\\Egor\\Downloads\\virtual_trades1",
+  "source_sha256": "2db9475303b85153c4aa40332d0e247f0bf4a68b9ccc05ee4eaf9d52de418ab0",
+  "export_rows": 377,
+  "status_counts": {
+    "closed": 370,
+    "cancelled": 5,
+    "open": 2
+  },
+  "telegram_snapshot": {
+    "closed": 370,
+    "open": 2,
+    "pending": 0,
+    "net_pnl_usdt": -200.03,
+    "balance_usdt": 799.43,
+    "floating_pnl_usdt": 1.17,
+    "stake_usdt": 30,
+    "maker_maker": true
+  },
+  "candle_coverage": {
+    "covered": 328,
+    "uncovered": 42,
+    "fresh_download": "Failed: DNS resolution to api.bybit.com unavailable; only archived candles were used."
+  },
+  "net_pnl_actual_export": -200.0337,
+  "train_selected_grid_policy": {
+    "tp_multiplier_of_pair_actual_bps": "0.75",
+    "sl_multiplier_of_pair_actual_bps": "1.0",
+    "time_stop_min": "60",
+    "n": "259",
+    "net_pnl_usdt": "-10.693016391459107",
+    "win_rate": "0.4826254826254826",
+    "net_profit_factor": "0.9743581196059424"
+  },
+  "same_policy_holdout": {
+    "n": "69",
+    "net_pnl_usdt": "-10.353264695493085",
+    "win_rate": "0.4782608695652174",
+    "net_profit_factor": "0.9132732804674293"
+  },
+  "warning": "Not an attainable clairvoyant maximum. Grid search evaluates entry-time-executable uniform multipliers of each trade’s recorded TP/SL; selection used train only. Holdout remains negative. No per-pair params applied.",
+  "prior_matched_random_test_328_trades": {
+    "source": "reports/false_breakout_2026-11-21/signal_edge_report.md",
+    "matched_actual_n": 292,
+    "actual_usable_fixed_60m": 292,
+    "net_maker_expectancy_usdt_per_1000": -0.2,
+    "random_control_net_maker_expectancy_usdt_per_1000": -1.44,
+    "net_expectancy_holm_p": 0.003,
+    "directional_return_15m_bps": 1.71,
+    "random_control_directional_return_15m_bps": -6.01,
+    "not_updated_for_42_new_closures": true
+  },
+  "scanner_and_signal_history": "Not present in trade export; no scanner or Point1/Point2 settings changed."
+}

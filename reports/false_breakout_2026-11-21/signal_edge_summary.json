@@ -1,0 +1,44 @@
+{
+  "seed": 20261122,
+  "random_replications": 1000,
+  "bootstrap_replications": 3000,
+  "source_closed_trades": 328,
+  "actual_usable_fixed_60m": 292,
+  "matched_actual_n": 292,
+  "trend_control_n": 274,
+  "random_control_exact_strata": "same pair, same side, same UTC date, same 2-hour UTC bucket, same 4h regime; control minute is selected without future returns; actual-entry minutes +/-5m excluded",
+  "trend_regime": "4h return from latest 1h close available at entry versus four completed 1h closes earlier; strong trend threshold +/-50 bps, weak trend +/-10 bps, else flat",
+  "fixed_horizon_minutes": [
+    5,
+    15,
+    30,
+    60
+  ],
+  "threshold_race_bps": [
+    20,
+    30,
+    40,
+    50
+  ],
+  "economic_test": {
+    "nominal_usdt": 1000.0,
+    "fees_roundtrip_bps": {
+      "maker_maker_7_2bps": 7.2,
+      "taker_taker_20bps": 20.0
+    },
+    "tp_sl": "same trade-specific TP/SL distances for A and matched B; same distances paired to A timestamps for C; max 60m, close at horizon if neither boundary hit; same-bar dual hit assumes SL first"
+  },
+  "unmatched_actual_n": 0,
+  "exclusions": [],
+  "actual_exclusion_counts_before_matching": {
+    "no_4h_regime_from_completed_1h_bars": 36
+  },
+  "limitations": [
+    "Only 328 executed trades are represented; control rows are sampled against these timestamps, not the full opportunity process.",
+    "1m bars cannot resolve intrabar ordering, entry slippage or actual maker fills; same-bar threshold races count as failure and TP/SL dual hits assume stop first.",
+    "The candle cache spans a short interval and covers only listed pairs/dates; regime strata and small-pair estimates are noisy.",
+    "Controls are matched in 2-hour UTC windows and 4h regime to reduce confounding, but cannot match every wall/scanner/volatility feature.",
+    "C is a broad trend-following comparator evaluated at real signal timestamps; it answers a different question than B.",
+    "Directional return metrics are price movements, not levered PnL; economic metrics use equal 1000 USDT notional and specified fee scenarios."
+  ]
+}

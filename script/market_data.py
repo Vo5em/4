@@ -1040,6 +1040,7 @@ async def _historical_level_worker(symbol: str, engine: TradingEngine) -> None:
                 candles_analyzed=snapshot["candles_analyzed"],
                 applied_settings=snapshot["settings"],
                 diagnostic_levels=snapshot["levels"],
+                closed_candles=tuple(snapshot["candles"]),
             )
             logger.info(
                 "%s historical levels refreshed timeframe=%s candles=%d levels=%d",
