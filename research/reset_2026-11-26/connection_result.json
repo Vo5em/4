@@ -1,0 +1,19 @@
+{
+  "pgadmin-tunnel": {
+    "host": "127.0.0.1",
+    "port": 15432,
+    "database": "cryptobase",
+    "connected": true,
+    "snapshot_file": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\reset_2026-11-26\\settings_and_database_pgadmin-tunnel_20261125T215251550328Z.json",
+    "counts": {
+      "manual_plan_blocks": 0,
+      "market_prices": 15,
+      "pair_strategy_configs": 15,
+      "runtime_state": 1,
+      "strategy_change_events": 19,
+      "trading_pairs": 15,
+      "virtual_trades": 0
+    },
+    "trade_status_counts": []
+  }
+}

@@ -35,3 +35,4 @@ jobs:
           DATABASE_URL: postgresql+asyncpg://bot_test@127.0.0.1:5432/crypto_bot_test
           ADMIN_USER_ID: "4242"
           RUN_POSTGRES_INTEGRATION: "1"
+          LEVEL_SNAPSHOT_TEST_DATABASE_URL: postgresql+asyncpg://bot_test@127.0.0.1:5432/crypto_bot_test

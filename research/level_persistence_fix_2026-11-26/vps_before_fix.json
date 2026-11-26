@@ -1,0 +1,47 @@
+{
+  "service": {
+    "MainPID": "75231",
+    "ExecMainStartTimestamp": "Thu 2026-11-26 14:59:24 UTC",
+    "WorkingDirectory": "/root/4",
+    "FragmentPath": "/etc/systemd/system/crypto-bot.service"
+  },
+  "process_cwd": "/root/4",
+  "files": {
+    "script/engine.py": {
+      "sha256": "148579b63b0c59257ddcf173f3752bc864bbbb97976e977c9031ffea9e63d9d8",
+      "normalized_sha256": "148579b63b0c59257ddcf173f3752bc864bbbb97976e977c9031ffea9e63d9d8",
+      "mtime_utc": "2026-11-25T21:11:22.479454+00:00",
+      "local_normalized_sha256": "148579b63b0c59257ddcf173f3752bc864bbbb97976e977c9031ffea9e63d9d8",
+      "matches_local_before_fix": true
+    },
+    "script/strategies.py": {
+      "sha256": "c584cad181f5b269301e52dcac89057dff1232c4dff36a5f7b36bba5ece1b7d4",
+      "normalized_sha256": "c584cad181f5b269301e52dcac89057dff1232c4dff36a5f7b36bba5ece1b7d4",
+      "mtime_utc": "2026-11-25T21:11:22.480454+00:00",
+      "local_normalized_sha256": "c584cad181f5b269301e52dcac89057dff1232c4dff36a5f7b36bba5ece1b7d4",
+      "matches_local_before_fix": true
+    },
+    "script/trade_manager.py": {
+      "sha256": "cd48d48458c2122455750e88ff8e26b80f7b3a597642b10f1e75d2afd9e82f16",
+      "normalized_sha256": "cd48d48458c2122455750e88ff8e26b80f7b3a597642b10f1e75d2afd9e82f16",
+      "mtime_utc": "2026-11-25T21:11:22.481454+00:00",
+      "local_normalized_sha256": "cd48d48458c2122455750e88ff8e26b80f7b3a597642b10f1e75d2afd9e82f16",
+      "matches_local_before_fix": true
+    },
+    "database/request.py": {
+      "sha256": "501ec14db8671b13632d52a421dadb225c87d24a05347c5927bd701b2b767e4b",
+      "normalized_sha256": "501ec14db8671b13632d52a421dadb225c87d24a05347c5927bd701b2b767e4b",
+      "mtime_utc": "2026-11-25T21:11:22.387451+00:00",
+      "local_normalized_sha256": "501ec14db8671b13632d52a421dadb225c87d24a05347c5927bd701b2b767e4b",
+      "matches_local_before_fix": true
+    },
+    "database/models.py": {
+      "sha256": "878c127f8b4f40858ffdf4890429d9c0f1ad37c079344bee7b9500fc8a86a962",
+      "normalized_sha256": "878c127f8b4f40858ffdf4890429d9c0f1ad37c079344bee7b9500fc8a86a962",
+      "mtime_utc": "2026-11-25T21:11:22.386451+00:00",
+      "local_normalized_sha256": "878c127f8b4f40858ffdf4890429d9c0f1ad37c079344bee7b9500fc8a86a962",
+      "matches_local_before_fix": true
+    }
+  },
+  "engine_payload": "                payload = {\n                    \"strategy_id\": signal.strategy_id,\n                    \"symbol\": signal.symbol,\n                    \"wall_side\": signal.wall_side,\n                    \"wall_price\": signal.wall_price,\n                    \"wall_id\": signal.wall_id,\n                    \"wall_size\": signal.wall_size,\n                    \"wall_ratio\": signal.wall_ratio,\n                    **levels,\n                    \"entry_mode\": signal.entry_mode or \"cross\",\n                    \"entry_trigger_direction\": levels[\"entry_trigger_direction\"],\n                    \"level_policy_strategy_id\": level_policy,\n                    \"take_profit_bps\": plan_take_profit_bps,\n                    \"stop_loss_bps\": plan_stop_loss_bps,\n                    \"tick_size\": tick_size,\n                    \"reference_price\": last_price,\n                    \"signal_id\": f\"plan:{strategy.strategy_id}:{plan_id}\",\n                }\n"
+}

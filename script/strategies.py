@@ -356,7 +356,12 @@ class FalseBreakoutStrategy:
                 elif trade.get("status") in {"closed", "cancelled"} and status not in {"COMPLETED", "CANCELLED"}:
                     terminal = "COMPLETED" if trade.get("status") == "closed" else "CANCELLED"
                     scenario["terminal_reason"] = trade.get("close_reason")
-                    scenario["terminal_at"] = trade.get("closed_at")
+                    closed_at = trade.get("closed_at")
+                    # Scenario state is persisted as JSON in the same
+                    # transaction as the CLOSED/CANCELLED trade.
+                    scenario["terminal_at"] = (
+                        closed_at.isoformat() if isinstance(closed_at, datetime) else closed_at
+                    )
                     self._set_status(symbol, scenario, terminal)
                     if terminal == "CANCELLED":
                         counters["cancelled"] = counters.get("cancelled", 0) + 1

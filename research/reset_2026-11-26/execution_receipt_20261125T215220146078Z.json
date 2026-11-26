@@ -1,0 +1,40 @@
+{
+  "started_at_utc": "20261125T215220146078Z",
+  "phase": "verified_after_commit",
+  "committed": true,
+  "backup_manifest": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\backups\\cryptobase_20261125T215149483143Z\\manifest.json",
+  "backup_sha256": "ec424bd25ba6096c6d110f9e5a0749d61e063d3b8f078755c1393cd44fdd0bc7",
+  "statistics": {
+    "total_trades": 0,
+    "open": 0,
+    "pending": 0,
+    "closed": 0,
+    "cancelled": 0,
+    "net_pnl": "0",
+    "entry_fees": "0",
+    "exit_fees": "0",
+    "wins": 0,
+    "losses": 0
+  },
+  "runtime": [
+    {
+      "id": 1,
+      "balance_usdt": "1000.00000000",
+      "initial_balance_usdt": "1000.00000000",
+      "stake_usdt": "30.00000000",
+      "max_open_trades": 15,
+      "default_leverage": "25.0000",
+      "default_take_profit_bps": "5.00000000",
+      "default_stop_loss_bps": "5.00000000",
+      "engine_mode": "stopped",
+      "initialized": true,
+      "cancelled_trade_count": 0,
+      "last_cancelled_cleanup_at": null,
+      "last_cancelled_cleanup_deleted": 0,
+      "updated_at": "2026-11-25 21:52:21.487589+00:00"
+    }
+  ],
+  "all_15_pair_settings_identical": true,
+  "strategy_configurations_preserved": true,
+  "schema_unchanged": true
+}

@@ -1,0 +1,96 @@
+ПРИЧИНА NULL И ИСПРАВЛЕНИЕ — 26 ноября 2026
+
+1. Факты из PostgreSQL (только чтение)
+Снимок 26.11.2026 15:03:51 UTC / 18:03:51 МСК, cryptobase через действующий туннель pgAdmin.
+526 строк false_breakout, ID в диапазоне 47268–49073 с пропусками: 503 PENDING, 23 CLOSED.
+У всех 526 все пять физических полей уровня NULL; strategy_metadata содержит JSON null,
+а не SQL NULL (поэтому простой strategy_metadata IS NULL не обнаруживает эти 526 строк).
+Время создания: 25.11.2026 23:06:53.179478 UTC — 26.11.2026 15:03:47.684250 UTC.
+Эти строки созданы после ранее выполненного сброса 25.11.2026 21:52:21 UTC.
+487 строк созданы после последнего запуска текущего сервиса 26.11.2026 14:59:24 UTC;
+это подтверждает дефект на новых строках, а не только на старой истории.
+Полный список IDs и сохранённые фактические строки — affected_records_summary.json и production_readonly_*.json.
+Числа относятся к этому снимку: рабочий бот продолжает естественную торговлю и позднее число строк меняется.
+
+В pair_strategy_configs.strategy_state по точному wall_id нашлись 503 соответствующих сценария PENDING:
+они содержат price/type/status=ACTIVE/distance и время определения уровня. Пример: ID48570,
+ARBUSDT, BID-стена и SUPPORT 0.11300833333333334,
+ACTIVE, distance=4.276970724872571 bps, level_detected_at=2026-11-26T14:27:20.392457+00:00.
+Это существующие данные снимка сценария, не пересчёт текущего Trendln. Они не записывались обратно
+в старые virtual_trades. У 23 CLOSED текущего связанного сценария в этом снимке нет; точный
+выбранный уровень для них из этих двух таблиц установить нельзя. По стратегии ожидался ACTIVE-уровень,
+но отсутствующие значения для CLOSED не реконструировались и не выдумывались.
+
+2. Проверка VPS
+Только SSH-чтение: crypto-bot.service, MainPID=75231, WorkingDirectory=/root/4,
+/proc/75231/cwd=/root/4, Python=/usr/bin/python3.12.
+Последний старт 26.11.2026 14:59:24 UTC; mtime пяти исходников 25.11.2026 21:11:22 UTC.
+Нормализованные SHA-256 всех пяти файлов (engine/strategies/trade_manager/request/models) совпали
+с локальной версией до исправления. Это не случай, когда установлена только миграция, а нужные
+изменения менеджера и модели отсутствуют. В установленном engine.py обнаружен тот же дефектный payload.
+mtime файлов не равен доказанному времени deployment; отдельно время выкладки не журналировалось.
+Прямой fingerprint уже загруженных объектов Python не выполнялся, но service cwd, исходники на диске,
+их mtime до старта процесса и новые строки после старта согласуются с обнаруженным путём ошибки.
+Полная сверка с хэшами — vps_before_fix.json. Работающий процесс и серверные файлы не изменялись.
+
+3. Точная потеря данных
+Trendln -> FalseBreakoutStrategy создаёт корректный scalar snapshot выбранного ACTIVE-уровня.
+_pending_signal возвращает strategy_metadata со scenario. Прямой TradeSignal-путь в TradeManager
+и репозиторий работал, поэтому прежние тесты проходили.
+Но реальный TradingEngine.on_market_update вручную собирал payload в script/engine.py и не включал
+strategy_metadata. Менеджер получал dict без metadata, сохранял None, не мог извлечь scenario и
+не заполнял физические колонки. SQLAlchemy JSON сериализовал Python None как JSON null.
+
+4. Подготовленные локальные изменения
+script/engine.py:2247 — deepcopy выбранного signal.strategy_metadata включён в реальный payload.
+database/request.py:416 — при UPDATE отсутствующая/None metadata не стирает уже сохранённый JSON;
+пять физических колонок по-прежнему immutable после INSERT, backfill отсутствует.
+script/strategies.py:359–364 — найденный реальным PG-тестом terminal_at сериализуется в ISO-строку.
+Раньше datetime в strategy_state мог вызвать StatementError при атомарном сохранении CLOSED,
+если терминальный сценарий оставался в состоянии. Это исправление JSON-сериализации, не условий закрытия.
+Модели/колонки и существующий код копирования scalar snapshot в TradeManager уже корректны;
+повторной миграции, изменения models.py/trade_manager.py в рамках этого fix не потребовалось.
+Условия Scanner, Trendln, ACTIVE, Point1/2, TP/SL, открытия/закрытия и торговые настройки не менялись.
+
+5. Тесты
+Новый regression test через настоящий TradingEngine -> process_market_update -> repository
+воспроизвёл None до исправления и прошёл после. Он не вызывает create_trade(signal) напрямую.
+Реальный PostgreSQL-тест tests/test_engine_level_snapshot_postgres.py выполнен на отдельном локальном
+PostgreSQL 18.4, 127.0.0.1:55436, level_snapshot_test, уникальные изолированные схемы.
+Никакого подключения к cryptobase для тестовых INSERT/DDL, миграций или startup не было.
+Тест использует настоящую стратегию, Engine.process_market_update, реальные свежие ticker/book facts,
+репозиторий и async SQLAlchemy/asyncpg. Подменяется только назначение async_session на тестовый сервер
+и запись отдельного lifecycle-журнала, а не решение стратегии или запись в PostgreSQL.
+Проверены SHORT и LONG: создание PENDING, typed SELECT всех пяти колонок и JSON, перезапуск движка
+из PostgreSQL state, обновление Trendln, обратный переход OPEN, затем CLOSED, запись terminal_at,
+частичная запись с NULL полями без стирания snapshot и старые строки без metadata/уровня.
+Отдельный изолированный сервер после проверок штатно остановлен; производственная служба не трогалась.
+Полный локальный набор: 366 тестов, 364 прошли, 2 старых opt-in PostgreSQL-теста пропущены.
+Новый реальный PG integration test входил в этот полный прогон и прошёл.
+CI workflow дополнен LEVEL_SNAPSHOT_TEST_DATABASE_URL: в CI тест будет идти на существующем отдельном
+PostgreSQL 16 crypto_bot_test, совпадающем major-версией с production. В рамках этой задачи CI не запускался.
+Логи — postgres_integration_results.txt и full_test_results.txt. git diff --check прошёл.
+
+6. Что требуется на VPS (сейчас НЕ выполнялось)
+После отдельного разрешения: сделать актуальный backup, штатно остановить сервис, установить ровно
+три исправленных production-файла script/engine.py, script/strategies.py, database/request.py в /root/4,
+сверить хэши, запустить один экземпляр crypto-bot.service. Остальной dirty/untracked каталог не выкатывать.
+Миграция НЕ нужна: пять колонок и strategy_metadata уже присутствуют. Не очищать таблицы/баланс/настройки.
+Существующие NULL-сделки автоматически не дополняются даже при переходе PENDING -> OPEN/CLOSED.
+Критерий приёмки — естественная новая строка, created_at после исправленного старта, с metadata и
+четырьмя обязательными фактами; detected_at заполнен, когда метка источника доступна.
+Её scenario и физические значения должны совпадать и сохраняться после закрытия.
+
+Read-only SQL после применения:
+SELECT id,symbol,status,created_at,wall_price,historical_level_price,historical_level_type,
+       historical_level_status,historical_level_detected_at,wall_level_distance_bps,
+       strategy_metadata->'scenario' AS captured_scenario
+FROM public.virtual_trades
+WHERE strategy_id='false_breakout'
+ORDER BY id DESC LIMIT 20;
+
+Для поиска отсутствующей metadata учитывать обе формы null:
+WHERE strategy_metadata IS NULL OR strategy_metadata::jsonb='null'::jsonb
+
+В ходе задачи production выполнялись только SELECT/чтение SSH. Ни сделки, ни баланс, ни настройки,
+ни схемы production не изменялись. Сброс/остановка production/deployment/миграции не выполнялись.

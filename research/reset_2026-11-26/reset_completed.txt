@@ -1,0 +1,38 @@
+СБРОС ВЫПОЛНЕН — 26 ноября 2026, 00:52 МСК.
+Пользователь отдельно подтвердил сброс и полную остановку бота.
+Сделана финальная full pg_dump-копия после остановки. Под блокировкой таблиц данные совпали
+с manifest этой копии. Сброс и global max_open_trades=15 выполнены одной транзакцией.
+COMMIT подтверждён; результат проверен затем отдельным READ ONLY-подключением.
+
+ФАКТИЧЕСКИЙ РЕЗУЛЬТАТ POSTGRESQL
+balance_usdt=1000.00000000; initial_balance_usdt=1000.00000000
+max_open_trades=15; engine_mode=stopped; initialized=true
+OPEN=PENDING=CLOSED=CANCELLED=total_trades=0
+Net PnL=0; entry_fees=exit_fees=0; wins=losses=0
+manual_plan_blocks=0; все 15 strategy_state={}
+Все 15 пар включены; per-pair max_open_trades=1, STABLE age=40.
+Все значения trading_pairs полностью совпали до/после, включая новый независимый SELECT
+(строки сравнивались по symbol, порядок выдачи SELECT без ORDER BY не считается изменением).
+Выбор стратегий, версии и остальные config-поля, кроме strategy_state, сохранены.
+Ставка=30 USDT, default_leverage=25, default TP/SL=5/5 — сохранены.
+Другие глобальные настройки, кроме согласованных reset fields и max_open_trades, сохранены.
+market_prices=15 и strategy_change_events=19 не изменились.
+Схема до/после совпала; пять физических колонок исторического уровня на месте.
+Sequence не сбрасывались; DDL, DROP, TRUNCATE, deployment и git push не выполнялись.
+Процесс бота не запускался. Telegram не проверялся: бот по требованию оставлен выключенным.
+Старые журналы и исследовательские файлы не удалялись; они не восстанавливают статистику.
+
+ФИНАЛЬНАЯ РЕЗЕРВНАЯ КОПИЯ
+C:\Users\Egor\PycharmProjects\vnaturetorgoviybot\backups\cryptobase_20261125T215149483143Z\cryptobase.dump
+Размер: 70600 байт
+SHA-256: ec424bd25ba6096c6d110f9e5a0749d61e063d3b8f078755c1393cd44fdd0bc7
+pg_dump=0; pg_restore --list=0; полное чтение архива=0; hash повторно совпал.
+Тестовое восстановление не выполнялось.
+
+ДОКАЗАТЕЛЬСТВА
+execution_receipt_20261125T215220146078Z.json
+immediately_before_reset_20261125T215220146078Z.json
+checked_before_commit_20261125T215220146078Z.json
+after_commit_20261125T215220146078Z.json
+settings_and_database_pgadmin-tunnel_20261125T215251550328Z.json
+approved_reset_executed_20261125T215220146078Z.sql

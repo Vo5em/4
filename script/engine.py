@@ -2,6 +2,7 @@ import asyncio
 import hashlib
 import json
 import logging
+from copy import deepcopy
 from datetime import datetime, timezone
 from decimal import Decimal, InvalidOperation
 from enum import Enum
@@ -2241,6 +2242,9 @@ class TradingEngine:
                     "wall_id": signal.wall_id,
                     "wall_size": signal.wall_size,
                     "wall_ratio": signal.wall_ratio,
+                    # Keep the chosen scenario snapshot on the production
+                    # dict-payload path, just as on direct TradeSignal calls.
+                    "strategy_metadata": deepcopy(getattr(signal, "strategy_metadata", None)),
                     **levels,
                     "entry_mode": signal.entry_mode or "cross",
                     "entry_trigger_direction": levels["entry_trigger_direction"],

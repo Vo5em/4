@@ -1,0 +1,10 @@
+{
+  "prepared_sql_only": true,
+  "sql_executed": false,
+  "backup_archive": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\backups\\cryptobase_20261125T213644831382Z\\cryptobase.dump",
+  "backup_size_bytes": 78520,
+  "backup_sha256_verified": "a6b2c8719646a0244db2574ea709b7a264b2f7ff798c6af514bd847932a350da",
+  "baseline_file": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\reset_2026-11-26\\settings_baseline_20261125T213835651507Z.json",
+  "baseline_sha256": "297e9fb98c31d0a8e564493ca3487c8fc795ab5238bae819f8dc0051105c51ac",
+  "sql_sha256": "abbc9cf81ebf165aad6375f6611145abe8e89f68b8f20e53e5d2a91a70184a63"
+}

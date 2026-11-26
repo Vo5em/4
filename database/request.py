@@ -413,6 +413,10 @@ def _virtual_trade_values(trade: dict, *, is_insert: bool = False) -> dict:
     """Build ORM values without turning an omitted partial field into NULL."""
     values = {key: trade[key] for key in _VIRTUAL_TRADE_FIELDS if key in trade}
     if not is_insert:
+        # A partial lifecycle update without metadata must not erase a
+        # previously captured scenario. Legacy NULL rows remain untouched.
+        if values.get("strategy_metadata") is None:
+            values.pop("strategy_metadata", None)
         # Capture once on INSERT. Lifecycle saves must neither rewrite the
         # chosen level nor backfill historical/previously pending rows.
         for key in _HISTORICAL_LEVEL_FIELDS:

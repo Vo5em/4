@@ -22,7 +22,7 @@ from sqlalchemy.ext.asyncio import create_async_engine
 from sqlalchemy.orm import Session
 
 from database import request as repository
-from database.models import PairStrategyConfig, RuntimeState, VirtualTrade
+from database.models import MarketPrice, PairStrategyConfig, RuntimeState, VirtualTrade
 from script.settings import PairSettings, TradingSettings
 from script.strategies import FalseBreakoutStrategy, StrategyContext
 from script.trade_manager import TradeManager
@@ -66,7 +66,7 @@ class LocalSession:
 class FalseBreakoutLevelSnapshotTests(unittest.TestCase):
     def setUp(self):
         self.engine = create_engine("sqlite:///:memory:")
-        for table in (VirtualTrade.__table__, RuntimeState.__table__, PairStrategyConfig.__table__):
+        for table in (VirtualTrade.__table__, RuntimeState.__table__, PairStrategyConfig.__table__, MarketPrice.__table__):
             table.create(self.engine)
         self.addCleanup(self.engine.dispose)
         self.sessions = patch.object(repository, "async_session", lambda: LocalSession(self.engine))
@@ -104,6 +104,15 @@ class FalseBreakoutLevelSnapshotTests(unittest.TestCase):
             stable_walls=(wall,), wall_events=(), settings=settings,
             historical_levels=(farther, broken, wrong_type, level), tick_size=.01,
         )
+
+    def test_real_engine_payload_persists_the_chosen_level(self):
+        from tests.level_snapshot_engine_fixture import make_engine, create_pending
+        engine, wall, level = make_engine(repository)
+        pending = run_immediate(create_pending(engine, wall))
+        saved = self.reload(pending, engine.trade_manager)
+        self.assertIsInstance(saved['strategy_metadata'], dict)
+        self.assertEqual(saved['historical_level_price'], level['price'])
+        self.assert_columns(saved, saved['strategy_metadata']['scenario'])
 
     @staticmethod
     def snapshot(scenario):
@@ -192,11 +201,14 @@ class FalseBreakoutLevelSnapshotTests(unittest.TestCase):
                 # Even erroneous later payloads cannot overwrite the INSERT
                 # snapshot with a refreshed level or NULL values.
                 overwritten = {**opened, "historical_level_price": 42.,
+                               "strategy_metadata": None,
                                "historical_level_type": "SUPPORT",
                                "historical_level_status": "BROKEN",
                                "historical_level_detected_at": None,
                                "wall_level_distance_bps": None}
-                self.assert_columns(self.reload(overwritten, manager), original)
+                protected = self.reload(overwritten, manager)
+                self.assert_columns(protected, original)
+                self.assertEqual(self.snapshot(protected['strategy_metadata']['scenario']), original)
 
     def test_missing_calculation_time_is_null_not_scenario_creation_time(self):
         ctx = self.context(timestamp=False)
