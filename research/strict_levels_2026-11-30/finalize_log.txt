@@ -1,0 +1,16 @@
+finalized 1000PEPEUSDT
+finalized ADAUSDT
+finalized APTUSDT
+finalized ARBUSDT
+finalized AVAXUSDT
+finalized BTCUSDT
+finalized DOGEUSDT
+finalized DOTUSDT
+finalized LINKUSDT
+finalized LTCUSDT
+finalized NEARUSDT
+finalized OPUSDT
+finalized SOLUSDT
+finalized SUIUSDT
+finalized XRPUSDT
+AGGREGATED

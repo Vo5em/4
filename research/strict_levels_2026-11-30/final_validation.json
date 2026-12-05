@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "html": [
+    {
+      "file": "report.html",
+      "tables": 22,
+      "local_links_verified": 22,
+      "table_columns_consistent": true
+    },
+    {
+      "file": "visual_review.html",
+      "tables": 1,
+      "local_links_verified": 1,
+      "table_columns_consistent": true
+    }
+  ],
+  "source_files_unchanged": 23,
+  "previous_artifacts_unchanged": true,
+  "production_writes_performed": false,
+  "deployment_or_service_actions_performed": false,
+  "unit_tests": "5 passed; see validation_log.txt",
+  "interactive_tests": "6 passed in minimal DOM; see interactive_validation.json"
+}

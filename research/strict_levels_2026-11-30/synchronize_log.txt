@@ -1,0 +1,15 @@
+synced 1000PEPEUSDT
+synced ADAUSDT
+synced APTUSDT
+synced ARBUSDT
+synced AVAXUSDT
+synced BTCUSDT
+synced DOGEUSDT
+synced DOTUSDT
+synced LINKUSDT
+synced LTCUSDT
+synced NEARUSDT
+synced OPUSDT
+synced SOLUSDT
+synced SUIUSDT
+synced XRPUSDT

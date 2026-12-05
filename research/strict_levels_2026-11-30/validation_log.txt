@@ -1,0 +1,10 @@
+test_fast_trendln_matches_actual_source (__main__.ResearchTests.test_fast_trendln_matches_actual_source) ... ok
+test_no_future_candidate_or_unit_changes (__main__.ResearchTests.test_no_future_candidate_or_unit_changes) ... ok
+test_source_unchanged (__main__.ResearchTests.test_source_unchanged) ... ok
+test_three_bars_and_reset (__main__.ResearchTests.test_three_bars_and_reset) ... ok
+test_wick_is_not_break_and_confirmed_break_persists (__main__.ResearchTests.test_wick_is_not_break_and_confirmed_break_persists) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 3.283s
+
+OK

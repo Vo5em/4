@@ -6,7 +6,7 @@ session, so JSON is committed and reloaded rather than retained by reference.
 """
 from copy import deepcopy
 from dataclasses import replace
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 import json
 import os
 from pathlib import Path
@@ -236,6 +236,10 @@ class FalseBreakoutLevelSnapshotTests(unittest.TestCase):
             with self.subTest(status=status):
                 legacy = deepcopy(state)
                 legacy["scenarios"][wall_id]["status"] = status
+                if status in {"POINT_1_REACHED", "PENDING"}:
+                    first = datetime.now(timezone.utc)
+                    legacy["scenarios"][wall_id]["point_1_reached_at"] = first.isoformat()
+                    legacy["scenarios"][wall_id]["p1_to_entry_deadline_at"] = (first + timedelta(seconds=600)).isoformat()
                 strategy = FalseBreakoutStrategy()
                 strategy.restore_symbol_state("ETHUSDT", legacy)
                 strategy.evaluate(replace(ctx, price_updated=False))

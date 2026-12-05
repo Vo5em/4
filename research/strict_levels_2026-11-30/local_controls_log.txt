@@ -1,0 +1,16 @@
+local 1000PEPEUSDT
+local ADAUSDT
+local APTUSDT
+local ARBUSDT
+local AVAXUSDT
+local BTCUSDT
+local DOGEUSDT
+local DOTUSDT
+local LINKUSDT
+local LTCUSDT
+local NEARUSDT
+local OPUSDT
+local SOLUSDT
+local SUIUSDT
+local XRPUSDT
+LOCAL CONTROLS [{"model": "A", "equal_pair_difference": -0.0012826677301565595, "bootstrap7d95": [-0.0034707374095310677, 0.0010401119721526184], "conditional_difference": 7.579954439334384e-05, "conditional_bootstrap7d95": [-0.002998817632256652, 0.0031965395275965727]}, {"model": "B", "equal_pair_difference": -0.0039206827208020075, "bootstrap7d95": [-0.007702207809703572, 0.0006797944089337205], "conditional_difference": 0.0013567948045447068, "conditional_bootstrap7d95": [-0.009461426976868333, 0.013808441885782397]}, {"model": "C", "equal_pair_difference": -0.0040780015333859755, "bootstrap7d95": [-0.00948291802362633, 0.0015128301702042252], "conditional_difference": -0.002308365983088271, "conditional_bootstrap7d95": [-0.010309899219759203, 0.006582457636028795]}, {"model": "D", "equal_pair_difference": -0.003214869626525561, "bootstrap7d95": [-0.005892403896919281, -0.00018236461061825782], "conditional_difference": -0.00043519211621148026, "conditional_bootstrap7d95": [-0.005147034229001946, 0.004514352262896233]}]

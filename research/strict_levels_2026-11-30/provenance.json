@@ -1,0 +1,102 @@
+{
+  "previous_artifact_hash_failures": [],
+  "previous_archive_crc_error": null,
+  "local_normalized_LF_matches_VPS": {
+    "script/formulas.py": true,
+    "script/wall_debug.py": true,
+    "script/trade_flow.py": true,
+    "script/wall_tracker.py": true,
+    "script/commission.py": true,
+    "script/scanner.py": true,
+    "script/strategy_journal.py": true,
+    "script/independent_touches.py": true,
+    "script/risk.py": true,
+    "script/test_wall_tracker.py": true,
+    "script/orderbook.py": true,
+    "script/historical_levels.py": true,
+    "script/execution.py": true,
+    "script/level_phase.py": true,
+    "script/engine.py": true,
+    "script/adaptive_exits.py": true,
+    "script/market_data.py": true,
+    "script/trade_manager.py": true,
+    "script/trade_levels.py": true,
+    "script/strategies.py": true,
+    "script/settings.py": true,
+    "database/models.py": true,
+    "database/request.py": true
+  },
+  "all_source_equal_after_newline_normalization": true,
+  "VPS_trendln_matches_prior_audit": true,
+  "tail_candles": [
+    [
+      "1000PEPEUSDT",
+      1000
+    ],
+    [
+      "ADAUSDT",
+      1000
+    ],
+    [
+      "APTUSDT",
+      1000
+    ],
+    [
+      "ARBUSDT",
+      1000
+    ],
+    [
+      "AVAXUSDT",
+      1000
+    ],
+    [
+      "BTCUSDT",
+      1000
+    ],
+    [
+      "DOGEUSDT",
+      1000
+    ],
+    [
+      "DOTUSDT",
+      1000
+    ],
+    [
+      "LINKUSDT",
+      1000
+    ],
+    [
+      "LTCUSDT",
+      1000
+    ],
+    [
+      "NEARUSDT",
+      1000
+    ],
+    [
+      "OPUSDT",
+      1000
+    ],
+    [
+      "SOLUSDT",
+      1000
+    ],
+    [
+      "SUIUSDT",
+      1000
+    ],
+    [
+      "XRPUSDT",
+      1000
+    ]
+  ],
+  "tail_end_ms": 1796043300000,
+  "read_only": "on",
+  "service_audit": {
+    "active": "active",
+    "pid": 85779,
+    "started_utc": "2026-11-27 06:51:16",
+    "directory": "/root/4",
+    "note": "Observed with systemctl show; service not modified"
+  }
+}

@@ -711,10 +711,10 @@ async def _run_connection(
         consumed_ratio=pair_settings.consumed_ratio,
     )
     restore_wall_ids = getattr(
-        engine.trade_manager, "get_wall_lifecycle_identities", None
+        engine, "get_wall_lifecycle_identities", None
     )
     if restore_wall_ids is not None:
-        wall_tracker.seed_lifecycle_identities(restore_wall_ids())
+        wall_tracker.seed_lifecycle_identities(restore_wall_ids(symbol))
     last_price = None
     stable_walls = []
     pending_reconciled = False

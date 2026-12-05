@@ -1,0 +1,16 @@
+OKX ARBUSDT 23 None
+OKX APTUSDT 23 None
+OKX ADAUSDT 23 None
+OKX 1000PEPEUSDT 23 None
+OKX AVAXUSDT 23 None
+OKX BTCUSDT 23 None
+OKX DOTUSDT 23 None
+OKX DOGEUSDT 23 None
+OKX OPUSDT 23 None
+OKX NEARUSDT 23 None
+OKX LTCUSDT 23 None
+OKX LINKUSDT 23 None
+OKX SOLUSDT 23 None
+OKX SUIUSDT 23 None
+OKX XRPUSDT 23 None
+{"Bybit": {"position_settlements": 27, "estimated_total_cost": 0.3751780172023958, "unavailable_instruments": []}, "OKX": {"position_settlements": 27, "estimated_total_cost": 0.02666932491009751, "unavailable_instruments": []}}

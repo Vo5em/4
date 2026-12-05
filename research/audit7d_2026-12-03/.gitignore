@@ -1,0 +1,5 @@
+__pycache__/
+features_*.pkl.gz
+ticks/*.csv.gz
+ticks/*.part
+*.zip

@@ -1,0 +1,33 @@
+{
+  "identity": {
+    "database": "cryptobase",
+    "observed_at": "2026-12-03 12:08:36.870998+00:00",
+    "read_only": "on"
+  },
+  "virtual_trade_indexes": [
+    {
+      "indexname": "virtual_trades_pkey",
+      "indexdef": "CREATE UNIQUE INDEX virtual_trades_pkey ON public.virtual_trades USING btree (id)"
+    },
+    {
+      "indexname": "virtual_trades_signal_id_key",
+      "indexdef": "CREATE UNIQUE INDEX virtual_trades_signal_id_key ON public.virtual_trades USING btree (signal_id)"
+    },
+    {
+      "indexname": "ix_virtual_trades_status",
+      "indexdef": "CREATE INDEX ix_virtual_trades_status ON public.virtual_trades USING btree (status)"
+    },
+    {
+      "indexname": "ix_virtual_trades_symbol_status",
+      "indexdef": "CREATE INDEX ix_virtual_trades_symbol_status ON public.virtual_trades USING btree (symbol, status)"
+    },
+    {
+      "indexname": "ix_virtual_trades_status_closed_at",
+      "indexdef": "CREATE INDEX ix_virtual_trades_status_closed_at ON public.virtual_trades USING btree (status, closed_at)"
+    }
+  ],
+  "retention_env_overrides": {
+    "CANCELLED_TRADE_RETENTION_MINUTES": null,
+    "CANCELLED_TRADE_CLEANUP_BATCH_SIZE": null
+  }
+}

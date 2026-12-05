@@ -1,0 +1,25 @@
+{
+  "rows": 106,
+  "closed": 105,
+  "cards": 39,
+  "pairs": 15,
+  "complete_snapshots": 79,
+  "physical_json_mismatches": 0,
+  "levels_reproduced_499_closed_candles": 79,
+  "future_candles_in_reconstruction": 0,
+  "local_links_valid": true,
+  "chart_pairs_verified": 39,
+  "visual_qa_examples": [
+    52893,
+    47407
+  ],
+  "source_module_sha256": {
+    "script/engine.py": "ea9f739b088310b4182e54ce8d78ceb1ef1c81bf63c7b749cbfed229b2a037ca",
+    "script/strategies.py": "6191b23177153f6b6be8ffe8371367b8bb4d527374d5ab59bcb1c53626d4e29f",
+    "script/historical_levels.py": "068297a41e36e192687a494685cf6a34a7cbc33cd9f00ad646f136649e04e924",
+    "script/level_phase.py": "412221077619a006a03e3c378705b55020d813fe6201db8a3b999689108b8a16",
+    "script/trade_manager.py": "cd48d48458c2122455750e88ff8e26b80f7b3a597642b10f1e75d2afd9e82f16"
+  },
+  "production_mutations": false,
+  "parameter_optimization_performed": false
+}

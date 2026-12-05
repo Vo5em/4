@@ -1,0 +1,5 @@
+{
+  "baseline": "research\\reset_2026-11-26\\settings_baseline_20261125T213835651507Z.json",
+  "comparison_scope": "all pair fields except timestamp; numeric values compared numerically",
+  "differences": []
+}

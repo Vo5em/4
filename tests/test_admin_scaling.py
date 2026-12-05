@@ -1,6 +1,6 @@
 import unittest
 from types import SimpleNamespace
-from unittest.mock import AsyncMock
+from unittest.mock import AsyncMock, patch
 
 from app import keyboard as kb
 from app.admin import (
@@ -16,7 +16,9 @@ from app.admin import (
     pair_settings_card_text,
     pair_settings_list_keyboard,
     pair_settings_list_text,
+    pair_statistics_text,
     select_settings_pair,
+    show_statistics,
     stable_walls_keyboard,
     trendln_levels_keyboard,
     trendln_levels_text,
@@ -75,6 +77,42 @@ def make_runtime(count: int) -> RuntimeController:
 
 
 class SettingsPairScalingTests(unittest.TestCase):
+    def test_dashboard_hides_weekly_profit_without_changing_other_metrics(self):
+        runtime = make_runtime(1)
+        status = runtime.engine.get_status()
+        status.pop("weekly_profit_usdt")
+        status.update(balance_usdt=1234.56, total_profit_usdt=234.56)
+        with patch.object(runtime.engine, "get_status", return_value=status):
+            text = dashboard_text(runtime)
+        self.assertNotIn("Профит за 7 дней", text)
+        self.assertIn("Виртуальный баланс: 1234.56 USDT", text)
+        self.assertIn("Профит всего: 234.56 USDT", text)
+        self.assertIn("K/D за 7 дней", text)
+
+    def test_pair_statistics_hides_weekly_profit_preserves_total_and_floating(self):
+        runtime = make_runtime(1)
+        stats = runtime.engine.trade_manager.get_pair_statistics("PAIR000USDT")
+        stats.pop("weekly_profit_usdt")
+        stats.update(total_profit_usdt=23.45, unrealized_profit_usdt=-1.25)
+        with patch.object(runtime.engine.trade_manager, "get_pair_statistics", return_value=stats):
+            text = pair_statistics_text(runtime, "PAIR000USDT")
+        self.assertNotIn("за 7 дней", text)
+        self.assertIn("Прибыль: +23.45 USDT; плавающая -1.25 USDT", text)
+
+    def test_statistics_callback_hides_weekly_profit_preserves_balance(self):
+        runtime = make_runtime(1)
+        stats = runtime.engine.get_status()
+        stats.pop("weekly_profit_usdt")
+        stats.update(balance_usdt=1234.56, total_profit_usdt=234.56)
+        callback = SimpleNamespace(message=FakeMessage(), answer=AsyncMock())
+        with patch.object(runtime.engine, "get_status", return_value=stats):
+            run(show_statistics(callback, runtime, FakeState()))
+        text = callback.message.edit_text.await_args.args[0]
+        self.assertNotIn("Профит за 7 дней", text)
+        self.assertIn("Прибыль: 234.56 USDT", text)
+        self.assertIn("Баланс: 1234.56 USDT", text)
+        self.assertIn("K/D за 7 дней", text)
+
     def test_settings_summary_is_bounded_and_counts_5_50_100_pairs(self):
         for count in (5, 50, 100):
             runtime = make_runtime(count)

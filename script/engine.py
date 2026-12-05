@@ -229,6 +229,19 @@ class TradingEngine:
                 state[strategy.strategy_id] = export(symbol)
         return state
 
+    def get_wall_lifecycle_identities(self, symbol):
+        # Pre-PENDING scenarios have no virtual_trades row. Restore their
+        # lifecycle identity too, or reconnect would create a fresh P1 timer.
+        identities = self.trade_manager.get_wall_lifecycle_identities(symbol)
+        for strategy in self.strategy_registry.get_enabled():
+            filter_ended = getattr(strategy, "filter_ended_wall_lifecycles", None)
+            if callable(filter_ended):
+                filter_ended(symbol, identities)
+            getter = getattr(strategy, "get_wall_lifecycle_identities", None)
+            if callable(getter):
+                identities.update(getter(symbol))
+        return identities
+
     def restore_strategy_states(self, symbol: str, state: dict) -> None:
         for strategy in self.strategy_registry.get_enabled():
             restore = getattr(strategy, "restore_symbol_state", None)
@@ -1347,20 +1360,32 @@ class TradingEngine:
                 return int(result["deleted_count"])
 
     async def expire_false_breakout_pending(self) -> int:
-        """Run the fixed 15-minute expiry under the same lock as market updates."""
+        """Sweep both scenario P1 deadlines and independent 15-minute PENDING TTL."""
         async with self.state_lock:
             previous_trades = [dict(trade) for trade in self.trade_manager.trades]
             previous_balance = self.trade_manager.balance_usdt
             previous_pending = {
                 key: dict(value) for key, value in self._pending_persistence.items()
             }
-            events = self.trade_manager.cancel_expired_false_breakout_pending()
-            if not events:
+            previous_states = {s: deepcopy(self.export_strategy_states(s)) for s in self.pair_settings}
+            now = datetime.now(timezone.utc)
+            events = self.trade_manager.cancel_expired_false_breakout_pending(now)
+            scenario_count = 0
+            for strategy in self.strategy_registry.get_enabled():
+                expire = getattr(strategy, "expire_scenarios", None)
+                if callable(expire):
+                    scenario_count += expire(now, self.trading_settings.false_breakout_p1_to_entry_timeout_seconds,
+                                             self.trade_manager.trades)
+            changed_states = {s: self.export_strategy_states(s) for s in previous_states
+                              if self.export_strategy_states(s) != previous_states[s]}
+            if not events and not changed_states:
                 return 0
-            if not await self.persist_events(events):
+            if not await self.persist_events(events, strategy_states=changed_states or None):
                 self.restore_trade_state(previous_trades, previous_balance, previous_pending)
+                for symbol, state in previous_states.items():
+                    self.restore_strategy_states(symbol, state)
                 return 0
-            return len(events)
+            return len(events) + scenario_count
 
     def _log_trade_lifecycle_events(
         self, events: list[dict], *, event_source: str = "unknown"
@@ -1795,6 +1820,7 @@ class TradingEngine:
             rows = self._prepare_planner_wall_rows(
                 symbol, stable_walls, strategy_ids, consumed_walls
             )
+            health = self.get_market_data_health(symbol)
             context = StrategyContext(
                 symbol=symbol,
                 last_price=last_price,
@@ -1809,6 +1835,9 @@ class TradingEngine:
                 tick_size=self.instrument_tick_sizes.get(symbol),
                 default_take_profit_bps=self.trading_settings.default_take_profit_bps,
                 default_stop_loss_bps=self.trading_settings.default_stop_loss_bps,
+                false_breakout_p1_to_entry_timeout_seconds=self.trading_settings.false_breakout_p1_to_entry_timeout_seconds,
+                price_event_at=(datetime.fromtimestamp(health["price_event_time_ms"] / 1000, timezone.utc)
+                                if health and health.get("price_event_time_ms") else None),
             )
             planned = 0
             for strategy in self.strategy_registry.get_enabled(strategy_ids):
@@ -2062,6 +2091,9 @@ class TradingEngine:
             tick_size=self.instrument_tick_sizes.get(symbol),
             default_take_profit_bps=self.trading_settings.default_take_profit_bps,
             default_stop_loss_bps=self.trading_settings.default_stop_loss_bps,
+            false_breakout_p1_to_entry_timeout_seconds=self.trading_settings.false_breakout_p1_to_entry_timeout_seconds,
+            price_event_at=(datetime.fromtimestamp(health["price_event_time_ms"] / 1000, timezone.utc)
+                            if health and health.get("price_event_time_ms") else None),
         )
         strategy_ids = self.enabled_strategies.get(
             symbol, self._default_enabled_strategies

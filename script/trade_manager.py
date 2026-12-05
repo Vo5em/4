@@ -5,6 +5,7 @@ from threading import RLock
 
 from .settings import PairSettings, TradingSettings
 from .commission import LEGACY_SAVED_RATE, maker_maker_simulation
+from .false_breakout_timeout import p1_expiry_reason
 from .trade_levels import (
     FALSE_BREAKOUT_PENDING_TIMEOUT_SECONDS, calculate_levels_from_entry,
 )
@@ -116,7 +117,7 @@ class TradeManager:
                 if isfinite(float(price)) and float(price) > 0
             }
 
-    def get_wall_lifecycle_identities(self) -> dict[tuple[str, float], str]:
+    def get_wall_lifecycle_identities(self, symbol: str | None = None) -> dict[tuple[str, float], str]:
         """Return durable lifecycle IDs that can be reused when a feed restarts.
 
         Signal IDs already persist in ``virtual_trades``. Wall lifecycle IDs
@@ -125,6 +126,8 @@ class TradeManager:
         """
         identities: dict[tuple[str, float], str] = {}
         for trade in self.trades:
+            if symbol is not None and str(trade.get("symbol", "")).upper() != symbol.upper():
+                continue
             wall_id = str(trade.get("wall_id") or self._wall_id_from_signal_id(trade))
             parts = wall_id.split(":", 3)
             if len(parts) != 4 or parts[0].upper() != str(trade.get("symbol", "")).upper():
@@ -207,6 +210,14 @@ class TradeManager:
             return None
         wall_id = str(data.get("wall_id") or signal_id)
         strategy_id = str(data["strategy_id"])
+        metadata = data.get("strategy_metadata")
+        if strategy_id == "false_breakout" and (
+            (isinstance(metadata, dict) and "scenario" in metadata) or data.get("entry_mode") == "market"
+        ):
+            reason = self._p1_expiry_reason(data, datetime.now(timezone.utc))
+            if reason:
+                self.last_create_rejection_reason = reason
+                return None
         wall_side = data["wall_side"]
         if any(
             str(trade.get("wall_id") or self._wall_id_from_signal_id(trade)) == wall_id
@@ -293,6 +304,12 @@ class TradeManager:
             and ((trigger_direction == "cross_down" and float(reference_price) > entry_price)
                  or (trigger_direction == "cross_up" and float(reference_price) < entry_price))
         )
+        if immediate and strategy_id == "false_breakout":
+            created_at = datetime.now(timezone.utc)
+            reason = self._p1_expiry_reason(data, created_at)
+            if reason:
+                self.last_create_rejection_reason = reason
+                return None
         trade = {
             "signal_id": signal_id,
             "strategy_id": data["strategy_id"],
@@ -436,6 +453,10 @@ class TradeManager:
 
         pending.sort(key=pending_order)
         for trade in pending:
+            expired = self._cancel_p1_expired(trade, datetime.now(timezone.utc))
+            if expired:
+                events.append(expired)
+                continue
             if not process_entries:
                 continue
             if eligible_signal_ids is not None and trade["signal_id"] not in eligible_signal_ids:
@@ -561,8 +582,15 @@ class TradeManager:
                     continue
                 trade["stop_loss"] = float(actual_levels["stop_loss"])
                 trade["take_profit"] = float(actual_levels["take_profit"])
+            # Last mandatory check after calculations, limits and any earlier
+            # async persistence wait. Cancellation and activation share RLock.
+            activation_at = datetime.now(timezone.utc)
+            expired = self._cancel_p1_expired(trade, activation_at)
+            if expired:
+                events.append(expired)
+                continue
             trade["status"] = "open"
-            trade["opened_at"] = datetime.now(timezone.utc)
+            trade["opened_at"] = activation_at
             # A Last Price trigger is only a virtual fill assumption. This
             # model intentionally applies the configured Maker rate on both sides.
             trade["entry_fill_price"] = numeric_price
@@ -821,7 +849,28 @@ class TradeManager:
     def cancel_expired_false_breakout_pending(
         self, now: datetime | None = None,
     ) -> list[dict]:
-        """Cancel False Breakout PENDINGs 15 minutes after their persisted creation."""
+        """Independent P1 deadline and unchanged 900-second PENDING lifetime."""
+        with self._create_lock:
+            return self._cancel_expired_false_breakout_pending_unlocked(now)
+
+    def _p1_expiry_reason(self, trade, now):
+        if trade.get("strategy_id") != "false_breakout":
+            return None
+        metadata = trade.get("strategy_metadata")
+        scenario = metadata.get("scenario") if isinstance(metadata, dict) else None
+        return p1_expiry_reason(scenario or {}, now,
+                                self.trading_settings.false_breakout_p1_to_entry_timeout_seconds)
+
+    def _cancel_p1_expired(self, trade, now):
+        if trade.get("status") != "pending":
+            return None
+        reason = self._p1_expiry_reason(trade, now)
+        if reason is None:
+            return None
+        trade.update(status="cancelled", closed_at=now, close_reason=reason, entry_armed=False)
+        return {"event": "ENTRY_CANCELLED", "trade": trade, "reason": reason}
+
+    def _cancel_expired_false_breakout_pending_unlocked(self, now=None):
         now = now or datetime.now(timezone.utc)
         if now.tzinfo is None:
             now = now.replace(tzinfo=timezone.utc)
@@ -829,6 +878,10 @@ class TradeManager:
         for trade in self.trades:
             if (trade.get("strategy_id") != "false_breakout"
                     or trade.get("status") != "pending"):
+                continue
+            expired = self._cancel_p1_expired(trade, now)
+            if expired:
+                events.append(expired)
                 continue
             created_at = trade.get("created_at")
             if not isinstance(created_at, datetime):

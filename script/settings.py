@@ -1,6 +1,8 @@
+import os
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from math import isfinite
+from .false_breakout_timeout import DEFAULT_P1_TO_ENTRY_TIMEOUT_SECONDS
 
 
 def normalize_pair_symbol(symbol: str) -> str:
@@ -251,8 +253,16 @@ class TradingSettings:
     leverage: float = 25.0
     default_take_profit_bps: float = 5.0
     default_stop_loss_bps: float = 5.0
+    false_breakout_p1_to_entry_timeout_seconds: float = field(
+        default_factory=lambda: float(os.getenv(
+            "FALSE_BREAKOUT_P1_TO_ENTRY_TIMEOUT_SECONDS", str(DEFAULT_P1_TO_ENTRY_TIMEOUT_SECONDS)))
+    )
 
     def __post_init__(self) -> None:
+        timeout = self.false_breakout_p1_to_entry_timeout_seconds
+        if (isinstance(timeout, bool) or not isinstance(timeout, (int, float))
+                or not isfinite(timeout) or timeout <= 0):
+            raise ValueError("false_breakout_p1_to_entry_timeout_seconds must be positive and finite")
         if not isfinite(self.stake_usdt) or self.stake_usdt <= 0:
             raise ValueError("stake_usdt must be positive")
         if not isfinite(self.initial_balance_usdt) or self.initial_balance_usdt < 0:

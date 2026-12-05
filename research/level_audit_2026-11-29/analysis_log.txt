@@ -1,0 +1,411 @@
+{
+  "snapshot_source": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\level_audit_2026-11-29\\database_snapshot_20261129T171515283083Z.json",
+  "coverage": [
+    {
+      "symbol": "1000PEPEUSDT",
+      "closed": 12,
+      "complete_closed": 8,
+      "legacy_missing_closed": 4,
+      "selected_ids": [
+        50955,
+        52903,
+        51823
+      ]
+    },
+    {
+      "symbol": "ADAUSDT",
+      "closed": 6,
+      "complete_closed": 6,
+      "legacy_missing_closed": 0,
+      "selected_ids": [
+        53389,
+        52888,
+        52572
+      ]
+    },
+    {
+      "symbol": "APTUSDT",
+      "closed": 6,
+      "complete_closed": 5,
+      "legacy_missing_closed": 1,
+      "selected_ids": [
+        54538,
+        49460,
+        52153,
+        49810
+      ]
+    },
+    {
+      "symbol": "ARBUSDT",
+      "closed": 5,
+      "complete_closed": 4,
+      "legacy_missing_closed": 1,
+      "selected_ids": [
+        52159,
+        49805,
+        50319
+      ]
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "closed": 4,
+      "complete_closed": 1,
+      "legacy_missing_closed": 3,
+      "selected_ids": [
+        47410,
+        47933,
+        49149,
+        54448
+      ]
+    },
+    {
+      "symbol": "BTCUSDT",
+      "closed": 25,
+      "complete_closed": 18,
+      "legacy_missing_closed": 7,
+      "selected_ids": [
+        50263,
+        50313,
+        50979,
+        50956
+      ]
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "closed": 1,
+      "complete_closed": 0,
+      "legacy_missing_closed": 1,
+      "selected_ids": [
+        47407
+      ]
+    },
+    {
+      "symbol": "DOTUSDT",
+      "closed": 9,
+      "complete_closed": 6,
+      "legacy_missing_closed": 3,
+      "selected_ids": [
+        52003,
+        50503,
+        50990
+      ]
+    },
+    {
+      "symbol": "LINKUSDT",
+      "closed": 10,
+      "complete_closed": 9,
+      "legacy_missing_closed": 1,
+      "selected_ids": [
+        53003,
+        52582,
+        52908
+      ]
+    },
+    {
+      "symbol": "LTCUSDT",
+      "closed": 1,
+      "complete_closed": 0,
+      "legacy_missing_closed": 1,
+      "selected_ids": [
+        47929
+      ]
+    },
+    {
+      "symbol": "NEARUSDT",
+      "closed": 0,
+      "complete_closed": 0,
+      "legacy_missing_closed": 0,
+      "selected_ids": []
+    },
+    {
+      "symbol": "OPUSDT",
+      "closed": 18,
+      "complete_closed": 16,
+      "legacy_missing_closed": 2,
+      "selected_ids": [
+        52879,
+        52143,
+        52896,
+        52893
+      ]
+    },
+    {
+      "symbol": "SOLUSDT",
+      "closed": 0,
+      "complete_closed": 0,
+      "legacy_missing_closed": 0,
+      "selected_ids": []
+    },
+    {
+      "symbol": "SUIUSDT",
+      "closed": 3,
+      "complete_closed": 2,
+      "legacy_missing_closed": 1,
+      "selected_ids": [
+        49142,
+        50320,
+        50991
+      ]
+    },
+    {
+      "symbol": "XRPUSDT",
+      "closed": 5,
+      "complete_closed": 3,
+      "legacy_missing_closed": 2,
+      "selected_ids": [
+        50468,
+        51799,
+        49478
+      ]
+    }
+  ],
+  "selected": [
+    {
+      "id": 50955,
+      "roles": [
+        "����������� ����������� ����������",
+        "�������� ��� ��������: single_pivot_recorded"
+      ]
+    },
+    {
+      "id": 52903,
+      "roles": [
+        "������� ����������: �������� �� ����"
+      ]
+    },
+    {
+      "id": 51823,
+      "roles": [
+        "�������: �������� ����������, ��� ������������� PnL"
+      ]
+    },
+    {
+      "id": 53389,
+      "roles": [
+        "����������� ����������� ����������"
+      ]
+    },
+    {
+      "id": 52888,
+      "roles": [
+        "������� ����������: �������� �� ����"
+      ]
+    },
+    {
+      "id": 52572,
+      "roles": [
+        "�������: �������� ����������, ��� ������������� PnL",
+        "�������� ��� ��������: single_pivot_recorded"
+      ]
+    },
+    {
+      "id": 54538,
+      "roles": [
+        "����������� ����������� ����������"
+      ]
+    },
+    {
+      "id": 49460,
+      "roles": [
+        "������� ����������: �������� �� ����"
+      ]
+    },
+    {
+      "id": 52153,
+      "roles": [
+        "�������: �������� ����������, ��� ������������� PnL"
+      ]
+    },
+    {
+      "id": 49810,
+      "roles": [
+        "�������� ��� ��������: wide_pivot_cluster"
+      ]
+    },
+    {
+      "id": 52159,
+      "roles": [
+        "����������� ����������� ����������"
+      ]
+    },
+    {
+      "id": 49805,
+      "roles": [
+        "������� ����������: �������� �� ����",
+        "�������� ��� ��������: wide_pivot_cluster"
+      ]
+    },
+    {
+      "id": 50319,
+      "roles": [
+        "�������: �������� ����������, ��� ������������� PnL"
+      ]
+    },
+    {
+      "id": 47410,
+      "roles": [
+        "��� ��������� ������ ��� ����� �������"
+      ]
+    },
+    {
+      "id": 47933,
+      "roles": [
+        "��� ��������� ������ ��� ����� �������"
+      ]
+    },
+    {
+      "id": 49149,
+      "roles": [
+        "��� ��������� ������ ��� ����� �������"
+      ]
+    },
+    {
+      "id": 54448,
+      "roles": [
+        "��� ��������� ������ ��� ����� �������"
+      ]
+    },
+    {
+      "id": 50263,
+      "roles": [
+        "����������� ����������� ����������"
+      ]
+    },
+    {
+      "id": 50313,
+      "roles": [
+        "������� ����������: �������� �� ����"
+      ]
+    },
+    {
+      "id": 50979,
+      "roles": [
+        "�������: �������� ����������, ��� ������������� PnL"
+      ]
+    },
+    {
+      "id": 50956,
+      "roles": [
+        "�������� ��� ��������: single_pivot_recorded"
+      ]
+    },
+    {
+      "id": 47407,
+      "roles": [
+        "��� ��������� ������ ��� ����� �������"
+      ]
+    },
+    {
+      "id": 52003,
+      "roles": [
+        "����������� ����������� ����������"
+      ]
+    },
+    {
+      "id": 50503,
+      "roles": [
+        "������� ����������: �������� �� ����"
+      ]
+    },
+    {
+      "id": 50990,
+      "roles": [
+        "�������: �������� ����������, ��� ������������� PnL",
+        "�������� ��� ��������: single_pivot_recorded"
+      ]
+    },
+    {
+      "id": 53003,
+      "roles": [
+        "����������� ����������� ����������",
+        "�������� ��� ��������: single_pivot_recorded"
+      ]
+    },
+    {
+      "id": 52582,
+      "roles": [
+        "������� ����������: �������� �� ����"
+      ]
+    },
+    {
+      "id": 52908,
+      "roles": [
+        "�������: �������� ����������, ��� ������������� PnL"
+      ]
+    },
+    {
+      "id": 47929,
+      "roles": [
+        "��� ��������� ������ ��� ����� �������"
+      ]
+    },
+    {
+      "id": 52879,
+      "roles": [
+        "����������� ����������� ����������"
+      ]
+    },
+    {
+      "id": 52143,
+      "roles": [
+        "������� ����������: �������� �� ����"
+      ]
+    },
+    {
+      "id": 52896,
+      "roles": [
+        "�������: �������� ����������, ��� ������������� PnL"
+      ]
+    },
+    {
+      "id": 52893,
+      "roles": [
+        "�������� ��� ��������: single_pivot_recorded"
+      ]
+    },
+    {
+      "id": 49142,
+      "roles": [
+        "��� ��������� ������ ��� ����� �������"
+      ]
+    },
+    {
+      "id": 50320,
+      "roles": [
+        "��� ��������� ������ ��� ����� �������"
+      ]
+    },
+    {
+      "id": 50991,
+      "roles": [
+        "��� ��������� ������ ��� ����� �������"
+      ]
+    },
+    {
+      "id": 50468,
+      "roles": [
+        "����������� ����������� ����������"
+      ]
+    },
+    {
+      "id": 51799,
+      "roles": [
+        "������� ����������: �������� �� ����"
+      ]
+    },
+    {
+      "id": 49478,
+      "roles": [
+        "�������: �������� ����������, ��� ������������� PnL",
+        "�������� ��� ��������: wide_pivot_cluster"
+      ]
+    }
+  ],
+  "flag_counts": {
+    "missing_recorded_snapshot_legacy": 27,
+    "wide_pivot_cluster": 44,
+    "single_pivot_recorded": 15
+  },
+  "reproduced_price_and_pivots_any_window": 79,
+  "filled_rows": 79
+}

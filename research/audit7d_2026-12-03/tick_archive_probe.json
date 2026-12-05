@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://public.bybit.com/trading/BTCUSDT/BTCUSDT2026-11-25.csv.gz",
+    "status": 200,
+    "content_length": "154792819",
+    "content_type": "text/csv"
+  },
+  {
+    "url": "https://public.bybit.com/trading/APTUSDT/APTUSDT2026-11-26.csv.gz",
+    "status": 200,
+    "content_length": "3097461",
+    "content_type": "text/csv"
+  },
+  {
+    "url": "https://public.bybit.com/trading/1000PEPEUSDT/1000PEPEUSDT2026-12-02.csv.gz",
+    "status": 200,
+    "content_length": "5791113",
+    "content_type": "text/csv"
+  }
+]

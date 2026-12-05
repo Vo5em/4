@@ -1,0 +1,15 @@
+1000PEPEUSDT train/test 16 5 center {'id': 'pair_3_2', 'family': 'individual', 'i': 3, 'j': 2, 'tp': 180.0, 'sl': 75.0, 'tp_factor': 1.5, 'sl_factor': 1.25} robust False
+ADAUSDT train/test 8 3 center {'id': 'pair_3_0', 'family': 'individual', 'i': 3, 'j': 0, 'tp': 105.0, 'sl': 26.25, 'tp_factor': 1.5, 'sl_factor': 0.75} robust False
+APTUSDT train/test 7 2 center {'id': 'pair_0_0', 'family': 'individual', 'i': 0, 'j': 0, 'tp': 67.5, 'sl': 33.75, 'tp_factor': 0.75, 'sl_factor': 0.75} robust False
+ARBUSDT train/test 7 9 center {'id': 'pair_3_0', 'family': 'individual', 'i': 3, 'j': 0, 'tp': 127.5, 'sl': 31.5, 'tp_factor': 1.5, 'sl_factor': 0.75} robust False
+AVAXUSDT train/test 9 1 center {'id': 'pair_3_0', 'family': 'individual', 'i': 3, 'j': 0, 'tp': 120.0, 'sl': 30.0, 'tp_factor': 1.5, 'sl_factor': 0.75} robust False
+BTCUSDT train/test 35 14 center {'id': 'pair_3_2', 'family': 'individual', 'i': 3, 'j': 2, 'tp': 75.0, 'sl': 37.5, 'tp_factor': 1.5, 'sl_factor': 1.25} robust False
+DOGEUSDT train/test 1 1 center {'id': 'pair_1_0', 'family': 'individual', 'i': 1, 'j': 0, 'tp': 100.0, 'sl': 37.5, 'tp_factor': 1, 'sl_factor': 0.75} robust False
+DOTUSDT train/test 11 4 center {'id': 'pair_0_2', 'family': 'individual', 'i': 0, 'j': 2, 'tp': 56.25, 'sl': 50.0, 'tp_factor': 0.75, 'sl_factor': 1.25} robust False
+LINKUSDT train/test 15 4 center {'id': 'pair_2_0', 'family': 'individual', 'i': 2, 'j': 0, 'tp': 87.5, 'sl': 27.0, 'tp_factor': 1.25, 'sl_factor': 0.75} robust False
+LTCUSDT train/test 3 2 center {'id': 'pair_3_0', 'family': 'individual', 'i': 3, 'j': 0, 'tp': 97.5, 'sl': 25.5, 'tp_factor': 1.5, 'sl_factor': 0.75} robust False
+NEARUSDT train/test 0 0 center None robust False
+OPUSDT train/test 20 2 center {'id': 'pair_0_0', 'family': 'individual', 'i': 0, 'j': 0, 'tp': 63.75, 'sl': 32.25, 'tp_factor': 0.75, 'sl_factor': 0.75} robust False
+SOLUSDT train/test 2 0 center {'id': 'pair_3_1', 'family': 'individual', 'i': 3, 'j': 1, 'tp': 112.5, 'sl': 40.0, 'tp_factor': 1.5, 'sl_factor': 1} robust False
+SUIUSDT train/test 5 2 center {'id': 'pair_2_0', 'family': 'individual', 'i': 2, 'j': 0, 'tp': 118.75, 'sl': 36.0, 'tp_factor': 1.25, 'sl_factor': 0.75} robust False
+XRPUSDT train/test 7 1 center {'id': 'pair_2_0', 'family': 'individual', 'i': 2, 'j': 0, 'tp': 81.25, 'sl': 25.5, 'tp_factor': 1.25, 'sl_factor': 0.75} robust False

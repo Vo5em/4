@@ -1,0 +1,3495 @@
+{
+  "trade_correlations": [
+    {
+      "model": "ATR14",
+      "feature": "wall_level_bps_db",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.06270037352994297
+    },
+    {
+      "model": "ATR14",
+      "feature": "wall_level_bps_db",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.05344355185794537
+    },
+    {
+      "model": "ATR14",
+      "feature": "wall_level_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": -0.07610447206163674
+    },
+    {
+      "model": "ATR14",
+      "feature": "wall_level_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.05137889250880292
+    },
+    {
+      "model": "ATR14",
+      "feature": "p1_wall_bps_db",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.09039095403772202
+    },
+    {
+      "model": "ATR14",
+      "feature": "p1_wall_bps_db",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.052584945676282906
+    },
+    {
+      "model": "ATR14",
+      "feature": "p1_wall_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.0062675023175195604
+    },
+    {
+      "model": "ATR14",
+      "feature": "p1_wall_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.25386979187945347
+    },
+    {
+      "model": "ATR14",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.06498351950192272
+    },
+    {
+      "model": "ATR14",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.037989940345722756
+    },
+    {
+      "model": "ATR14",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.002341012281155708
+    },
+    {
+      "model": "ATR14",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.2214007359078545
+    },
+    {
+      "model": "ATR14",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.09550105292071048
+    },
+    {
+      "model": "ATR14",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.010946253997920116
+    },
+    {
+      "model": "ATR14",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.05402358047845513
+    },
+    {
+      "model": "ATR14",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.2383849019501008
+    },
+    {
+      "model": "ATR14",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.11704587071964839
+    },
+    {
+      "model": "ATR14",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.02124861070184493
+    },
+    {
+      "model": "ATR14",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.040412511518581606
+    },
+    {
+      "model": "ATR14",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.25927176382820033
+    },
+    {
+      "model": "ATR42",
+      "feature": "wall_level_bps_db",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.07779035116966733
+    },
+    {
+      "model": "ATR42",
+      "feature": "wall_level_bps_db",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.07490682569647765
+    },
+    {
+      "model": "ATR42",
+      "feature": "wall_level_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": -0.1205894927902663
+    },
+    {
+      "model": "ATR42",
+      "feature": "wall_level_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.05098976685411689
+    },
+    {
+      "model": "ATR42",
+      "feature": "p1_wall_bps_db",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.1639924006592199
+    },
+    {
+      "model": "ATR42",
+      "feature": "p1_wall_bps_db",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.10624305350922465
+    },
+    {
+      "model": "ATR42",
+      "feature": "p1_wall_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": -0.0384263715147649
+    },
+    {
+      "model": "ATR42",
+      "feature": "p1_wall_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.33517404765042264
+    },
+    {
+      "model": "ATR42",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.1238841329426845
+    },
+    {
+      "model": "ATR42",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.08306275092539382
+    },
+    {
+      "model": "ATR42",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": -0.03895009431116037
+    },
+    {
+      "model": "ATR42",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.2908023416222628
+    },
+    {
+      "model": "ATR42",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.1550540194103644
+    },
+    {
+      "model": "ATR42",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.06159950779221713
+    },
+    {
+      "model": "ATR42",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.013038694319004163
+    },
+    {
+      "model": "ATR42",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.3025562085531166
+    },
+    {
+      "model": "ATR42",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.16834142098516752
+    },
+    {
+      "model": "ATR42",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.06074097806689006
+    },
+    {
+      "model": "ATR42",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.009263883562470692
+    },
+    {
+      "model": "ATR42",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.31341737672972836
+    },
+    {
+      "model": "STD48",
+      "feature": "wall_level_bps_db",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.0794784601585633
+    },
+    {
+      "model": "STD48",
+      "feature": "wall_level_bps_db",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.06546298520752344
+    },
+    {
+      "model": "STD48",
+      "feature": "wall_level_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": -0.08843343946378138
+    },
+    {
+      "model": "STD48",
+      "feature": "wall_level_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.06710986934309586
+    },
+    {
+      "model": "STD48",
+      "feature": "p1_wall_bps_db",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.09608473722761399
+    },
+    {
+      "model": "STD48",
+      "feature": "p1_wall_bps_db",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.0435703835603487
+    },
+    {
+      "model": "STD48",
+      "feature": "p1_wall_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.0001459555334216884
+    },
+    {
+      "model": "STD48",
+      "feature": "p1_wall_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.24929184955000705
+    },
+    {
+      "model": "STD48",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.060668833546969426
+    },
+    {
+      "model": "STD48",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.017814491800536656
+    },
+    {
+      "model": "STD48",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.002240846719003569
+    },
+    {
+      "model": "STD48",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.20538938261061543
+    },
+    {
+      "model": "STD48",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.11299441494231825
+    },
+    {
+      "model": "STD48",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.02124861070184493
+    },
+    {
+      "model": "STD48",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.04802795611534852
+    },
+    {
+      "model": "STD48",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.2565536105700915
+    },
+    {
+      "model": "STD48",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.1312374107306354
+    },
+    {
+      "model": "STD48",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.028116848504461472
+    },
+    {
+      "model": "STD48",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.0369410593217089
+    },
+    {
+      "model": "STD48",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.27477382104128834
+    },
+    {
+      "model": "MedTR48",
+      "feature": "wall_level_bps_db",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.11865975591100644
+    },
+    {
+      "model": "MedTR48",
+      "feature": "wall_level_bps_db",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.108389532884588
+    },
+    {
+      "model": "MedTR48",
+      "feature": "wall_level_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": -0.16934443444832945
+    },
+    {
+      "model": "MedTR48",
+      "feature": "wall_level_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.06167927748578629
+    },
+    {
+      "model": "MedTR48",
+      "feature": "p1_wall_bps_db",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.2370273301593115
+    },
+    {
+      "model": "MedTR48",
+      "feature": "p1_wall_bps_db",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.15947189647950288
+    },
+    {
+      "model": "MedTR48",
+      "feature": "p1_wall_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": -0.12104578905105358
+    },
+    {
+      "model": "MedTR48",
+      "feature": "p1_wall_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.3760321829407323
+    },
+    {
+      "model": "MedTR48",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.19480749862662514
+    },
+    {
+      "model": "MedTR48",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.14487689114894273
+    },
+    {
+      "model": "MedTR48",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": -0.1359218059672484
+    },
+    {
+      "model": "MedTR48",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.323832195529219
+    },
+    {
+      "model": "MedTR48",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.18114241897088443
+    },
+    {
+      "model": "MedTR48",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.09594069680529983
+    },
+    {
+      "model": "MedTR48",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": -0.03703550113745234
+    },
+    {
+      "model": "MedTR48",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.2967765563621904
+    },
+    {
+      "model": "MedTR48",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.17355452298113896
+    },
+    {
+      "model": "MedTR48",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.07662377798544082
+    },
+    {
+      "model": "MedTR48",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": -0.021564214594753373
+    },
+    {
+      "model": "MedTR48",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.2823331483127869
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "wall_level_bps_db",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.05772760501689009
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "wall_level_bps_db",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.05215575542763343
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "wall_level_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": -0.08212872377508021
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "wall_level_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": 0.0310241873070641
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "p1_wall_bps_db",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.13470518220106206
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "p1_wall_bps_db",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.000643897293995301
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "p1_wall_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.2363735554398222
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "p1_wall_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.29508271770029526
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.023009750961362384
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "win",
+      "n": 128,
+      "spearman": 0.08091642661207615
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.31723864470184626
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.1872092291348012
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.06873741073063541
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "win",
+      "n": 128,
+      "spearman": 0.06589215641885247
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.20426619996025508
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.14602491545351848
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.05124404870902764
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "win",
+      "n": 128,
+      "spearman": 0.08993098872801036
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.2292446292877942
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.12282619269904853
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "wall_level_bps_db",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.08981312061261795
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "wall_level_bps_db",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.08435066618543184
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "wall_level_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": -0.12772701477284495
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "wall_level_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.05476085224291246
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "p1_wall_bps_db",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.14884522065555758
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "p1_wall_bps_db",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.0967992265306269
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "p1_wall_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": -0.04175759192462461
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "p1_wall_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.30888521382357637
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.10696301043764878
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.07490671853478668
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": -0.044253145358815055
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.25738908504521546
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.14827298113898554
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.05473126998960059
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.010125307396979089
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "preentry_depth_lower_bps_candles",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.28348907875097207
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "net_bps_on_notional",
+      "n": 128,
+      "spearman": -0.14863921442959163
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "win",
+      "n": 128,
+      "spearman": -0.041853324109694556
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.01757476334789389
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "preentry_depth_upper_bps_candles",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.27857923560264075
+    }
+  ],
+  "later30_bins": [
+    {
+      "model": "ATR14",
+      "feature": "wall_level_bps_db",
+      "quartile": 1,
+      "train_cutpoints": [
+        0.14688822863283793,
+        0.22594404233734694,
+        0.34042959155359864
+      ],
+      "n": 19,
+      "win_rate": 0.6842105263157895,
+      "net_usdt": 47.59124654,
+      "mean_mfe_bps": 57.43449330659104,
+      "mean_mae_bps": -21.612164832388725
+    },
+    {
+      "model": "ATR14",
+      "feature": "wall_level_bps_db",
+      "quartile": 2,
+      "train_cutpoints": [
+        0.14688822863283793,
+        0.22594404233734694,
+        0.34042959155359864
+      ],
+      "n": 8,
+      "win_rate": 0.625,
+      "net_usdt": 21.56006858,
+      "mean_mfe_bps": 74.98835599757152,
+      "mean_mae_bps": -28.01834246644798
+    },
+    {
+      "model": "ATR14",
+      "feature": "wall_level_bps_db",
+      "quartile": 3,
+      "train_cutpoints": [
+        0.14688822863283793,
+        0.22594404233734694,
+        0.34042959155359864
+      ],
+      "n": 9,
+      "win_rate": 0.4444444444444444,
+      "net_usdt": 2.6605533100000005,
+      "mean_mfe_bps": 45.801380363942116,
+      "mean_mae_bps": -30.29300624246925
+    },
+    {
+      "model": "ATR14",
+      "feature": "wall_level_bps_db",
+      "quartile": 4,
+      "train_cutpoints": [
+        0.14688822863283793,
+        0.22594404233734694,
+        0.34042959155359864
+      ],
+      "n": 11,
+      "win_rate": 0.45454545454545453,
+      "net_usdt": 3.2193324099999994,
+      "mean_mfe_bps": 46.23254934985038,
+      "mean_mae_bps": -29.07425019584161
+    },
+    {
+      "model": "ATR14",
+      "feature": "p1_wall_bps_db",
+      "quartile": 1,
+      "train_cutpoints": [
+        0.3906243964623114,
+        0.6560955594263057,
+        0.917111741850343
+      ],
+      "n": 3,
+      "win_rate": 0.6666666666666666,
+      "net_usdt": 6.818148900000001,
+      "mean_mfe_bps": 47.582608250306585,
+      "mean_mae_bps": -19.35890753853972
+    },
+    {
+      "model": "ATR14",
+      "feature": "p1_wall_bps_db",
+      "quartile": 2,
+      "train_cutpoints": [
+        0.3906243964623114,
+        0.6560955594263057,
+        0.917111741850343
+      ],
+      "n": 29,
+      "win_rate": 0.5862068965517241,
+      "net_usdt": 42.20300322,
+      "mean_mfe_bps": 51.16969355903396,
+      "mean_mae_bps": -25.52469884738188
+    },
+    {
+      "model": "ATR14",
+      "feature": "p1_wall_bps_db",
+      "quartile": 3,
+      "train_cutpoints": [
+        0.3906243964623114,
+        0.6560955594263057,
+        0.917111741850343
+      ],
+      "n": 12,
+      "win_rate": 0.5,
+      "net_usdt": 18.28075289,
+      "mean_mfe_bps": 66.0776034550519,
+      "mean_mae_bps": -31.419458517251467
+    },
+    {
+      "model": "ATR14",
+      "feature": "p1_wall_bps_db",
+      "quartile": 4,
+      "train_cutpoints": [
+        0.3906243964623114,
+        0.6560955594263057,
+        0.917111741850343
+      ],
+      "n": 3,
+      "win_rate": 0.6666666666666666,
+      "net_usdt": 7.72929583,
+      "mean_mfe_bps": 64.11083583536903,
+      "mean_mae_bps": -17.30172949557975
+    },
+    {
+      "model": "ATR14",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 1,
+      "train_cutpoints": [
+        0.7989058682581176,
+        1.3190831808179988,
+        1.7525858282430264
+      ],
+      "n": 3,
+      "win_rate": 0.6666666666666666,
+      "net_usdt": 6.818148900000001,
+      "mean_mfe_bps": 47.582608250306585,
+      "mean_mae_bps": -19.35890753853972
+    },
+    {
+      "model": "ATR14",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 2,
+      "train_cutpoints": [
+        0.7989058682581176,
+        1.3190831808179988,
+        1.7525858282430264
+      ],
+      "n": 29,
+      "win_rate": 0.6206896551724138,
+      "net_usdt": 54.20352804,
+      "mean_mfe_bps": 55.20481568214612,
+      "mean_mae_bps": -24.464681816075352
+    },
+    {
+      "model": "ATR14",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 3,
+      "train_cutpoints": [
+        0.7989058682581176,
+        1.3190831808179988,
+        1.7525858282430264
+      ],
+      "n": 13,
+      "win_rate": 0.38461538461538464,
+      "net_usdt": 2.86108812,
+      "mean_mfe_bps": 54.2506209500666,
+      "mean_mae_bps": -34.31913184214342
+    },
+    {
+      "model": "ATR14",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 4,
+      "train_cutpoints": [
+        0.7989058682581176,
+        1.3190831808179988,
+        1.7525858282430264
+      ],
+      "n": 2,
+      "win_rate": 1.0,
+      "net_usdt": 11.14843578,
+      "mean_mfe_bps": 81.49356752280573,
+      "mean_mae_bps": -6.765235326890872
+    },
+    {
+      "model": "ATR14",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 1,
+      "train_cutpoints": [
+        1.6322324236270649,
+        2.491242906428458,
+        3.2867882176542307
+      ],
+      "n": 12,
+      "win_rate": 0.5,
+      "net_usdt": 3.6461167399999996,
+      "mean_mfe_bps": 39.126345148351824,
+      "mean_mae_bps": -27.61376475327437
+    },
+    {
+      "model": "ATR14",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 2,
+      "train_cutpoints": [
+        1.6322324236270649,
+        2.491242906428458,
+        3.2867882176542307
+      ],
+      "n": 23,
+      "win_rate": 0.6086956521739131,
+      "net_usdt": 53.39639175,
+      "mean_mfe_bps": 63.08225995323318,
+      "mean_mae_bps": -24.558487715366244
+    },
+    {
+      "model": "ATR14",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 3,
+      "train_cutpoints": [
+        1.6322324236270649,
+        2.491242906428458,
+        3.2867882176542307
+      ],
+      "n": 5,
+      "win_rate": 0.6,
+      "net_usdt": 6.98141147,
+      "mean_mfe_bps": 46.49026276931611,
+      "mean_mae_bps": -26.464508368908348
+    },
+    {
+      "model": "ATR14",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 4,
+      "train_cutpoints": [
+        1.6322324236270649,
+        2.491242906428458,
+        3.2867882176542307
+      ],
+      "n": 7,
+      "win_rate": 0.5714285714285714,
+      "net_usdt": 11.00728088,
+      "mean_mfe_bps": 65.58189319692418,
+      "mean_mae_bps": -28.38553479231323
+    },
+    {
+      "model": "ATR14",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 1,
+      "train_cutpoints": [
+        1.6322324236270649,
+        2.5237537358269884,
+        3.2961072867201433
+      ],
+      "n": 12,
+      "win_rate": 0.5,
+      "net_usdt": 3.6461167399999996,
+      "mean_mfe_bps": 39.126345148351824,
+      "mean_mae_bps": -27.61376475327437
+    },
+    {
+      "model": "ATR14",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 2,
+      "train_cutpoints": [
+        1.6322324236270649,
+        2.5237537358269884,
+        3.2961072867201433
+      ],
+      "n": 23,
+      "win_rate": 0.6086956521739131,
+      "net_usdt": 53.39639175,
+      "mean_mfe_bps": 63.08225995323318,
+      "mean_mae_bps": -24.558487715366244
+    },
+    {
+      "model": "ATR14",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 3,
+      "train_cutpoints": [
+        1.6322324236270649,
+        2.5237537358269884,
+        3.2961072867201433
+      ],
+      "n": 5,
+      "win_rate": 0.6,
+      "net_usdt": 6.98141147,
+      "mean_mfe_bps": 46.49026276931611,
+      "mean_mae_bps": -26.464508368908348
+    },
+    {
+      "model": "ATR14",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 4,
+      "train_cutpoints": [
+        1.6322324236270649,
+        2.5237537358269884,
+        3.2961072867201433
+      ],
+      "n": 7,
+      "win_rate": 0.5714285714285714,
+      "net_usdt": 11.00728088,
+      "mean_mfe_bps": 65.58189319692418,
+      "mean_mae_bps": -28.38553479231323
+    },
+    {
+      "model": "ATR42",
+      "feature": "wall_level_bps_db",
+      "quartile": 1,
+      "train_cutpoints": [
+        0.15247413321994643,
+        0.24312456615549402,
+        0.35991682415063697
+      ],
+      "n": 19,
+      "win_rate": 0.631578947368421,
+      "net_usdt": 38.54873448,
+      "mean_mfe_bps": 56.63894917256147,
+      "mean_mae_bps": -23.752551639782485
+    },
+    {
+      "model": "ATR42",
+      "feature": "wall_level_bps_db",
+      "quartile": 2,
+      "train_cutpoints": [
+        0.15247413321994643,
+        0.24312456615549402,
+        0.35991682415063697
+      ],
+      "n": 11,
+      "win_rate": 0.6363636363636364,
+      "net_usdt": 30.14553021,
+      "mean_mfe_bps": 69.55739313966501,
+      "mean_mae_bps": -25.74561280576744
+    },
+    {
+      "model": "ATR42",
+      "feature": "wall_level_bps_db",
+      "quartile": 3,
+      "train_cutpoints": [
+        0.15247413321994643,
+        0.24312456615549402,
+        0.35991682415063697
+      ],
+      "n": 6,
+      "win_rate": 0.5,
+      "net_usdt": 2.6580404300000002,
+      "mean_mfe_bps": 46.465647023824204,
+      "mean_mae_bps": -29.84073718623679
+    },
+    {
+      "model": "ATR42",
+      "feature": "wall_level_bps_db",
+      "quartile": 4,
+      "train_cutpoints": [
+        0.15247413321994643,
+        0.24312456615549402,
+        0.35991682415063697
+      ],
+      "n": 11,
+      "win_rate": 0.45454545454545453,
+      "net_usdt": 3.6788957199999994,
+      "mean_mfe_bps": 44.715222361064235,
+      "mean_mae_bps": -28.517003158792797
+    },
+    {
+      "model": "ATR42",
+      "feature": "p1_wall_bps_db",
+      "quartile": 1,
+      "train_cutpoints": [
+        0.45479021804205716,
+        0.6315868083916795,
+        0.8850658381085095
+      ],
+      "n": 6,
+      "win_rate": 0.6666666666666666,
+      "net_usdt": 10.42274602,
+      "mean_mfe_bps": 45.11227506106255,
+      "mean_mae_bps": -19.178797394930175
+    },
+    {
+      "model": "ATR42",
+      "feature": "p1_wall_bps_db",
+      "quartile": 2,
+      "train_cutpoints": [
+        0.45479021804205716,
+        0.6315868083916795,
+        0.8850658381085095
+      ],
+      "n": 30,
+      "win_rate": 0.5333333333333333,
+      "net_usdt": 38.41833184,
+      "mean_mfe_bps": 52.37819436594939,
+      "mean_mae_bps": -27.336375393914512
+    },
+    {
+      "model": "ATR42",
+      "feature": "p1_wall_bps_db",
+      "quartile": 3,
+      "train_cutpoints": [
+        0.45479021804205716,
+        0.6315868083916795,
+        0.8850658381085095
+      ],
+      "n": 10,
+      "win_rate": 0.6,
+      "net_usdt": 19.41316124,
+      "mean_mfe_bps": 67.23888244895048,
+      "mean_mae_bps": -28.756650841511437
+    },
+    {
+      "model": "ATR42",
+      "feature": "p1_wall_bps_db",
+      "quartile": 4,
+      "train_cutpoints": [
+        0.45479021804205716,
+        0.6315868083916795,
+        0.8850658381085095
+      ],
+      "n": 1,
+      "win_rate": 1.0,
+      "net_usdt": 6.77696174,
+      "mean_mfe_bps": 97.52438109527307,
+      "mean_mae_bps": -4.501125281319835
+    },
+    {
+      "model": "ATR42",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 1,
+      "train_cutpoints": [
+        0.8942534211193786,
+        1.26434430857416,
+        1.6876151802443473
+      ],
+      "n": 4,
+      "win_rate": 0.75,
+      "net_usdt": 12.48350502,
+      "mean_mfe_bps": 63.39825404328996,
+      "mean_mae_bps": -18.62964969708108
+    },
+    {
+      "model": "ATR42",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 2,
+      "train_cutpoints": [
+        0.8942534211193786,
+        1.26434430857416,
+        1.6876151802443473
+      ],
+      "n": 34,
+      "win_rate": 0.5,
+      "net_usdt": 28.320179590000002,
+      "mean_mfe_bps": 49.70455811371499,
+      "mean_mae_bps": -28.04146057752059
+    },
+    {
+      "model": "ATR42",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 3,
+      "train_cutpoints": [
+        0.8942534211193786,
+        1.26434430857416,
+        1.6876151802443473
+      ],
+      "n": 8,
+      "win_rate": 0.75,
+      "net_usdt": 27.450554490000002,
+      "mean_mfe_bps": 71.35753922436157,
+      "mean_mae_bps": -24.3502870222633
+    },
+    {
+      "model": "ATR42",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 4,
+      "train_cutpoints": [
+        0.8942534211193786,
+        1.26434430857416,
+        1.6876151802443473
+      ],
+      "n": 1,
+      "win_rate": 1.0,
+      "net_usdt": 6.77696174,
+      "mean_mfe_bps": 97.52438109527307,
+      "mean_mae_bps": -4.501125281319835
+    },
+    {
+      "model": "ATR42",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 1,
+      "train_cutpoints": [
+        1.8314979278207468,
+        2.330371747915685,
+        3.149404723923077
+      ],
+      "n": 17,
+      "win_rate": 0.5294117647058824,
+      "net_usdt": 14.84677132,
+      "mean_mfe_bps": 47.01574693084798,
+      "mean_mae_bps": -29.08450704484122
+    },
+    {
+      "model": "ATR42",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 2,
+      "train_cutpoints": [
+        1.8314979278207468,
+        2.330371747915685,
+        3.149404723923077
+      ],
+      "n": 17,
+      "win_rate": 0.5882352941176471,
+      "net_usdt": 33.39959604,
+      "mean_mfe_bps": 57.563086752664354,
+      "mean_mae_bps": -22.464492842284432
+    },
+    {
+      "model": "ATR42",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 3,
+      "train_cutpoints": [
+        1.8314979278207468,
+        2.330371747915685,
+        3.149404723923077
+      ],
+      "n": 6,
+      "win_rate": 0.5,
+      "net_usdt": 8.48636976,
+      "mean_mfe_bps": 63.87723152976483,
+      "mean_mae_bps": -27.97488555045673
+    },
+    {
+      "model": "ATR42",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 4,
+      "train_cutpoints": [
+        1.8314979278207468,
+        2.330371747915685,
+        3.149404723923077
+      ],
+      "n": 7,
+      "win_rate": 0.7142857142857143,
+      "net_usdt": 18.29846372,
+      "mean_mfe_bps": 64.40416073304803,
+      "mean_mae_bps": -26.14990978565342
+    },
+    {
+      "model": "ATR42",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 1,
+      "train_cutpoints": [
+        1.8933461303102237,
+        2.380165097227625,
+        3.169599556571477
+      ],
+      "n": 21,
+      "win_rate": 0.5238095238095238,
+      "net_usdt": 18.475884360000002,
+      "mean_mfe_bps": 48.64874249228254,
+      "mean_mae_bps": -27.73911365207162
+    },
+    {
+      "model": "ATR42",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 2,
+      "train_cutpoints": [
+        1.8933461303102237,
+        2.380165097227625,
+        3.169599556571477
+      ],
+      "n": 13,
+      "win_rate": 0.6153846153846154,
+      "net_usdt": 29.770483000000002,
+      "mean_mfe_bps": 58.170506175521275,
+      "mean_mae_bps": -22.600893183664013
+    },
+    {
+      "model": "ATR42",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 3,
+      "train_cutpoints": [
+        1.8933461303102237,
+        2.380165097227625,
+        3.169599556571477
+      ],
+      "n": 6,
+      "win_rate": 0.5,
+      "net_usdt": 8.48636976,
+      "mean_mfe_bps": 63.87723152976483,
+      "mean_mae_bps": -27.97488555045673
+    },
+    {
+      "model": "ATR42",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 4,
+      "train_cutpoints": [
+        1.8933461303102237,
+        2.380165097227625,
+        3.169599556571477
+      ],
+      "n": 7,
+      "win_rate": 0.7142857142857143,
+      "net_usdt": 18.29846372,
+      "mean_mfe_bps": 64.40416073304803,
+      "mean_mae_bps": -26.14990978565342
+    },
+    {
+      "model": "STD48",
+      "feature": "wall_level_bps_db",
+      "quartile": 1,
+      "train_cutpoints": [
+        0.21667418088913867,
+        0.34999078089348656,
+        0.5370097600598734
+      ],
+      "n": 17,
+      "win_rate": 0.6470588235294118,
+      "net_usdt": 37.67656352,
+      "mean_mfe_bps": 55.56811169665088,
+      "mean_mae_bps": -23.39706025238494
+    },
+    {
+      "model": "STD48",
+      "feature": "wall_level_bps_db",
+      "quartile": 2,
+      "train_cutpoints": [
+        0.21667418088913867,
+        0.34999078089348656,
+        0.5370097600598734
+      ],
+      "n": 10,
+      "win_rate": 0.7,
+      "net_usdt": 32.48233656,
+      "mean_mfe_bps": 71.12218493040577,
+      "mean_mae_bps": -22.358854288350237
+    },
+    {
+      "model": "STD48",
+      "feature": "wall_level_bps_db",
+      "quartile": 3,
+      "train_cutpoints": [
+        0.21667418088913867,
+        0.34999078089348656,
+        0.5370097600598734
+      ],
+      "n": 9,
+      "win_rate": 0.4444444444444444,
+      "net_usdt": 1.6529683500000005,
+      "mean_mfe_bps": 49.721655103795335,
+      "mean_mae_bps": -31.786262283905167
+    },
+    {
+      "model": "STD48",
+      "feature": "wall_level_bps_db",
+      "quartile": 4,
+      "train_cutpoints": [
+        0.21667418088913867,
+        0.34999078089348656,
+        0.5370097600598734
+      ],
+      "n": 11,
+      "win_rate": 0.45454545454545453,
+      "net_usdt": 3.2193324099999994,
+      "mean_mfe_bps": 46.23254934985038,
+      "mean_mae_bps": -29.07425019584161
+    },
+    {
+      "model": "STD48",
+      "feature": "p1_wall_bps_db",
+      "quartile": 1,
+      "train_cutpoints": [
+        0.6137720556739564,
+        0.884010019056093,
+        1.4880079564641588
+      ],
+      "n": 6,
+      "win_rate": 0.6666666666666666,
+      "net_usdt": 8.851893800000001,
+      "mean_mfe_bps": 41.61171222673268,
+      "mean_mae_bps": -19.914598438244937
+    },
+    {
+      "model": "STD48",
+      "feature": "p1_wall_bps_db",
+      "quartile": 2,
+      "train_cutpoints": [
+        0.6137720556739564,
+        0.884010019056093,
+        1.4880079564641588
+      ],
+      "n": 19,
+      "win_rate": 0.47368421052631576,
+      "net_usdt": 15.22386998,
+      "mean_mfe_bps": 48.889047179975684,
+      "mean_mae_bps": -28.245356832448596
+    },
+    {
+      "model": "STD48",
+      "feature": "p1_wall_bps_db",
+      "quartile": 3,
+      "train_cutpoints": [
+        0.6137720556739564,
+        0.884010019056093,
+        1.4880079564641588
+      ],
+      "n": 21,
+      "win_rate": 0.6190476190476191,
+      "net_usdt": 44.178475320000004,
+      "mean_mfe_bps": 63.611720764496546,
+      "mean_mae_bps": -26.98005638838751
+    },
+    {
+      "model": "STD48",
+      "feature": "p1_wall_bps_db",
+      "quartile": 4,
+      "train_cutpoints": [
+        0.6137720556739564,
+        0.884010019056093,
+        1.4880079564641588
+      ],
+      "n": 1,
+      "win_rate": 1.0,
+      "net_usdt": 6.77696174,
+      "mean_mfe_bps": 97.52438109527307,
+      "mean_mae_bps": -4.501125281319835
+    },
+    {
+      "model": "STD48",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 1,
+      "train_cutpoints": [
+        1.162711032006882,
+        1.8408108855975824,
+        2.8322383620938436
+      ],
+      "n": 2,
+      "win_rate": 0.5,
+      "net_usdt": 0.21201693000000033,
+      "mean_mfe_bps": 37.75453240162918,
+      "mean_mae_bps": -23.616649367345982
+    },
+    {
+      "model": "STD48",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 2,
+      "train_cutpoints": [
+        1.162711032006882,
+        1.8408108855975824,
+        2.8322383620938436
+      ],
+      "n": 25,
+      "win_rate": 0.52,
+      "net_usdt": 26.134668740000002,
+      "mean_mfe_bps": 48.760835180163234,
+      "mean_mae_bps": -26.40267048751861
+    },
+    {
+      "model": "STD48",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 3,
+      "train_cutpoints": [
+        1.162711032006882,
+        1.8408108855975824,
+        2.8322383620938436
+      ],
+      "n": 19,
+      "win_rate": 0.631578947368421,
+      "net_usdt": 41.90755343,
+      "mean_mfe_bps": 64.20412429089593,
+      "mean_mae_bps": -27.12792071997229
+    },
+    {
+      "model": "STD48",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 4,
+      "train_cutpoints": [
+        1.162711032006882,
+        1.8408108855975824,
+        2.8322383620938436
+      ],
+      "n": 1,
+      "win_rate": 1.0,
+      "net_usdt": 6.77696174,
+      "mean_mfe_bps": 97.52438109527307,
+      "mean_mae_bps": -4.501125281319835
+    },
+    {
+      "model": "STD48",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 1,
+      "train_cutpoints": [
+        2.3667157170834408,
+        3.7064597451999433,
+        4.918740114763666
+      ],
+      "n": 10,
+      "win_rate": 0.6,
+      "net_usdt": 11.145125620000002,
+      "mean_mfe_bps": 43.704906550374645,
+      "mean_mae_bps": -23.405800637491335
+    },
+    {
+      "model": "STD48",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 2,
+      "train_cutpoints": [
+        2.3667157170834408,
+        3.7064597451999433,
+        4.918740114763666
+      ],
+      "n": 24,
+      "win_rate": 0.5833333333333334,
+      "net_usdt": 49.22662484,
+      "mean_mfe_bps": 59.752498704675986,
+      "mean_mae_bps": -26.039545915765355
+    },
+    {
+      "model": "STD48",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 3,
+      "train_cutpoints": [
+        2.3667157170834408,
+        3.7064597451999433,
+        4.918740114763666
+      ],
+      "n": 5,
+      "win_rate": 0.2,
+      "net_usdt": -8.42122099,
+      "mean_mfe_bps": 43.81145921679233,
+      "mean_mae_bps": -35.315350150401166
+    },
+    {
+      "model": "STD48",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 4,
+      "train_cutpoints": [
+        2.3667157170834408,
+        3.7064597451999433,
+        4.918740114763666
+      ],
+      "n": 8,
+      "win_rate": 0.75,
+      "net_usdt": 23.08067137,
+      "mean_mfe_bps": 65.22079455371292,
+      "mean_mae_bps": -23.955977597270355
+    },
+    {
+      "model": "STD48",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 1,
+      "train_cutpoints": [
+        2.388504110664082,
+        3.7479956486537884,
+        4.918740114763666
+      ],
+      "n": 11,
+      "win_rate": 0.6363636363636364,
+      "net_usdt": 17.24778273,
+      "mean_mfe_bps": 47.78633846891943,
+      "mean_mae_bps": -22.855706760824287
+    },
+    {
+      "model": "STD48",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 2,
+      "train_cutpoints": [
+        2.388504110664082,
+        3.7479956486537884,
+        4.918740114763666
+      ],
+      "n": 24,
+      "win_rate": 0.5416666666666666,
+      "net_usdt": 39.79952906,
+      "mean_mfe_bps": 57.82933887456688,
+      "mean_mae_bps": -26.86389804164564
+    },
+    {
+      "model": "STD48",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 3,
+      "train_cutpoints": [
+        2.388504110664082,
+        3.7479956486537884,
+        4.918740114763666
+      ],
+      "n": 4,
+      "win_rate": 0.25,
+      "net_usdt": -5.096782319999999,
+      "mean_mfe_bps": 44.153118588053225,
+      "mean_mae_bps": -34.85938293418127
+    },
+    {
+      "model": "STD48",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 4,
+      "train_cutpoints": [
+        2.388504110664082,
+        3.7479956486537884,
+        4.918740114763666
+      ],
+      "n": 8,
+      "win_rate": 0.75,
+      "net_usdt": 23.08067137,
+      "mean_mfe_bps": 65.22079455371292,
+      "mean_mae_bps": -23.955977597270355
+    },
+    {
+      "model": "MedTR48",
+      "feature": "wall_level_bps_db",
+      "quartile": 1,
+      "train_cutpoints": [
+        0.19216795734274655,
+        0.30073045610798027,
+        0.44620897390930914
+      ],
+      "n": 20,
+      "win_rate": 0.7,
+      "net_usdt": 57.20676959,
+      "mean_mfe_bps": 65.09587553075691,
+      "mean_mae_bps": -23.70957121492579
+    },
+    {
+      "model": "MedTR48",
+      "feature": "wall_level_bps_db",
+      "quartile": 2,
+      "train_cutpoints": [
+        0.19216795734274655,
+        0.30073045610798027,
+        0.44620897390930914
+      ],
+      "n": 8,
+      "win_rate": 0.625,
+      "net_usdt": 18.70890448,
+      "mean_mfe_bps": 59.63306599710354,
+      "mean_mae_bps": -22.299231244916886
+    },
+    {
+      "model": "MedTR48",
+      "feature": "wall_level_bps_db",
+      "quartile": 3,
+      "train_cutpoints": [
+        0.19216795734274655,
+        0.30073045610798027,
+        0.44620897390930914
+      ],
+      "n": 9,
+      "win_rate": 0.4444444444444444,
+      "net_usdt": 2.0729974900000006,
+      "mean_mfe_bps": 50.469619295381484,
+      "mean_mae_bps": -29.700148517516734
+    },
+    {
+      "model": "MedTR48",
+      "feature": "wall_level_bps_db",
+      "quartile": 4,
+      "train_cutpoints": [
+        0.19216795734274655,
+        0.30073045610798027,
+        0.44620897390930914
+      ],
+      "n": 10,
+      "win_rate": 0.4,
+      "net_usdt": -2.9574707200000008,
+      "mean_mfe_bps": 37.87240746792348,
+      "mean_mae_bps": -30.734506896794898
+    },
+    {
+      "model": "MedTR48",
+      "feature": "p1_wall_bps_db",
+      "quartile": 1,
+      "train_cutpoints": [
+        0.5887784284233191,
+        0.8110423009561853,
+        1.0132954779234962
+      ],
+      "n": 12,
+      "win_rate": 0.8333333333333334,
+      "net_usdt": 44.105564470000004,
+      "mean_mfe_bps": 64.90364087702442,
+      "mean_mae_bps": -16.329768388442535
+    },
+    {
+      "model": "MedTR48",
+      "feature": "p1_wall_bps_db",
+      "quartile": 2,
+      "train_cutpoints": [
+        0.5887784284233191,
+        0.8110423009561853,
+        1.0132954779234962
+      ],
+      "n": 24,
+      "win_rate": 0.4166666666666667,
+      "net_usdt": 7.362969300000001,
+      "mean_mfe_bps": 49.095584958356774,
+      "mean_mae_bps": -32.22167225743001
+    },
+    {
+      "model": "MedTR48",
+      "feature": "p1_wall_bps_db",
+      "quartile": 3,
+      "train_cutpoints": [
+        0.5887784284233191,
+        0.8110423009561853,
+        1.0132954779234962
+      ],
+      "n": 11,
+      "win_rate": 0.6363636363636364,
+      "net_usdt": 23.56266707,
+      "mean_mfe_bps": 59.52681430952539,
+      "mean_mae_bps": -23.450393185801815
+    },
+    {
+      "model": "MedTR48",
+      "feature": "p1_wall_bps_db",
+      "quartile": 4,
+      "train_cutpoints": [
+        0.5887784284233191,
+        0.8110423009561853,
+        1.0132954779234962
+      ],
+      "n": 0,
+      "win_rate": null,
+      "net_usdt": 0,
+      "mean_mfe_bps": null,
+      "mean_mae_bps": null
+    },
+    {
+      "model": "MedTR48",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 1,
+      "train_cutpoints": [
+        1.2067553256214452,
+        1.5791022054671515,
+        1.9579348979410385
+      ],
+      "n": 13,
+      "win_rate": 0.8461538461538461,
+      "net_usdt": 50.20822158,
+      "mean_mfe_bps": 66.72648832143541,
+      "mean_mae_bps": -16.40861451195879
+    },
+    {
+      "model": "MedTR48",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 2,
+      "train_cutpoints": [
+        1.2067553256214452,
+        1.5791022054671515,
+        1.9579348979410385
+      ],
+      "n": 20,
+      "win_rate": 0.5,
+      "net_usdt": 21.002915520000002,
+      "mean_mfe_bps": 56.92444148790903,
+      "mean_mae_bps": -31.278368488618156
+    },
+    {
+      "model": "MedTR48",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 3,
+      "train_cutpoints": [
+        1.2067553256214452,
+        1.5791022054671515,
+        1.9579348979410385
+      ],
+      "n": 14,
+      "win_rate": 0.42857142857142855,
+      "net_usdt": 3.82006374,
+      "mean_mfe_bps": 43.28567921377102,
+      "mean_mae_bps": -27.73945153254451
+    },
+    {
+      "model": "MedTR48",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 4,
+      "train_cutpoints": [
+        1.2067553256214452,
+        1.5791022054671515,
+        1.9579348979410385
+      ],
+      "n": 0,
+      "win_rate": null,
+      "net_usdt": 0,
+      "mean_mfe_bps": null,
+      "mean_mae_bps": null
+    },
+    {
+      "model": "MedTR48",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 1,
+      "train_cutpoints": [
+        2.0286663113251104,
+        2.9772905820787896,
+        3.609866829825396
+      ],
+      "n": 17,
+      "win_rate": 0.7647058823529411,
+      "net_usdt": 52.33426119,
+      "mean_mfe_bps": 61.068060538772066,
+      "mean_mae_bps": -22.196586837980277
+    },
+    {
+      "model": "MedTR48",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 2,
+      "train_cutpoints": [
+        2.0286663113251104,
+        2.9772905820787896,
+        3.609866829825396
+      ],
+      "n": 16,
+      "win_rate": 0.4375,
+      "net_usdt": 10.88807811,
+      "mean_mfe_bps": 52.59267725954675,
+      "mean_mae_bps": -28.17788663547818
+    },
+    {
+      "model": "MedTR48",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 3,
+      "train_cutpoints": [
+        2.0286663113251104,
+        2.9772905820787896,
+        3.609866829825396
+      ],
+      "n": 6,
+      "win_rate": 0.16666666666666666,
+      "net_usdt": -12.203574099999999,
+      "mean_mfe_bps": 38.86251107280358,
+      "mean_mae_bps": -36.62693601623558
+    },
+    {
+      "model": "MedTR48",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 4,
+      "train_cutpoints": [
+        2.0286663113251104,
+        2.9772905820787896,
+        3.609866829825396
+      ],
+      "n": 8,
+      "win_rate": 0.75,
+      "net_usdt": 24.01243564,
+      "mean_mfe_bps": 62.38971939761757,
+      "mean_mae_bps": -22.41023767159018
+    },
+    {
+      "model": "MedTR48",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 1,
+      "train_cutpoints": [
+        2.158752625814129,
+        3.0328753201915584,
+        3.702809460406074
+      ],
+      "n": 17,
+      "win_rate": 0.7647058823529411,
+      "net_usdt": 52.33426119,
+      "mean_mfe_bps": 61.068060538772066,
+      "mean_mae_bps": -22.196586837980277
+    },
+    {
+      "model": "MedTR48",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 2,
+      "train_cutpoints": [
+        2.158752625814129,
+        3.0328753201915584,
+        3.702809460406074
+      ],
+      "n": 17,
+      "win_rate": 0.4117647058823529,
+      "net_usdt": 8.0325413,
+      "mean_mfe_bps": 50.206716757274236,
+      "mean_mae_bps": -28.3371252255238
+    },
+    {
+      "model": "MedTR48",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 3,
+      "train_cutpoints": [
+        2.158752625814129,
+        3.0328753201915584,
+        3.702809460406074
+      ],
+      "n": 6,
+      "win_rate": 0.16666666666666666,
+      "net_usdt": -12.89465423,
+      "mean_mfe_bps": 41.402254738556586,
+      "mean_mae_bps": -38.163222707995
+    },
+    {
+      "model": "MedTR48",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 4,
+      "train_cutpoints": [
+        2.158752625814129,
+        3.0328753201915584,
+        3.702809460406074
+      ],
+      "n": 7,
+      "win_rate": 0.8571428571428571,
+      "net_usdt": 27.55905258,
+      "mean_mfe_bps": 67.40684920935836,
+      "mean_mae_bps": -19.88274836513018
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "wall_level_bps_db",
+      "quartile": 1,
+      "train_cutpoints": [
+        0.1116175103483115,
+        0.18118493766867566,
+        0.2320736721962757
+      ],
+      "n": 16,
+      "win_rate": 0.625,
+      "net_usdt": 30.65218238,
+      "mean_mfe_bps": 57.4412162446716,
+      "mean_mae_bps": -24.33884093284865
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "wall_level_bps_db",
+      "quartile": 2,
+      "train_cutpoints": [
+        0.1116175103483115,
+        0.18118493766867566,
+        0.2320736721962757
+      ],
+      "n": 11,
+      "win_rate": 0.6363636363636364,
+      "net_usdt": 32.98012173,
+      "mean_mfe_bps": 66.9714475063381,
+      "mean_mae_bps": -23.13447416554454
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "wall_level_bps_db",
+      "quartile": 3,
+      "train_cutpoints": [
+        0.1116175103483115,
+        0.18118493766867566,
+        0.2320736721962757
+      ],
+      "n": 6,
+      "win_rate": 0.5,
+      "net_usdt": 2.8935040600000006,
+      "mean_mfe_bps": 51.17235881918278,
+      "mean_mae_bps": -31.09393116792897
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "wall_level_bps_db",
+      "quartile": 4,
+      "train_cutpoints": [
+        0.1116175103483115,
+        0.18118493766867566,
+        0.2320736721962757
+      ],
+      "n": 14,
+      "win_rate": 0.5,
+      "net_usdt": 8.505392669999999,
+      "mean_mfe_bps": 46.36808225214812,
+      "mean_mae_bps": -28.340530152093447
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "p1_wall_bps_db",
+      "quartile": 1,
+      "train_cutpoints": [
+        0.37069784920092225,
+        0.4480524250246623,
+        0.5047208060321645
+      ],
+      "n": 1,
+      "win_rate": 1.0,
+      "net_usdt": 6.35772824,
+      "mean_mfe_bps": 92.00283085633372,
+      "mean_mae_bps": -14.154281670205641
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "p1_wall_bps_db",
+      "quartile": 2,
+      "train_cutpoints": [
+        0.37069784920092225,
+        0.4480524250246623,
+        0.5047208060321645
+      ],
+      "n": 19,
+      "win_rate": 0.5263157894736842,
+      "net_usdt": 17.01980022,
+      "mean_mfe_bps": 41.78049063173647,
+      "mean_mae_bps": -24.861330065044694
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "p1_wall_bps_db",
+      "quartile": 3,
+      "train_cutpoints": [
+        0.37069784920092225,
+        0.4480524250246623,
+        0.5047208060321645
+      ],
+      "n": 13,
+      "win_rate": 0.5384615384615384,
+      "net_usdt": 18.07594384,
+      "mean_mfe_bps": 64.66814479249123,
+      "mean_mae_bps": -30.612015874883404
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "p1_wall_bps_db",
+      "quartile": 4,
+      "train_cutpoints": [
+        0.37069784920092225,
+        0.4480524250246623,
+        0.5047208060321645
+      ],
+      "n": 14,
+      "win_rate": 0.6428571428571429,
+      "net_usdt": 33.57772854,
+      "mean_mfe_bps": 63.24390369770874,
+      "mean_mae_bps": -24.482565757422236
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 1,
+      "train_cutpoints": [
+        0.7382868725639451,
+        0.8551273227804305,
+        0.944169092143328
+      ],
+      "n": 1,
+      "win_rate": 1.0,
+      "net_usdt": 6.35772824,
+      "mean_mfe_bps": 92.00283085633372,
+      "mean_mae_bps": -14.154281670205641
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 2,
+      "train_cutpoints": [
+        0.7382868725639451,
+        0.8551273227804305,
+        0.944169092143328
+      ],
+      "n": 13,
+      "win_rate": 0.38461538461538464,
+      "net_usdt": -8.29876883,
+      "mean_mfe_bps": 30.750716260568165,
+      "mean_mae_bps": -28.421761305253124
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 3,
+      "train_cutpoints": [
+        0.7382868725639451,
+        0.8551273227804305,
+        0.944169092143328
+      ],
+      "n": 21,
+      "win_rate": 0.5238095238095238,
+      "net_usdt": 26.83247991,
+      "mean_mfe_bps": 58.39251901962715,
+      "mean_mae_bps": -28.90519918504178
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 4,
+      "train_cutpoints": [
+        0.7382868725639451,
+        0.8551273227804305,
+        0.944169092143328
+      ],
+      "n": 12,
+      "win_rate": 0.8333333333333334,
+      "net_usdt": 50.13976152,
+      "mean_mfe_bps": 74.49397043947873,
+      "mean_mae_bps": -19.71544319658973
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 1,
+      "train_cutpoints": [
+        1.3213371496418318,
+        1.6045552213150078,
+        1.9078565261754195
+      ],
+      "n": 11,
+      "win_rate": 0.45454545454545453,
+      "net_usdt": -0.23758336999999985,
+      "mean_mfe_bps": 34.21513326287088,
+      "mean_mae_bps": -25.85852130429124
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 2,
+      "train_cutpoints": [
+        1.3213371496418318,
+        1.6045552213150078,
+        1.9078565261754195
+      ],
+      "n": 10,
+      "win_rate": 0.5,
+      "net_usdt": 10.64578215,
+      "mean_mfe_bps": 57.827687219954804,
+      "mean_mae_bps": -32.78656911568439
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 3,
+      "train_cutpoints": [
+        1.3213371496418318,
+        1.6045552213150078,
+        1.9078565261754195
+      ],
+      "n": 10,
+      "win_rate": 0.7,
+      "net_usdt": 30.26718963,
+      "mean_mfe_bps": 65.44635618651589,
+      "mean_mae_bps": -19.026819423609442
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 4,
+      "train_cutpoints": [
+        1.3213371496418318,
+        1.6045552213150078,
+        1.9078565261754195
+      ],
+      "n": 16,
+      "win_rate": 0.625,
+      "net_usdt": 34.35581243,
+      "mean_mfe_bps": 62.676611685834274,
+      "mean_mae_bps": -26.540878758956786
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 1,
+      "train_cutpoints": [
+        1.3299752562743263,
+        1.6086439690133998,
+        1.9382892742886744
+      ],
+      "n": 12,
+      "win_rate": 0.5,
+      "net_usdt": 5.86507374,
+      "mean_mfe_bps": 38.74726029549557,
+      "mean_mae_bps": -25.149875195113122
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 2,
+      "train_cutpoints": [
+        1.3299752562743263,
+        1.6086439690133998,
+        1.9382892742886744
+      ],
+      "n": 9,
+      "win_rate": 0.4444444444444444,
+      "net_usdt": 4.54312504,
+      "mean_mfe_bps": 54.40846828279787,
+      "mean_mae_bps": -34.50121368474334
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 3,
+      "train_cutpoints": [
+        1.3299752562743263,
+        1.6086439690133998,
+        1.9382892742886744
+      ],
+      "n": 10,
+      "win_rate": 0.7,
+      "net_usdt": 30.26718963,
+      "mean_mfe_bps": 65.44635618651589,
+      "mean_mae_bps": -19.026819423609442
+    },
+    {
+      "model": "Q80TR7d",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 4,
+      "train_cutpoints": [
+        1.3299752562743263,
+        1.6086439690133998,
+        1.9382892742886744
+      ],
+      "n": 16,
+      "win_rate": 0.625,
+      "net_usdt": 34.35581243,
+      "mean_mfe_bps": 62.676611685834274,
+      "mean_mae_bps": -26.540878758956786
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "wall_level_bps_db",
+      "quartile": 1,
+      "train_cutpoints": [
+        0.16832494741301912,
+        0.2620319985363489,
+        0.37054792785953944
+      ],
+      "n": 19,
+      "win_rate": 0.631578947368421,
+      "net_usdt": 38.54873448,
+      "mean_mfe_bps": 56.63894917256147,
+      "mean_mae_bps": -23.752551639782485
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "wall_level_bps_db",
+      "quartile": 2,
+      "train_cutpoints": [
+        0.16832494741301912,
+        0.2620319985363489,
+        0.37054792785953944
+      ],
+      "n": 8,
+      "win_rate": 0.875,
+      "net_usdt": 40.62903113,
+      "mean_mfe_bps": 81.52892201017136,
+      "mean_mae_bps": -20.622396062602014
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "wall_level_bps_db",
+      "quartile": 3,
+      "train_cutpoints": [
+        0.16832494741301912,
+        0.2620319985363489,
+        0.37054792785953944
+      ],
+      "n": 8,
+      "win_rate": 0.375,
+      "net_usdt": -4.50102182,
+      "mean_mfe_bps": 43.6561261082676,
+      "mean_mae_bps": -32.51597205809571
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "wall_level_bps_db",
+      "quartile": 4,
+      "train_cutpoints": [
+        0.16832494741301912,
+        0.2620319985363489,
+        0.37054792785953944
+      ],
+      "n": 12,
+      "win_rate": 0.4166666666666667,
+      "net_usdt": 0.3544570499999993,
+      "mean_mfe_bps": 44.52602230862127,
+      "mean_mae_bps": -29.235521146833463
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "p1_wall_bps_db",
+      "quartile": 1,
+      "train_cutpoints": [
+        0.48336042598460627,
+        0.6854741805281354,
+        0.9803915633956755
+      ],
+      "n": 6,
+      "win_rate": 0.6666666666666666,
+      "net_usdt": 10.42274602,
+      "mean_mfe_bps": 45.11227506106255,
+      "mean_mae_bps": -19.178797394930175
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "p1_wall_bps_db",
+      "quartile": 2,
+      "train_cutpoints": [
+        0.48336042598460627,
+        0.6854741805281354,
+        0.9803915633956755
+      ],
+      "n": 24,
+      "win_rate": 0.625,
+      "net_usdt": 53.214291020000005,
+      "mean_mfe_bps": 60.646916220753305,
+      "mean_mae_bps": -26.46830063263265
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "p1_wall_bps_db",
+      "quartile": 3,
+      "train_cutpoints": [
+        0.48336042598460627,
+        0.6854741805281354,
+        0.9803915633956755
+      ],
+      "n": 16,
+      "win_rate": 0.4375,
+      "net_usdt": 4.61720206,
+      "mean_mfe_bps": 49.2630416356192,
+      "mean_mae_bps": -29.52615969058537
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "p1_wall_bps_db",
+      "quartile": 4,
+      "train_cutpoints": [
+        0.48336042598460627,
+        0.6854741805281354,
+        0.9803915633956755
+      ],
+      "n": 1,
+      "win_rate": 1.0,
+      "net_usdt": 6.77696174,
+      "mean_mfe_bps": 97.52438109527307,
+      "mean_mae_bps": -4.501125281319835
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 1,
+      "train_cutpoints": [
+        0.9706552738769929,
+        1.3681980016898607,
+        1.8246228692433557
+      ],
+      "n": 6,
+      "win_rate": 0.6666666666666666,
+      "net_usdt": 10.42274602,
+      "mean_mfe_bps": 45.11227506106255,
+      "mean_mae_bps": -19.178797394930175
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 2,
+      "train_cutpoints": [
+        0.9706552738769929,
+        1.3681980016898607,
+        1.8246228692433557
+      ],
+      "n": 24,
+      "win_rate": 0.6666666666666666,
+      "net_usdt": 59.70086374,
+      "mean_mfe_bps": 63.70581714319864,
+      "mean_mae_bps": -25.675836530199515
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 3,
+      "train_cutpoints": [
+        0.9706552738769929,
+        1.3681980016898607,
+        1.8246228692433557
+      ],
+      "n": 16,
+      "win_rate": 0.375,
+      "net_usdt": -1.8693706600000004,
+      "mean_mfe_bps": 44.67469025195121,
+      "mean_mae_bps": -30.714855844235082
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "p2_from_p1_bps_db",
+      "quartile": 4,
+      "train_cutpoints": [
+        0.9706552738769929,
+        1.3681980016898607,
+        1.8246228692433557
+      ],
+      "n": 1,
+      "win_rate": 1.0,
+      "net_usdt": 6.77696174,
+      "mean_mfe_bps": 97.52438109527307,
+      "mean_mae_bps": -4.501125281319835
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 1,
+      "train_cutpoints": [
+        1.86142931163569,
+        2.6549813267132487,
+        3.4202528473884746
+      ],
+      "n": 15,
+      "win_rate": 0.6666666666666666,
+      "net_usdt": 26.81339461,
+      "mean_mfe_bps": 48.25179643920583,
+      "mean_mae_bps": -22.667871917861195
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 2,
+      "train_cutpoints": [
+        1.86142931163569,
+        2.6549813267132487,
+        3.4202528473884746
+      ],
+      "n": 19,
+      "win_rate": 0.5263157894736842,
+      "net_usdt": 33.55340788,
+      "mean_mfe_bps": 61.468119339194715,
+      "mean_mae_bps": -27.318685595350075
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 3,
+      "train_cutpoints": [
+        1.86142931163569,
+        2.6549813267132487,
+        3.4202528473884746
+      ],
+      "n": 4,
+      "win_rate": 0.25,
+      "net_usdt": -5.34815772,
+      "mean_mfe_bps": 44.521137353366896,
+      "mean_mae_bps": -35.697602691184706
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "preentry_depth_lower_bps_candles",
+      "quartile": 4,
+      "train_cutpoints": [
+        1.86142931163569,
+        2.6549813267132487,
+        3.4202528473884746
+      ],
+      "n": 9,
+      "win_rate": 0.6666666666666666,
+      "net_usdt": 20.01255607,
+      "mean_mfe_bps": 60.241880387042265,
+      "mean_mae_bps": -25.040907115460268
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 1,
+      "train_cutpoints": [
+        1.9276676880351435,
+        2.787041987455178,
+        3.5106034577573255
+      ],
+      "n": 17,
+      "win_rate": 0.5882352941176471,
+      "net_usdt": 19.77414585,
+      "mean_mfe_bps": 45.52386081511396,
+      "mean_mae_bps": -24.675248448634463
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 2,
+      "train_cutpoints": [
+        1.9276676880351435,
+        2.787041987455178,
+        3.5106034577573255
+      ],
+      "n": 18,
+      "win_rate": 0.5555555555555556,
+      "net_usdt": 37.48574443,
+      "mean_mfe_bps": 62.848277997667665,
+      "mean_mae_bps": -26.32398350816949
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 3,
+      "train_cutpoints": [
+        1.9276676880351435,
+        2.787041987455178,
+        3.5106034577573255
+      ],
+      "n": 4,
+      "win_rate": 0.25,
+      "net_usdt": -5.309360809999999,
+      "mean_mfe_bps": 46.24792317124399,
+      "mean_mae_bps": -35.56823308286273
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "preentry_depth_upper_bps_candles",
+      "quartile": 4,
+      "train_cutpoints": [
+        1.9276676880351435,
+        2.787041987455178,
+        3.5106034577573255
+      ],
+      "n": 8,
+      "win_rate": 0.75,
+      "net_usdt": 23.08067137,
+      "mean_mfe_bps": 65.22079455371292,
+      "mean_mae_bps": -23.955977597270355
+    }
+  ],
+  "trade_regimes": [
+    {
+      "split": "earlier70",
+      "high_ER48": false,
+      "n": 66,
+      "net_usdt": -31.886140440000002,
+      "win_rate": 0.36363636363636365
+    },
+    {
+      "split": "earlier70",
+      "high_ER48": true,
+      "n": 42,
+      "net_usdt": 31.050482709999997,
+      "win_rate": 0.42857142857142855
+    },
+    {
+      "split": "later30",
+      "high_ER48": false,
+      "n": 35,
+      "net_usdt": 49.16346014,
+      "win_rate": 0.5428571428571428
+    },
+    {
+      "split": "later30",
+      "high_ER48": true,
+      "n": 12,
+      "net_usdt": 25.867740700000002,
+      "win_rate": 0.6666666666666666
+    }
+  ],
+  "equal_pair_candidate_labels": [
+    {
+      "model": "bps",
+      "pairs": 15,
+      "equal_pair_mean_break20_4h": 0.3838004439974852
+    },
+    {
+      "model": "ATR14",
+      "pairs": 15,
+      "equal_pair_mean_break20_4h": 0.3634547247816373
+    },
+    {
+      "model": "ATR42",
+      "pairs": 15,
+      "equal_pair_mean_break20_4h": 0.3600135581024925
+    },
+    {
+      "model": "STD48",
+      "pairs": 15,
+      "equal_pair_mean_break20_4h": 0.37054712546420815
+    },
+    {
+      "model": "MedTR48",
+      "pairs": 15,
+      "equal_pair_mean_break20_4h": 0.3656687375047756
+    },
+    {
+      "model": "Q80TR7d",
+      "pairs": 15,
+      "equal_pair_mean_break20_4h": 0.3874415225715265
+    },
+    {
+      "model": "GeoATRMed",
+      "pairs": 15,
+      "equal_pair_mean_break20_4h": 0.36225902290282835
+    },
+    {
+      "model": "ReactionCDF28d",
+      "pairs": 15,
+      "equal_pair_mean_break20_4h": 0.40178444028256727
+    }
+  ],
+  "entry_ticks": [
+    {
+      "id": 48092,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.016458060746702217
+    },
+    {
+      "id": 47414,
+      "symbol": "ARBUSDT",
+      "entry_tick_bps_db": 0.8742022904100009
+    },
+    {
+      "id": 47393,
+      "symbol": "OPUSDT",
+      "entry_tick_bps_db": 1.434102968593145
+    },
+    {
+      "id": 47412,
+      "symbol": "DOTUSDT",
+      "entry_tick_bps_db": 1.501726986033939
+    },
+    {
+      "id": 50469,
+      "symbol": "OPUSDT",
+      "entry_tick_bps_db": 1.3810247203424941
+    },
+    {
+      "id": 50502,
+      "symbol": "LINKUSDT",
+      "entry_tick_bps_db": 1.0578652279699567
+    },
+    {
+      "id": 47467,
+      "symbol": "1000PEPEUSDT",
+      "entry_tick_bps_db": 2.803476310625175
+    },
+    {
+      "id": 49460,
+      "symbol": "APTUSDT",
+      "entry_tick_bps_db": 2.598752598752599
+    },
+    {
+      "id": 51326,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.0166678611967191
+    },
+    {
+      "id": 53409,
+      "symbol": "OPUSDT",
+      "entry_tick_bps_db": 1.4413375612568464
+    },
+    {
+      "id": 48586,
+      "symbol": "1000PEPEUSDT",
+      "entry_tick_bps_db": 2.8735632183908044
+    },
+    {
+      "id": 50482,
+      "symbol": "ADAUSDT",
+      "entry_tick_bps_db": 6.600660066006601
+    },
+    {
+      "id": 47465,
+      "symbol": "DOTUSDT",
+      "entry_tick_bps_db": 1.4912019087384432
+    },
+    {
+      "id": 47466,
+      "symbol": "1000PEPEUSDT",
+      "entry_tick_bps_db": 2.8240609997175943
+    },
+    {
+      "id": 47268,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.01664754973039293
+    },
+    {
+      "id": 47459,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.01644807179254376
+    },
+    {
+      "id": 56601,
+      "symbol": "OPUSDT",
+      "entry_tick_bps_db": 1.443001443001443
+    },
+    {
+      "id": 49812,
+      "symbol": "1000PEPEUSDT",
+      "entry_tick_bps_db": 2.794076557697681
+    },
+    {
+      "id": 57277,
+      "symbol": "ARBUSDT",
+      "entry_tick_bps_db": 0.904977375565611
+    },
+    {
+      "id": 47437,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.01646329015561102
+    },
+    {
+      "id": 48086,
+      "symbol": "LINKUSDT",
+      "entry_tick_bps_db": 1.086602194936434
+    },
+    {
+      "id": 50979,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.016687553921658608
+    },
+    {
+      "id": 49475,
+      "symbol": "DOTUSDT",
+      "entry_tick_bps_db": 1.4812620352540364
+    },
+    {
+      "id": 56603,
+      "symbol": "1000PEPEUSDT",
+      "entry_tick_bps_db": 2.859593937660852
+    },
+    {
+      "id": 51028,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.01668376752838326
+    },
+    {
+      "id": 47299,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.016565506639455062
+    },
+    {
+      "id": 49478,
+      "symbol": "XRPUSDT",
+      "entry_tick_bps_db": 1.0516352928804291
+    },
+    {
+      "id": 52879,
+      "symbol": "OPUSDT",
+      "entry_tick_bps_db": 1.483679525222552
+    },
+    {
+      "id": 52974,
+      "symbol": "LINKUSDT",
+      "entry_tick_bps_db": 1.0990218705352237
+    },
+    {
+      "id": 47606,
+      "symbol": "DOTUSDT",
+      "entry_tick_bps_db": 1.504664459825459
+    },
+    {
+      "id": 47621,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.016523381410865446
+    },
+    {
+      "id": 47396,
+      "symbol": "APTUSDT",
+      "entry_tick_bps_db": 2.6595744680851063
+    },
+    {
+      "id": 47620,
+      "symbol": "XRPUSDT",
+      "entry_tick_bps_db": 1.047888504663104
+    },
+    {
+      "id": 54544,
+      "symbol": "1000PEPEUSDT",
+      "entry_tick_bps_db": 2.876042565429968
+    },
+    {
+      "id": 47407,
+      "symbol": "DOGEUSDT",
+      "entry_tick_bps_db": 1.7692852087756548
+    },
+    {
+      "id": 47410,
+      "symbol": "AVAXUSDT",
+      "entry_tick_bps_db": 1.4999250037498124
+    },
+    {
+      "id": 49470,
+      "symbol": "1000PEPEUSDT",
+      "entry_tick_bps_db": 2.8457598178713712
+    },
+    {
+      "id": 52090,
+      "symbol": "ADAUSDT",
+      "entry_tick_bps_db": 6.81663258350375
+    },
+    {
+      "id": 52894,
+      "symbol": "OPUSDT",
+      "entry_tick_bps_db": 1.4566642388929354
+    },
+    {
+      "id": 52878,
+      "symbol": "OPUSDT",
+      "entry_tick_bps_db": 1.4667057788207685
+    },
+    {
+      "id": 52893,
+      "symbol": "OPUSDT",
+      "entry_tick_bps_db": 1.4600671630895024
+    },
+    {
+      "id": 52891,
+      "symbol": "DOTUSDT",
+      "entry_tick_bps_db": 1.566906925728612
+    },
+    {
+      "id": 51977,
+      "symbol": "LINKUSDT",
+      "entry_tick_bps_db": 1.0788650339842487
+    },
+    {
+      "id": 52896,
+      "symbol": "OPUSDT",
+      "entry_tick_bps_db": 1.4814814814814814
+    },
+    {
+      "id": 51854,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.016742510238045013
+    },
+    {
+      "id": 53389,
+      "symbol": "ADAUSDT",
+      "entry_tick_bps_db": 7.057163020465773
+    },
+    {
+      "id": 52984,
+      "symbol": "ADAUSDT",
+      "entry_tick_bps_db": 7.1022727272727275
+    },
+    {
+      "id": 52903,
+      "symbol": "1000PEPEUSDT",
+      "entry_tick_bps_db": 2.945508100147275
+    },
+    {
+      "id": 47927,
+      "symbol": "XRPUSDT",
+      "entry_tick_bps_db": 1.045915699194645
+    },
+    {
+      "id": 50067,
+      "symbol": "DOTUSDT",
+      "entry_tick_bps_db": 1.458151064450277
+    },
+    {
+      "id": 52905,
+      "symbol": "OPUSDT",
+      "entry_tick_bps_db": 1.4697236919459142
+    },
+    {
+      "id": 52898,
+      "symbol": "OPUSDT",
+      "entry_tick_bps_db": 1.4914243102162568
+    },
+    {
+      "id": 47933,
+      "symbol": "AVAXUSDT",
+      "entry_tick_bps_db": 1.5008254539997
+    },
+    {
+      "id": 50468,
+      "symbol": "XRPUSDT",
+      "entry_tick_bps_db": 1.024275325207416
+    },
+    {
+      "id": 47929,
+      "symbol": "LTCUSDT",
+      "entry_tick_bps_db": 2.2962112514351323
+    },
+    {
+      "id": 47931,
+      "symbol": "1000PEPEUSDT",
+      "entry_tick_bps_db": 2.8208744710860367
+    },
+    {
+      "id": 54873,
+      "symbol": "DOTUSDT",
+      "entry_tick_bps_db": 1.5532774153463809
+    },
+    {
+      "id": 54889,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.01658537070791338
+    },
+    {
+      "id": 52906,
+      "symbol": "OPUSDT",
+      "entry_tick_bps_db": 1.4667057788207685
+    },
+    {
+      "id": 52961,
+      "symbol": "ARBUSDT",
+      "entry_tick_bps_db": 0.9075233687267448
+    },
+    {
+      "id": 49805,
+      "symbol": "ARBUSDT",
+      "entry_tick_bps_db": 0.8682816705739343
+    },
+    {
+      "id": 58030,
+      "symbol": "DOTUSDT",
+      "entry_tick_bps_db": 1.566661444461852
+    },
+    {
+      "id": 50504,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.016293225928388014
+    },
+    {
+      "id": 50503,
+      "symbol": "DOTUSDT",
+      "entry_tick_bps_db": 1.4718869590815427
+    },
+    {
+      "id": 54874,
+      "symbol": "LTCUSDT",
+      "entry_tick_bps_db": 2.256826901376664
+    },
+    {
+      "id": 52908,
+      "symbol": "LINKUSDT",
+      "entry_tick_bps_db": 1.0920607185759528
+    },
+    {
+      "id": 49180,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.01658883737133283
+    },
+    {
+      "id": 51085,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.016572919187131458
+    },
+    {
+      "id": 52982,
+      "symbol": "LINKUSDT",
+      "entry_tick_bps_db": 1.103996467211305
+    },
+    {
+      "id": 52889,
+      "symbol": "APTUSDT",
+      "entry_tick_bps_db": 2.658160552897395
+    },
+    {
+      "id": 49810,
+      "symbol": "APTUSDT",
+      "entry_tick_bps_db": 2.570033410434336
+    },
+    {
+      "id": 52888,
+      "symbol": "ADAUSDT",
+      "entry_tick_bps_db": 6.882312456985547
+    },
+    {
+      "id": 54880,
+      "symbol": "AVAXUSDT",
+      "entry_tick_bps_db": 1.535626535626536
+    },
+    {
+      "id": 57425,
+      "symbol": "LINKUSDT",
+      "entry_tick_bps_db": 1.1002310485201892
+    },
+    {
+      "id": 52909,
+      "symbol": "OPUSDT",
+      "entry_tick_bps_db": 1.4558159848595138
+    },
+    {
+      "id": 54862,
+      "symbol": "APTUSDT",
+      "entry_tick_bps_db": 2.588661661920787
+    },
+    {
+      "id": 58015,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.01684230382505562
+    },
+    {
+      "id": 50313,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.016162060210139106
+    },
+    {
+      "id": 52910,
+      "symbol": "OPUSDT",
+      "entry_tick_bps_db": 1.4545454545454546
+    },
+    {
+      "id": 53003,
+      "symbol": "LINKUSDT",
+      "entry_tick_bps_db": 1.1002310485201892
+    },
+    {
+      "id": 51853,
+      "symbol": "LINKUSDT",
+      "entry_tick_bps_db": 1.0788650339842487
+    },
+    {
+      "id": 52927,
+      "symbol": "1000PEPEUSDT",
+      "entry_tick_bps_db": 2.981514609421586
+    },
+    {
+      "id": 52955,
+      "symbol": "OPUSDT",
+      "entry_tick_bps_db": 1.4945449110745779
+    },
+    {
+      "id": 55925,
+      "symbol": "DOTUSDT",
+      "entry_tick_bps_db": 1.604363869725654
+    },
+    {
+      "id": 49142,
+      "symbol": "SUIUSDT",
+      "entry_tick_bps_db": 1.5204500532157519
+    },
+    {
+      "id": 55958,
+      "symbol": "AVAXUSDT",
+      "entry_tick_bps_db": 1.585288522511097
+    },
+    {
+      "id": 50148,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.01623147380158971
+    },
+    {
+      "id": 55890,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.016830001834470202
+    },
+    {
+      "id": 52156,
+      "symbol": "1000PEPEUSDT",
+      "entry_tick_bps_db": 2.8993911278631486
+    },
+    {
+      "id": 50450,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.01623663927545621
+    },
+    {
+      "id": 54960,
+      "symbol": "LINKUSDT",
+      "entry_tick_bps_db": 1.08038029386344
+    },
+    {
+      "id": 57999,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.016803729083558226
+    },
+    {
+      "id": 56689,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.016586938780926347
+    },
+    {
+      "id": 56691,
+      "symbol": "LINKUSDT",
+      "entry_tick_bps_db": 1.0922992900054616
+    },
+    {
+      "id": 53404,
+      "symbol": "OPUSDT",
+      "entry_tick_bps_db": 1.4562399883500803
+    },
+    {
+      "id": 50993,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.01666055779547499
+    },
+    {
+      "id": 52143,
+      "symbol": "OPUSDT",
+      "entry_tick_bps_db": 1.4363688595231257
+    },
+    {
+      "id": 53405,
+      "symbol": "1000PEPEUSDT",
+      "entry_tick_bps_db": 2.946375957572186
+    },
+    {
+      "id": 56641,
+      "symbol": "SOLUSDT",
+      "entry_tick_bps_db": 1.3958682300390843
+    },
+    {
+      "id": 53408,
+      "symbol": "LINKUSDT",
+      "entry_tick_bps_db": 1.09217999126256
+    },
+    {
+      "id": 55943,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.016844374821028518
+    },
+    {
+      "id": 56826,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.016682542886647125
+    },
+    {
+      "id": 52003,
+      "symbol": "DOTUSDT",
+      "entry_tick_bps_db": 1.522533495736906
+    },
+    {
+      "id": 57423,
+      "symbol": "ARBUSDT",
+      "entry_tick_bps_db": 0.9176837661741765
+    },
+    {
+      "id": 50955,
+      "symbol": "1000PEPEUSDT",
+      "entry_tick_bps_db": 2.9146021568055955
+    },
+    {
+      "id": 50990,
+      "symbol": "DOTUSDT",
+      "entry_tick_bps_db": 1.5071590052750568
+    },
+    {
+      "id": 50320,
+      "symbol": "SUIUSDT",
+      "entry_tick_bps_db": 1.455815984859514
+    },
+    {
+      "id": 50956,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.016730213594636962
+    },
+    {
+      "id": 52153,
+      "symbol": "APTUSDT",
+      "entry_tick_bps_db": 2.638522427440633
+    },
+    {
+      "id": 50319,
+      "symbol": "ARBUSDT",
+      "entry_tick_bps_db": 0.8477449983045101
+    },
+    {
+      "id": 56672,
+      "symbol": "AVAXUSDT",
+      "entry_tick_bps_db": 1.5605493133583022
+    },
+    {
+      "id": 54538,
+      "symbol": "APTUSDT",
+      "entry_tick_bps_db": 2.6295030239284776
+    },
+    {
+      "id": 50263,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.01618248666563099
+    },
+    {
+      "id": 50991,
+      "symbol": "SUIUSDT",
+      "entry_tick_bps_db": 1.495215311004785
+    },
+    {
+      "id": 56830,
+      "symbol": "ARBUSDT",
+      "entry_tick_bps_db": 0.9134088417975887
+    },
+    {
+      "id": 49738,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.016449289308455427
+    },
+    {
+      "id": 57278,
+      "symbol": "LINKUSDT",
+      "entry_tick_bps_db": 1.0942116205274102
+    },
+    {
+      "id": 49177,
+      "symbol": "OPUSDT",
+      "entry_tick_bps_db": 1.4536996656490768
+    },
+    {
+      "id": 52159,
+      "symbol": "ARBUSDT",
+      "entry_tick_bps_db": 0.8954154727793697
+    },
+    {
+      "id": 56629,
+      "symbol": "1000PEPEUSDT",
+      "entry_tick_bps_db": 2.829654782116582
+    },
+    {
+      "id": 52155,
+      "symbol": "OPUSDT",
+      "entry_tick_bps_db": 1.4532771399505888
+    },
+    {
+      "id": 54448,
+      "symbol": "AVAXUSDT",
+      "entry_tick_bps_db": 1.5432098765432098
+    },
+    {
+      "id": 56772,
+      "symbol": "LINKUSDT",
+      "entry_tick_bps_db": 1.1015642211940957
+    },
+    {
+      "id": 56348,
+      "symbol": "SOLUSDT",
+      "entry_tick_bps_db": 1.4277555682467162
+    },
+    {
+      "id": 56798,
+      "symbol": "SUIUSDT",
+      "entry_tick_bps_db": 1.530690341343946
+    },
+    {
+      "id": 56799,
+      "symbol": "AVAXUSDT",
+      "entry_tick_bps_db": 1.5738117721120555
+    },
+    {
+      "id": 57273,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.016552427330705912
+    },
+    {
+      "id": 49149,
+      "symbol": "AVAXUSDT",
+      "entry_tick_bps_db": 1.5288182235132244
+    },
+    {
+      "id": 51814,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.01674859521157663
+    },
+    {
+      "id": 51799,
+      "symbol": "XRPUSDT",
+      "entry_tick_bps_db": 1.058425063505504
+    },
+    {
+      "id": 54864,
+      "symbol": "1000PEPEUSDT",
+      "entry_tick_bps_db": 2.835270768358378
+    },
+    {
+      "id": 56811,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.016730633455243882
+    },
+    {
+      "id": 56311,
+      "symbol": "ADAUSDT",
+      "entry_tick_bps_db": 7.077140835102619
+    },
+    {
+      "id": 54859,
+      "symbol": "ADAUSDT",
+      "entry_tick_bps_db": 6.830601092896175
+    },
+    {
+      "id": 54863,
+      "symbol": "XRPUSDT",
+      "entry_tick_bps_db": 1.0539629005059024
+    },
+    {
+      "id": 51823,
+      "symbol": "1000PEPEUSDT",
+      "entry_tick_bps_db": 2.8743891922966367
+    },
+    {
+      "id": 54869,
+      "symbol": "LTCUSDT",
+      "entry_tick_bps_db": 2.2573363431151243
+    },
+    {
+      "id": 56352,
+      "symbol": "AVAXUSDT",
+      "entry_tick_bps_db": 1.592356687898089
+    },
+    {
+      "id": 56312,
+      "symbol": "OPUSDT",
+      "entry_tick_bps_db": 1.4590020426028598
+    },
+    {
+      "id": 51771,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.016741108797117852
+    },
+    {
+      "id": 52572,
+      "symbol": "ADAUSDT",
+      "entry_tick_bps_db": 6.858710562414266
+    },
+    {
+      "id": 52564,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.01680237383937603
+    },
+    {
+      "id": 52582,
+      "symbol": "LINKUSDT",
+      "entry_tick_bps_db": 1.097213078779899
+    },
+    {
+      "id": 55965,
+      "symbol": "LINKUSDT",
+      "entry_tick_bps_db": 1.1087703736556158
+    },
+    {
+      "id": 56319,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.01693752593558659
+    },
+    {
+      "id": 56313,
+      "symbol": "XRPUSDT",
+      "entry_tick_bps_db": 1.0811979673478214
+    },
+    {
+      "id": 54861,
+      "symbol": "LINKUSDT",
+      "entry_tick_bps_db": 1.0759629868732514
+    },
+    {
+      "id": 56593,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.016699146506622048
+    },
+    {
+      "id": 56590,
+      "symbol": "ADAUSDT",
+      "entry_tick_bps_db": 6.958942240779402
+    },
+    {
+      "id": 54867,
+      "symbol": "SUIUSDT",
+      "entry_tick_bps_db": 1.5003750937734435
+    },
+    {
+      "id": 55860,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.016818538065397206
+    },
+    {
+      "id": 49406,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.016480464880953363
+    },
+    {
+      "id": 57842,
+      "symbol": "XRPUSDT",
+      "entry_tick_bps_db": 1.0612331529236974
+    },
+    {
+      "id": 54505,
+      "symbol": "BTCUSDT",
+      "entry_tick_bps_db": 0.016680622787732403
+    },
+    {
+      "id": 54879,
+      "symbol": "LINKUSDT",
+      "entry_tick_bps_db": 1.0748065348237317
+    }
+  ]
+}

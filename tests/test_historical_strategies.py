@@ -483,7 +483,10 @@ class FalseBreakoutTests(unittest.TestCase):
 
 class FalseBreakoutTimeoutTests(unittest.TestCase):
     def make_pending(self, created_at):
-        manager = TradeManager(TradingSettings(stake_usdt=10, initial_balance_usdt=1000))
+        # Isolate the unchanged 900-second PENDING TTL from the new,
+        # independently configurable P1 budget.
+        manager = TradeManager(TradingSettings(stake_usdt=10, initial_balance_usdt=1000,
+                                               false_breakout_p1_to_entry_timeout_seconds=1800))
         settings = PairSettings("ETHUSDT")
         trade = manager.create_trade({
             "signal_id": "fb-timeout", "strategy_id": FALSE_BREAKOUT_STRATEGY_ID,
@@ -495,6 +498,7 @@ class FalseBreakoutTimeoutTests(unittest.TestCase):
             "take_profit_bps": 20, "stop_loss_bps": 15, "tick_size": 0.01,
         }, settings)
         trade["created_at"] = created_at
+        trade["strategy_metadata"] = {"scenario": {"point_1_reached_at": created_at.isoformat()}}
         return manager, trade
 
     def test_fixed_timeout_is_900_seconds_and_pending_survives_until_expiry(self):

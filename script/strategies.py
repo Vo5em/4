@@ -12,6 +12,9 @@ from .trade_levels import (
     calculate_false_breakout_points, calculate_levels_from_entry,
 )
 from .strategy_journal import record_scenario_event
+from .false_breakout_timeout import (
+    DEFAULT_P1_TO_ENTRY_TIMEOUT_SECONDS, p1_deadline, p1_expiry_reason, utc_timestamp,
+)
 
 DEFAULT_STRATEGY_ID = "stable_wall_v1"
 BOUNCE_STRATEGY_ID = "bounce"
@@ -36,6 +39,8 @@ class StrategyContext:
     tick_size: float | None = None
     default_take_profit_bps: float = 5.0
     default_stop_loss_bps: float = 5.0
+    false_breakout_p1_to_entry_timeout_seconds: float = DEFAULT_P1_TO_ENTRY_TIMEOUT_SECONDS
+    price_event_at: datetime | None = None
 
 
 @dataclass(frozen=True)
@@ -199,6 +204,7 @@ class FalseBreakoutStrategy:
         self._previous_prices: dict[str, float] = {}
         self._counters: dict[str, dict[str, int]] = {}
         self._active_rejections: dict[str, dict[str, str]] = {}
+        self._ended_wall_lifecycles: dict[str, dict[str, dict]] = {}
 
     def restore_symbol_state(self, symbol: str, state: dict | None) -> None:
         symbol = symbol.upper()
@@ -208,6 +214,10 @@ class FalseBreakoutStrategy:
             if isinstance(value, dict)
         }
         self._previous_prices.pop(symbol, None)
+        self._ended_wall_lifecycles[symbol] = {
+            str(key): dict(value) for key, value in (state or {}).get("ended_wall_lifecycles", {}).items()
+            if isinstance(value, dict)
+        }
         self._counters[symbol] = {
             key: int(value) for key, value in (state or {}).get("counters", {}).items()
             if key in {"created", "cancelled", "completed"}
@@ -215,18 +225,93 @@ class FalseBreakoutStrategy:
 
     def export_symbol_state(self, symbol: str) -> dict:
         symbol = symbol.upper()
-        return {
+        state = {
             "scenarios": {
                 key: dict(value) for key, value in sorted(self._scenarios.get(symbol, {}).items())
             },
             "counters": dict(self._counters.get(symbol, {})),
         }
+        ended = self._ended_wall_lifecycles.get(symbol)
+        if ended:
+            state["ended_wall_lifecycles"] = {key: dict(value) for key, value in ended.items()}
+        return state
 
     def reset_price_tracking(self, symbol: str) -> None:
         self._previous_prices.pop(symbol.upper(), None)
 
     def reset_symbol(self, symbol: str) -> None:
         self.reset_price_tracking(symbol)
+
+    def get_wall_lifecycle_identities(self, symbol):
+        identities = {}
+        for wall_id, scenario in self._scenarios.get(symbol.upper(), {}).items():
+            if scenario.get("wall_lifecycle_ended"):
+                continue
+            parts = wall_id.split(":", 3)
+            if len(parts) == 4 and parts[0].upper() == symbol.upper():
+                try:
+                    key = (scenario["wall_side"], float(scenario["wall_price"]))
+                except (KeyError, TypeError, ValueError):
+                    continue
+                identities[key] = parts[3]
+        return identities
+
+    def filter_ended_wall_lifecycles(self, symbol, identities):
+        # A retained cancelled/closed DB row must not seed an identity whose
+        # actual disappearance was observed before restart. One marker per
+        # physical price suffices; newer UTC lifecycle IDs remain independent.
+        ended = self._ended_wall_lifecycles.get(symbol.upper(), {})
+        for key, identity in list(identities.items()):
+            marker = ended.get(f"{key[0]}:{key[1]:.12g}")
+            if not marker:
+                continue
+            same = identity == str(marker.get("wall_id", "")).split(":", 3)[-1]
+            try:
+                older = utc_timestamp(identity) <= utc_timestamp(marker["ended_at"])
+            except (TypeError, ValueError, KeyError):
+                older = False
+            if same or older:
+                identities.pop(key)
+
+    def _expire_scenario(self, symbol, scenario, now, limit, trade=None):
+        status = scenario.get("status")
+        if status in {"OPEN", "COMPLETED", "CANCELLED"}:
+            return False
+        if trade is not None and trade.get("status") in {"open", "closed", "cancelled"}:
+            return False
+        if status == "OBSERVING" and not scenario.get("point_1_reached_at"):
+            return False
+        reason = p1_expiry_reason(scenario, now, limit)
+        if reason is None:
+            scenario.setdefault("p1_to_entry_timeout_seconds", limit)
+            scenario.setdefault("p1_to_entry_deadline_at", p1_deadline(scenario, limit).isoformat())
+            return False
+        scenario["cancel_reason"] = reason
+        scenario["terminal_at"] = now.isoformat()
+        self._set_status(symbol, scenario, "CANCELLED")
+        counters = self._counters.setdefault(symbol, {})
+        counters["cancelled"] = counters.get("cancelled", 0) + 1
+        return True
+
+    def expire_scenarios(self, now, limit, trades):
+        """Clock-only sweep, also when no fresh price/book event is available."""
+        by_wall = {(t.get("symbol"), t.get("wall_id")): t for t in trades
+                   if t.get("strategy_id") == self.strategy_id}
+        count = 0
+        for symbol, scenarios in self._scenarios.items():
+            for wall_id, scenario in scenarios.items():
+                trade = by_wall.get((symbol, wall_id))
+                if (scenario.get("status") == "PENDING" and trade is not None
+                        and trade.get("status") == "cancelled"):
+                    scenario["cancel_reason"] = trade.get("close_reason")
+                    scenario["terminal_reason"] = trade.get("close_reason")
+                    scenario["terminal_at"] = utc_timestamp(trade["closed_at"]).isoformat()
+                    self._set_status(symbol, scenario, "CANCELLED")
+                    counters = self._counters.setdefault(symbol, {})
+                    counters["cancelled"] = counters.get("cancelled", 0) + 1
+                else:
+                    count += self._expire_scenario(symbol, scenario, now, limit, trade)
+        return count
 
     def evaluate(self, context: StrategyContext) -> list[TradeSignal]:
         return self.evaluate_with_diagnostics(context)[0]
@@ -340,6 +425,7 @@ class FalseBreakoutStrategy:
                     "point_2_distance_bps": float(point_2_bps),
                     "observation_timeout_seconds": float(observation_timeout) if observation_timeout else None,
                     "created_at": now.isoformat(), "status": "OBSERVING",
+                    "p1_to_entry_timeout_seconds": context.false_breakout_p1_to_entry_timeout_seconds,
                 }
                 scenarios[wall_id] = scenario
                 created_this_update.add(wall_id)
@@ -348,8 +434,18 @@ class FalseBreakoutStrategy:
                 record_scenario_event("SCENARIO_CREATED", symbol=symbol, scenario=scenario)
 
         for wall_id, scenario in list(scenarios.items()):
+            if any(event.get("event") in {"REMOVED", "CONSUMED"}
+                   and _wall_id(symbol, event) == wall_id for event in context.wall_events):
+                scenario["wall_lifecycle_ended"] = True
+                ended = self._ended_wall_lifecycles.setdefault(symbol, {})
+                key = f"{scenario['wall_side']}:{float(scenario['wall_price']):.12g}"
+                if ended.get(key, {}).get("wall_id") != wall_id:
+                    ended[key] = {"wall_id": wall_id, "ended_at": now.isoformat()}
             status = scenario.get("status")
             trade = trades_by_wall.get(wall_id)
+            if self._expire_scenario(symbol, scenario, now,
+                                     context.false_breakout_p1_to_entry_timeout_seconds, trade):
+                continue
             if status in {"PENDING", "OPEN"} and trade is not None:
                 if trade.get("status") == "open" and status != "OPEN":
                     self._set_status(symbol, scenario, "OPEN")
@@ -389,7 +485,12 @@ class FalseBreakoutStrategy:
                     counters["cancelled"] = counters.get("cancelled", 0) + 1
                     continue
                 if context.price_updated and wall_id not in created_this_update:
-                    self._advance_scenario(symbol, scenario, previous_price, context.last_price)
+                    self._advance_scenario(symbol, scenario, previous_price, context.last_price,
+                                           first_at=min(utc_timestamp(context.price_event_at), now)
+                                           if context.price_event_at is not None else now)
+                if self._expire_scenario(symbol, scenario, datetime.now(timezone.utc),
+                                         context.false_breakout_p1_to_entry_timeout_seconds, trade):
+                    continue
                 if scenario.get("status") == "POINT_2_REACHED" and scenario.get("strategy_version") == "V2":
                     self._check_reclaim(symbol, scenario, context)
                 if scenario.get("status") == "PENDING":
@@ -435,7 +536,7 @@ class FalseBreakoutStrategy:
             "completed_scenarios": self._counters.get(symbol.upper(), {}).get("completed", 0),
         }
 
-    def _advance_scenario(self, symbol, scenario, previous_price, price):
+    def _advance_scenario(self, symbol, scenario, previous_price, price, *, first_at=None):
         if previous_price is None:
             return
         p1, p2 = float(scenario["point_1"]), float(scenario["point_2"])
@@ -443,7 +544,9 @@ class FalseBreakoutStrategy:
         if scenario["status"] == "OBSERVING":
             crossed = (previous_price < p1 <= price) if side == "sell" else (previous_price > p1 >= price)
             if crossed:
-                scenario["point_1_reached_at"] = datetime.now(timezone.utc).isoformat()
+                scenario.setdefault("point_1_reached_at", (first_at or datetime.now(timezone.utc)).isoformat())
+                scenario.setdefault("p1_to_entry_deadline_at", p1_deadline(
+                    scenario, scenario.get("p1_to_entry_timeout_seconds", DEFAULT_P1_TO_ENTRY_TIMEOUT_SECONDS)).isoformat())
                 self._set_status(symbol, scenario, "POINT_1_REACHED")
         elif scenario["status"] == "POINT_1_REACHED":
             crossed = (previous_price < p2 <= price) if side == "sell" else (previous_price > p2 >= price)
@@ -503,6 +606,11 @@ class FalseBreakoutStrategy:
                 return
 
     def _pending_signal(self, context, scenario):
+        if self._expire_scenario(context.symbol.upper(), scenario, datetime.now(timezone.utc),
+                                 context.false_breakout_p1_to_entry_timeout_seconds):
+            return None
+        if scenario.get("status") != "PENDING":
+            return None
         if not context.tick_size:
             return None
         side = "short" if scenario["wall_side"] == "sell" else "long"
@@ -580,6 +688,11 @@ class FalseBreakoutStrategy:
         scenarios = self._scenarios.get(symbol, {})
         for wall_id, scenario in list(scenarios.items()):
             if scenario.get("status") in {"COMPLETED", "CANCELLED"} and wall_id not in stable_by_id:
+                if (scenario.get("status") == "CANCELLED"
+                        and (scenario.get("point_1_reached_at") or
+                             str(scenario.get("cancel_reason", "")).startswith("P1_TO_ENTRY_"))
+                        and not scenario.get("wall_lifecycle_ended")):
+                    continue
                 del scenarios[wall_id]
 
 

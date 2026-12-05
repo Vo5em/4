@@ -1,0 +1,1165 @@
+{
+  "summary": [
+    {
+      "model": "bps",
+      "split": "train",
+      "threshold": 63.04344117533443,
+      "candidate_count": 15457,
+      "eligible_candidates": 51523,
+      "break20_1h": 0.1341139936598305,
+      "break20_4h": 0.4126932781264152,
+      "break0_4h": 0.4742834961506114,
+      "countertrend_n": 3232,
+      "break20_4h_countertrend": 0.3712871287128713,
+      "break20_4h_other": 0.423640081799591
+    },
+    {
+      "model": "bps",
+      "split": "holdout",
+      "threshold": 63.04344117533443,
+      "candidate_count": 6799,
+      "eligible_candidates": 25351,
+      "break20_1h": 0.11663479923518165,
+      "break20_4h": 0.4010883953522577,
+      "break0_4h": 0.4659508751286954,
+      "countertrend_n": 1556,
+      "break20_4h_countertrend": 0.35025706940874035,
+      "break20_4h_other": 0.4161739462139996
+    },
+    {
+      "model": "ATR14",
+      "split": "train",
+      "threshold": 1.8485089585543901,
+      "candidate_count": 15457,
+      "eligible_candidates": 51523,
+      "break20_1h": 0.09012098078540468,
+      "break20_4h": 0.36876496085915766,
+      "break0_4h": 0.4570744646438507,
+      "countertrend_n": 2849,
+      "break20_4h_countertrend": 0.330993330993331,
+      "break20_4h_other": 0.3773001269035533
+    },
+    {
+      "model": "ATR14",
+      "split": "holdout",
+      "threshold": 1.8485089585543901,
+      "candidate_count": 7572,
+      "eligible_candidates": 25351,
+      "break20_1h": 0.08531431590068674,
+      "break20_4h": 0.3638404648705758,
+      "break0_4h": 0.4566825145272055,
+      "countertrend_n": 1417,
+      "break20_4h_countertrend": 0.32180663373323926,
+      "break20_4h_other": 0.3735174654752234
+    },
+    {
+      "model": "ATR42",
+      "split": "train",
+      "threshold": 1.8115658775336023,
+      "candidate_count": 15457,
+      "eligible_candidates": 51523,
+      "break20_1h": 0.0934204567509866,
+      "break20_4h": 0.37122339393155207,
+      "break0_4h": 0.45306333699941775,
+      "countertrend_n": 3193,
+      "break20_4h_countertrend": 0.3426244910742249,
+      "break20_4h_other": 0.3786692759295499
+    },
+    {
+      "model": "ATR42",
+      "split": "holdout",
+      "threshold": 1.8115658775336023,
+      "candidate_count": 7487,
+      "eligible_candidates": 25351,
+      "break20_1h": 0.08521437157740083,
+      "break20_4h": 0.3603579537865634,
+      "break0_4h": 0.45144917857619876,
+      "countertrend_n": 1538,
+      "break20_4h_countertrend": 0.31144343302990896,
+      "break20_4h_other": 0.37300386619599935
+    },
+    {
+      "model": "STD48",
+      "split": "train",
+      "threshold": 2.7253693545622126,
+      "candidate_count": 15457,
+      "eligible_candidates": 51523,
+      "break20_1h": 0.09471436889435207,
+      "break20_4h": 0.37290547971792715,
+      "break0_4h": 0.45778611632270166,
+      "countertrend_n": 3085,
+      "break20_4h_countertrend": 0.34424635332252834,
+      "break20_4h_other": 0.3800517297122535
+    },
+    {
+      "model": "STD48",
+      "split": "holdout",
+      "threshold": 2.7253693545622126,
+      "candidate_count": 7430,
+      "eligible_candidates": 25351,
+      "break20_1h": 0.09380888290713324,
+      "break20_4h": 0.37079407806191117,
+      "break0_4h": 0.4604306864064603,
+      "countertrend_n": 1510,
+      "break20_4h_countertrend": 0.3423841059602649,
+      "break20_4h_other": 0.37804054054054054
+    },
+    {
+      "model": "MedTR48",
+      "split": "train",
+      "threshold": 2.0789445726868525,
+      "candidate_count": 15457,
+      "eligible_candidates": 51523,
+      "break20_1h": 0.09413210842983762,
+      "break20_4h": 0.37128808953872033,
+      "break0_4h": 0.45571585689331695,
+      "countertrend_n": 3180,
+      "break20_4h_countertrend": 0.34182389937106916,
+      "break20_4h_other": 0.3789199315793761
+    },
+    {
+      "model": "MedTR48",
+      "split": "holdout",
+      "threshold": 2.0789445726868525,
+      "candidate_count": 7435,
+      "eligible_candidates": 25351,
+      "break20_1h": 0.08567585743106927,
+      "break20_4h": 0.36543375924680566,
+      "break0_4h": 0.45917955615332884,
+      "countertrend_n": 1595,
+      "break20_4h_countertrend": 0.31724137931034485,
+      "break20_4h_other": 0.3785958904109589
+    },
+    {
+      "model": "Q80TR7d",
+      "split": "train",
+      "threshold": 1.3351254494479727,
+      "candidate_count": 15457,
+      "eligible_candidates": 51523,
+      "break20_1h": 0.10642427379180953,
+      "break20_4h": 0.37950443164909103,
+      "break0_4h": 0.4544866403571198,
+      "countertrend_n": 3321,
+      "break20_4h_countertrend": 0.3568202348690154,
+      "break20_4h_other": 0.38571193144363874
+    },
+    {
+      "model": "Q80TR7d",
+      "split": "holdout",
+      "threshold": 1.3351254494479727,
+      "candidate_count": 7218,
+      "eligible_candidates": 25351,
+      "break20_1h": 0.10750900526461624,
+      "break20_4h": 0.38722637849819896,
+      "break0_4h": 0.4625935162094763,
+      "countertrend_n": 1679,
+      "break20_4h_countertrend": 0.3484216795711733,
+      "break20_4h_other": 0.39898898718180176
+    },
+    {
+      "model": "GeoATRMed",
+      "split": "train",
+      "threshold": 1.9575667414477829,
+      "candidate_count": 15457,
+      "eligible_candidates": 51523,
+      "break20_1h": 0.09109141489292877,
+      "break20_4h": 0.3701235686096914,
+      "break0_4h": 0.4562334217506631,
+      "countertrend_n": 3045,
+      "break20_4h_countertrend": 0.3336617405582923,
+      "break20_4h_other": 0.37906864324846923
+    },
+    {
+      "model": "GeoATRMed",
+      "split": "holdout",
+      "threshold": 1.9575667414477829,
+      "candidate_count": 7508,
+      "eligible_candidates": 25351,
+      "break20_1h": 0.0837773042088439,
+      "break20_4h": 0.36254661694192863,
+      "break0_4h": 0.4552477357485349,
+      "countertrend_n": 1508,
+      "break20_4h_countertrend": 0.3110079575596817,
+      "break20_4h_other": 0.3755
+    },
+    {
+      "model": "ReactionCDF28d",
+      "split": "train",
+      "threshold": 0.7,
+      "candidate_count": 15828,
+      "eligible_candidates": 51523,
+      "break20_1h": 0.11846095526914328,
+      "break20_4h": 0.38817285822592873,
+      "break0_4h": 0.46019711902956784,
+      "countertrend_n": 3350,
+      "break20_4h_countertrend": 0.3611940298507463,
+      "break20_4h_other": 0.3954159320403911
+    },
+    {
+      "model": "ReactionCDF28d",
+      "split": "holdout",
+      "threshold": 0.7,
+      "candidate_count": 8059,
+      "eligible_candidates": 25351,
+      "break20_1h": 0.11477850849981387,
+      "break20_4h": 0.39930512470529844,
+      "break0_4h": 0.47661000124084874,
+      "countertrend_n": 1784,
+      "break20_4h_countertrend": 0.3604260089686099,
+      "break20_4h_other": 0.4103585657370518
+    }
+  ],
+  "sensitivity": [
+    {
+      "model": "bps",
+      "factor": 0.8,
+      "threshold": 50.43475294026754,
+      "n": 9647,
+      "break20_4h": 0.4231367264434539
+    },
+    {
+      "model": "bps",
+      "factor": 1,
+      "threshold": 63.04344117533443,
+      "n": 6799,
+      "break20_4h": 0.4010883953522577
+    },
+    {
+      "model": "bps",
+      "factor": 1.2,
+      "threshold": 75.65212941040132,
+      "n": 4683,
+      "break20_4h": 0.38095238095238093
+    },
+    {
+      "model": "ATR14",
+      "factor": 0.8,
+      "threshold": 1.478807166843512,
+      "n": 11244,
+      "break20_4h": 0.39763429384560656
+    },
+    {
+      "model": "ATR14",
+      "factor": 1,
+      "threshold": 1.8485089585543901,
+      "n": 7572,
+      "break20_4h": 0.3638404648705758
+    },
+    {
+      "model": "ATR14",
+      "factor": 1.2,
+      "threshold": 2.218210750265268,
+      "n": 4777,
+      "break20_4h": 0.33326355453213313
+    },
+    {
+      "model": "ATR42",
+      "factor": 0.8,
+      "threshold": 1.449252702026882,
+      "n": 11095,
+      "break20_4h": 0.3950428120775124
+    },
+    {
+      "model": "ATR42",
+      "factor": 1,
+      "threshold": 1.8115658775336023,
+      "n": 7487,
+      "break20_4h": 0.3603579537865634
+    },
+    {
+      "model": "ATR42",
+      "factor": 1.2,
+      "threshold": 2.1738790530403227,
+      "n": 4795,
+      "break20_4h": 0.3282586027111575
+    },
+    {
+      "model": "STD48",
+      "factor": 0.8,
+      "threshold": 2.18029548364977,
+      "n": 10974,
+      "break20_4h": 0.40286130854747587
+    },
+    {
+      "model": "STD48",
+      "factor": 1,
+      "threshold": 2.7253693545622126,
+      "n": 7430,
+      "break20_4h": 0.37079407806191117
+    },
+    {
+      "model": "STD48",
+      "factor": 1.2,
+      "threshold": 3.270443225474655,
+      "n": 4846,
+      "break20_4h": 0.3433759801898473
+    },
+    {
+      "model": "MedTR48",
+      "factor": 0.8,
+      "threshold": 1.6631556581494822,
+      "n": 11031,
+      "break20_4h": 0.39733478379113407
+    },
+    {
+      "model": "MedTR48",
+      "factor": 1,
+      "threshold": 2.0789445726868525,
+      "n": 7435,
+      "break20_4h": 0.36543375924680566
+    },
+    {
+      "model": "MedTR48",
+      "factor": 1.2,
+      "threshold": 2.494733487224223,
+      "n": 4902,
+      "break20_4h": 0.33659730722154224
+    },
+    {
+      "model": "Q80TR7d",
+      "factor": 0.8,
+      "threshold": 1.0681003595583782,
+      "n": 10364,
+      "break20_4h": 0.4093979158626013
+    },
+    {
+      "model": "Q80TR7d",
+      "factor": 1,
+      "threshold": 1.3351254494479727,
+      "n": 7218,
+      "break20_4h": 0.38722637849819896
+    },
+    {
+      "model": "Q80TR7d",
+      "factor": 1.2,
+      "threshold": 1.6021505393375672,
+      "n": 4912,
+      "break20_4h": 0.36278501628664495
+    },
+    {
+      "model": "GeoATRMed",
+      "factor": 0.8,
+      "threshold": 1.5660533931582263,
+      "n": 11154,
+      "break20_4h": 0.3974358974358974
+    },
+    {
+      "model": "GeoATRMed",
+      "factor": 1,
+      "threshold": 1.9575667414477829,
+      "n": 7508,
+      "break20_4h": 0.36254661694192863
+    },
+    {
+      "model": "GeoATRMed",
+      "factor": 1.2,
+      "threshold": 2.349080089737339,
+      "n": 4812,
+      "break20_4h": 0.3337489609310058
+    },
+    {
+      "model": "ReactionCDF28d",
+      "factor": 0.8,
+      "threshold": 0.6499999999999999,
+      "n": 9344,
+      "break20_4h": 0.4084974315068493
+    },
+    {
+      "model": "ReactionCDF28d",
+      "factor": 1,
+      "threshold": 0.7,
+      "n": 8059,
+      "break20_4h": 0.39930512470529844
+    },
+    {
+      "model": "ReactionCDF28d",
+      "factor": 1.2,
+      "threshold": 0.75,
+      "n": 6767,
+      "break20_4h": 0.38539973400325106
+    }
+  ],
+  "by_pair": [
+    {
+      "model": "bps",
+      "symbol": "1000PEPEUSDT",
+      "n": 832,
+      "break20_4h": 0.43028846153846156
+    },
+    {
+      "model": "bps",
+      "symbol": "ADAUSDT",
+      "n": 380,
+      "break20_4h": 0.38421052631578945
+    },
+    {
+      "model": "bps",
+      "symbol": "APTUSDT",
+      "n": 564,
+      "break20_4h": 0.4379432624113475
+    },
+    {
+      "model": "bps",
+      "symbol": "ARBUSDT",
+      "n": 591,
+      "break20_4h": 0.4365482233502538
+    },
+    {
+      "model": "bps",
+      "symbol": "AVAXUSDT",
+      "n": 429,
+      "break20_4h": 0.36363636363636365
+    },
+    {
+      "model": "bps",
+      "symbol": "BTCUSDT",
+      "n": 156,
+      "break20_4h": 0.2692307692307692
+    },
+    {
+      "model": "bps",
+      "symbol": "DOGEUSDT",
+      "n": 303,
+      "break20_4h": 0.33993399339933994
+    },
+    {
+      "model": "bps",
+      "symbol": "DOTUSDT",
+      "n": 400,
+      "break20_4h": 0.39
+    },
+    {
+      "model": "bps",
+      "symbol": "LINKUSDT",
+      "n": 373,
+      "break20_4h": 0.3351206434316354
+    },
+    {
+      "model": "bps",
+      "symbol": "LTCUSDT",
+      "n": 288,
+      "break20_4h": 0.3680555555555556
+    },
+    {
+      "model": "bps",
+      "symbol": "NEARUSDT",
+      "n": 787,
+      "break20_4h": 0.4625158831003812
+    },
+    {
+      "model": "bps",
+      "symbol": "OPUSDT",
+      "n": 574,
+      "break20_4h": 0.4268292682926829
+    },
+    {
+      "model": "bps",
+      "symbol": "SOLUSDT",
+      "n": 334,
+      "break20_4h": 0.3323353293413174
+    },
+    {
+      "model": "bps",
+      "symbol": "SUIUSDT",
+      "n": 455,
+      "break20_4h": 0.41098901098901097
+    },
+    {
+      "model": "bps",
+      "symbol": "XRPUSDT",
+      "n": 333,
+      "break20_4h": 0.36936936936936937
+    },
+    {
+      "model": "ATR14",
+      "symbol": "1000PEPEUSDT",
+      "n": 503,
+      "break20_4h": 0.3956262425447316
+    },
+    {
+      "model": "ATR14",
+      "symbol": "ADAUSDT",
+      "n": 442,
+      "break20_4h": 0.36877828054298645
+    },
+    {
+      "model": "ATR14",
+      "symbol": "APTUSDT",
+      "n": 533,
+      "break20_4h": 0.39399624765478425
+    },
+    {
+      "model": "ATR14",
+      "symbol": "ARBUSDT",
+      "n": 523,
+      "break20_4h": 0.4072657743785851
+    },
+    {
+      "model": "ATR14",
+      "symbol": "AVAXUSDT",
+      "n": 511,
+      "break20_4h": 0.37181996086105673
+    },
+    {
+      "model": "ATR14",
+      "symbol": "BTCUSDT",
+      "n": 497,
+      "break20_4h": 0.29577464788732394
+    },
+    {
+      "model": "ATR14",
+      "symbol": "DOGEUSDT",
+      "n": 483,
+      "break20_4h": 0.3250517598343685
+    },
+    {
+      "model": "ATR14",
+      "symbol": "DOTUSDT",
+      "n": 518,
+      "break20_4h": 0.34942084942084944
+    },
+    {
+      "model": "ATR14",
+      "symbol": "LINKUSDT",
+      "n": 514,
+      "break20_4h": 0.32879377431906615
+    },
+    {
+      "model": "ATR14",
+      "symbol": "LTCUSDT",
+      "n": 532,
+      "break20_4h": 0.38721804511278196
+    },
+    {
+      "model": "ATR14",
+      "symbol": "NEARUSDT",
+      "n": 490,
+      "break20_4h": 0.3979591836734694
+    },
+    {
+      "model": "ATR14",
+      "symbol": "OPUSDT",
+      "n": 502,
+      "break20_4h": 0.38247011952191234
+    },
+    {
+      "model": "ATR14",
+      "symbol": "SOLUSDT",
+      "n": 495,
+      "break20_4h": 0.33131313131313134
+    },
+    {
+      "model": "ATR14",
+      "symbol": "SUIUSDT",
+      "n": 524,
+      "break20_4h": 0.3816793893129771
+    },
+    {
+      "model": "ATR14",
+      "symbol": "XRPUSDT",
+      "n": 505,
+      "break20_4h": 0.3346534653465347
+    },
+    {
+      "model": "ATR42",
+      "symbol": "1000PEPEUSDT",
+      "n": 501,
+      "break20_4h": 0.4171656686626746
+    },
+    {
+      "model": "ATR42",
+      "symbol": "ADAUSDT",
+      "n": 438,
+      "break20_4h": 0.3538812785388128
+    },
+    {
+      "model": "ATR42",
+      "symbol": "APTUSDT",
+      "n": 523,
+      "break20_4h": 0.390057361376673
+    },
+    {
+      "model": "ATR42",
+      "symbol": "ARBUSDT",
+      "n": 508,
+      "break20_4h": 0.4153543307086614
+    },
+    {
+      "model": "ATR42",
+      "symbol": "AVAXUSDT",
+      "n": 500,
+      "break20_4h": 0.348
+    },
+    {
+      "model": "ATR42",
+      "symbol": "BTCUSDT",
+      "n": 499,
+      "break20_4h": 0.27655310621242485
+    },
+    {
+      "model": "ATR42",
+      "symbol": "DOGEUSDT",
+      "n": 490,
+      "break20_4h": 0.3183673469387755
+    },
+    {
+      "model": "ATR42",
+      "symbol": "DOTUSDT",
+      "n": 507,
+      "break20_4h": 0.34911242603550297
+    },
+    {
+      "model": "ATR42",
+      "symbol": "LINKUSDT",
+      "n": 507,
+      "break20_4h": 0.33530571992110453
+    },
+    {
+      "model": "ATR42",
+      "symbol": "LTCUSDT",
+      "n": 529,
+      "break20_4h": 0.387523629489603
+    },
+    {
+      "model": "ATR42",
+      "symbol": "NEARUSDT",
+      "n": 482,
+      "break20_4h": 0.3775933609958506
+    },
+    {
+      "model": "ATR42",
+      "symbol": "OPUSDT",
+      "n": 502,
+      "break20_4h": 0.38645418326693226
+    },
+    {
+      "model": "ATR42",
+      "symbol": "SOLUSDT",
+      "n": 508,
+      "break20_4h": 0.33858267716535434
+    },
+    {
+      "model": "ATR42",
+      "symbol": "SUIUSDT",
+      "n": 503,
+      "break20_4h": 0.3797216699801193
+    },
+    {
+      "model": "ATR42",
+      "symbol": "XRPUSDT",
+      "n": 490,
+      "break20_4h": 0.32653061224489793
+    },
+    {
+      "model": "STD48",
+      "symbol": "1000PEPEUSDT",
+      "n": 529,
+      "break20_4h": 0.4102079395085066
+    },
+    {
+      "model": "STD48",
+      "symbol": "ADAUSDT",
+      "n": 481,
+      "break20_4h": 0.3887733887733888
+    },
+    {
+      "model": "STD48",
+      "symbol": "APTUSDT",
+      "n": 492,
+      "break20_4h": 0.39634146341463417
+    },
+    {
+      "model": "STD48",
+      "symbol": "ARBUSDT",
+      "n": 495,
+      "break20_4h": 0.4222222222222222
+    },
+    {
+      "model": "STD48",
+      "symbol": "AVAXUSDT",
+      "n": 484,
+      "break20_4h": 0.3574380165289256
+    },
+    {
+      "model": "STD48",
+      "symbol": "BTCUSDT",
+      "n": 483,
+      "break20_4h": 0.2939958592132505
+    },
+    {
+      "model": "STD48",
+      "symbol": "DOGEUSDT",
+      "n": 482,
+      "break20_4h": 0.31742738589211617
+    },
+    {
+      "model": "STD48",
+      "symbol": "DOTUSDT",
+      "n": 488,
+      "break20_4h": 0.35040983606557374
+    },
+    {
+      "model": "STD48",
+      "symbol": "LINKUSDT",
+      "n": 472,
+      "break20_4h": 0.3601694915254237
+    },
+    {
+      "model": "STD48",
+      "symbol": "LTCUSDT",
+      "n": 475,
+      "break20_4h": 0.3957894736842105
+    },
+    {
+      "model": "STD48",
+      "symbol": "NEARUSDT",
+      "n": 519,
+      "break20_4h": 0.4026974951830443
+    },
+    {
+      "model": "STD48",
+      "symbol": "OPUSDT",
+      "n": 483,
+      "break20_4h": 0.39337474120082816
+    },
+    {
+      "model": "STD48",
+      "symbol": "SOLUSDT",
+      "n": 518,
+      "break20_4h": 0.33783783783783783
+    },
+    {
+      "model": "STD48",
+      "symbol": "SUIUSDT",
+      "n": 502,
+      "break20_4h": 0.3804780876494024
+    },
+    {
+      "model": "STD48",
+      "symbol": "XRPUSDT",
+      "n": 527,
+      "break20_4h": 0.3510436432637571
+    },
+    {
+      "model": "MedTR48",
+      "symbol": "1000PEPEUSDT",
+      "n": 496,
+      "break20_4h": 0.4213709677419355
+    },
+    {
+      "model": "MedTR48",
+      "symbol": "ADAUSDT",
+      "n": 405,
+      "break20_4h": 0.35802469135802467
+    },
+    {
+      "model": "MedTR48",
+      "symbol": "APTUSDT",
+      "n": 536,
+      "break20_4h": 0.38992537313432835
+    },
+    {
+      "model": "MedTR48",
+      "symbol": "ARBUSDT",
+      "n": 495,
+      "break20_4h": 0.42424242424242425
+    },
+    {
+      "model": "MedTR48",
+      "symbol": "AVAXUSDT",
+      "n": 503,
+      "break20_4h": 0.3538767395626243
+    },
+    {
+      "model": "MedTR48",
+      "symbol": "BTCUSDT",
+      "n": 515,
+      "break20_4h": 0.2737864077669903
+    },
+    {
+      "model": "MedTR48",
+      "symbol": "DOGEUSDT",
+      "n": 510,
+      "break20_4h": 0.3215686274509804
+    },
+    {
+      "model": "MedTR48",
+      "symbol": "DOTUSDT",
+      "n": 494,
+      "break20_4h": 0.37044534412955465
+    },
+    {
+      "model": "MedTR48",
+      "symbol": "LINKUSDT",
+      "n": 513,
+      "break20_4h": 0.3489278752436647
+    },
+    {
+      "model": "MedTR48",
+      "symbol": "LTCUSDT",
+      "n": 524,
+      "break20_4h": 0.3816793893129771
+    },
+    {
+      "model": "MedTR48",
+      "symbol": "NEARUSDT",
+      "n": 460,
+      "break20_4h": 0.3804347826086957
+    },
+    {
+      "model": "MedTR48",
+      "symbol": "OPUSDT",
+      "n": 489,
+      "break20_4h": 0.3946830265848671
+    },
+    {
+      "model": "MedTR48",
+      "symbol": "SOLUSDT",
+      "n": 511,
+      "break20_4h": 0.34442270058708413
+    },
+    {
+      "model": "MedTR48",
+      "symbol": "SUIUSDT",
+      "n": 491,
+      "break20_4h": 0.384928716904277
+    },
+    {
+      "model": "MedTR48",
+      "symbol": "XRPUSDT",
+      "n": 493,
+      "break20_4h": 0.3367139959432049
+    },
+    {
+      "model": "Q80TR7d",
+      "symbol": "1000PEPEUSDT",
+      "n": 431,
+      "break20_4h": 0.38979118329466356
+    },
+    {
+      "model": "Q80TR7d",
+      "symbol": "ADAUSDT",
+      "n": 461,
+      "break20_4h": 0.39045553145336226
+    },
+    {
+      "model": "Q80TR7d",
+      "symbol": "APTUSDT",
+      "n": 498,
+      "break20_4h": 0.42570281124497994
+    },
+    {
+      "model": "Q80TR7d",
+      "symbol": "ARBUSDT",
+      "n": 472,
+      "break20_4h": 0.4216101694915254
+    },
+    {
+      "model": "Q80TR7d",
+      "symbol": "AVAXUSDT",
+      "n": 488,
+      "break20_4h": 0.3709016393442623
+    },
+    {
+      "model": "Q80TR7d",
+      "symbol": "BTCUSDT",
+      "n": 486,
+      "break20_4h": 0.3271604938271605
+    },
+    {
+      "model": "Q80TR7d",
+      "symbol": "DOGEUSDT",
+      "n": 478,
+      "break20_4h": 0.3619246861924686
+    },
+    {
+      "model": "Q80TR7d",
+      "symbol": "DOTUSDT",
+      "n": 482,
+      "break20_4h": 0.4087136929460581
+    },
+    {
+      "model": "Q80TR7d",
+      "symbol": "LINKUSDT",
+      "n": 498,
+      "break20_4h": 0.35542168674698793
+    },
+    {
+      "model": "Q80TR7d",
+      "symbol": "LTCUSDT",
+      "n": 495,
+      "break20_4h": 0.38585858585858585
+    },
+    {
+      "model": "Q80TR7d",
+      "symbol": "NEARUSDT",
+      "n": 461,
+      "break20_4h": 0.41865509761388287
+    },
+    {
+      "model": "Q80TR7d",
+      "symbol": "OPUSDT",
+      "n": 485,
+      "break20_4h": 0.41855670103092785
+    },
+    {
+      "model": "Q80TR7d",
+      "symbol": "SOLUSDT",
+      "n": 490,
+      "break20_4h": 0.3408163265306122
+    },
+    {
+      "model": "Q80TR7d",
+      "symbol": "SUIUSDT",
+      "n": 492,
+      "break20_4h": 0.4247967479674797
+    },
+    {
+      "model": "Q80TR7d",
+      "symbol": "XRPUSDT",
+      "n": 501,
+      "break20_4h": 0.3712574850299401
+    },
+    {
+      "model": "GeoATRMed",
+      "symbol": "1000PEPEUSDT",
+      "n": 505,
+      "break20_4h": 0.4079207920792079
+    },
+    {
+      "model": "GeoATRMed",
+      "symbol": "ADAUSDT",
+      "n": 439,
+      "break20_4h": 0.3712984054669704
+    },
+    {
+      "model": "GeoATRMed",
+      "symbol": "APTUSDT",
+      "n": 536,
+      "break20_4h": 0.39365671641791045
+    },
+    {
+      "model": "GeoATRMed",
+      "symbol": "ARBUSDT",
+      "n": 518,
+      "break20_4h": 0.4189189189189189
+    },
+    {
+      "model": "GeoATRMed",
+      "symbol": "AVAXUSDT",
+      "n": 499,
+      "break20_4h": 0.34468937875751504
+    },
+    {
+      "model": "GeoATRMed",
+      "symbol": "BTCUSDT",
+      "n": 509,
+      "break20_4h": 0.27897838899803534
+    },
+    {
+      "model": "GeoATRMed",
+      "symbol": "DOGEUSDT",
+      "n": 496,
+      "break20_4h": 0.3225806451612903
+    },
+    {
+      "model": "GeoATRMed",
+      "symbol": "DOTUSDT",
+      "n": 505,
+      "break20_4h": 0.3564356435643564
+    },
+    {
+      "model": "GeoATRMed",
+      "symbol": "LINKUSDT",
+      "n": 508,
+      "break20_4h": 0.3405511811023622
+    },
+    {
+      "model": "GeoATRMed",
+      "symbol": "LTCUSDT",
+      "n": 537,
+      "break20_4h": 0.3929236499068901
+    },
+    {
+      "model": "GeoATRMed",
+      "symbol": "NEARUSDT",
+      "n": 473,
+      "break20_4h": 0.37209302325581395
+    },
+    {
+      "model": "GeoATRMed",
+      "symbol": "OPUSDT",
+      "n": 494,
+      "break20_4h": 0.38461538461538464
+    },
+    {
+      "model": "GeoATRMed",
+      "symbol": "SOLUSDT",
+      "n": 499,
+      "break20_4h": 0.342685370741483
+    },
+    {
+      "model": "GeoATRMed",
+      "symbol": "SUIUSDT",
+      "n": 501,
+      "break20_4h": 0.37524950099800397
+    },
+    {
+      "model": "GeoATRMed",
+      "symbol": "XRPUSDT",
+      "n": 489,
+      "break20_4h": 0.3312883435582822
+    },
+    {
+      "model": "ReactionCDF28d",
+      "symbol": "1000PEPEUSDT",
+      "n": 530,
+      "break20_4h": 0.41320754716981134
+    },
+    {
+      "model": "ReactionCDF28d",
+      "symbol": "ADAUSDT",
+      "n": 499,
+      "break20_4h": 0.42084168336673344
+    },
+    {
+      "model": "ReactionCDF28d",
+      "symbol": "APTUSDT",
+      "n": 471,
+      "break20_4h": 0.43312101910828027
+    },
+    {
+      "model": "ReactionCDF28d",
+      "symbol": "ARBUSDT",
+      "n": 459,
+      "break20_4h": 0.42701525054466233
+    },
+    {
+      "model": "ReactionCDF28d",
+      "symbol": "AVAXUSDT",
+      "n": 547,
+      "break20_4h": 0.3857404021937843
+    },
+    {
+      "model": "ReactionCDF28d",
+      "symbol": "BTCUSDT",
+      "n": 715,
+      "break20_4h": 0.3678321678321678
+    },
+    {
+      "model": "ReactionCDF28d",
+      "symbol": "DOGEUSDT",
+      "n": 588,
+      "break20_4h": 0.3877551020408163
+    },
+    {
+      "model": "ReactionCDF28d",
+      "symbol": "DOTUSDT",
+      "n": 437,
+      "break20_4h": 0.40045766590389015
+    },
+    {
+      "model": "ReactionCDF28d",
+      "symbol": "LINKUSDT",
+      "n": 546,
+      "break20_4h": 0.3626373626373626
+    },
+    {
+      "model": "ReactionCDF28d",
+      "symbol": "LTCUSDT",
+      "n": 567,
+      "break20_4h": 0.3950617283950617
+    },
+    {
+      "model": "ReactionCDF28d",
+      "symbol": "NEARUSDT",
+      "n": 451,
+      "break20_4h": 0.4279379157427938
+    },
+    {
+      "model": "ReactionCDF28d",
+      "symbol": "OPUSDT",
+      "n": 464,
+      "break20_4h": 0.41810344827586204
+    },
+    {
+      "model": "ReactionCDF28d",
+      "symbol": "SOLUSDT",
+      "n": 630,
+      "break20_4h": 0.37142857142857144
+    },
+    {
+      "model": "ReactionCDF28d",
+      "symbol": "SUIUSDT",
+      "n": 523,
+      "break20_4h": 0.42638623326959846
+    },
+    {
+      "model": "ReactionCDF28d",
+      "symbol": "XRPUSDT",
+      "n": 632,
+      "break20_4h": 0.38924050632911394
+    }
+  ],
+  "holdout_confidence": [
+    {
+      "model": "bps",
+      "break20_4h_day_bootstrap_95": [
+        0.3778905024130844,
+        0.42680665471691115
+      ]
+    },
+    {
+      "model": "ATR14",
+      "break20_4h_day_bootstrap_95": [
+        0.34109479592888226,
+        0.38912458620369667
+      ]
+    },
+    {
+      "model": "ATR42",
+      "break20_4h_day_bootstrap_95": [
+        0.3369513595610967,
+        0.38322531380326313
+      ]
+    },
+    {
+      "model": "STD48",
+      "break20_4h_day_bootstrap_95": [
+        0.3469218338081314,
+        0.3949562448900406
+      ]
+    },
+    {
+      "model": "MedTR48",
+      "break20_4h_day_bootstrap_95": [
+        0.34559337523989986,
+        0.3894595684302465
+      ]
+    },
+    {
+      "model": "Q80TR7d",
+      "break20_4h_day_bootstrap_95": [
+        0.35599829156661683,
+        0.4148533505525974
+      ]
+    },
+    {
+      "model": "GeoATRMed",
+      "break20_4h_day_bootstrap_95": [
+        0.3369796097331148,
+        0.380961388434383
+      ]
+    },
+    {
+      "model": "ReactionCDF28d",
+      "break20_4h_day_bootstrap_95": [
+        0.36269744651494906,
+        0.42454904282712946
+      ]
+    }
+  ],
+  "all_candidates": 94331,
+  "training_eligible": 51523,
+  "holdout_eligible": 25351
+}

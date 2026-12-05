@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checks": [
+    "29 candle files: SHA256, row counts and regular spacing verified",
+    "3 instruments x 3 truncations: past scales unchanged by future candles",
+    "Pre-pivot units unchanged by a 100% pivot/future price shock",
+    "Candidate reaction, scales and empirical CDF invariant to later-history truncation",
+    "94331 candidates: exact 3 closed bars and pre-pivot reference cutoff verified",
+    "All 23 script/database source hashes unchanged",
+    "Snapshot transaction_read_only=on"
+  ],
+  "source_changed": [],
+  "production_writes": false
+}

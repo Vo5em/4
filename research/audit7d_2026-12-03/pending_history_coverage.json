@@ -1,0 +1,1 @@
+{"current_cancelled":37,"archival_last_observed_cancelled":236,"cancel_reasons":{"FALSE_BREAKOUT_ENTRY_TIMEOUT":38,"ENTRY_BLOCKED_BY_OPEN_TRADE":198},"old_archival_rows_absent_current_db":208,"warning":"Cancelled history is incomplete because production bot retention cleanup is automatic; no complete success-rate or timeout-policy backtest possible"}

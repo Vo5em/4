@@ -1,0 +1,172 @@
+[
+  {
+    "test": "pair_limit",
+    "side": "buy",
+    "opened_wall": 99.0,
+    "opened_point_1": 98.97,
+    "other_wall": 100.0,
+    "other_reason": "ENTRY_BLOCKED_BY_OPEN_TRADE",
+    "other_scenario": "CANCELLED"
+  },
+  {
+    "test": "pair_limit",
+    "side": "sell",
+    "opened_wall": 101.0,
+    "opened_point_1": 101.04,
+    "other_wall": 100.0,
+    "other_reason": "ENTRY_BLOCKED_BY_OPEN_TRADE",
+    "other_scenario": "CANCELLED"
+  },
+  {
+    "test": "gap",
+    "side": "buy",
+    "winner_wall": 99.0,
+    "planned_point_1": 98.97,
+    "actual_fill": 100.05
+  },
+  {
+    "test": "gap",
+    "side": "sell",
+    "winner_wall": 101.0,
+    "planned_point_1": 101.04,
+    "actual_fill": 99.95
+  },
+  {
+    "test": "two_independent_pending",
+    "side": "buy",
+    "scenarios": [
+      {
+        "wall_id": "ETHUSDT:buy:100:synthetic-100.0",
+        "wall_side": "buy",
+        "wall_price": 100.0,
+        "wall_size": 100000.0,
+        "wall_ratio": 100.0,
+        "level_price": 100.0,
+        "level_type": "SUPPORT",
+        "touch_count": 3,
+        "timeframe": "5m",
+        "level_distance_bps": 0.0,
+        "level_status": "ACTIVE",
+        "level_detected_at": null,
+        "level_phase_touch_count": null,
+        "level_price_position": "BELOW",
+        "trading_filter_eligible": true,
+        "strategy_version": "V1",
+        "point_1": 99.97,
+        "point_2": 99.94,
+        "point_1_offset_bps": 3.0,
+        "point_2_distance_bps": 3.0,
+        "observation_timeout_seconds": 600.0,
+        "created_at": "2026-11-29T17:26:58.822261+00:00",
+        "status": "OBSERVING"
+      },
+      {
+        "wall_id": "ETHUSDT:buy:99:synthetic-99.0",
+        "wall_side": "buy",
+        "wall_price": 99.0,
+        "wall_size": 100000.0,
+        "wall_ratio": 100.0,
+        "level_price": 99.0,
+        "level_type": "SUPPORT",
+        "touch_count": 3,
+        "timeframe": "5m",
+        "level_distance_bps": 0.0,
+        "level_status": "ACTIVE",
+        "level_detected_at": null,
+        "level_phase_touch_count": null,
+        "level_price_position": "BELOW",
+        "trading_filter_eligible": true,
+        "strategy_version": "V1",
+        "point_1": 98.97,
+        "point_2": 98.94,
+        "point_1_offset_bps": 3.0,
+        "point_2_distance_bps": 3.0,
+        "observation_timeout_seconds": 600.0,
+        "created_at": "2026-11-29T17:26:58.822261+00:00",
+        "status": "OBSERVING"
+      }
+    ]
+  },
+  {
+    "test": "two_independent_pending",
+    "side": "sell",
+    "scenarios": [
+      {
+        "wall_id": "ETHUSDT:sell:100:synthetic-100.0",
+        "wall_side": "sell",
+        "wall_price": 100.0,
+        "wall_size": 100000.0,
+        "wall_ratio": 100.0,
+        "level_price": 100.0,
+        "level_type": "RESISTANCE",
+        "touch_count": 3,
+        "timeframe": "5m",
+        "level_distance_bps": 0.0,
+        "level_status": "ACTIVE",
+        "level_detected_at": null,
+        "level_phase_touch_count": null,
+        "level_price_position": "ABOVE",
+        "trading_filter_eligible": true,
+        "strategy_version": "V1",
+        "point_1": 100.03,
+        "point_2": 100.07,
+        "point_1_offset_bps": 3.0,
+        "point_2_distance_bps": 3.0,
+        "observation_timeout_seconds": 600.0,
+        "created_at": "2026-11-29T17:26:58.824178+00:00",
+        "status": "OBSERVING"
+      },
+      {
+        "wall_id": "ETHUSDT:sell:101:synthetic-101.0",
+        "wall_side": "sell",
+        "wall_price": 101.0,
+        "wall_size": 100000.0,
+        "wall_ratio": 100.0,
+        "level_price": 101.0,
+        "level_type": "RESISTANCE",
+        "touch_count": 3,
+        "timeframe": "5m",
+        "level_distance_bps": 0.0,
+        "level_status": "ACTIVE",
+        "level_detected_at": null,
+        "level_phase_touch_count": null,
+        "level_price_position": "ABOVE",
+        "trading_filter_eligible": true,
+        "strategy_version": "V1",
+        "point_1": 101.04,
+        "point_2": 101.08,
+        "point_1_offset_bps": 3.0,
+        "point_2_distance_bps": 3.0,
+        "observation_timeout_seconds": 600.0,
+        "created_at": "2026-11-29T17:26:58.824178+00:00",
+        "status": "OBSERVING"
+      }
+    ]
+  },
+  {
+    "test": "one_wall_nearest_active",
+    "side": "buy",
+    "chosen": 100.01,
+    "farther": 100.02,
+    "broken": 100.0
+  },
+  {
+    "test": "one_wall_nearest_active",
+    "side": "sell",
+    "chosen": 99.99,
+    "farther": 99.98,
+    "broken": 100.0
+  },
+  {
+    "test": "sequential_positions",
+    "side": "buy",
+    "first_wall": 99.0,
+    "second_wall": 100.0
+  },
+  {
+    "test": "sequential_positions",
+    "side": "sell",
+    "first_wall": 101.0,
+    "second_wall": 100.0
+  }
+]

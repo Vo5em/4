@@ -1,0 +1,12 @@
+{
+  "created_at_utc": "2026-11-29T17:29:47.134309+00:00",
+  "selected_cards": 39,
+  "charts": 40,
+  "source_sha256": {
+    "database_snapshot_20261129T171515283083Z.json": "ab88da2e7f4b18f0889eb8ce8b30237cb99b6934719b3f260499c8a542e99d4b",
+    "trade_audit.json": "cf74e34797768d1694e3dcd3553ff0127a00b22e2d0147f59d2181df9a4f2f34",
+    "trendln_production_source.py": "05928717a135ae6235ae697e0d519bdf54ab31d7b36f35824d41d7a13a763ec7",
+    "candle_manifest.json": "4306d2708b509725cda8012aefb151bc9226ee39ffc939b4070dfbb4b09eee07"
+  },
+  "working_modules_changed": false
+}

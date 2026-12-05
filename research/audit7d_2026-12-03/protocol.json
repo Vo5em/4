@@ -1,0 +1,26 @@
+{
+  "purpose": "Independent seven-day False Breakout audit; parameters not applied",
+  "snapshot_file": "database_snapshot_20261203T113502Z.json",
+  "reset_state_timestamp_utc": "2026-11-25T21:52:21.487589+00:00",
+  "main_cohort": "Every current DB CLOSED trade created after reset; describe all, do not mix pre-reset trades",
+  "tp_sl_primary": {
+    "population": "Recorded entries only, not a reconstruction of alternative order-book signals",
+    "per_pair_grid": {"TP_multipliers": [0.75, 1, 1.25, 1.5], "SL_multipliers": [0.75, 1, 1.25]},
+    "controls_fixed_bps": [[50,30],[75,40],[100,50]],
+    "controls_ATR14": {"TP": [2,3,4], "SL": [1,1.5,2], "unit_anchor": "last closed 5m candle at original entry"},
+    "future_observation_hours": 24,
+    "sensitivity_observation_hours": 6,
+    "split": "70% of elapsed calendar time reset-to-snapshot; purge 24h training boundary, require complete 24h test horizon",
+    "intrabar": "Threshold-fill optimistic/pessimistic possibilities, including partial entry minute and dual-touch bars; never fabricate tick order",
+    "unhit": "Right-censored: report unresolved and TP/SL endpoint range; do not pretend a time stop existed",
+    "selection": "Training lower-net neighborhood average for modest per-pair grid, no test-data maximization",
+    "minimum_for_parameter_proposal": {"training":30,"test":15,"training_entry_days":3,"test_entry_days":2},
+    "additional_gate": "No exact recommendation if holdout delta uncertainty spans zero, neighbors disagree, ambiguity/censoring excessive, or fixed-entry scheduling conflict unresolved"
+  },
+  "regimes": {"consolidation": "ER48<=0.15 and ADX14<=20", "strong": "ER48>=0.25 and ADX14>=25, direction from previous48-bar return", "transition": "remaining observations", "anchor": "last fully closed candle before scenario; PENDING time fallback explicitly marked for legacy rows"},
+  "uncertainty": "Joint chronological UTC-day clusters and circular 2-day blocks; 7-8 days are few independent market observations",
+  "commission_scenarios": {"actual":"saved actual fees","OKX_MM_scenario":[0.0002,0.0002],"OKX_MT_scenario":[0.0002,0.0005],"OKX_TT_scenario":[0.0005,0.0005]},
+  "slippage_bps_per_side": [0,1,3,5],
+  "prohibited": "No production SQL writes, trading changes, restart, deployment, actual trading or API keys",
+  "authorized_UI_change": "Remove displayed weekly profit only; retain accounting formulas, stats and other metrics"
+}

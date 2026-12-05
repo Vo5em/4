@@ -1,0 +1,5841 @@
+{
+  "breakout_policy": [
+    {
+      "scale": "fixed20",
+      "k": 1,
+      "consecutive_closes": 2,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2260,
+      "late_triggers_censored": 495,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.44778761061946903,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.7327433628318584
+    },
+    {
+      "scale": "fixed20",
+      "k": 1,
+      "consecutive_closes": 3,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2004,
+      "late_triggers_censored": 486,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.3842315369261477,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.782435129740519
+    },
+    {
+      "scale": "ATR14",
+      "k": 0.25,
+      "consecutive_closes": 2,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2750,
+      "late_triggers_censored": 485,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.5665454545454546,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.6210909090909091
+    },
+    {
+      "scale": "ATR14",
+      "k": 0.25,
+      "consecutive_closes": 3,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2461,
+      "late_triggers_censored": 496,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.497765136123527,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.6810239739943112
+    },
+    {
+      "scale": "ATR14",
+      "k": 0.5,
+      "consecutive_closes": 2,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2519,
+      "late_triggers_censored": 488,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.5057562524811433,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.6796347757046447
+    },
+    {
+      "scale": "ATR14",
+      "k": 0.5,
+      "consecutive_closes": 3,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2237,
+      "late_triggers_censored": 497,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.4412159141707644,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.7335717478766205
+    },
+    {
+      "scale": "ATR14",
+      "k": 1.0,
+      "consecutive_closes": 2,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2081,
+      "late_triggers_censored": 503,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.3945218644882268,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.7813551177318597
+    },
+    {
+      "scale": "ATR14",
+      "k": 1.0,
+      "consecutive_closes": 3,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 1819,
+      "late_triggers_censored": 475,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.32215503023639364,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.8301264431006047
+    },
+    {
+      "scale": "ATR42",
+      "k": 0.25,
+      "consecutive_closes": 2,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2733,
+      "late_triggers_censored": 489,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.562019758507135,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.6267837541163557
+    },
+    {
+      "scale": "ATR42",
+      "k": 0.25,
+      "consecutive_closes": 3,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2447,
+      "late_triggers_censored": 500,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.4891704127503065,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.6861463015937883
+    },
+    {
+      "scale": "ATR42",
+      "k": 0.5,
+      "consecutive_closes": 2,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2489,
+      "late_triggers_censored": 499,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.49497790277219766,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.6834069907593411
+    },
+    {
+      "scale": "ATR42",
+      "k": 0.5,
+      "consecutive_closes": 3,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2211,
+      "late_triggers_censored": 501,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.4314789687924016,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.7399366802351877
+    },
+    {
+      "scale": "ATR42",
+      "k": 1.0,
+      "consecutive_closes": 2,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2027,
+      "late_triggers_censored": 499,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.37888505180069065,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.790823877651702
+    },
+    {
+      "scale": "ATR42",
+      "k": 1.0,
+      "consecutive_closes": 3,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 1784,
+      "late_triggers_censored": 477,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.3211883408071749,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.8318385650224215
+    },
+    {
+      "scale": "STD48",
+      "k": 0.25,
+      "consecutive_closes": 2,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2834,
+      "late_triggers_censored": 476,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.5850388143966125,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.6023288637967537
+    },
+    {
+      "scale": "STD48",
+      "k": 0.25,
+      "consecutive_closes": 3,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2527,
+      "late_triggers_censored": 503,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.5124653739612188,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.664424218440839
+    },
+    {
+      "scale": "STD48",
+      "k": 0.5,
+      "consecutive_closes": 2,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2649,
+      "late_triggers_censored": 492,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.5368063420158551,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.6466591166477916
+    },
+    {
+      "scale": "STD48",
+      "k": 0.5,
+      "consecutive_closes": 3,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2356,
+      "late_triggers_censored": 504,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.46901528013582344,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.7041595925297114
+    },
+    {
+      "scale": "STD48",
+      "k": 1.0,
+      "consecutive_closes": 2,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2309,
+      "late_triggers_censored": 528,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.4534430489389346,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.7232568211346904
+    },
+    {
+      "scale": "STD48",
+      "k": 1.0,
+      "consecutive_closes": 3,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2045,
+      "late_triggers_censored": 492,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.3926650366748166,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.7726161369193154
+    },
+    {
+      "scale": "MedTR48",
+      "k": 0.25,
+      "consecutive_closes": 2,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2771,
+      "late_triggers_censored": 486,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.5716347888848791,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.6163839769036449
+    },
+    {
+      "scale": "MedTR48",
+      "k": 0.25,
+      "consecutive_closes": 3,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2479,
+      "late_triggers_censored": 503,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.49939491730536506,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.6768858410649455
+    },
+    {
+      "scale": "MedTR48",
+      "k": 0.5,
+      "consecutive_closes": 2,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2559,
+      "late_triggers_censored": 495,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.5150449394294646,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.6674482219617038
+    },
+    {
+      "scale": "MedTR48",
+      "k": 0.5,
+      "consecutive_closes": 3,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2261,
+      "late_triggers_censored": 511,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.4444935869084476,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.729765590446705
+    },
+    {
+      "scale": "MedTR48",
+      "k": 1.0,
+      "consecutive_closes": 2,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2152,
+      "late_triggers_censored": 500,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.40892193308550184,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.7639405204460966
+    },
+    {
+      "scale": "MedTR48",
+      "k": 1.0,
+      "consecutive_closes": 3,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 1886,
+      "late_triggers_censored": 477,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.344644750795334,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.8096500530222693
+    },
+    {
+      "scale": "Q80TR7d",
+      "k": 0.25,
+      "consecutive_closes": 2,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2595,
+      "late_triggers_censored": 505,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.5298651252408478,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.6551059730250481
+    },
+    {
+      "scale": "Q80TR7d",
+      "k": 0.25,
+      "consecutive_closes": 3,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2291,
+      "late_triggers_censored": 512,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.45307725883893496,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.7228284591881274
+    },
+    {
+      "scale": "Q80TR7d",
+      "k": 0.5,
+      "consecutive_closes": 2,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2212,
+      "late_triggers_censored": 507,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.4240506329113924,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.7504520795660036
+    },
+    {
+      "scale": "Q80TR7d",
+      "k": 0.5,
+      "consecutive_closes": 3,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 1968,
+      "late_triggers_censored": 478,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.3719512195121951,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.7957317073170732
+    },
+    {
+      "scale": "Q80TR7d",
+      "k": 1.0,
+      "consecutive_closes": 2,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 1635,
+      "late_triggers_censored": 467,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.2782874617737003,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.8599388379204893
+    },
+    {
+      "scale": "Q80TR7d",
+      "k": 1.0,
+      "consecutive_closes": 3,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 1411,
+      "late_triggers_censored": 453,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.221119773210489,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.888731396172927
+    },
+    {
+      "scale": "GeoATRMed",
+      "k": 0.25,
+      "consecutive_closes": 2,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2760,
+      "late_triggers_censored": 485,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.5692028985507246,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.6192028985507246
+    },
+    {
+      "scale": "GeoATRMed",
+      "k": 0.25,
+      "consecutive_closes": 3,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2470,
+      "late_triggers_censored": 502,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.49757085020242914,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.680161943319838
+    },
+    {
+      "scale": "GeoATRMed",
+      "k": 0.5,
+      "consecutive_closes": 2,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2534,
+      "late_triggers_censored": 492,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.5094711917916338,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.6744277821625888
+    },
+    {
+      "scale": "GeoATRMed",
+      "k": 0.5,
+      "consecutive_closes": 3,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2249,
+      "late_triggers_censored": 502,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.44419742107603377,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.7318808359270788
+    },
+    {
+      "scale": "GeoATRMed",
+      "k": 1.0,
+      "consecutive_closes": 2,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 2112,
+      "late_triggers_censored": 503,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.40198863636363635,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.7741477272727273
+    },
+    {
+      "scale": "GeoATRMed",
+      "k": 1.0,
+      "consecutive_closes": 3,
+      "candidate_set_n": 7572,
+      "fully_observed_triggers": 1849,
+      "late_triggers_censored": 475,
+      "reclaimed_at_least_one_close_next_hour_rate": 0.3342347214710654,
+      "at_least_9_of12_closes_broken_side_next_hour_rate": 0.822065981611682
+    }
+  ],
+  "unit_drift": [
+    {
+      "model": "ATR14",
+      "pivot_to_confirm_unit_ratio_median": 0.9889574934142129,
+      "pivot_to_confirm_unit_ratio_p90": 1.1169113517750684,
+      "pivot_to_confirm_change_over20pct": 0.04153682300500967,
+      "scenario_to_entry_unit_ratio_p10": 0.9466239455913131,
+      "scenario_to_entry_unit_ratio_p90": 1.2679324958706648,
+      "scenario_to_entry_change_over20pct": 0.15625,
+      "scenario_to_entry_max_ratio": 11.785323241237796
+    },
+    {
+      "model": "ATR42",
+      "pivot_to_confirm_unit_ratio_median": 0.9934786024806506,
+      "pivot_to_confirm_unit_ratio_p90": 1.0459766507656634,
+      "pivot_to_confirm_change_over20pct": 0.0059563725296832475,
+      "scenario_to_entry_unit_ratio_p10": 0.9867966317915575,
+      "scenario_to_entry_unit_ratio_p90": 1.092773974846484,
+      "scenario_to_entry_change_over20pct": 0.015625,
+      "scenario_to_entry_max_ratio": 4.422944566059974
+    },
+    {
+      "model": "STD48",
+      "pivot_to_confirm_unit_ratio_median": 0.999495692650419,
+      "pivot_to_confirm_unit_ratio_p90": 1.0688743692150096,
+      "pivot_to_confirm_change_over20pct": 0.03455484990730149,
+      "scenario_to_entry_unit_ratio_p10": 0.9658587139332842,
+      "scenario_to_entry_unit_ratio_p90": 1.123934462830917,
+      "scenario_to_entry_change_over20pct": 0.0625,
+      "scenario_to_entry_max_ratio": 7.155578594923195
+    },
+    {
+      "model": "MedTR48",
+      "pivot_to_confirm_unit_ratio_median": 1.0,
+      "pivot_to_confirm_unit_ratio_p90": 1.0670629496430026,
+      "pivot_to_confirm_change_over20pct": 0.007139757800481243,
+      "scenario_to_entry_unit_ratio_p10": 0.9781662907340796,
+      "scenario_to_entry_unit_ratio_p90": 1.097144854196253,
+      "scenario_to_entry_change_over20pct": 0.0234375,
+      "scenario_to_entry_max_ratio": 1.331645598422695
+    },
+    {
+      "model": "Q80TR7d",
+      "pivot_to_confirm_unit_ratio_median": 1.0,
+      "pivot_to_confirm_unit_ratio_p90": 1.0018985625169514,
+      "pivot_to_confirm_change_over20pct": 0.0,
+      "scenario_to_entry_unit_ratio_p10": 0.9977420272491588,
+      "scenario_to_entry_unit_ratio_p90": 1.003293362668132,
+      "scenario_to_entry_change_over20pct": 0.0,
+      "scenario_to_entry_max_ratio": 1.0064900598339983
+    },
+    {
+      "model": "GeoATRMed",
+      "pivot_to_confirm_unit_ratio_median": 0.9957827008020309,
+      "pivot_to_confirm_unit_ratio_p90": 1.0811782383549144,
+      "pivot_to_confirm_change_over20pct": 0.014950100587748018,
+      "scenario_to_entry_unit_ratio_p10": 0.982526896520494,
+      "scenario_to_entry_unit_ratio_p90": 1.1524385435308702,
+      "scenario_to_entry_change_over20pct": 0.0390625,
+      "scenario_to_entry_max_ratio": 3.4373067728494733
+    }
+  ],
+  "feature_excursion_links": [
+    {
+      "model": "ATR14",
+      "feature": "p1_wall_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.2933133847135067
+    },
+    {
+      "model": "ATR14",
+      "feature": "p1_wall_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.6717958695625328
+    },
+    {
+      "model": "ATR14",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.3075483420319278
+    },
+    {
+      "model": "ATR14",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.6729403551448944
+    },
+    {
+      "model": "ATR14",
+      "feature": "wall_level_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.18829006216471694
+    },
+    {
+      "model": "ATR14",
+      "feature": "wall_level_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.3948252010399695
+    },
+    {
+      "model": "MedTR48",
+      "feature": "p1_wall_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.11757719872738522
+    },
+    {
+      "model": "MedTR48",
+      "feature": "p1_wall_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.643670136375996
+    },
+    {
+      "model": "MedTR48",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.12367871239905266
+    },
+    {
+      "model": "MedTR48",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.6447345079675922
+    },
+    {
+      "model": "MedTR48",
+      "feature": "wall_level_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.04831278161543746
+    },
+    {
+      "model": "MedTR48",
+      "feature": "wall_level_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.32138917859017635
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "p1_wall_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.21325248182190412
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "p1_wall_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.6569061121360081
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.23203209378882803
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "p2_from_p1_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.6495642371251583
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "wall_level_bps_db",
+      "outcome": "mfe_bps_db",
+      "n": 128,
+      "spearman": 0.0987276121066584
+    },
+    {
+      "model": "GeoATRMed",
+      "feature": "wall_level_bps_db",
+      "outcome": "mae_bps_db",
+      "n": 128,
+      "spearman": -0.340204548481466
+    }
+  ],
+  "penetration_bounds": [
+    {
+      "id": 49406,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.5446628334586767,
+          "upper_VU": 1.5446628334586767
+        },
+        "ATR42": {
+          "lower_VU": 1.912824994872675,
+          "upper_VU": 1.912824994872675
+        },
+        "STD48": {
+          "lower_VU": 2.6556979119688715,
+          "upper_VU": 2.6556979119688715
+        },
+        "MedTR48": {
+          "lower_VU": 2.2903568490122694,
+          "upper_VU": 2.2903568490122694
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.0537046878285437,
+          "upper_VU": 1.0537046878285437
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.880911773589282,
+          "upper_VU": 1.880911773589282
+        }
+      }
+    },
+    {
+      "id": 49460,
+      "symbol": "APTUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.9752406134795388,
+          "upper_VU": 1.9752406134795388
+        },
+        "ATR42": {
+          "lower_VU": 2.511056013601058,
+          "upper_VU": 2.511056013601058
+        },
+        "STD48": {
+          "lower_VU": 3.384750790762607,
+          "upper_VU": 3.384750790762607
+        },
+        "MedTR48": {
+          "lower_VU": 2.9772905820787896,
+          "upper_VU": 2.9772905820787896
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.5686167090588778,
+          "upper_VU": 1.5686167090588778
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.425049540906775,
+          "upper_VU": 2.425049540906775
+        }
+      }
+    },
+    {
+      "id": 49470,
+      "symbol": "1000PEPEUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.0965614448946983,
+          "upper_VU": 2.0965614448946983
+        },
+        "ATR42": {
+          "lower_VU": 2.070173072231582,
+          "upper_VU": 2.070173072231582
+        },
+        "STD48": {
+          "lower_VU": 2.40499231208037,
+          "upper_VU": 2.40499231208037
+        },
+        "MedTR48": {
+          "lower_VU": 2.265205877501164,
+          "upper_VU": 2.265205877501164
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.3910546271045465,
+          "upper_VU": 1.3910546271045465
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.1792529241732828,
+          "upper_VU": 2.1792529241732828
+        }
+      }
+    },
+    {
+      "id": 49478,
+      "symbol": "XRPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.5237537358269884,
+          "upper_VU": 2.5237537358269884
+        },
+        "ATR42": {
+          "lower_VU": 2.161863725213354,
+          "upper_VU": 2.161863725213354
+        },
+        "STD48": {
+          "lower_VU": 3.768818394146852,
+          "upper_VU": 3.768818394146852
+        },
+        "MedTR48": {
+          "lower_VU": 2.4488339552895946,
+          "upper_VU": 2.4488339552895946
+        },
+        "Q80TR7d": {
+          "lower_VU": 0.968143566097001,
+          "upper_VU": 0.968143566097001
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.4860116337382845,
+          "upper_VU": 2.4860116337382845
+        }
+      }
+    },
+    {
+      "id": 49475,
+      "symbol": "DOTUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.373668197171243,
+          "upper_VU": 3.373668197171243
+        },
+        "ATR42": {
+          "lower_VU": 2.963178483061828,
+          "upper_VU": 2.963178483061828
+        },
+        "STD48": {
+          "lower_VU": 4.734629396215919,
+          "upper_VU": 4.734629396215919
+        },
+        "MedTR48": {
+          "lower_VU": 3.307305354951728,
+          "upper_VU": 3.307305354951728
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.3920598932123782,
+          "upper_VU": 1.3920598932123782
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.340321974650766,
+          "upper_VU": 3.340321974650766
+        }
+      }
+    },
+    {
+      "id": 49738,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.2961072867201433,
+          "upper_VU": 3.2961072867201433
+        },
+        "ATR42": {
+          "lower_VU": 3.284744783945877,
+          "upper_VU": 3.284744783945877
+        },
+        "STD48": {
+          "lower_VU": 5.15043703122063,
+          "upper_VU": 5.15043703122063
+        },
+        "MedTR48": {
+          "lower_VU": 3.4356985178314488,
+          "upper_VU": 3.4356985178314488
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.3341739955809808,
+          "upper_VU": 1.3341739955809808
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.365179180905206,
+          "upper_VU": 3.365179180905206
+        }
+      }
+    },
+    {
+      "id": 49805,
+      "symbol": "ARBUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.4155281519288017,
+          "upper_VU": 3.4155281519288017
+        },
+        "ATR42": {
+          "lower_VU": 3.220377063034658,
+          "upper_VU": 3.220377063034658
+        },
+        "STD48": {
+          "lower_VU": 5.016541589745377,
+          "upper_VU": 5.016541589745377
+        },
+        "MedTR48": {
+          "lower_VU": 3.608325298287453,
+          "upper_VU": 3.608325298287453
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.4987648717729067,
+          "upper_VU": 1.4987648717729067
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.5106034577573255,
+          "upper_VU": 3.5106034577573255
+        }
+      }
+    },
+    {
+      "id": 49810,
+      "symbol": "APTUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.518964346177958,
+          "upper_VU": 3.518964346177958
+        },
+        "ATR42": {
+          "lower_VU": 3.149404723923077,
+          "upper_VU": 3.149404723923077
+        },
+        "STD48": {
+          "lower_VU": 4.906943926102248,
+          "upper_VU": 4.906943926102248
+        },
+        "MedTR48": {
+          "lower_VU": 3.3243103337419773,
+          "upper_VU": 3.3243103337419773
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.4752513534416494,
+          "upper_VU": 1.4752513534416494
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.4202528473884746,
+          "upper_VU": 3.4202528473884746
+        }
+      }
+    },
+    {
+      "id": 49812,
+      "symbol": "1000PEPEUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.4145416839118043,
+          "upper_VU": 3.4145416839118043
+        },
+        "ATR42": {
+          "lower_VU": 3.961281058342841,
+          "upper_VU": 3.961281058342841
+        },
+        "STD48": {
+          "lower_VU": 4.225924023541139,
+          "upper_VU": 4.225924023541139
+        },
+        "MedTR48": {
+          "lower_VU": 4.972248873184731,
+          "upper_VU": 4.972248873184731
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.089413078111559,
+          "upper_VU": 2.089413078111559
+        },
+        "GeoATRMed": {
+          "lower_VU": 4.120430928953034,
+          "upper_VU": 4.120430928953034
+        }
+      }
+    },
+    {
+      "id": 50148,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.6322324236270649,
+          "upper_VU": 1.6322324236270649
+        },
+        "ATR42": {
+          "lower_VU": 1.5106845746409887,
+          "upper_VU": 1.5106845746409887
+        },
+        "STD48": {
+          "lower_VU": 2.5104873228132543,
+          "upper_VU": 2.5104873228132543
+        },
+        "MedTR48": {
+          "lower_VU": 1.8329133289851065,
+          "upper_VU": 1.8329133289851065
+        },
+        "Q80TR7d": {
+          "lower_VU": 0.7903123500018832,
+          "upper_VU": 0.7903123500018832
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.7296648707965692,
+          "upper_VU": 1.7296648707965692
+        }
+      }
+    },
+    {
+      "id": 50263,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.8193128834183792,
+          "upper_VU": 1.8193128834183792
+        },
+        "ATR42": {
+          "lower_VU": 1.8255017477089381,
+          "upper_VU": 1.8255017477089381
+        },
+        "STD48": {
+          "lower_VU": 2.755229370919342,
+          "upper_VU": 2.755229370919342
+        },
+        "MedTR48": {
+          "lower_VU": 2.2637043006455335,
+          "upper_VU": 2.2637043006455335
+        },
+        "Q80TR7d": {
+          "lower_VU": 0.9841082293634376,
+          "upper_VU": 0.9841082293634376
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.0293807918707643,
+          "upper_VU": 2.0293807918707643
+        }
+      }
+    },
+    {
+      "id": 50319,
+      "symbol": "ARBUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.0431787382769446,
+          "upper_VU": 3.0431787382769446
+        },
+        "ATR42": {
+          "lower_VU": 2.7959325107880963,
+          "upper_VU": 2.7959325107880963
+        },
+        "STD48": {
+          "lower_VU": 3.408476158537169,
+          "upper_VU": 3.408476158537169
+        },
+        "MedTR48": {
+          "lower_VU": 3.0696613641741606,
+          "upper_VU": 3.0696613641741606
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.7802350779021388,
+          "upper_VU": 1.7802350779021388
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.0563913684548,
+          "upper_VU": 3.0563913684548
+        }
+      }
+    },
+    {
+      "id": 50067,
+      "symbol": "DOTUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.3136240499266525,
+          "upper_VU": 3.3136240499266525
+        },
+        "ATR42": {
+          "lower_VU": 3.089987638183562,
+          "upper_VU": 3.089987638183562
+        },
+        "STD48": {
+          "lower_VU": 4.741505537565699,
+          "upper_VU": 4.741505537565699
+        },
+        "MedTR48": {
+          "lower_VU": 3.3418038199418167,
+          "upper_VU": 3.3418038199418167
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.816644503776393,
+          "upper_VU": 1.816644503776393
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.3276841057852775,
+          "upper_VU": 3.3276841057852775
+        }
+      }
+    },
+    {
+      "id": 50320,
+      "symbol": "SUIUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.8179065816147544,
+          "upper_VU": 2.8179065816147544
+        },
+        "ATR42": {
+          "lower_VU": 2.8350774505727108,
+          "upper_VU": 2.8350774505727108
+        },
+        "STD48": {
+          "lower_VU": 4.241140655054351,
+          "upper_VU": 4.241140655054351
+        },
+        "MedTR48": {
+          "lower_VU": 3.4936278633375584,
+          "upper_VU": 3.4936278633375584
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.5567902296379368,
+          "upper_VU": 1.5567902296379368
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.137629192529225,
+          "upper_VU": 3.137629192529225
+        }
+      }
+    },
+    {
+      "id": 50313,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.6310440656935303,
+          "upper_VU": 3.6310440656935303
+        },
+        "ATR42": {
+          "lower_VU": 3.643396003153234,
+          "upper_VU": 3.643396003153234
+        },
+        "STD48": {
+          "lower_VU": 5.498976755501015,
+          "upper_VU": 5.498976755501015
+        },
+        "MedTR48": {
+          "lower_VU": 4.517974968604486,
+          "upper_VU": 4.517974968604486
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.9641153420054867,
+          "upper_VU": 1.9641153420054867
+        },
+        "GeoATRMed": {
+          "lower_VU": 4.050304457531956,
+          "upper_VU": 4.050304457531956
+        }
+      }
+    },
+    {
+      "id": 50468,
+      "symbol": "XRPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.1191544293066533,
+          "upper_VU": 2.1191544293066533
+        },
+        "ATR42": {
+          "lower_VU": 2.0396903917401983,
+          "upper_VU": 2.0396903917401983
+        },
+        "STD48": {
+          "lower_VU": 2.7030424100522192,
+          "upper_VU": 2.7030424100522192
+        },
+        "MedTR48": {
+          "lower_VU": 2.158752625814129,
+          "upper_VU": 2.158752625814129
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.1919156301227134,
+          "upper_VU": 1.1919156301227134
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.1388618909998325,
+          "upper_VU": 2.1388618909998325
+        }
+      }
+    },
+    {
+      "id": 50450,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.113769784702124,
+          "upper_VU": 2.113769784702124
+        },
+        "ATR42": {
+          "lower_VU": 1.959429179238528,
+          "upper_VU": 1.959429179238528
+        },
+        "STD48": {
+          "lower_VU": 2.701085281410823,
+          "upper_VU": 2.701085281410823
+        },
+        "MedTR48": {
+          "lower_VU": 1.9592457205458762,
+          "upper_VU": 1.9592457205458762
+        },
+        "Q80TR7d": {
+          "lower_VU": 0.9627041260909729,
+          "upper_VU": 0.9627041260909729
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.0350416223991132,
+          "upper_VU": 2.0350416223991132
+        }
+      }
+    },
+    {
+      "id": 50469,
+      "symbol": "OPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.531579982893179,
+          "upper_VU": 2.531579982893179
+        },
+        "ATR42": {
+          "lower_VU": 2.3072425944420853,
+          "upper_VU": 2.3072425944420853
+        },
+        "STD48": {
+          "lower_VU": 3.6785509013169184,
+          "upper_VU": 3.6785509013169184
+        },
+        "MedTR48": {
+          "lower_VU": 2.5713030226273705,
+          "upper_VU": 2.5713030226273705
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.3231086498510463,
+          "upper_VU": 1.3231086498510463
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.5513641962754314,
+          "upper_VU": 2.5513641962754314
+        }
+      }
+    },
+    {
+      "id": 50482,
+      "symbol": "ADAUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.036817456762753,
+          "upper_VU": 3.036817456762753
+        },
+        "ATR42": {
+          "lower_VU": 3.0113560895282294,
+          "upper_VU": 3.0113560895282294
+        },
+        "STD48": {
+          "lower_VU": 5.388629323041763,
+          "upper_VU": 5.388629323041763
+        },
+        "MedTR48": {
+          "lower_VU": 3.5992588725998638,
+          "upper_VU": 3.5992588725998638
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.6020301783264588,
+          "upper_VU": 1.6020301783264588
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.3060992386375054,
+          "upper_VU": 3.3060992386375054
+        }
+      }
+    },
+    {
+      "id": 50503,
+      "symbol": "DOTUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.4845097041563933,
+          "upper_VU": 3.4845097041563933
+        },
+        "ATR42": {
+          "lower_VU": 3.3110389178291824,
+          "upper_VU": 3.3110389178291824
+        },
+        "STD48": {
+          "lower_VU": 5.505200195505965,
+          "upper_VU": 5.505200195505965
+        },
+        "MedTR48": {
+          "lower_VU": 3.609866829825396,
+          "upper_VU": 3.609866829825396
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.6109061717942024,
+          "upper_VU": 1.6109061717942024
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.5466344608993565,
+          "upper_VU": 3.5466344608993565
+        }
+      }
+    },
+    {
+      "id": 50504,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.5709249101890204,
+          "upper_VU": 1.5709249101890204
+        },
+        "ATR42": {
+          "lower_VU": 1.5201636809312729,
+          "upper_VU": 1.5201636809312729
+        },
+        "STD48": {
+          "lower_VU": 2.7806415004316443,
+          "upper_VU": 2.7806415004316443
+        },
+        "MedTR48": {
+          "lower_VU": 1.6092025172948845,
+          "upper_VU": 1.6092025172948845
+        },
+        "Q80TR7d": {
+          "lower_VU": 0.7542894203949467,
+          "upper_VU": 0.7542894203949467
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.5899485274553422,
+          "upper_VU": 1.5899485274553422
+        }
+      }
+    },
+    {
+      "id": 50502,
+      "symbol": "LINKUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.8962080291498054,
+          "upper_VU": 2.8962080291498054
+        },
+        "ATR42": {
+          "lower_VU": 2.4729457618523223,
+          "upper_VU": 2.4729457618523223
+        },
+        "STD48": {
+          "lower_VU": 4.772345537712739,
+          "upper_VU": 4.772345537712739
+        },
+        "MedTR48": {
+          "lower_VU": 3.025234818479637,
+          "upper_VU": 3.025234818479637
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.28965236590956,
+          "upper_VU": 1.28965236590956
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.960018474831581,
+          "upper_VU": 2.960018474831581
+        }
+      }
+    },
+    {
+      "id": 50955,
+      "symbol": "1000PEPEUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.8815194695349717,
+          "upper_VU": 1.8815194695349717
+        },
+        "ATR42": {
+          "lower_VU": 2.6487829561643874,
+          "upper_VU": 2.6487829561643874
+        },
+        "STD48": {
+          "lower_VU": 3.3847975547012603,
+          "upper_VU": 3.3847975547012603
+        },
+        "MedTR48": {
+          "lower_VU": 4.128367080760485,
+          "upper_VU": 4.128367080760485
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.212728857890137,
+          "upper_VU": 2.212728857890137
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.787041987455178,
+          "upper_VU": 2.787041987455178
+        }
+      }
+    },
+    {
+      "id": 50956,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 0.478679868351037,
+          "upper_VU": 0.478679868351037
+        },
+        "ATR42": {
+          "lower_VU": 0.7646842911469632,
+          "upper_VU": 0.7646842911469632
+        },
+        "STD48": {
+          "lower_VU": 0.853690095053841,
+          "upper_VU": 0.853690095053841
+        },
+        "MedTR48": {
+          "lower_VU": 1.2978770721713655,
+          "upper_VU": 1.2978770721713655
+        },
+        "Q80TR7d": {
+          "lower_VU": 0.7129523607583732,
+          "upper_VU": 0.7129523607583732
+        },
+        "GeoATRMed": {
+          "lower_VU": 0.7882053197250185,
+          "upper_VU": 0.7882053197250185
+        }
+      }
+    },
+    {
+      "id": 50993,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.0075529424860388,
+          "upper_VU": 1.0075529424860388
+        },
+        "ATR42": {
+          "lower_VU": 1.561417558681086,
+          "upper_VU": 1.561417558681086
+        },
+        "STD48": {
+          "lower_VU": 1.7422051948762807,
+          "upper_VU": 1.7422051948762807
+        },
+        "MedTR48": {
+          "lower_VU": 2.6507256198465012,
+          "upper_VU": 2.6507256198465012
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.4898764833086906,
+          "upper_VU": 1.4898764833086906
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.634241841955918,
+          "upper_VU": 1.634241841955918
+        }
+      }
+    },
+    {
+      "id": 50979,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.2732075918231966,
+          "upper_VU": 1.2732075918231966
+        },
+        "ATR42": {
+          "lower_VU": 2.0373081147455543,
+          "upper_VU": 2.0373081147455543
+        },
+        "STD48": {
+          "lower_VU": 2.281990451209157,
+          "upper_VU": 2.281990451209157
+        },
+        "MedTR48": {
+          "lower_VU": 3.5538263363001374,
+          "upper_VU": 3.5538263363001374
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.9521948037432657,
+          "upper_VU": 1.9521948037432657
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.127148013514469,
+          "upper_VU": 2.127148013514469
+        }
+      }
+    },
+    {
+      "id": 50991,
+      "symbol": "SUIUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.4819389336556748,
+          "upper_VU": 1.4819389336556748
+        },
+        "ATR42": {
+          "lower_VU": 2.330371747915685,
+          "upper_VU": 2.330371747915685
+        },
+        "STD48": {
+          "lower_VU": 3.021974949128797,
+          "upper_VU": 3.021974949128797
+        },
+        "MedTR48": {
+          "lower_VU": 4.081482758151683,
+          "upper_VU": 4.081482758151683
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.02128681435279,
+          "upper_VU": 2.02128681435279
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.4593715063709523,
+          "upper_VU": 2.4593715063709523
+        }
+      }
+    },
+    {
+      "id": 51028,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 0.5925123882695974,
+          "upper_VU": 0.5925123882695974
+        },
+        "ATR42": {
+          "lower_VU": 0.8088586741691925,
+          "upper_VU": 0.8088586741691925
+        },
+        "STD48": {
+          "lower_VU": 0.8904023045792092,
+          "upper_VU": 0.8904023045792092
+        },
+        "MedTR48": {
+          "lower_VU": 1.3340141269242802,
+          "upper_VU": 1.3340141269242802
+        },
+        "Q80TR7d": {
+          "lower_VU": 0.780279335424792,
+          "upper_VU": 0.780279335424792
+        },
+        "GeoATRMed": {
+          "lower_VU": 0.8890556204924903,
+          "upper_VU": 0.8890556204924903
+        }
+      }
+    },
+    {
+      "id": 51085,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.0851294328375845,
+          "upper_VU": 1.0851294328375845
+        },
+        "ATR42": {
+          "lower_VU": 1.354289946881215,
+          "upper_VU": 1.354289946881215
+        },
+        "STD48": {
+          "lower_VU": 1.4788289720720518,
+          "upper_VU": 1.4788289720720518
+        },
+        "MedTR48": {
+          "lower_VU": 1.8232935862369042,
+          "upper_VU": 1.8232935862369042
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.3072709484005531,
+          "upper_VU": 1.3072709484005531
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.4065950146114043,
+          "upper_VU": 1.4065950146114043
+        }
+      }
+    },
+    {
+      "id": 50990,
+      "symbol": "DOTUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.4165536417816733,
+          "upper_VU": 1.4165536417816733
+        },
+        "ATR42": {
+          "lower_VU": 2.2423928379164444,
+          "upper_VU": 2.2423928379164444
+        },
+        "STD48": {
+          "lower_VU": 2.814895833048112,
+          "upper_VU": 2.814895833048112
+        },
+        "MedTR48": {
+          "lower_VU": 4.133319511046979,
+          "upper_VU": 4.133319511046979
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.122125040492455,
+          "upper_VU": 2.122125040492455
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.4197249442903304,
+          "upper_VU": 2.4197249442903304
+        }
+      }
+    },
+    {
+      "id": 51326,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.0795145921182459,
+          "upper_VU": 1.0795145921182459
+        },
+        "ATR42": {
+          "lower_VU": 1.305950574929322,
+          "upper_VU": 1.305950574929322
+        },
+        "STD48": {
+          "lower_VU": 1.3949248528916152,
+          "upper_VU": 1.3949248528916152
+        },
+        "MedTR48": {
+          "lower_VU": 1.4754008444152078,
+          "upper_VU": 1.4754008444152078
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.2929064283718432,
+          "upper_VU": 1.2929064283718432
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.2620288193103193,
+          "upper_VU": 1.2620288193103193
+        }
+      }
+    },
+    {
+      "id": 51771,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.5286263447047699,
+          "upper_VU": 1.5286263447047699
+        },
+        "ATR42": {
+          "lower_VU": 1.6672849459332588,
+          "upper_VU": 1.6672849459332588
+        },
+        "STD48": {
+          "lower_VU": 1.7237584636455514,
+          "upper_VU": 1.7237584636455514
+        },
+        "MedTR48": {
+          "lower_VU": 1.8035614323227316,
+          "upper_VU": 1.8035614323227316
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.6086439690133998,
+          "upper_VU": 1.6086439690133998
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.6604130569656443,
+          "upper_VU": 1.6604130569656443
+        }
+      }
+    },
+    {
+      "id": 51823,
+      "symbol": "1000PEPEUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.3423778929926318,
+          "upper_VU": 1.3423778929926318
+        },
+        "ATR42": {
+          "lower_VU": 1.3942169676462686,
+          "upper_VU": 1.3942169676462686
+        },
+        "STD48": {
+          "lower_VU": 1.6870038466396196,
+          "upper_VU": 1.6870038466396196
+        },
+        "MedTR48": {
+          "lower_VU": 1.601791720021892,
+          "upper_VU": 1.601791720021892
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.297642955702722,
+          "upper_VU": 1.297642955702722
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.4663593673230415,
+          "upper_VU": 1.4663593673230415
+        }
+      }
+    },
+    {
+      "id": 51799,
+      "symbol": "XRPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.1457844008210682,
+          "upper_VU": 2.1457844008210682
+        },
+        "ATR42": {
+          "lower_VU": 2.217377019363577,
+          "upper_VU": 2.217377019363577
+        },
+        "STD48": {
+          "lower_VU": 2.655897416911079,
+          "upper_VU": 2.655897416911079
+        },
+        "MedTR48": {
+          "lower_VU": 2.7055713463320603,
+          "upper_VU": 2.7055713463320603
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.016871911522437,
+          "upper_VU": 2.016871911522437
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.4094756255807597,
+          "upper_VU": 2.4094756255807597
+        }
+      }
+    },
+    {
+      "id": 51814,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.7163346138927709,
+          "upper_VU": 1.7163346138927709
+        },
+        "ATR42": {
+          "lower_VU": 1.8314979278207468,
+          "upper_VU": 1.8314979278207468
+        },
+        "STD48": {
+          "lower_VU": 1.8801000576283404,
+          "upper_VU": 1.8801000576283404
+        },
+        "MedTR48": {
+          "lower_VU": 1.9658188611205858,
+          "upper_VU": 1.9658188611205858
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.7533656455726172,
+          "upper_VU": 1.7533656455726172
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.8368459260331356,
+          "upper_VU": 1.8368459260331356
+        }
+      }
+    },
+    {
+      "id": 51853,
+      "symbol": "LINKUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.1009789133810357,
+          "upper_VU": 3.1009789133810357
+        },
+        "ATR42": {
+          "lower_VU": 2.156584555121937,
+          "upper_VU": 2.156584555121937
+        },
+        "STD48": {
+          "lower_VU": 4.575388866500711,
+          "upper_VU": 4.575388866500711
+        },
+        "MedTR48": {
+          "lower_VU": 3.0819932718394827,
+          "upper_VU": 3.0819932718394827
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.285572093357344,
+          "upper_VU": 1.285572093357344
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.0914715180891545,
+          "upper_VU": 3.0914715180891545
+        }
+      }
+    },
+    {
+      "id": 51854,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.8236175842259246,
+          "upper_VU": 2.8236175842259246
+        },
+        "ATR42": {
+          "lower_VU": 1.7039526216980336,
+          "upper_VU": 1.7039526216980336
+        },
+        "STD48": {
+          "lower_VU": 3.8449399882746604,
+          "upper_VU": 3.8449399882746604
+        },
+        "MedTR48": {
+          "lower_VU": 2.807228376901858,
+          "upper_VU": 2.807228376901858
+        },
+        "Q80TR7d": {
+          "lower_VU": 0.9192358378692095,
+          "upper_VU": 0.9192358378692095
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.8154110548831204,
+          "upper_VU": 2.8154110548831204
+        }
+      }
+    },
+    {
+      "id": 51977,
+      "symbol": "LINKUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.753130063792981,
+          "upper_VU": 2.753130063792981
+        },
+        "ATR42": {
+          "lower_VU": 2.544123155403381,
+          "upper_VU": 2.544123155403381
+        },
+        "STD48": {
+          "lower_VU": 4.364320464490286,
+          "upper_VU": 4.364320464490286
+        },
+        "MedTR48": {
+          "lower_VU": 3.0426750139707903,
+          "upper_VU": 3.0426750139707903
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.2372595414969327,
+          "upper_VU": 1.2372595414969327
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.8942840315550775,
+          "upper_VU": 2.8942840315550775
+        }
+      }
+    },
+    {
+      "id": 52143,
+      "symbol": "OPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.981366343632128,
+          "upper_VU": 3.981366343632128
+        },
+        "ATR42": {
+          "lower_VU": 3.7566171620583715,
+          "upper_VU": 3.7566171620583715
+        },
+        "STD48": {
+          "lower_VU": 5.835245800422584,
+          "upper_VU": 5.835245800422584
+        },
+        "MedTR48": {
+          "lower_VU": 5.181879118972467,
+          "upper_VU": 5.181879118972467
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.9078565261754195,
+          "upper_VU": 1.9078565261754195
+        },
+        "GeoATRMed": {
+          "lower_VU": 4.542131561397918,
+          "upper_VU": 4.542131561397918
+        }
+      }
+    },
+    {
+      "id": 52090,
+      "symbol": "ADAUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.821314878030445,
+          "upper_VU": 3.821314878030445
+        },
+        "ATR42": {
+          "lower_VU": 3.739876750601165,
+          "upper_VU": 3.739876750601165
+        },
+        "STD48": {
+          "lower_VU": 6.925485700788654,
+          "upper_VU": 6.925485700788654
+        },
+        "MedTR48": {
+          "lower_VU": 3.702809460406074,
+          "upper_VU": 3.702809460406074
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.8034217085883222,
+          "upper_VU": 1.8034217085883222
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.7615955233865344,
+          "upper_VU": 3.7615955233865344
+        }
+      }
+    },
+    {
+      "id": 52003,
+      "symbol": "DOTUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.2867882176542307,
+          "upper_VU": 3.2867882176542307
+        },
+        "ATR42": {
+          "lower_VU": 3.1339922839031034,
+          "upper_VU": 3.1339922839031034
+        },
+        "STD48": {
+          "lower_VU": 5.001607422000898,
+          "upper_VU": 5.001607422000898
+        },
+        "MedTR48": {
+          "lower_VU": 4.066958726482428,
+          "upper_VU": 4.066958726482428
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.3985949624675946,
+          "upper_VU": 1.3985949624675946
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.656122539506642,
+          "upper_VU": 3.656122539506642
+        }
+      }
+    },
+    {
+      "id": 52156,
+      "symbol": "1000PEPEUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.651330900763358,
+          "upper_VU": 2.651330900763358
+        },
+        "ATR42": {
+          "lower_VU": 2.822464157932693,
+          "upper_VU": 2.822464157932693
+        },
+        "STD48": {
+          "lower_VU": 4.314438941843821,
+          "upper_VU": 4.314438941843821
+        },
+        "MedTR48": {
+          "lower_VU": 2.712215542689551,
+          "upper_VU": 2.712215542689551
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.6394965277777758,
+          "upper_VU": 1.6394965277777758
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.6816004321791618,
+          "upper_VU": 2.6816004321791618
+        }
+      }
+    },
+    {
+      "id": 52159,
+      "symbol": "ARBUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.3773851366681997,
+          "upper_VU": 3.3773851366681997
+        },
+        "ATR42": {
+          "lower_VU": 3.4576834956131526,
+          "upper_VU": 3.4576834956131526
+        },
+        "STD48": {
+          "lower_VU": 5.575145214842427,
+          "upper_VU": 5.575145214842427
+        },
+        "MedTR48": {
+          "lower_VU": 4.36721096256246,
+          "upper_VU": 4.36721096256246
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.5829967082537704,
+          "upper_VU": 1.5829967082537704
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.840540768388337,
+          "upper_VU": 3.840540768388337
+        }
+      }
+    },
+    {
+      "id": 52153,
+      "symbol": "APTUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 4.392754901225635,
+          "upper_VU": 4.392754901225635
+        },
+        "ATR42": {
+          "lower_VU": 4.884565910213824,
+          "upper_VU": 4.884565910213824
+        },
+        "STD48": {
+          "lower_VU": 7.552548530745523,
+          "upper_VU": 7.552548530745523
+        },
+        "MedTR48": {
+          "lower_VU": 5.708656914619214,
+          "upper_VU": 5.708656914619214
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.6579393471754975,
+          "upper_VU": 2.6579393471754975
+        },
+        "GeoATRMed": {
+          "lower_VU": 5.007667185537509,
+          "upper_VU": 5.007667185537509
+        }
+      }
+    },
+    {
+      "id": 52155,
+      "symbol": "OPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 4.528348054661704,
+          "upper_VU": 4.528348054661704
+        },
+        "ATR42": {
+          "lower_VU": 4.74824344691103,
+          "upper_VU": 4.74824344691103
+        },
+        "STD48": {
+          "lower_VU": 7.664593848127431,
+          "upper_VU": 7.664593848127431
+        },
+        "MedTR48": {
+          "lower_VU": 6.100912993868075,
+          "upper_VU": 6.100912993868075
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.586003201271148,
+          "upper_VU": 2.586003201271148
+        },
+        "GeoATRMed": {
+          "lower_VU": 5.256144736158129,
+          "upper_VU": 5.256144736158129
+        }
+      }
+    },
+    {
+      "id": 52564,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 6.233098933557176,
+          "upper_VU": 6.233098933557176
+        },
+        "ATR42": {
+          "lower_VU": 6.555596171356177,
+          "upper_VU": 6.555596171356177
+        },
+        "STD48": {
+          "lower_VU": 12.912930814046572,
+          "upper_VU": 12.912930814046572
+        },
+        "MedTR48": {
+          "lower_VU": 8.213520310858378,
+          "upper_VU": 8.213520310858378
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.557148130420265,
+          "upper_VU": 2.557148130420265
+        },
+        "GeoATRMed": {
+          "lower_VU": 7.15511598021734,
+          "upper_VU": 7.15511598021734
+        }
+      }
+    },
+    {
+      "id": 52582,
+      "symbol": "LINKUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.6479845646844744,
+          "upper_VU": 3.6479845646844744
+        },
+        "ATR42": {
+          "lower_VU": 3.4967015692776258,
+          "upper_VU": 3.4967015692776258
+        },
+        "STD48": {
+          "lower_VU": 4.710793836614234,
+          "upper_VU": 4.710793836614234
+        },
+        "MedTR48": {
+          "lower_VU": 3.975419742029895,
+          "upper_VU": 3.975419742029895
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.8275801685454842,
+          "upper_VU": 1.8275801685454842
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.8081845881032335,
+          "upper_VU": 3.8081845881032335
+        }
+      }
+    },
+    {
+      "id": 52572,
+      "symbol": "ADAUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.6637498763731458,
+          "upper_VU": 2.6637498763731458
+        },
+        "ATR42": {
+          "lower_VU": 2.7480452257353227,
+          "upper_VU": 2.7480452257353227
+        },
+        "STD48": {
+          "lower_VU": 4.839709476438082,
+          "upper_VU": 4.839709476438082
+        },
+        "MedTR48": {
+          "lower_VU": 3.0328753201915584,
+          "upper_VU": 3.0328753201915584
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.495890410958835,
+          "upper_VU": 1.495890410958835
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.8423267333674764,
+          "upper_VU": 2.8423267333674764
+        }
+      }
+    },
+    {
+      "id": 52878,
+      "symbol": "OPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.7866494956292418,
+          "upper_VU": 3.6626314660400383
+        },
+        "ATR42": {
+          "lower_VU": 1.546146125156779,
+          "upper_VU": 3.169599556571477
+        },
+        "STD48": {
+          "lower_VU": 2.3667157170834408,
+          "upper_VU": 4.851767220021176
+        },
+        "MedTR48": {
+          "lower_VU": 1.8044294816217026,
+          "upper_VU": 3.699080437324584
+        },
+        "Q80TR7d": {
+          "lower_VU": 0.7037339018843637,
+          "upper_VU": 1.4426544988629821
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.7955174806272283,
+          "upper_VU": 3.6808108352859112
+        }
+      }
+    },
+    {
+      "id": 52879,
+      "symbol": "OPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 31.77451360280418,
+          "upper_VU": 31.77451360280418
+        },
+        "ATR42": {
+          "lower_VU": 28.442684638590375,
+          "upper_VU": 28.442684638590375
+        },
+        "STD48": {
+          "lower_VU": 42.82422997928304,
+          "upper_VU": 42.82422997928304
+        },
+        "MedTR48": {
+          "lower_VU": 33.43739851564123,
+          "upper_VU": 33.43739851564123
+        },
+        "Q80TR7d": {
+          "lower_VU": 13.04070409286734,
+          "upper_VU": 13.04070409286734
+        },
+        "GeoATRMed": {
+          "lower_VU": 32.595353564237136,
+          "upper_VU": 32.595353564237136
+        }
+      }
+    },
+    {
+      "id": 52888,
+      "symbol": "ADAUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.8011289230564427,
+          "upper_VU": 3.8011289230564427
+        },
+        "ATR42": {
+          "lower_VU": 3.6343955240354897,
+          "upper_VU": 3.6343955240354897
+        },
+        "STD48": {
+          "lower_VU": 6.635526994836325,
+          "upper_VU": 6.635526994836325
+        },
+        "MedTR48": {
+          "lower_VU": 3.419614610296286,
+          "upper_VU": 3.419614610296286
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.7581535806729405,
+          "upper_VU": 1.7581535806729405
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.6053288339489367,
+          "upper_VU": 3.6053288339489367
+        }
+      }
+    },
+    {
+      "id": 52889,
+      "symbol": "APTUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 4.183664415009979,
+          "upper_VU": 4.183664415009979
+        },
+        "ATR42": {
+          "lower_VU": 4.44183251340348,
+          "upper_VU": 4.44183251340348
+        },
+        "STD48": {
+          "lower_VU": 6.913810243524676,
+          "upper_VU": 6.913810243524676
+        },
+        "MedTR48": {
+          "lower_VU": 5.541534539215411,
+          "upper_VU": 5.541534539215411
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.02629508492629,
+          "upper_VU": 2.02629508492629
+        },
+        "GeoATRMed": {
+          "lower_VU": 4.814968416953971,
+          "upper_VU": 4.814968416953971
+        }
+      }
+    },
+    {
+      "id": 52894,
+      "symbol": "OPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.977640299260438,
+          "upper_VU": 2.977640299260438
+        },
+        "ATR42": {
+          "lower_VU": 5.962371152678932,
+          "upper_VU": 5.962371152678932
+        },
+        "STD48": {
+          "lower_VU": 6.041349199437364,
+          "upper_VU": 6.041349199437364
+        },
+        "MedTR48": {
+          "lower_VU": 33.375255712326286,
+          "upper_VU": 33.375255712326286
+        },
+        "Q80TR7d": {
+          "lower_VU": 14.075690788645183,
+          "upper_VU": 14.075690788645183
+        },
+        "GeoATRMed": {
+          "lower_VU": 9.96892704392729,
+          "upper_VU": 9.96892704392729
+        }
+      }
+    },
+    {
+      "id": 52893,
+      "symbol": "OPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.2860222861418054,
+          "upper_VU": 3.2860222861418054
+        },
+        "ATR42": {
+          "lower_VU": 6.155280189223462,
+          "upper_VU": 6.155280189223462
+        },
+        "STD48": {
+          "lower_VU": 6.229894546574795,
+          "upper_VU": 6.229894546574795
+        },
+        "MedTR48": {
+          "lower_VU": 31.07576181752482,
+          "upper_VU": 31.07576181752482
+        },
+        "Q80TR7d": {
+          "lower_VU": 14.696880035154786,
+          "upper_VU": 14.696880035154786
+        },
+        "GeoATRMed": {
+          "lower_VU": 10.105228641214465,
+          "upper_VU": 10.105228641214465
+        }
+      }
+    },
+    {
+      "id": 52896,
+      "symbol": "OPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 0.0,
+          "upper_VU": 1.1386234471568943
+        },
+        "ATR42": {
+          "lower_VU": 0.0,
+          "upper_VU": 2.0483638312272014
+        },
+        "STD48": {
+          "lower_VU": 0.0,
+          "upper_VU": 2.041365675847816
+        },
+        "MedTR48": {
+          "lower_VU": 0.0,
+          "upper_VU": 10.19751912460101
+        },
+        "Q80TR7d": {
+          "lower_VU": 0.0,
+          "upper_VU": 4.815087742889782
+        },
+        "GeoATRMed": {
+          "lower_VU": 0.0,
+          "upper_VU": 3.407511464118875
+        }
+      }
+    },
+    {
+      "id": 52891,
+      "symbol": "DOTUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.6111383963903396,
+          "upper_VU": 2.6111383963903396
+        },
+        "ATR42": {
+          "lower_VU": 2.7073220268288116,
+          "upper_VU": 2.7073220268288116
+        },
+        "STD48": {
+          "lower_VU": 4.154487963280439,
+          "upper_VU": 4.154487963280439
+        },
+        "MedTR48": {
+          "lower_VU": 3.0645173340748775,
+          "upper_VU": 3.0645173340748775
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.3566482287866266,
+          "upper_VU": 1.3566482287866266
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.8287592469856238,
+          "upper_VU": 2.8287592469856238
+        }
+      }
+    },
+    {
+      "id": 52898,
+      "symbol": "OPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 0.45492741883238325,
+          "upper_VU": 0.45492741883238325
+        },
+        "ATR42": {
+          "lower_VU": 0.6276541188871634,
+          "upper_VU": 0.6276541188871634
+        },
+        "STD48": {
+          "lower_VU": 0.6665417461492282,
+          "upper_VU": 0.6665417461492282
+        },
+        "MedTR48": {
+          "lower_VU": 1.2772550558127909,
+          "upper_VU": 1.2772550558127909
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.8170932372374666,
+          "upper_VU": 1.8170932372374666
+        },
+        "GeoATRMed": {
+          "lower_VU": 0.7622718319153112,
+          "upper_VU": 0.7622718319153112
+        }
+      }
+    },
+    {
+      "id": 52903,
+      "symbol": "1000PEPEUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 4.045342042010343,
+          "upper_VU": 4.045342042010343
+        },
+        "ATR42": {
+          "lower_VU": 3.478328719688578,
+          "upper_VU": 3.478328719688578
+        },
+        "STD48": {
+          "lower_VU": 5.270586319403004,
+          "upper_VU": 5.270586319403004
+        },
+        "MedTR48": {
+          "lower_VU": 3.858950690904569,
+          "upper_VU": 3.858950690904569
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.629745712596081,
+          "upper_VU": 1.629745712596081
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.9510473887263253,
+          "upper_VU": 3.9510473887263253
+        }
+      }
+    },
+    {
+      "id": 52905,
+      "symbol": "OPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.4500951897319467,
+          "upper_VU": 1.4500951897319467
+        },
+        "ATR42": {
+          "lower_VU": 1.1069242750265231,
+          "upper_VU": 1.1069242750265231
+        },
+        "STD48": {
+          "lower_VU": 2.2132991267521764,
+          "upper_VU": 2.2132991267521764
+        },
+        "MedTR48": {
+          "lower_VU": 1.636877483386174,
+          "upper_VU": 1.636877483386174
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.9382892742886744,
+          "upper_VU": 1.9382892742886744
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.540658354353367,
+          "upper_VU": 1.540658354353367
+        }
+      }
+    },
+    {
+      "id": 52906,
+      "symbol": "OPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.273031314817521,
+          "upper_VU": 1.273031314817521
+        },
+        "ATR42": {
+          "lower_VU": 1.0279149526549012,
+          "upper_VU": 1.0279149526549012
+        },
+        "STD48": {
+          "lower_VU": 2.087616888618958,
+          "upper_VU": 2.087616888618958
+        },
+        "MedTR48": {
+          "lower_VU": 1.482825753315025,
+          "upper_VU": 1.482825753315025
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.735805077719665,
+          "upper_VU": 1.735805077719665
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.3739299903517308,
+          "upper_VU": 1.3739299903517308
+        }
+      }
+    },
+    {
+      "id": 52909,
+      "symbol": "OPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.2436634458967353,
+          "upper_VU": 1.2436634458967353
+        },
+        "ATR42": {
+          "lower_VU": 1.0464009504298257,
+          "upper_VU": 1.0464009504298257
+        },
+        "STD48": {
+          "lower_VU": 1.9660801105145678,
+          "upper_VU": 1.9660801105145678
+        },
+        "MedTR48": {
+          "lower_VU": 1.42463061322794,
+          "upper_VU": 1.42463061322794
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.6794504704007607,
+          "upper_VU": 1.6794504704007607
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.3310751359622937,
+          "upper_VU": 1.3310751359622937
+        }
+      }
+    },
+    {
+      "id": 52910,
+      "symbol": "OPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.2867418022590915,
+          "upper_VU": 1.2867418022590915
+        },
+        "ATR42": {
+          "lower_VU": 1.146510012866585,
+          "upper_VU": 1.146510012866585
+        },
+        "STD48": {
+          "lower_VU": 2.054031925604226,
+          "upper_VU": 2.054031925604226
+        },
+        "MedTR48": {
+          "lower_VU": 1.5187517465405564,
+          "upper_VU": 1.5187517465405564
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.8283049118204793,
+          "upper_VU": 1.8283049118204793
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.397941829808286,
+          "upper_VU": 1.397941829808286
+        }
+      }
+    },
+    {
+      "id": 52908,
+      "symbol": "LINKUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.9856024976276945,
+          "upper_VU": 1.9856024976276945
+        },
+        "ATR42": {
+          "lower_VU": 2.2412026753171426,
+          "upper_VU": 2.2412026753171426
+        },
+        "STD48": {
+          "lower_VU": 3.370422199878665,
+          "upper_VU": 3.370422199878665
+        },
+        "MedTR48": {
+          "lower_VU": 2.5046605832357365,
+          "upper_VU": 2.5046605832357365
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.2010617718420376,
+          "upper_VU": 1.2010617718420376
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.230080785483458,
+          "upper_VU": 2.230080785483458
+        }
+      }
+    },
+    {
+      "id": 52927,
+      "symbol": "1000PEPEUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.1537251411326985,
+          "upper_VU": 3.1537251411326985
+        },
+        "ATR42": {
+          "lower_VU": 3.066703324176305,
+          "upper_VU": 3.066703324176305
+        },
+        "STD48": {
+          "lower_VU": 4.918740114763666,
+          "upper_VU": 4.918740114763666
+        },
+        "MedTR48": {
+          "lower_VU": 3.154360835653624,
+          "upper_VU": 3.154360835653624
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.5001338224412328,
+          "upper_VU": 1.5001338224412328
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.154042972377704,
+          "upper_VU": 3.154042972377704
+        }
+      }
+    },
+    {
+      "id": 52955,
+      "symbol": "OPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.2322057988525073,
+          "upper_VU": 3.2322057988525073
+        },
+        "ATR42": {
+          "lower_VU": 2.380165097227625,
+          "upper_VU": 2.380165097227625
+        },
+        "STD48": {
+          "lower_VU": 3.7479956486537884,
+          "upper_VU": 3.7479956486537884
+        },
+        "MedTR48": {
+          "lower_VU": 2.914547353032138,
+          "upper_VU": 2.914547353032138
+        },
+        "Q80TR7d": {
+          "lower_VU": 3.0190438432836006,
+          "upper_VU": 3.0190438432836006
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.069269759323983,
+          "upper_VU": 3.069269759323983
+        }
+      }
+    },
+    {
+      "id": 52961,
+      "symbol": "ARBUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 9.15779044613158,
+          "upper_VU": 9.15779044613158
+        },
+        "ATR42": {
+          "lower_VU": 8.526201399401108,
+          "upper_VU": 8.526201399401108
+        },
+        "STD48": {
+          "lower_VU": 12.04487538121906,
+          "upper_VU": 12.04487538121906
+        },
+        "MedTR48": {
+          "lower_VU": 8.668548579107155,
+          "upper_VU": 8.668548579107155
+        },
+        "Q80TR7d": {
+          "lower_VU": 3.7207247511196284,
+          "upper_VU": 3.7207247511196284
+        },
+        "GeoATRMed": {
+          "lower_VU": 8.909812083291937,
+          "upper_VU": 8.909812083291937
+        }
+      }
+    },
+    {
+      "id": 52974,
+      "symbol": "LINKUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.7079788148861494,
+          "upper_VU": 1.7079788148861494
+        },
+        "ATR42": {
+          "lower_VU": 1.9846632926390009,
+          "upper_VU": 1.9846632926390009
+        },
+        "STD48": {
+          "lower_VU": 2.4863757883874738,
+          "upper_VU": 2.4863757883874738
+        },
+        "MedTR48": {
+          "lower_VU": 2.0286663113251104,
+          "upper_VU": 2.0286663113251104
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.5912441207426604,
+          "upper_VU": 1.5912441207426604
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.86142931163569,
+          "upper_VU": 1.86142931163569
+        }
+      }
+    },
+    {
+      "id": 52982,
+      "symbol": "LINKUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.423469829230046,
+          "upper_VU": 2.423469829230046
+        },
+        "ATR42": {
+          "lower_VU": 2.69630862021006,
+          "upper_VU": 2.69630862021006
+        },
+        "STD48": {
+          "lower_VU": 3.7064597451999433,
+          "upper_VU": 3.7064597451999433
+        },
+        "MedTR48": {
+          "lower_VU": 2.90860887153505,
+          "upper_VU": 2.90860887153505
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.207042817983835,
+          "upper_VU": 2.207042817983835
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.6549813267132487,
+          "upper_VU": 2.6549813267132487
+        }
+      }
+    },
+    {
+      "id": 52984,
+      "symbol": "ADAUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.491242906428458,
+          "upper_VU": 2.491242906428458
+        },
+        "ATR42": {
+          "lower_VU": 2.772378978024344,
+          "upper_VU": 2.772378978024344
+        },
+        "STD48": {
+          "lower_VU": 4.4712665254674135,
+          "upper_VU": 4.4712665254674135
+        },
+        "MedTR48": {
+          "lower_VU": 3.3285866838469325,
+          "upper_VU": 3.3285866838469325
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.7912218268089988,
+          "upper_VU": 1.7912218268089988
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.879638512828632,
+          "upper_VU": 2.879638512828632
+        }
+      }
+    },
+    {
+      "id": 53003,
+      "symbol": "LINKUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.6942847913395027,
+          "upper_VU": 1.6942847913395027
+        },
+        "ATR42": {
+          "lower_VU": 1.8552576116315131,
+          "upper_VU": 1.8552576116315131
+        },
+        "STD48": {
+          "lower_VU": 2.297626481607897,
+          "upper_VU": 2.297626481607897
+        },
+        "MedTR48": {
+          "lower_VU": 1.998704172168062,
+          "upper_VU": 1.998704172168062
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.5673643113158997,
+          "upper_VU": 1.5673643113158997
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.8402103361548534,
+          "upper_VU": 1.8402103361548534
+        }
+      }
+    },
+    {
+      "id": 53389,
+      "symbol": "ADAUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.8100916218326544,
+          "upper_VU": 1.8100916218326544
+        },
+        "ATR42": {
+          "lower_VU": 2.0214262459342827,
+          "upper_VU": 2.0214262459342827
+        },
+        "STD48": {
+          "lower_VU": 3.1124001109055612,
+          "upper_VU": 3.1124001109055612
+        },
+        "MedTR48": {
+          "lower_VU": 2.4814422057262213,
+          "upper_VU": 2.4814422057262213
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.3299752562743263,
+          "upper_VU": 1.3299752562743263
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.119348425022883,
+          "upper_VU": 2.119348425022883
+        }
+      }
+    },
+    {
+      "id": 53404,
+      "symbol": "OPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.690347517320124,
+          "upper_VU": 2.690347517320124
+        },
+        "ATR42": {
+          "lower_VU": 2.582530631412741,
+          "upper_VU": 2.582530631412741
+        },
+        "STD48": {
+          "lower_VU": 4.142861748646384,
+          "upper_VU": 4.142861748646384
+        },
+        "MedTR48": {
+          "lower_VU": 3.4191986184410195,
+          "upper_VU": 3.4191986184410195
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.8968675439450866,
+          "upper_VU": 2.8968675439450866
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.0329577172039826,
+          "upper_VU": 3.0329577172039826
+        }
+      }
+    },
+    {
+      "id": 53408,
+      "symbol": "LINKUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.439693283752117,
+          "upper_VU": 1.439693283752117
+        },
+        "ATR42": {
+          "lower_VU": 1.514123062332075,
+          "upper_VU": 1.514123062332075
+        },
+        "STD48": {
+          "lower_VU": 1.784590059250098,
+          "upper_VU": 1.784590059250098
+        },
+        "MedTR48": {
+          "lower_VU": 1.5375028271596385,
+          "upper_VU": 1.5375028271596385
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.3213371496418318,
+          "upper_VU": 1.3213371496418318
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.487794506647885,
+          "upper_VU": 1.487794506647885
+        }
+      }
+    },
+    {
+      "id": 53409,
+      "symbol": "OPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 0.9490772214892307,
+          "upper_VU": 0.9490772214892307
+        },
+        "ATR42": {
+          "lower_VU": 1.0703424535564472,
+          "upper_VU": 1.0703424535564472
+        },
+        "STD48": {
+          "lower_VU": 1.5242216884848112,
+          "upper_VU": 1.5242216884848112
+        },
+        "MedTR48": {
+          "lower_VU": 1.3877585616453751,
+          "upper_VU": 1.3877585616453751
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.3039284781053762,
+          "upper_VU": 1.3039284781053762
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.1476454329557906,
+          "upper_VU": 1.1476454329557906
+        }
+      }
+    },
+    {
+      "id": 53405,
+      "symbol": "1000PEPEUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.2841179399150158,
+          "upper_VU": 3.2841179399150158
+        },
+        "ATR42": {
+          "lower_VU": 3.9454879966927945,
+          "upper_VU": 3.9454879966927945
+        },
+        "STD48": {
+          "lower_VU": 4.634208121462596,
+          "upper_VU": 4.634208121462596
+        },
+        "MedTR48": {
+          "lower_VU": 4.185387707538771,
+          "upper_VU": 4.185387707538771
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.8136125409998143,
+          "upper_VU": 2.8136125409998143
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.707466366108782,
+          "upper_VU": 3.707466366108782
+        }
+      }
+    },
+    {
+      "id": 54538,
+      "symbol": "APTUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.2003136821393428,
+          "upper_VU": 2.2003136821393428
+        },
+        "ATR42": {
+          "lower_VU": 2.298010790278708,
+          "upper_VU": 2.298010790278708
+        },
+        "STD48": {
+          "lower_VU": 2.4255986679618564,
+          "upper_VU": 2.4255986679618564
+        },
+        "MedTR48": {
+          "lower_VU": 2.5729758729184193,
+          "upper_VU": 2.5729758729184193
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.7678814456373753,
+          "upper_VU": 1.7678814456373753
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.379360001554371,
+          "upper_VU": 2.379360001554371
+        }
+      }
+    },
+    {
+      "id": 54448,
+      "symbol": "AVAXUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.683746358224436,
+          "upper_VU": 1.683746358224436
+        },
+        "ATR42": {
+          "lower_VU": 1.963337429254734,
+          "upper_VU": 1.963337429254734
+        },
+        "STD48": {
+          "lower_VU": 2.0093680293706018,
+          "upper_VU": 2.0093680293706018
+        },
+        "MedTR48": {
+          "lower_VU": 2.2069254655512913,
+          "upper_VU": 2.2069254655512913
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.6184880653705231,
+          "upper_VU": 1.6184880653705231
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.9276676880351435,
+          "upper_VU": 1.9276676880351435
+        }
+      }
+    },
+    {
+      "id": 54505,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.7855871612525314,
+          "upper_VU": 1.7855871612525314
+        },
+        "ATR42": {
+          "lower_VU": 2.171323076501936,
+          "upper_VU": 2.171323076501936
+        },
+        "STD48": {
+          "lower_VU": 2.2400828376622894,
+          "upper_VU": 2.2400828376622894
+        },
+        "MedTR48": {
+          "lower_VU": 2.7402418699103426,
+          "upper_VU": 2.7402418699103426
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.798864223613305,
+          "upper_VU": 1.798864223613305
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.211999254438965,
+          "upper_VU": 2.211999254438965
+        }
+      }
+    },
+    {
+      "id": 54544,
+      "symbol": "1000PEPEUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.2497501417431183,
+          "upper_VU": 2.2497501417431183
+        },
+        "ATR42": {
+          "lower_VU": 1.971430722956364,
+          "upper_VU": 1.971430722956364
+        },
+        "STD48": {
+          "lower_VU": 2.388504110664082,
+          "upper_VU": 2.388504110664082
+        },
+        "MedTR48": {
+          "lower_VU": 2.105113192755804,
+          "upper_VU": 2.105113192755804
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.6045552213150078,
+          "upper_VU": 1.6045552213150078
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.1762303884900787,
+          "upper_VU": 2.1762303884900787
+        }
+      }
+    },
+    {
+      "id": 54863,
+      "symbol": "XRPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.2745578164802858,
+          "upper_VU": 3.2745578164802858
+        },
+        "ATR42": {
+          "lower_VU": 2.8727001971796837,
+          "upper_VU": 2.8727001971796837
+        },
+        "STD48": {
+          "lower_VU": 5.494915883667122,
+          "upper_VU": 5.494915883667122
+        },
+        "MedTR48": {
+          "lower_VU": 3.3663376651591994,
+          "upper_VU": 3.3663376651591994
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.9066916545547767,
+          "upper_VU": 1.9066916545547767
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.320130617062987,
+          "upper_VU": 3.320130617062987
+        }
+      }
+    },
+    {
+      "id": 54861,
+      "symbol": "LINKUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.3868762994158215,
+          "upper_VU": 2.3868762994158215
+        },
+        "ATR42": {
+          "lower_VU": 1.8933461303102237,
+          "upper_VU": 1.8933461303102237
+        },
+        "STD48": {
+          "lower_VU": 3.9871299284724535,
+          "upper_VU": 3.9871299284724535
+        },
+        "MedTR48": {
+          "lower_VU": 2.475127203891152,
+          "upper_VU": 2.475127203891152
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.400384615384597,
+          "upper_VU": 1.400384615384597
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.430601255041053,
+          "upper_VU": 2.430601255041053
+        }
+      }
+    },
+    {
+      "id": 54869,
+      "symbol": "LTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.719234979156083,
+          "upper_VU": 3.719234979156083
+        },
+        "ATR42": {
+          "lower_VU": 3.1729826350790704,
+          "upper_VU": 3.1729826350790704
+        },
+        "STD48": {
+          "lower_VU": 5.199207328579606,
+          "upper_VU": 5.199207328579606
+        },
+        "MedTR48": {
+          "lower_VU": 3.57745044742022,
+          "upper_VU": 3.57745044742022
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.10048101409089,
+          "upper_VU": 2.10048101409089
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.6476538816399318,
+          "upper_VU": 3.6476538816399318
+        }
+      }
+    },
+    {
+      "id": 54859,
+      "symbol": "ADAUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.816663607710277,
+          "upper_VU": 3.816663607710277
+        },
+        "ATR42": {
+          "lower_VU": 3.3123204722848576,
+          "upper_VU": 3.3123204722848576
+        },
+        "STD48": {
+          "lower_VU": 6.361303501329452,
+          "upper_VU": 6.361303501329452
+        },
+        "MedTR48": {
+          "lower_VU": 3.381398876061278,
+          "upper_VU": 3.381398876061278
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.3232347950926675,
+          "upper_VU": 2.3232347950926675
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.592445132972181,
+          "upper_VU": 3.592445132972181
+        }
+      }
+    },
+    {
+      "id": 54862,
+      "symbol": "APTUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.2493885430076843,
+          "upper_VU": 2.2493885430076843
+        },
+        "ATR42": {
+          "lower_VU": 2.2966819849307853,
+          "upper_VU": 2.2966819849307853
+        },
+        "STD48": {
+          "lower_VU": 3.260552952775364,
+          "upper_VU": 3.260552952775364
+        },
+        "MedTR48": {
+          "lower_VU": 2.6130404817545854,
+          "upper_VU": 2.6130404817545854
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.882352941176515,
+          "upper_VU": 1.882352941176515
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.424405766796071,
+          "upper_VU": 2.424405766796071
+        }
+      }
+    },
+    {
+      "id": 54874,
+      "symbol": "LTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 5.021545813882287,
+          "upper_VU": 5.021545813882287
+        },
+        "ATR42": {
+          "lower_VU": 4.1657787233516625,
+          "upper_VU": 4.1657787233516625
+        },
+        "STD48": {
+          "lower_VU": 6.811628680174135,
+          "upper_VU": 6.811628680174135
+        },
+        "MedTR48": {
+          "lower_VU": 4.580480024568881,
+          "upper_VU": 4.580480024568881
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.6897742063267844,
+          "upper_VU": 2.6897742063267844
+        },
+        "GeoATRMed": {
+          "lower_VU": 4.795945192862956,
+          "upper_VU": 4.795945192862956
+        }
+      }
+    },
+    {
+      "id": 54873,
+      "symbol": "DOTUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 4.6235158336064615,
+          "upper_VU": 4.6235158336064615
+        },
+        "ATR42": {
+          "lower_VU": 3.9721408916008913,
+          "upper_VU": 3.9721408916008913
+        },
+        "STD48": {
+          "lower_VU": 7.267406193174668,
+          "upper_VU": 7.267406193174668
+        },
+        "MedTR48": {
+          "lower_VU": 4.449284452503422,
+          "upper_VU": 4.449284452503422
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.729889282723368,
+          "upper_VU": 2.729889282723368
+        },
+        "GeoATRMed": {
+          "lower_VU": 4.5355635939063434,
+          "upper_VU": 4.5355635939063434
+        }
+      }
+    },
+    {
+      "id": 54879,
+      "symbol": "LINKUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.270414498291253,
+          "upper_VU": 3.270414498291253
+        },
+        "ATR42": {
+          "lower_VU": 2.980121860671163,
+          "upper_VU": 2.980121860671163
+        },
+        "STD48": {
+          "lower_VU": 6.336816407431346,
+          "upper_VU": 6.336816407431346
+        },
+        "MedTR48": {
+          "lower_VU": 4.0607534805147365,
+          "upper_VU": 4.0607534805147365
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.2878057692307308,
+          "upper_VU": 2.2878057692307308
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.644221049368721,
+          "upper_VU": 3.644221049368721
+        }
+      }
+    },
+    {
+      "id": 54867,
+      "symbol": "SUIUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 4.202350111759456,
+          "upper_VU": 4.202350111759456
+        },
+        "ATR42": {
+          "lower_VU": 3.621636617036287,
+          "upper_VU": 3.621636617036287
+        },
+        "STD48": {
+          "lower_VU": 6.1407982994693615,
+          "upper_VU": 6.1407982994693615
+        },
+        "MedTR48": {
+          "lower_VU": 3.8364271488157127,
+          "upper_VU": 3.8364271488157127
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.4003432492232415,
+          "upper_VU": 2.4003432492232415
+        },
+        "GeoATRMed": {
+          "lower_VU": 4.015222292424508,
+          "upper_VU": 4.015222292424508
+        }
+      }
+    },
+    {
+      "id": 54880,
+      "symbol": "AVAXUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.6096291195383,
+          "upper_VU": 3.6096291195383
+        },
+        "ATR42": {
+          "lower_VU": 3.7458231491752825,
+          "upper_VU": 3.7458231491752825
+        },
+        "STD48": {
+          "lower_VU": 5.968617672855554,
+          "upper_VU": 5.968617672855554
+        },
+        "MedTR48": {
+          "lower_VU": 4.48565663454551,
+          "upper_VU": 4.48565663454551
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.9533798077351325,
+          "upper_VU": 2.9533798077351325
+        },
+        "GeoATRMed": {
+          "lower_VU": 4.023873358880178,
+          "upper_VU": 4.023873358880178
+        }
+      }
+    },
+    {
+      "id": 54889,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.507207371475449,
+          "upper_VU": 1.507207371475449
+        },
+        "ATR42": {
+          "lower_VU": 1.3540971066666183,
+          "upper_VU": 1.3540971066666183
+        },
+        "STD48": {
+          "lower_VU": 1.916313918076776,
+          "upper_VU": 1.916313918076776
+        },
+        "MedTR48": {
+          "lower_VU": 1.853610174867776,
+          "upper_VU": 1.853610174867776
+        },
+        "Q80TR7d": {
+          "lower_VU": 0.9274647198726046,
+          "upper_VU": 0.9274647198726046
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.6714589194480995,
+          "upper_VU": 1.6714589194480995
+        }
+      }
+    },
+    {
+      "id": 54960,
+      "symbol": "LINKUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.9752733007890462,
+          "upper_VU": 1.9752733007890462
+        },
+        "ATR42": {
+          "lower_VU": 1.696760360148584,
+          "upper_VU": 1.696760360148584
+        },
+        "STD48": {
+          "lower_VU": 2.817460369899509,
+          "upper_VU": 2.817460369899509
+        },
+        "MedTR48": {
+          "lower_VU": 2.297102370635801,
+          "upper_VU": 2.297102370635801
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.2588355905681627,
+          "upper_VU": 1.2588355905681627
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.1301185370528373,
+          "upper_VU": 2.1301185370528373
+        }
+      }
+    },
+    {
+      "id": 54864,
+      "symbol": "1000PEPEUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.9907381782289764,
+          "upper_VU": 1.9907381782289764
+        },
+        "ATR42": {
+          "lower_VU": 1.72843848522015,
+          "upper_VU": 1.72843848522015
+        },
+        "STD48": {
+          "lower_VU": 2.9908748875155333,
+          "upper_VU": 2.9908748875155333
+        },
+        "MedTR48": {
+          "lower_VU": 1.8718849973390475,
+          "upper_VU": 1.8718849973390475
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.3383610282630078,
+          "upper_VU": 1.3383610282630078
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.9303970911335544,
+          "upper_VU": 1.9303970911335544
+        }
+      }
+    },
+    {
+      "id": 55860,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.265396824718402,
+          "upper_VU": 2.265396824718402
+        },
+        "ATR42": {
+          "lower_VU": 2.269777228186141,
+          "upper_VU": 2.269777228186141
+        },
+        "STD48": {
+          "lower_VU": 2.7937623746746407,
+          "upper_VU": 2.7937623746746407
+        },
+        "MedTR48": {
+          "lower_VU": 3.2522947186449596,
+          "upper_VU": 3.2522947186449596
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.5573193787972202,
+          "upper_VU": 1.5573193787972202
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.714357774624915,
+          "upper_VU": 2.714357774624915
+        }
+      }
+    },
+    {
+      "id": 55890,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.891866015348967,
+          "upper_VU": 2.891866015348967
+        },
+        "ATR42": {
+          "lower_VU": 2.9492515460122743,
+          "upper_VU": 2.9492515460122743
+        },
+        "STD48": {
+          "lower_VU": 3.649409381032184,
+          "upper_VU": 3.649409381032184
+        },
+        "MedTR48": {
+          "lower_VU": 4.239331691490753,
+          "upper_VU": 4.239331691490753
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.044663674678589,
+          "upper_VU": 2.044663674678589
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.501368196350387,
+          "upper_VU": 3.501368196350387
+        }
+      }
+    },
+    {
+      "id": 55925,
+      "symbol": "DOTUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.271551516307094,
+          "upper_VU": 2.271551516307094
+        },
+        "ATR42": {
+          "lower_VU": 2.842303612726131,
+          "upper_VU": 2.842303612726131
+        },
+        "STD48": {
+          "lower_VU": 3.7655360277735372,
+          "upper_VU": 3.7655360277735372
+        },
+        "MedTR48": {
+          "lower_VU": 3.6398824440239856,
+          "upper_VU": 3.6398824440239856
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.568844060198456,
+          "upper_VU": 2.568844060198456
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.875444397810929,
+          "upper_VU": 2.875444397810929
+        }
+      }
+    },
+    {
+      "id": 55943,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.3031791630899248,
+          "upper_VU": 1.3031791630899248
+        },
+        "ATR42": {
+          "lower_VU": 1.5339525107099656,
+          "upper_VU": 1.5339525107099656
+        },
+        "STD48": {
+          "lower_VU": 1.9957494695143667,
+          "upper_VU": 1.9957494695143667
+        },
+        "MedTR48": {
+          "lower_VU": 2.3168556293490363,
+          "upper_VU": 2.3168556293490363
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.177587009230013,
+          "upper_VU": 1.177587009230013
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.737606969384981,
+          "upper_VU": 1.737606969384981
+        }
+      }
+    },
+    {
+      "id": 55958,
+      "symbol": "AVAXUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.4578730879670034,
+          "upper_VU": 1.4578730879670034
+        },
+        "ATR42": {
+          "lower_VU": 1.798320234815208,
+          "upper_VU": 1.798320234815208
+        },
+        "STD48": {
+          "lower_VU": 2.6790782133313704,
+          "upper_VU": 2.6790782133313704
+        },
+        "MedTR48": {
+          "lower_VU": 2.4779101641648693,
+          "upper_VU": 2.4779101641648693
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.7106338728948887,
+          "upper_VU": 1.7106338728948887
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.9006521361721778,
+          "upper_VU": 1.9006521361721778
+        }
+      }
+    },
+    {
+      "id": 55965,
+      "symbol": "LINKUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.5802231772909026,
+          "upper_VU": 1.5802231772909026
+        },
+        "ATR42": {
+          "lower_VU": 1.761538733747653,
+          "upper_VU": 1.761538733747653
+        },
+        "STD48": {
+          "lower_VU": 2.7935160978048703,
+          "upper_VU": 2.7935160978048703
+        },
+        "MedTR48": {
+          "lower_VU": 2.7000883993829747,
+          "upper_VU": 2.7000883993829747
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.5475388567922403,
+          "upper_VU": 1.5475388567922403
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.065609418413673,
+          "upper_VU": 2.065609418413673
+        }
+      }
+    },
+    {
+      "id": 56319,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.0507505611632273,
+          "upper_VU": 3.0507505611632273
+        },
+        "ATR42": {
+          "lower_VU": 3.2232512339311827,
+          "upper_VU": 3.2232512339311827
+        },
+        "STD48": {
+          "lower_VU": 5.462548432715766,
+          "upper_VU": 5.462548432715766
+        },
+        "MedTR48": {
+          "lower_VU": 4.814965999782057,
+          "upper_VU": 4.814965999782057
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.4377268805892864,
+          "upper_VU": 2.4377268805892864
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.8326570712518713,
+          "upper_VU": 3.8326570712518713
+        }
+      }
+    },
+    {
+      "id": 56348,
+      "symbol": "SOLUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.034879246414199,
+          "upper_VU": 2.034879246414199
+        },
+        "ATR42": {
+          "lower_VU": 2.1969517267294285,
+          "upper_VU": 2.1969517267294285
+        },
+        "STD48": {
+          "lower_VU": 3.645082278984969,
+          "upper_VU": 3.645082278984969
+        },
+        "MedTR48": {
+          "lower_VU": 2.975971496676704,
+          "upper_VU": 2.975971496676704
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.7046961325966823,
+          "upper_VU": 1.7046961325966823
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.460841855241337,
+          "upper_VU": 2.460841855241337
+        }
+      }
+    },
+    {
+      "id": 56313,
+      "symbol": "XRPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.8150400240834559,
+          "upper_VU": 1.8150400240834559
+        },
+        "ATR42": {
+          "lower_VU": 1.9842151272252933,
+          "upper_VU": 1.9842151272252933
+        },
+        "STD48": {
+          "lower_VU": 3.6253896602086586,
+          "upper_VU": 3.6253896602086586
+        },
+        "MedTR48": {
+          "lower_VU": 2.7914835325094787,
+          "upper_VU": 2.7914835325094787
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.5478935858149534,
+          "upper_VU": 1.5478935858149534
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.250922996922501,
+          "upper_VU": 2.250922996922501
+        }
+      }
+    },
+    {
+      "id": 56311,
+      "symbol": "ADAUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.7848935535237638,
+          "upper_VU": 1.7848935535237638
+        },
+        "ATR42": {
+          "lower_VU": 1.9781486440546223,
+          "upper_VU": 1.9781486440546223
+        },
+        "STD48": {
+          "lower_VU": 3.484534487238436,
+          "upper_VU": 3.484534487238436
+        },
+        "MedTR48": {
+          "lower_VU": 2.4546979865771412,
+          "upper_VU": 2.4546979865771412
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.664429530201334,
+          "upper_VU": 1.664429530201334
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.0931733354142708,
+          "upper_VU": 2.0931733354142708
+        }
+      }
+    },
+    {
+      "id": 56352,
+      "symbol": "AVAXUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.9038701087026113,
+          "upper_VU": 1.9038701087026113
+        },
+        "ATR42": {
+          "lower_VU": 2.1699732434887817,
+          "upper_VU": 2.1699732434887817
+        },
+        "STD48": {
+          "lower_VU": 3.5583819176805194,
+          "upper_VU": 3.5583819176805194
+        },
+        "MedTR48": {
+          "lower_VU": 2.8033533424046366,
+          "upper_VU": 2.8033533424046366
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.062610770574082,
+          "upper_VU": 2.062610770574082
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.3102425484644993,
+          "upper_VU": 2.3102425484644993
+        }
+      }
+    },
+    {
+      "id": 56312,
+      "symbol": "OPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.1596149682668604,
+          "upper_VU": 2.1596149682668604
+        },
+        "ATR42": {
+          "lower_VU": 2.0459369428969643,
+          "upper_VU": 2.0459369428969643
+        },
+        "STD48": {
+          "lower_VU": 3.4488948301254587,
+          "upper_VU": 3.4488948301254587
+        },
+        "MedTR48": {
+          "lower_VU": 2.9498726344161432,
+          "upper_VU": 2.9498726344161432
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.9840411144171186,
+          "upper_VU": 1.9840411144171186
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.524002594247062,
+          "upper_VU": 2.524002594247062
+        }
+      }
+    },
+    {
+      "id": 56593,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.0076774832612172,
+          "upper_VU": 1.0076774832612172
+        },
+        "ATR42": {
+          "lower_VU": 1.272973279128344,
+          "upper_VU": 1.272973279128344
+        },
+        "STD48": {
+          "lower_VU": 1.6932353741778519,
+          "upper_VU": 1.6932353741778519
+        },
+        "MedTR48": {
+          "lower_VU": 1.7492352629579884,
+          "upper_VU": 1.7492352629579884
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.1141521708120818,
+          "upper_VU": 1.1141521708120818
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.3276539411342396,
+          "upper_VU": 1.3276539411342396
+        }
+      }
+    },
+    {
+      "id": 56590,
+      "symbol": "ADAUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.4474156028493705,
+          "upper_VU": 1.4474156028493705
+        },
+        "ATR42": {
+          "lower_VU": 1.7108612217271053,
+          "upper_VU": 1.7108612217271053
+        },
+        "STD48": {
+          "lower_VU": 2.481751215778487,
+          "upper_VU": 2.481751215778487
+        },
+        "MedTR48": {
+          "lower_VU": 2.2256730030397507,
+          "upper_VU": 2.2256730030397507
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.555439330543909,
+          "upper_VU": 1.555439330543909
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.7948464645869713,
+          "upper_VU": 1.7948464645869713
+        }
+      }
+    },
+    {
+      "id": 56601,
+      "symbol": "OPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.2405062317739097,
+          "upper_VU": 2.2405062317739097
+        },
+        "ATR42": {
+          "lower_VU": 2.2330252721437134,
+          "upper_VU": 2.2330252721437134
+        },
+        "STD48": {
+          "lower_VU": 3.18038520391331,
+          "upper_VU": 3.18038520391331
+        },
+        "MedTR48": {
+          "lower_VU": 2.599369132079298,
+          "upper_VU": 2.599369132079298
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.123254139668854,
+          "upper_VU": 2.123254139668854
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.4132763495100193,
+          "upper_VU": 2.4132763495100193
+        }
+      }
+    },
+    {
+      "id": 56603,
+      "symbol": "1000PEPEUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.6729373554368354,
+          "upper_VU": 1.6729373554368354
+        },
+        "ATR42": {
+          "lower_VU": 1.6797428422621576,
+          "upper_VU": 1.6797428422621576
+        },
+        "STD48": {
+          "lower_VU": 2.0772349881053276,
+          "upper_VU": 2.0772349881053276
+        },
+        "MedTR48": {
+          "lower_VU": 1.8428055432234451,
+          "upper_VU": 1.8428055432234451
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.355418577981661,
+          "upper_VU": 1.355418577981661
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.755818393816562,
+          "upper_VU": 1.755818393816562
+        }
+      }
+    },
+    {
+      "id": 56689,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 0.9977334574741411,
+          "upper_VU": 0.9977334574741411
+        },
+        "ATR42": {
+          "lower_VU": 1.0722624683873268,
+          "upper_VU": 1.0722624683873268
+        },
+        "STD48": {
+          "lower_VU": 1.4558267560556948,
+          "upper_VU": 1.4558267560556948
+        },
+        "MedTR48": {
+          "lower_VU": 1.1191354464221874,
+          "upper_VU": 1.1191354464221874
+        },
+        "Q80TR7d": {
+          "lower_VU": 0.9296924850936887,
+          "upper_VU": 0.9296924850936887
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.05669242371689,
+          "upper_VU": 1.05669242371689
+        }
+      }
+    },
+    {
+      "id": 56641,
+      "symbol": "SOLUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.7960618317729315,
+          "upper_VU": 1.7960618317729315
+        },
+        "ATR42": {
+          "lower_VU": 1.8695109806375314,
+          "upper_VU": 1.8695109806375314
+        },
+        "STD48": {
+          "lower_VU": 2.696431627268499,
+          "upper_VU": 2.696431627268499
+        },
+        "MedTR48": {
+          "lower_VU": 1.8539599577891057,
+          "upper_VU": 1.8539599577891057
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.5670348105689775,
+          "upper_VU": 1.5670348105689775
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.8247812794470377,
+          "upper_VU": 1.8247812794470377
+        }
+      }
+    },
+    {
+      "id": 56691,
+      "symbol": "LINKUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.3626066813066622,
+          "upper_VU": 1.3626066813066622
+        },
+        "ATR42": {
+          "lower_VU": 1.3589866329218274,
+          "upper_VU": 1.3589866329218274
+        },
+        "STD48": {
+          "lower_VU": 1.6753803392663833,
+          "upper_VU": 1.6753803392663833
+        },
+        "MedTR48": {
+          "lower_VU": 1.4180541004504503,
+          "upper_VU": 1.4180541004504503
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.222043993385354,
+          "upper_VU": 1.222043993385354
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.3900539528119376,
+          "upper_VU": 1.3900539528119376
+        }
+      }
+    },
+    {
+      "id": 56672,
+      "symbol": "AVAXUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.9050978243045027,
+          "upper_VU": 1.9050978243045027
+        },
+        "ATR42": {
+          "lower_VU": 1.9132546757084388,
+          "upper_VU": 1.9132546757084388
+        },
+        "STD48": {
+          "lower_VU": 2.3366363517374173,
+          "upper_VU": 2.3366363517374173
+        },
+        "MedTR48": {
+          "lower_VU": 1.811482041773648,
+          "upper_VU": 1.811482041773648
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.805833516542084,
+          "upper_VU": 1.805833516542084
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.8577003247428403,
+          "upper_VU": 1.8577003247428403
+        }
+      }
+    },
+    {
+      "id": 56629,
+      "symbol": "1000PEPEUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.3635480201665877,
+          "upper_VU": 2.3635480201665877
+        },
+        "ATR42": {
+          "lower_VU": 2.441737405906604,
+          "upper_VU": 2.441737405906604
+        },
+        "STD48": {
+          "lower_VU": 3.0095974042502927,
+          "upper_VU": 3.0095974042502927
+        },
+        "MedTR48": {
+          "lower_VU": 2.5716435054858264,
+          "upper_VU": 2.5716435054858264
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.9846678023850082,
+          "upper_VU": 1.9846678023850082
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.465401167348894,
+          "upper_VU": 2.465401167348894
+        }
+      }
+    },
+    {
+      "id": 56811,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.1179509664680618,
+          "upper_VU": 1.1179509664680618
+        },
+        "ATR42": {
+          "lower_VU": 1.2118503752754983,
+          "upper_VU": 1.2118503752754983
+        },
+        "STD48": {
+          "lower_VU": 1.6225881949931542,
+          "upper_VU": 1.6225881949931542
+        },
+        "MedTR48": {
+          "lower_VU": 1.2750157990744433,
+          "upper_VU": 1.2750157990744433
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.0612608525419374,
+          "upper_VU": 1.0612608525419374
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.1939033230698883,
+          "upper_VU": 1.1939033230698883
+        }
+      }
+    },
+    {
+      "id": 56772,
+      "symbol": "LINKUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.8043964681036704,
+          "upper_VU": 1.8043964681036704
+        },
+        "ATR42": {
+          "lower_VU": 1.8391039100687174,
+          "upper_VU": 1.8391039100687174
+        },
+        "STD48": {
+          "lower_VU": 2.555476091973081,
+          "upper_VU": 2.555476091973081
+        },
+        "MedTR48": {
+          "lower_VU": 1.8761160420968337,
+          "upper_VU": 1.8761160420968337
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.6646515377109417,
+          "upper_VU": 1.6646515377109417
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.8399068346283634,
+          "upper_VU": 1.8399068346283634
+        }
+      }
+    },
+    {
+      "id": 56799,
+      "symbol": "AVAXUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.7391391880519533,
+          "upper_VU": 1.7391391880519533
+        },
+        "ATR42": {
+          "lower_VU": 1.7555966237752518,
+          "upper_VU": 1.7555966237752518
+        },
+        "STD48": {
+          "lower_VU": 2.337593783862011,
+          "upper_VU": 2.337593783862011
+        },
+        "MedTR48": {
+          "lower_VU": 1.6539907520450592,
+          "upper_VU": 1.6539907520450592
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.6534717715768934,
+          "upper_VU": 1.6534717715768934
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.6960306994736514,
+          "upper_VU": 1.6960306994736514
+        }
+      }
+    },
+    {
+      "id": 56826,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 0.9433868636947119,
+          "upper_VU": 0.9433868636947119
+        },
+        "ATR42": {
+          "lower_VU": 1.077871136498907,
+          "upper_VU": 1.077871136498907
+        },
+        "STD48": {
+          "lower_VU": 1.4101492673559628,
+          "upper_VU": 1.4101492673559628
+        },
+        "MedTR48": {
+          "lower_VU": 1.234097605950045,
+          "upper_VU": 1.234097605950045
+        },
+        "Q80TR7d": {
+          "lower_VU": 0.9854526059762366,
+          "upper_VU": 0.9854526059762366
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.0789955838511878,
+          "upper_VU": 1.0789955838511878
+        }
+      }
+    },
+    {
+      "id": 56830,
+      "symbol": "ARBUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.5052303497154935,
+          "upper_VU": 1.5052303497154935
+        },
+        "ATR42": {
+          "lower_VU": 1.6022108099662518,
+          "upper_VU": 1.6022108099662518
+        },
+        "STD48": {
+          "lower_VU": 2.3678123262408373,
+          "upper_VU": 2.3678123262408373
+        },
+        "MedTR48": {
+          "lower_VU": 1.6762327967082813,
+          "upper_VU": 1.6762327967082813
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.3218181760016399,
+          "upper_VU": 1.3218181760016399
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.588432081895158,
+          "upper_VU": 1.588432081895158
+        }
+      }
+    },
+    {
+      "id": 56798,
+      "symbol": "SUIUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.989908635529715,
+          "upper_VU": 1.989908635529715
+        },
+        "ATR42": {
+          "lower_VU": 2.0425044657119447,
+          "upper_VU": 2.0425044657119447
+        },
+        "STD48": {
+          "lower_VU": 2.8711214328301353,
+          "upper_VU": 2.8711214328301353
+        },
+        "MedTR48": {
+          "lower_VU": 1.9433845619904035,
+          "upper_VU": 1.9433845619904035
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.684788826310877,
+          "upper_VU": 1.684788826310877
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.9665090190639443,
+          "upper_VU": 1.9665090190639443
+        }
+      }
+    },
+    {
+      "id": 57273,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.7667920097821523,
+          "upper_VU": 1.7667920097821523
+        },
+        "ATR42": {
+          "lower_VU": 1.871410929674749,
+          "upper_VU": 1.871410929674749
+        },
+        "STD48": {
+          "lower_VU": 2.4035261662543426,
+          "upper_VU": 2.4035261662543426
+        },
+        "MedTR48": {
+          "lower_VU": 1.9802919964435723,
+          "upper_VU": 1.9802919964435723
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.6846467999006927,
+          "upper_VU": 1.6846467999006927
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.8704983497325118,
+          "upper_VU": 1.8704983497325118
+        }
+      }
+    },
+    {
+      "id": 57277,
+      "symbol": "ARBUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.0114237858560284,
+          "upper_VU": 2.0114237858560284
+        },
+        "ATR42": {
+          "lower_VU": 1.8287805381514415,
+          "upper_VU": 1.8287805381514415
+        },
+        "STD48": {
+          "lower_VU": 2.9789424177913113,
+          "upper_VU": 2.9789424177913113
+        },
+        "MedTR48": {
+          "lower_VU": 1.9890774504857132,
+          "upper_VU": 1.9890774504857132
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.4077917364969088,
+          "upper_VU": 1.4077917364969088
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.00021941191881,
+          "upper_VU": 2.00021941191881
+        }
+      }
+    },
+    {
+      "id": 57278,
+      "symbol": "LINKUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.572522854396516,
+          "upper_VU": 2.572522854396516
+        },
+        "ATR42": {
+          "lower_VU": 2.124399516959716,
+          "upper_VU": 2.124399516959716
+        },
+        "STD48": {
+          "lower_VU": 2.9359285877352828,
+          "upper_VU": 2.9359285877352828
+        },
+        "MedTR48": {
+          "lower_VU": 2.5053656319945072,
+          "upper_VU": 2.5053656319945072
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.6330773969741577,
+          "upper_VU": 1.6330773969741577
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.5387221878191872,
+          "upper_VU": 2.5387221878191872
+        }
+      }
+    },
+    {
+      "id": 57425,
+      "symbol": "LINKUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.287416252671511,
+          "upper_VU": 2.287416252671511
+        },
+        "ATR42": {
+          "lower_VU": 1.8573365174680099,
+          "upper_VU": 1.8573365174680099
+        },
+        "STD48": {
+          "lower_VU": 3.1789006721690245,
+          "upper_VU": 3.1789006721690245
+        },
+        "MedTR48": {
+          "lower_VU": 2.360321683972075,
+          "upper_VU": 2.360321683972075
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.3667501648592881,
+          "upper_VU": 1.3667501648592881
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.323583048107107,
+          "upper_VU": 2.323583048107107
+        }
+      }
+    },
+    {
+      "id": 57423,
+      "symbol": "ARBUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 3.304707392276025,
+          "upper_VU": 3.304707392276025
+        },
+        "ATR42": {
+          "lower_VU": 2.817601930535951,
+          "upper_VU": 2.817601930535951
+        },
+        "STD48": {
+          "lower_VU": 4.669975497731065,
+          "upper_VU": 4.669975497731065
+        },
+        "MedTR48": {
+          "lower_VU": 3.119093255411258,
+          "upper_VU": 3.119093255411258
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.9955994464407225,
+          "upper_VU": 1.9955994464407225
+        },
+        "GeoATRMed": {
+          "lower_VU": 3.2105592251749346,
+          "upper_VU": 3.2105592251749346
+        }
+      }
+    },
+    {
+      "id": 57842,
+      "symbol": "XRPUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.3713033244585207,
+          "upper_VU": 2.3713033244585207
+        },
+        "ATR42": {
+          "lower_VU": 1.9496014078327502,
+          "upper_VU": 1.9496014078327502
+        },
+        "STD48": {
+          "lower_VU": 3.7159657664086696,
+          "upper_VU": 3.7159657664086696
+        },
+        "MedTR48": {
+          "lower_VU": 2.3865773232133423,
+          "upper_VU": 2.3865773232133423
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.2724514266138538,
+          "upper_VU": 1.2724514266138538
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.3789280654557663,
+          "upper_VU": 2.3789280654557663
+        }
+      }
+    },
+    {
+      "id": 57999,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.138749148151505,
+          "upper_VU": 2.138749148151505
+        },
+        "ATR42": {
+          "lower_VU": 2.0198933625905378,
+          "upper_VU": 2.0198933625905378
+        },
+        "STD48": {
+          "lower_VU": 3.8546039181802665,
+          "upper_VU": 3.8546039181802665
+        },
+        "MedTR48": {
+          "lower_VU": 2.9792235172301815,
+          "upper_VU": 2.9792235172301815
+        },
+        "Q80TR7d": {
+          "lower_VU": 1.2985650127876984,
+          "upper_VU": 1.2985650127876984
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.524244789957777,
+          "upper_VU": 2.524244789957777
+        }
+      }
+    },
+    {
+      "id": 58015,
+      "symbol": "BTCUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 1.418707334256305,
+          "upper_VU": 1.418707334256305
+        },
+        "ATR42": {
+          "lower_VU": 1.3320873259863124,
+          "upper_VU": 1.3320873259863124
+        },
+        "STD48": {
+          "lower_VU": 2.4291608063629915,
+          "upper_VU": 2.4291608063629915
+        },
+        "MedTR48": {
+          "lower_VU": 1.8114760022224516,
+          "upper_VU": 1.8114760022224516
+        },
+        "Q80TR7d": {
+          "lower_VU": 0.8578371413793476,
+          "upper_VU": 0.8578371413793476
+        },
+        "GeoATRMed": {
+          "lower_VU": 1.6031076976242997,
+          "upper_VU": 1.6031076976242997
+        }
+      }
+    },
+    {
+      "id": 58030,
+      "symbol": "DOTUSDT",
+      "description": "Bounds from fully inside vs covering 1m candles; not recorded maximum tick penetration",
+      "bounds": {
+        "ATR14": {
+          "lower_VU": 2.5376991504146464,
+          "upper_VU": 2.5376991504146464
+        },
+        "ATR42": {
+          "lower_VU": 2.689754354648543,
+          "upper_VU": 2.689754354648543
+        },
+        "STD48": {
+          "lower_VU": 4.125451707579757,
+          "upper_VU": 4.125451707579757
+        },
+        "MedTR48": {
+          "lower_VU": 3.233285161135458,
+          "upper_VU": 3.233285161135458
+        },
+        "Q80TR7d": {
+          "lower_VU": 2.0050867058481447,
+          "upper_VU": 2.0050867058481447
+        },
+        "GeoATRMed": {
+          "lower_VU": 2.8644554467580283,
+          "upper_VU": 2.8644554467580283
+        }
+      }
+    }
+  ],
+  "liquidity_proxies": [
+    {
+      "id": 47268,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 176.61292123,
+      "wall_notional_usdt_db": 265522.9565,
+      "wall_div_typical5m_traded_turnover": 0.023525063061292706,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 47299,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 76.23545127,
+      "wall_notional_usdt_db": 174671.718,
+      "wall_div_typical5m_traded_turnover": 0.020459396876385646,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 47414,
+      "symbol": "ARBUSDT",
+      "wall_ratio_db": 34.18964125,
+      "wall_notional_usdt_db": 79828.867628,
+      "wall_div_typical5m_traded_turnover": 3.350034362914123,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 47393,
+      "symbol": "OPUSDT",
+      "wall_ratio_db": 6.23272243,
+      "wall_notional_usdt_db": 34214.672097,
+      "wall_div_typical5m_traded_turnover": 3.4990443458908147,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 47412,
+      "symbol": "DOTUSDT",
+      "wall_ratio_db": 14.69752923,
+      "wall_notional_usdt_db": 95745.04975,
+      "wall_div_typical5m_traded_turnover": 5.099161332964615,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 47437,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 66.37959573,
+      "wall_notional_usdt_db": 189163.7594,
+      "wall_div_typical5m_traded_turnover": 0.019511206100598314,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 47396,
+      "symbol": "APTUSDT",
+      "wall_ratio_db": 2.73776979,
+      "wall_notional_usdt_db": 19088.59125,
+      "wall_div_typical5m_traded_turnover": 1.7896522378773065,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 47407,
+      "symbol": "DOGEUSDT",
+      "wall_ratio_db": 7.39627509,
+      "wall_notional_usdt_db": 553270.81719,
+      "wall_div_typical5m_traded_turnover": 4.449733578886803,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 47410,
+      "symbol": "AVAXUSDT",
+      "wall_ratio_db": 6.72315926,
+      "wall_notional_usdt_db": 78529.3508,
+      "wall_div_typical5m_traded_turnover": 3.1753885771865447,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 47459,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 87.97603671,
+      "wall_notional_usdt_db": 218851.098,
+      "wall_div_typical5m_traded_turnover": 0.023304161043888338,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 47465,
+      "symbol": "DOTUSDT",
+      "wall_ratio_db": 5.6439932,
+      "wall_notional_usdt_db": 30849.44253,
+      "wall_div_typical5m_traded_turnover": 1.7505867787061622,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 47466,
+      "symbol": "1000PEPEUSDT",
+      "wall_ratio_db": 2.63669172,
+      "wall_notional_usdt_db": 114196.4,
+      "wall_div_typical5m_traded_turnover": 0.7560274733950377,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 47467,
+      "symbol": "1000PEPEUSDT",
+      "wall_ratio_db": 2.12118026,
+      "wall_notional_usdt_db": 102634.4238,
+      "wall_div_typical5m_traded_turnover": 0.8841139396811891,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 47620,
+      "symbol": "XRPUSDT",
+      "wall_ratio_db": 4.23259337,
+      "wall_notional_usdt_db": 406373.85396,
+      "wall_div_typical5m_traded_turnover": 0.8381316433167193,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 47606,
+      "symbol": "DOTUSDT",
+      "wall_ratio_db": 4.85729809,
+      "wall_notional_usdt_db": 25997.55918,
+      "wall_div_typical5m_traded_turnover": 1.4687553408746243,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 47621,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 284.10898782,
+      "wall_notional_usdt_db": 491349.4479,
+      "wall_div_typical5m_traded_turnover": 0.06939627374159893,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 47929,
+      "symbol": "LTCUSDT",
+      "wall_ratio_db": 3.48319942,
+      "wall_notional_usdt_db": 62106.832,
+      "wall_div_typical5m_traded_turnover": 1.9744384131438752,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 47927,
+      "symbol": "XRPUSDT",
+      "wall_ratio_db": 3.84546695,
+      "wall_notional_usdt_db": 326598.82536,
+      "wall_div_typical5m_traded_turnover": 0.7859482633168359,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 48092,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 225.57023264,
+      "wall_notional_usdt_db": 355932.774,
+      "wall_div_typical5m_traded_turnover": 0.05098066723440068,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 48086,
+      "symbol": "LINKUSDT",
+      "wall_ratio_db": 4.60358679,
+      "wall_notional_usdt_db": 46782.2718,
+      "wall_div_typical5m_traded_turnover": 1.282990708946374,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 47931,
+      "symbol": "1000PEPEUSDT",
+      "wall_ratio_db": 2.62121626,
+      "wall_notional_usdt_db": 147021.576,
+      "wall_div_typical5m_traded_turnover": 1.1232160622068372,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 47933,
+      "symbol": "AVAXUSDT",
+      "wall_ratio_db": 3.10309474,
+      "wall_notional_usdt_db": 32304.8314,
+      "wall_div_typical5m_traded_turnover": 1.6606989993880317,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 48586,
+      "symbol": "1000PEPEUSDT",
+      "wall_ratio_db": 4.06798208,
+      "wall_notional_usdt_db": 189351.519,
+      "wall_div_typical5m_traded_turnover": 1.6381506626811526,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 49180,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 67.18367885,
+      "wall_notional_usdt_db": 105378.084,
+      "wall_div_typical5m_traded_turnover": 0.014129300107254703,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 49142,
+      "symbol": "SUIUSDT",
+      "wall_ratio_db": 7.8616786,
+      "wall_notional_usdt_db": 241409.288,
+      "wall_div_typical5m_traded_turnover": 3.360170883865695,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 49177,
+      "symbol": "OPUSDT",
+      "wall_ratio_db": 9.53635462,
+      "wall_notional_usdt_db": 27414.60274,
+      "wall_div_typical5m_traded_turnover": 2.6107170425657604,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 49149,
+      "symbol": "AVAXUSDT",
+      "wall_ratio_db": 6.51773574,
+      "wall_notional_usdt_db": 89842.1745,
+      "wall_div_typical5m_traded_turnover": 2.0132676099086386,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 49406,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 75.98627096,
+      "wall_notional_usdt_db": 128967.6528,
+      "wall_div_typical5m_traded_turnover": 0.01443088889709865,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 49460,
+      "symbol": "APTUSDT",
+      "wall_ratio_db": 2.02202586,
+      "wall_notional_usdt_db": 19367.626478,
+      "wall_div_typical5m_traded_turnover": 0.8391981173800875,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 49470,
+      "symbol": "1000PEPEUSDT",
+      "wall_ratio_db": 2.30084878,
+      "wall_notional_usdt_db": 150275.1225,
+      "wall_div_typical5m_traded_turnover": 0.7340885785489216,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 49478,
+      "symbol": "XRPUSDT",
+      "wall_ratio_db": 3.80155604,
+      "wall_notional_usdt_db": 374802.82924,
+      "wall_div_typical5m_traded_turnover": 1.8423048755240525,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 49475,
+      "symbol": "DOTUSDT",
+      "wall_ratio_db": 4.58819952,
+      "wall_notional_usdt_db": 31333.99092,
+      "wall_div_typical5m_traded_turnover": 2.468125487576819,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 49738,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 124.6520529,
+      "wall_notional_usdt_db": 302749.92,
+      "wall_div_typical5m_traded_turnover": 0.048166651587276364,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 49805,
+      "symbol": "ARBUSDT",
+      "wall_ratio_db": 15.91157276,
+      "wall_notional_usdt_db": 81442.92214,
+      "wall_div_typical5m_traded_turnover": 4.273374130541392,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 49810,
+      "symbol": "APTUSDT",
+      "wall_ratio_db": 1.85123795,
+      "wall_notional_usdt_db": 16849.132521,
+      "wall_div_typical5m_traded_turnover": 1.6459979022430211,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 49812,
+      "symbol": "1000PEPEUSDT",
+      "wall_ratio_db": 4.67551539,
+      "wall_notional_usdt_db": 225092.07,
+      "wall_div_typical5m_traded_turnover": 2.057071159348941,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 50148,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 219.71936493,
+      "wall_notional_usdt_db": 474710.8288,
+      "wall_div_typical5m_traded_turnover": 0.0588127423168933,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 50263,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 87.62946195,
+      "wall_notional_usdt_db": 194976.9549,
+      "wall_div_typical5m_traded_turnover": 0.023607242022372285,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 50319,
+      "symbol": "ARBUSDT",
+      "wall_ratio_db": 24.59923805,
+      "wall_notional_usdt_db": 99455.15822,
+      "wall_div_typical5m_traded_turnover": 2.8966805176265193,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 50067,
+      "symbol": "DOTUSDT",
+      "wall_ratio_db": 14.58106319,
+      "wall_notional_usdt_db": 86892.38375,
+      "wall_div_typical5m_traded_turnover": 7.0429386964267895,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 50320,
+      "symbol": "SUIUSDT",
+      "wall_ratio_db": 8.69513268,
+      "wall_notional_usdt_db": 231789.456,
+      "wall_div_typical5m_traded_turnover": 3.414000235249751,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 50313,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 261.67517438,
+      "wall_notional_usdt_db": 534191.4204,
+      "wall_div_typical5m_traded_turnover": 0.06467834187955931,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 50468,
+      "symbol": "XRPUSDT",
+      "wall_ratio_db": 4.2228966,
+      "wall_notional_usdt_db": 400067.06556,
+      "wall_div_typical5m_traded_turnover": 0.4995681683415908,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 50450,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 203.74404484,
+      "wall_notional_usdt_db": 553672.9749,
+      "wall_div_typical5m_traded_turnover": 0.06319154054571315,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 50469,
+      "symbol": "OPUSDT",
+      "wall_ratio_db": 4.88592336,
+      "wall_notional_usdt_db": 27849.17292,
+      "wall_div_typical5m_traded_turnover": 1.67263383465536,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 50482,
+      "symbol": "ADAUSDT",
+      "wall_ratio_db": 2.44865847,
+      "wall_notional_usdt_db": 346925.6934,
+      "wall_div_typical5m_traded_turnover": 7.575252447253368,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 50503,
+      "symbol": "DOTUSDT",
+      "wall_ratio_db": 14.56927447,
+      "wall_notional_usdt_db": 88443.14679,
+      "wall_div_typical5m_traded_turnover": 6.457570255793415,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 50504,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 34.39387433,
+      "wall_notional_usdt_db": 101452.299,
+      "wall_div_typical5m_traded_turnover": 0.012586923980184322,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 50502,
+      "symbol": "LINKUSDT",
+      "wall_ratio_db": 6.56177294,
+      "wall_notional_usdt_db": 80352.9871,
+      "wall_div_typical5m_traded_turnover": 1.3001437189514597,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 50955,
+      "symbol": "1000PEPEUSDT",
+      "wall_ratio_db": 3.19357089,
+      "wall_notional_usdt_db": 164448.168,
+      "wall_div_typical5m_traded_turnover": 0.9155236219486667,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 50956,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 60.84851121,
+      "wall_notional_usdt_db": 148653.996,
+      "wall_div_typical5m_traded_turnover": 0.014107236736694298,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 50993,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 84.22120778,
+      "wall_notional_usdt_db": 187044.0,
+      "wall_div_typical5m_traded_turnover": 0.016521857779106384,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 50979,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 47.52714397,
+      "wall_notional_usdt_db": 113780.553,
+      "wall_div_typical5m_traded_turnover": 0.010241312509949422,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 50991,
+      "symbol": "SUIUSDT",
+      "wall_ratio_db": 11.04042872,
+      "wall_notional_usdt_db": 217181.076,
+      "wall_div_typical5m_traded_turnover": 3.638143996918766,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 51028,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 68.50823377,
+      "wall_notional_usdt_db": 172770.5174,
+      "wall_div_typical5m_traded_turnover": 0.01022774850994841,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 51085,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 129.41267883,
+      "wall_notional_usdt_db": 190745.055,
+      "wall_div_typical5m_traded_turnover": 0.00854478698801236,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 50990,
+      "symbol": "DOTUSDT",
+      "wall_ratio_db": 12.72504941,
+      "wall_notional_usdt_db": 86991.7804,
+      "wall_div_typical5m_traded_turnover": 2.5812961830083934,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 51326,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 288.62783869,
+      "wall_notional_usdt_db": 589505.3892,
+      "wall_div_typical5m_traded_turnover": 0.02422231890373195,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 51771,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 176.60548694,
+      "wall_notional_usdt_db": 305663.355,
+      "wall_div_typical5m_traded_turnover": 0.010586354508911182,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 51823,
+      "symbol": "1000PEPEUSDT",
+      "wall_ratio_db": 2.37987473,
+      "wall_notional_usdt_db": 106228.0864,
+      "wall_div_typical5m_traded_turnover": 0.3756736553082055,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 51799,
+      "symbol": "XRPUSDT",
+      "wall_ratio_db": 6.17156482,
+      "wall_notional_usdt_db": 543906.45971,
+      "wall_div_typical5m_traded_turnover": 0.45522755907455625,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 51814,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 1384.62386749,
+      "wall_notional_usdt_db": 2073290.7789,
+      "wall_div_typical5m_traded_turnover": 0.07180641979635403,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 51853,
+      "symbol": "LINKUSDT",
+      "wall_ratio_db": 16.53029643,
+      "wall_notional_usdt_db": 206244.9884,
+      "wall_div_typical5m_traded_turnover": 5.828940210587445,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 51854,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 237.10348657,
+      "wall_notional_usdt_db": 368547.4,
+      "wall_div_typical5m_traded_turnover": 0.06670823736807655,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 51977,
+      "symbol": "LINKUSDT",
+      "wall_ratio_db": 3.54070614,
+      "wall_notional_usdt_db": 40744.6908,
+      "wall_div_typical5m_traded_turnover": 1.4268626803200233,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52143,
+      "symbol": "OPUSDT",
+      "wall_ratio_db": 12.93514063,
+      "wall_notional_usdt_db": 82797.193836,
+      "wall_div_typical5m_traded_turnover": 12.347116890857903,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52090,
+      "symbol": "ADAUSDT",
+      "wall_ratio_db": 3.06697297,
+      "wall_notional_usdt_db": 365109.339,
+      "wall_div_typical5m_traded_turnover": 13.060412265925283,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52003,
+      "symbol": "DOTUSDT",
+      "wall_ratio_db": 13.48060626,
+      "wall_notional_usdt_db": 90920.5318,
+      "wall_div_typical5m_traded_turnover": 8.975781215313393,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52156,
+      "symbol": "1000PEPEUSDT",
+      "wall_ratio_db": 3.53713649,
+      "wall_notional_usdt_db": 177480.4668,
+      "wall_div_typical5m_traded_turnover": 1.6795272121756706,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52159,
+      "symbol": "ARBUSDT",
+      "wall_ratio_db": 12.48292821,
+      "wall_notional_usdt_db": 53700.566556,
+      "wall_div_typical5m_traded_turnover": 4.177655544769784,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52153,
+      "symbol": "APTUSDT",
+      "wall_ratio_db": 2.73463896,
+      "wall_notional_usdt_db": 18859.723,
+      "wall_div_typical5m_traded_turnover": 2.6622595090276904,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52155,
+      "symbol": "OPUSDT",
+      "wall_ratio_db": 13.26799008,
+      "wall_notional_usdt_db": 86470.889208,
+      "wall_div_typical5m_traded_turnover": 12.17904540534734,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52564,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 77.86629175,
+      "wall_notional_usdt_db": 101953.357,
+      "wall_div_typical5m_traded_turnover": 0.02250592940232379,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52582,
+      "symbol": "LINKUSDT",
+      "wall_ratio_db": 13.86715275,
+      "wall_notional_usdt_db": 175644.6987,
+      "wall_div_typical5m_traded_turnover": 4.123556136026628,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52572,
+      "symbol": "ADAUSDT",
+      "wall_ratio_db": 2.55894672,
+      "wall_notional_usdt_db": 371657.6538,
+      "wall_div_typical5m_traded_turnover": 7.490620064447633,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52878,
+      "symbol": "OPUSDT",
+      "wall_ratio_db": 17.61820953,
+      "wall_notional_usdt_db": 75017.63342,
+      "wall_div_typical5m_traded_turnover": 12.394195263439803,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52879,
+      "symbol": "OPUSDT",
+      "wall_ratio_db": 5.42739381,
+      "wall_notional_usdt_db": 26333.54339,
+      "wall_div_typical5m_traded_turnover": 4.3507514683462345,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52888,
+      "symbol": "ADAUSDT",
+      "wall_ratio_db": 2.15894629,
+      "wall_notional_usdt_db": 357965.125,
+      "wall_div_typical5m_traded_turnover": 9.356296610429759,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52889,
+      "symbol": "APTUSDT",
+      "wall_ratio_db": 1.76731353,
+      "wall_notional_usdt_db": 15754.745552,
+      "wall_div_typical5m_traded_turnover": 3.411923986304713,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52894,
+      "symbol": "OPUSDT",
+      "wall_ratio_db": 27.80166826,
+      "wall_notional_usdt_db": 45665.892423,
+      "wall_div_typical5m_traded_turnover": 6.387764058889347,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52893,
+      "symbol": "OPUSDT",
+      "wall_ratio_db": 14.6583097,
+      "wall_notional_usdt_db": 42019.226015,
+      "wall_div_typical5m_traded_turnover": 4.754752483409118,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52896,
+      "symbol": "OPUSDT",
+      "wall_ratio_db": 14.24508455,
+      "wall_notional_usdt_db": 44892.966195,
+      "wall_div_typical5m_traded_turnover": 5.079935133195428,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52891,
+      "symbol": "DOTUSDT",
+      "wall_ratio_db": 19.09159327,
+      "wall_notional_usdt_db": 100294.1212,
+      "wall_div_typical5m_traded_turnover": 8.687092077655567,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52898,
+      "symbol": "OPUSDT",
+      "wall_ratio_db": 15.10786954,
+      "wall_notional_usdt_db": 38615.12928,
+      "wall_div_typical5m_traded_turnover": 0.4800528776890935,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52903,
+      "symbol": "1000PEPEUSDT",
+      "wall_ratio_db": 2.32809258,
+      "wall_notional_usdt_db": 147970.2316,
+      "wall_div_typical5m_traded_turnover": 1.5118319338027735,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52905,
+      "symbol": "OPUSDT",
+      "wall_ratio_db": 7.95053759,
+      "wall_notional_usdt_db": 38573.719833,
+      "wall_div_typical5m_traded_turnover": 0.7326475569501834,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52906,
+      "symbol": "OPUSDT",
+      "wall_ratio_db": 12.74788201,
+      "wall_notional_usdt_db": 38837.544655,
+      "wall_div_typical5m_traded_turnover": 0.74616227637234,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52909,
+      "symbol": "OPUSDT",
+      "wall_ratio_db": 12.50205383,
+      "wall_notional_usdt_db": 38387.572916,
+      "wall_div_typical5m_traded_turnover": 0.8173325649274624,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52910,
+      "symbol": "OPUSDT",
+      "wall_ratio_db": 13.6401478,
+      "wall_notional_usdt_db": 39886.134427,
+      "wall_div_typical5m_traded_turnover": 0.8065205348844763,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52908,
+      "symbol": "LINKUSDT",
+      "wall_ratio_db": 2.86905956,
+      "wall_notional_usdt_db": 45739.2544,
+      "wall_div_typical5m_traded_turnover": 0.9789384256762518,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52927,
+      "symbol": "1000PEPEUSDT",
+      "wall_ratio_db": 2.65882637,
+      "wall_notional_usdt_db": 137632.3665,
+      "wall_div_typical5m_traded_turnover": 1.6920461937265163,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52955,
+      "symbol": "OPUSDT",
+      "wall_ratio_db": 8.24174991,
+      "wall_notional_usdt_db": 36352.62246,
+      "wall_div_typical5m_traded_turnover": 0.8569857717784551,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52961,
+      "symbol": "ARBUSDT",
+      "wall_ratio_db": 17.92941155,
+      "wall_notional_usdt_db": 75948.682392,
+      "wall_div_typical5m_traded_turnover": 9.39267210880316,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52974,
+      "symbol": "LINKUSDT",
+      "wall_ratio_db": 16.15910976,
+      "wall_notional_usdt_db": 189645.0234,
+      "wall_div_typical5m_traded_turnover": 2.103317593723962,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52982,
+      "symbol": "LINKUSDT",
+      "wall_ratio_db": 14.65229756,
+      "wall_notional_usdt_db": 192196.0809,
+      "wall_div_typical5m_traded_turnover": 2.3801897864325348,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 52984,
+      "symbol": "ADAUSDT",
+      "wall_ratio_db": 2.2808079,
+      "wall_notional_usdt_db": 372960.3404,
+      "wall_div_typical5m_traded_turnover": 6.566689689147005,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 53003,
+      "symbol": "LINKUSDT",
+      "wall_ratio_db": 3.40475416,
+      "wall_notional_usdt_db": 43278.443,
+      "wall_div_typical5m_traded_turnover": 0.4748320697426047,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 53389,
+      "symbol": "ADAUSDT",
+      "wall_ratio_db": 2.26391619,
+      "wall_notional_usdt_db": 360020.431,
+      "wall_div_typical5m_traded_turnover": 5.991823085225973,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 53404,
+      "symbol": "OPUSDT",
+      "wall_ratio_db": 12.61573696,
+      "wall_notional_usdt_db": 42288.879958,
+      "wall_div_typical5m_traded_turnover": 1.306256604091811,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 53408,
+      "symbol": "LINKUSDT",
+      "wall_ratio_db": 3.85330504,
+      "wall_notional_usdt_db": 54474.8754,
+      "wall_div_typical5m_traded_turnover": 0.5857338428179631,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 53409,
+      "symbol": "OPUSDT",
+      "wall_ratio_db": 11.14609751,
+      "wall_notional_usdt_db": 38795.885684,
+      "wall_div_typical5m_traded_turnover": 1.0728677557988557,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 53405,
+      "symbol": "1000PEPEUSDT",
+      "wall_ratio_db": 2.77451067,
+      "wall_notional_usdt_db": 139262.962,
+      "wall_div_typical5m_traded_turnover": 0.5890265009662816,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 54538,
+      "symbol": "APTUSDT",
+      "wall_ratio_db": 1.60854075,
+      "wall_notional_usdt_db": 16749.265948,
+      "wall_div_typical5m_traded_turnover": 0.530459434422325,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 54448,
+      "symbol": "AVAXUSDT",
+      "wall_ratio_db": 9.12169355,
+      "wall_notional_usdt_db": 100633.6337,
+      "wall_div_typical5m_traded_turnover": 2.4607603546584444,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 54505,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 417.47758491,
+      "wall_notional_usdt_db": 524949.5493,
+      "wall_div_typical5m_traded_turnover": 0.037287398131245424,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 54544,
+      "symbol": "1000PEPEUSDT",
+      "wall_ratio_db": 3.01390981,
+      "wall_notional_usdt_db": 146983.0068,
+      "wall_div_typical5m_traded_turnover": 0.7269019991012974,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 54863,
+      "symbol": "XRPUSDT",
+      "wall_ratio_db": 4.79558763,
+      "wall_notional_usdt_db": 377820.56362,
+      "wall_div_typical5m_traded_turnover": 1.1174902425886601,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 54861,
+      "symbol": "LINKUSDT",
+      "wall_ratio_db": 13.27304393,
+      "wall_notional_usdt_db": 192612.5541,
+      "wall_div_typical5m_traded_turnover": 4.246502193034877,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 54869,
+      "symbol": "LTCUSDT",
+      "wall_ratio_db": 3.17945098,
+      "wall_notional_usdt_db": 59175.204,
+      "wall_div_typical5m_traded_turnover": 1.977266343724858,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 54859,
+      "symbol": "ADAUSDT",
+      "wall_ratio_db": 2.47155197,
+      "wall_notional_usdt_db": 373356.3585,
+      "wall_div_typical5m_traded_turnover": 6.007537861735837,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 54862,
+      "symbol": "APTUSDT",
+      "wall_ratio_db": 4.38662233,
+      "wall_notional_usdt_db": 32232.283059,
+      "wall_div_typical5m_traded_turnover": 1.1985932441241802,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 54874,
+      "symbol": "LTCUSDT",
+      "wall_ratio_db": 4.41027926,
+      "wall_notional_usdt_db": 77782.878,
+      "wall_div_typical5m_traded_turnover": 2.691564225576641,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 54873,
+      "symbol": "DOTUSDT",
+      "wall_ratio_db": 15.20150895,
+      "wall_notional_usdt_db": 98024.96718,
+      "wall_div_typical5m_traded_turnover": 6.797211984979795,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 54879,
+      "symbol": "LINKUSDT",
+      "wall_ratio_db": 2.55493798,
+      "wall_notional_usdt_db": 31688.4946,
+      "wall_div_typical5m_traded_turnover": 0.6872460932429898,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 54867,
+      "symbol": "SUIUSDT",
+      "wall_ratio_db": 11.60663706,
+      "wall_notional_usdt_db": 223280.069,
+      "wall_div_typical5m_traded_turnover": 5.3635521568893285,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 54880,
+      "symbol": "AVAXUSDT",
+      "wall_ratio_db": 3.56671976,
+      "wall_notional_usdt_db": 36384.6515,
+      "wall_div_typical5m_traded_turnover": 1.249513662456965,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 54889,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 1085.52794385,
+      "wall_notional_usdt_db": 1276934.6898,
+      "wall_div_typical5m_traded_turnover": 0.1392474309983875,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 54960,
+      "symbol": "LINKUSDT",
+      "wall_ratio_db": 3.6004469,
+      "wall_notional_usdt_db": 45876.6164,
+      "wall_div_typical5m_traded_turnover": 1.0114353815716306,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 54864,
+      "symbol": "1000PEPEUSDT",
+      "wall_ratio_db": 2.48654914,
+      "wall_notional_usdt_db": 130446.3846,
+      "wall_div_typical5m_traded_turnover": 0.7972562228617167,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 55860,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 807.71299142,
+      "wall_notional_usdt_db": 986585.7181,
+      "wall_div_typical5m_traded_turnover": 0.1075853979083624,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 55890,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 132.49778873,
+      "wall_notional_usdt_db": 149972.0211,
+      "wall_div_typical5m_traded_turnover": 0.01635417913431563,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 55925,
+      "symbol": "DOTUSDT",
+      "wall_ratio_db": 13.92472857,
+      "wall_notional_usdt_db": 99808.27695,
+      "wall_div_typical5m_traded_turnover": 6.324263071485161,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 55943,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 150.25573193,
+      "wall_notional_usdt_db": 223310.0688,
+      "wall_div_typical5m_traded_turnover": 0.021134107732462815,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 55958,
+      "symbol": "AVAXUSDT",
+      "wall_ratio_db": 5.71754548,
+      "wall_notional_usdt_db": 78607.3239,
+      "wall_div_typical5m_traded_turnover": 2.701030345007847,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 55965,
+      "symbol": "LINKUSDT",
+      "wall_ratio_db": 17.04747001,
+      "wall_notional_usdt_db": 187800.5988,
+      "wall_div_typical5m_traded_turnover": 2.8200336041070266,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 56319,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 557.01503818,
+      "wall_notional_usdt_db": 396047.05,
+      "wall_div_typical5m_traded_turnover": 0.044669199322823844,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 56348,
+      "symbol": "SOLUSDT",
+      "wall_ratio_db": 4.74622158,
+      "wall_notional_usdt_db": 336956.34,
+      "wall_div_typical5m_traded_turnover": 0.338239429628974,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 56313,
+      "symbol": "XRPUSDT",
+      "wall_ratio_db": 6.80544422,
+      "wall_notional_usdt_db": 402376.93908,
+      "wall_div_typical5m_traded_turnover": 1.9462123502913335,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 56311,
+      "symbol": "ADAUSDT",
+      "wall_ratio_db": 3.23697418,
+      "wall_notional_usdt_db": 281458.782,
+      "wall_div_typical5m_traded_turnover": 4.621112249001579,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 56352,
+      "symbol": "AVAXUSDT",
+      "wall_ratio_db": 3.85270785,
+      "wall_notional_usdt_db": 52444.6034,
+      "wall_div_typical5m_traded_turnover": 1.8770403806031748,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 56312,
+      "symbol": "OPUSDT",
+      "wall_ratio_db": 18.63678101,
+      "wall_notional_usdt_db": 23547.59139,
+      "wall_div_typical5m_traded_turnover": 1.1901890981521877,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 56593,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 121.31679725,
+      "wall_notional_usdt_db": 127039.626,
+      "wall_div_typical5m_traded_turnover": 0.011415001134020804,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 56590,
+      "symbol": "ADAUSDT",
+      "wall_ratio_db": 2.15263943,
+      "wall_notional_usdt_db": 370214.9196,
+      "wall_div_typical5m_traded_turnover": 5.2014506233065285,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 56601,
+      "symbol": "OPUSDT",
+      "wall_ratio_db": 7.93343475,
+      "wall_notional_usdt_db": 21651.154328,
+      "wall_div_typical5m_traded_turnover": 1.0514081754544062,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 56603,
+      "symbol": "1000PEPEUSDT",
+      "wall_ratio_db": 3.5140314,
+      "wall_notional_usdt_db": 148424.864,
+      "wall_div_typical5m_traded_turnover": 0.8521700328245835,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 56689,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 1692.09487618,
+      "wall_notional_usdt_db": 714403.8104,
+      "wall_div_typical5m_traded_turnover": 0.04310527310251664,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 56641,
+      "symbol": "SOLUSDT",
+      "wall_ratio_db": 6.38288786,
+      "wall_notional_usdt_db": 1037023.718,
+      "wall_div_typical5m_traded_turnover": 0.8712382094115773,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 56691,
+      "symbol": "LINKUSDT",
+      "wall_ratio_db": 2.25235922,
+      "wall_notional_usdt_db": 34582.104,
+      "wall_div_typical5m_traded_turnover": 0.36192756113653274,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 56672,
+      "symbol": "AVAXUSDT",
+      "wall_ratio_db": 5.89171577,
+      "wall_notional_usdt_db": 107135.435,
+      "wall_div_typical5m_traded_turnover": 2.5182360294463013,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 56629,
+      "symbol": "1000PEPEUSDT",
+      "wall_ratio_db": 6.15465111,
+      "wall_notional_usdt_db": 222754.62,
+      "wall_div_typical5m_traded_turnover": 1.1982344326151628,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 56811,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 168.75100115,
+      "wall_notional_usdt_db": 252834.5625,
+      "wall_div_typical5m_traded_turnover": 0.017245730662816247,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 56772,
+      "symbol": "LINKUSDT",
+      "wall_ratio_db": 16.9266017,
+      "wall_notional_usdt_db": 200112.3789,
+      "wall_div_typical5m_traded_turnover": 2.058089031246748,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 56799,
+      "symbol": "AVAXUSDT",
+      "wall_ratio_db": 6.35313849,
+      "wall_notional_usdt_db": 98321.7608,
+      "wall_div_typical5m_traded_turnover": 2.4577410726910274,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 56826,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 220.41338418,
+      "wall_notional_usdt_db": 622715.64,
+      "wall_div_typical5m_traded_turnover": 0.04247515094762111,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 56830,
+      "symbol": "ARBUSDT",
+      "wall_ratio_db": 19.80431347,
+      "wall_notional_usdt_db": 92339.33122,
+      "wall_div_typical5m_traded_turnover": 3.114096478262574,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 56798,
+      "symbol": "SUIUSDT",
+      "wall_ratio_db": 9.12530955,
+      "wall_notional_usdt_db": 233556.987,
+      "wall_div_typical5m_traded_turnover": 1.952845644310606,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 57273,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 368.93795438,
+      "wall_notional_usdt_db": 533781.7936,
+      "wall_div_typical5m_traded_turnover": 0.03408294469077327,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 57277,
+      "symbol": "ARBUSDT",
+      "wall_ratio_db": 22.01313508,
+      "wall_notional_usdt_db": 92229.74775,
+      "wall_div_typical5m_traded_turnover": 4.113441306347927,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 57278,
+      "symbol": "LINKUSDT",
+      "wall_ratio_db": 16.36332733,
+      "wall_notional_usdt_db": 206497.7628,
+      "wall_div_typical5m_traded_turnover": 4.027620868875718,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 57425,
+      "symbol": "LINKUSDT",
+      "wall_ratio_db": 2.43138756,
+      "wall_notional_usdt_db": 31063.7584,
+      "wall_div_typical5m_traded_turnover": 0.7246020256171108,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 57423,
+      "symbol": "ARBUSDT",
+      "wall_ratio_db": 17.40571378,
+      "wall_notional_usdt_db": 82237.592192,
+      "wall_div_typical5m_traded_turnover": 4.592438173505382,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 57842,
+      "symbol": "XRPUSDT",
+      "wall_ratio_db": 4.48978508,
+      "wall_notional_usdt_db": 437254.61208,
+      "wall_div_typical5m_traded_turnover": 1.6504629109754851,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 57999,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 103.65130681,
+      "wall_notional_usdt_db": 228378.1893,
+      "wall_div_typical5m_traded_turnover": 0.03984929561668516,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 58015,
+      "symbol": "BTCUSDT",
+      "wall_ratio_db": 174.13462769,
+      "wall_notional_usdt_db": 548148.7997,
+      "wall_div_typical5m_traded_turnover": 0.07743628436373484,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    },
+    {
+      "id": 58030,
+      "symbol": "DOTUSDT",
+      "wall_ratio_db": 4.44186843,
+      "wall_notional_usdt_db": 28675.9474,
+      "wall_div_typical5m_traded_turnover": 1.5174861078147965,
+      "warning": "Trade-flow proxy, NOT historical order-book depth or absorption probability"
+    }
+  ],
+  "candidate_population_contrasts": [
+    {
+      "model": "ATR14",
+      "minus_bps_break20_4h_difference_day_bootstrap95": [
+        -0.05344258654930342,
+        -0.019730599521922167
+      ],
+      "warning": "Different selected events, descriptive population contrast only"
+    },
+    {
+      "model": "ATR42",
+      "minus_bps_break20_4h_difference_day_bootstrap95": [
+        -0.05649233737559632,
+        -0.023850652940473567
+      ],
+      "warning": "Different selected events, descriptive population contrast only"
+    },
+    {
+      "model": "STD48",
+      "minus_bps_break20_4h_difference_day_bootstrap95": [
+        -0.047027666629775255,
+        -0.009170283734731048
+      ],
+      "warning": "Different selected events, descriptive population contrast only"
+    },
+    {
+      "model": "MedTR48",
+      "minus_bps_break20_4h_difference_day_bootstrap95": [
+        -0.05256517933708991,
+        -0.01886221850983317
+      ],
+      "warning": "Different selected events, descriptive population contrast only"
+    },
+    {
+      "model": "Q80TR7d",
+      "minus_bps_break20_4h_difference_day_bootstrap95": [
+        -0.024616464932224635,
+        -0.004761022212840983
+      ],
+      "warning": "Different selected events, descriptive population contrast only"
+    },
+    {
+      "model": "GeoATRMed",
+      "minus_bps_break20_4h_difference_day_bootstrap95": [
+        -0.055729036190237835,
+        -0.021748452664278047
+      ],
+      "warning": "Different selected events, descriptive population contrast only"
+    }
+  ],
+  "cash_reconciliation": {
+    "runtime_balance_usdt": 1073.92554312,
+    "initial_plus_closed_net_minus_open_entry_fees": 1073.92554311,
+    "difference": 9.999894245993346e-09
+  }
+}

@@ -1,0 +1,10 @@
+test_first_returned_point_opens_and_other_blocks_while_still_open (__main__.MultipleLevelTests.test_first_returned_point_opens_and_other_blocks_while_still_open) ... ok
+test_gap_crossing_two_entries_uses_price_order_not_creation_order (__main__.MultipleLevelTests.test_gap_crossing_two_entries_uses_price_order_not_creation_order) ... ok
+test_independent_scenarios_and_pending_for_each_wall (__main__.MultipleLevelTests.test_independent_scenarios_and_pending_for_each_wall) ... ok
+test_one_wall_chooses_nearest_active_level_not_first_or_broken (__main__.MultipleLevelTests.test_one_wall_chooses_nearest_active_level_not_first_or_broken) ... ok
+test_other_can_open_later_if_first_closed_before_its_return (__main__.MultipleLevelTests.test_other_can_open_later_if_first_closed_before_its_return) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.022s
+
+OK

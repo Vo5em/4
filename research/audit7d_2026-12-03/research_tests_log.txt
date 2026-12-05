@@ -1,0 +1,15 @@
+test_causal_market_features_and_snapshot_time (__main__.ResearchValidation.test_causal_market_features_and_snapshot_time) ... ok
+test_drawdown_accumulates_pnl (__main__.ResearchValidation.test_drawdown_accumulates_pnl) ... ok
+test_financial_reconciliation (__main__.ResearchValidation.test_financial_reconciliation) ... ok
+test_only_authorized_ui_source_changed (__main__.ResearchValidation.test_only_authorized_ui_source_changed) ... ok
+test_public_print_first_passage_is_ordered_and_causal (__main__.ResearchValidation.test_public_print_first_passage_is_ordered_and_causal) ... ok
+test_purge_holdout_and_no_silent_censoring (__main__.ResearchValidation.test_purge_holdout_and_no_silent_censoring) ... ok
+test_same_pair_never_has_two_observed_open_positions (__main__.ResearchValidation.test_same_pair_never_has_two_observed_open_positions) ... ok
+test_saved_tp_sl_and_points_match_pure_code (__main__.ResearchValidation.test_saved_tp_sl_and_points_match_pure_code) ... ok
+test_simulator_both_touch_and_partial_minute (__main__.ResearchValidation.test_simulator_both_touch_and_partial_minute) ... ok
+test_tick_archive_provenance_and_replay_cutoffs (__main__.ResearchValidation.test_tick_archive_provenance_and_replay_cutoffs) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.623s
+
+OK

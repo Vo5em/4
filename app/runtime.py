@@ -244,6 +244,7 @@ class RuntimeController:
                 leverage=self.engine.trading_settings.leverage,
                 default_take_profit_bps=self.engine.trading_settings.default_take_profit_bps,
                 default_stop_loss_bps=self.engine.trading_settings.default_stop_loss_bps,
+                false_breakout_p1_to_entry_timeout_seconds=self.engine.trading_settings.false_breakout_p1_to_entry_timeout_seconds,
             )
             if self.engine.repository is not None:
                 try:
@@ -264,6 +265,7 @@ class RuntimeController:
                 leverage=self.engine.trading_settings.leverage,
                 default_take_profit_bps=self.engine.trading_settings.default_take_profit_bps,
                 default_stop_loss_bps=self.engine.trading_settings.default_stop_loss_bps,
+                false_breakout_p1_to_entry_timeout_seconds=self.engine.trading_settings.false_breakout_p1_to_entry_timeout_seconds,
             )
             if self.engine.repository is not None:
                 try:

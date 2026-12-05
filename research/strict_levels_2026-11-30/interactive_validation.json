@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "cases": 80,
+  "checks": [
+    "chart initialization",
+    "APT49460 selected first",
+    "knowledge cutoff changes plot",
+    "future toggle renders",
+    "pair filter",
+    "C chart selection"
+  ],
+  "limitation": "Minimal-DOM functional check; not an automated browser screenshot test"
+}

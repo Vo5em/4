@@ -1,0 +1,1 @@
+{'closed': 323, 'with_snapshot': 296, 'price_reproduced': 296, 'formal_BROKEN': 129, 'strong_prior3': 66, 'unchanged_reactivation_proved': 22, 'status_499_500_disagreements': 0}
