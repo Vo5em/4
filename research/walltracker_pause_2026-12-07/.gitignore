@@ -1,0 +1,4 @@
+patch_check*/
+__pycache__/
+logs/
+*.zip

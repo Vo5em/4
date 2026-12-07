@@ -70,6 +70,31 @@ class WallTracker:
         self._diagnostic_distance_bps = {}
         self._restored_lifecycle_identities = {}
         self.qualification_transitions = {"lost": 0, "restored": 0}
+        self._qualification_context = None
+
+    @property
+    def qualification_context(self):
+        """Last verified Scanner criteria, for continuity checks only."""
+        return dict(self._qualification_context) if self._qualification_context is not None else None
+
+    @staticmethod
+    def _criteria(context):
+        fields = ('max_wall_distance_bps', 'min_wall_ratio', 'min_wall_notional_usdt')
+        if any(context.get(k) is None for k in fields):
+            return None
+        return tuple(float(context[k]) for k in fields) + (context.get('connection_generation'),)
+
+    @staticmethod
+    def qualification_age(wall, now=None):
+        """Only verified time counts; neither pauses nor a quiet stale ATR grow age."""
+        now = time.monotonic() if now is None else now
+        if wall.get('qualification_paused_at') is not None:
+            end = wall['qualification_paused_at']
+        elif wall.get('qualification_geometry_id') is not None:
+            end = wall.get('qualification_checked_at', now)
+        else:
+            end = now  # Preserve the non-ATR Scanner contract.
+        return max(0.0, end - wall['first_seen'])
 
     def seed_lifecycle_identities(self, identities):
         """Reuse persisted identity on first sight of a wall after restart.
@@ -90,9 +115,25 @@ class WallTracker:
         trade_flow,
         *,
         diagnostic_context=None,
+        continuity_candidates=None,
     ):
+        """[] is a checked negative; None means qualification is unavailable.
+
+        On None, continuity_candidates may attest only the PREVIOUS criteria
+        on a synchronized book. It never admits a new wall or advances time.
+        """
         now = time.monotonic()
         diagnostic_context = diagnostic_context or {}
+        available = detected_walls is not None
+        criteria = self._criteria(diagnostic_context) if available else None
+        geometry_id = diagnostic_context.get('atr_geometry_id')
+        valid_for = diagnostic_context.get('qualification_valid_for_seconds')
+        deadline = now + max(0.0, valid_for) if available and valid_for is not None else None
+        continuity = ({(w['side'], w['price']) for w in continuity_candidates}
+                      if continuity_candidates is not None else None)
+        book_verified = getattr(orderbook, 'synchronized', False) is True
+        if available:
+            self._qualification_context = dict(diagnostic_context) if criteria is not None else None
 
         events = []
 
@@ -102,14 +143,14 @@ class WallTracker:
 
         current_candidates = {
             (wall["side"], wall["price"]): wall
-            for wall in detected_walls
+            for wall in (detected_walls or ())
         }
 
         # ---------------------------------------------
         # 1. Добавляем новые стены-кандидаты
         # ---------------------------------------------
 
-        for wall in detected_walls:
+        for wall in (detected_walls or ()):
 
             key = (
                 wall["side"],
@@ -134,6 +175,13 @@ class WallTracker:
                     key, datetime.now(timezone.utc).isoformat()
                 ),
                 "last_seen": now,
+                "qualification_state": "verified",
+                "qualification_checked_at": now,
+                "qualification_paused_at": None,
+                "qualification_continuity": True,
+                "qualification_criteria": criteria,
+                "qualification_geometry_id": geometry_id,
+                "qualification_valid_until": deadline,
 
                 "aggressive_volume": 0,
                 "last_relevant_total": (
@@ -167,6 +215,20 @@ class WallTracker:
             previous_distance_bps = self._diagnostic_distance_bps.get(key)
             previous_ratio = wall.get("wall_ratio")
             previous_median = wall.get("median_notional")
+            previous_age = self.qualification_age(wall, now)
+            if not available:
+                if wall.get('qualification_paused_at') is None:
+                    wall['qualification_paused_at'] = wall.get('qualification_checked_at', now)
+                    wall['qualification_continuity'] = bool(wall.get('qualifies', True))
+                wall['qualification_state'] = 'unknown'
+                # Preserve credit only if every observed pause snapshot proves
+                # the old qualification. Current membership alone cannot do so.
+                if (not book_verified or continuity is None or key not in continuity
+                        or diagnostic_context.get('connection_generation') !=
+                        (wall.get('qualification_criteria') or (None,))[-1]):
+                    wall['qualification_continuity'] = False
+                if not book_verified:
+                    continue  # Absence in an unchecked book is not disappearance.
             current_size = self._get_current_wall_size(
                 wall,
                 orderbook,
@@ -178,7 +240,7 @@ class WallTracker:
 
             if current_size is None:
 
-                age = now - wall["first_seen"]
+                age = self.qualification_age(wall, now)
                 if str(previous_status).lower() == "stable":
                     self._log_stable_loss(
                         wall, previous_status, "removed", "WALL_REMOVED",
@@ -221,6 +283,44 @@ class WallTracker:
             candidate = current_candidates.get(key)
             was_qualified = bool(wall.get("qualifies", True))
             is_qualified = candidate is not None
+            if available:
+                paused_at = wall.get('qualification_paused_at')
+                expired = (wall.get('qualification_valid_until') is not None
+                           and now >= wall['qualification_valid_until'])
+                same_criteria = wall.get('qualification_criteria') == criteria
+                if criteria is None and (geometry_id is not None or wall.get('qualification_geometry_id') is not None):
+                    same_criteria = False
+                restart = not same_criteria or (expired and paused_at is None)
+                if paused_at is not None:
+                    if wall.get('qualification_continuity', False) and same_criteria:
+                        wall['first_seen'] += max(0.0, now - paused_at)
+                    else:
+                        restart = True
+                if restart and was_qualified and is_qualified:
+                    if str(previous_status).lower() == 'stable':
+                        self._log_stable_loss(
+                            wall, previous_status, 'candidate',
+                            'QUALIFICATION_CRITERIA_CHANGED' if not same_criteria else 'QUALIFICATION_CONTINUITY_UNPROVEN',
+                            previous_size, current_size, previous_median, previous_ratio,
+                            previous_distance_bps, self._distance_bps(wall['price'], diagnostic_context.get('last_price')),
+                            previous_age, diagnostic_context,
+                            'Непрерывность квалификации по текущим критериям не доказана; новый отсчёт STABLE.')
+                    wall['first_seen'] = now
+                    wall['status'] = 'candidate'
+                wall['qualification_state'] = 'verified'
+                wall['qualification_paused_at'] = None
+                wall['qualification_continuity'] = True
+                wall['qualification_checked_at'] = now
+                wall['qualification_criteria'] = criteria
+                wall['qualification_geometry_id'] = geometry_id
+                wall['qualification_valid_until'] = deadline
+            if not available:
+                # Physical size and exact-price trade flow are still observed
+                # below, but no eligibility/status transition is inferred.
+                current_relevant_total = self._relevant_total(wall, trade_flow)
+                wall['aggressive_volume'] += self._flow_delta(current_relevant_total, wall['last_relevant_total'])
+                wall['last_relevant_total'] = current_relevant_total
+                continue
             if was_qualified and not is_qualified:
                 self.qualification_transitions["lost"] += 1
                 if str(previous_status).lower() == "stable":
@@ -282,11 +382,11 @@ class WallTracker:
             # Проверяем возраст стены
             # -----------------------------------------
 
-            age = now - wall["first_seen"]
+            age = self.qualification_age(wall, now)
 
             if (
                 wall["status"] == "candidate"
-                and age >= self.min_age_seconds
+                and is_qualified and age >= self.min_age_seconds
             ):
                 wall["status"] = "stable"
 
@@ -475,8 +575,12 @@ class WallTracker:
 
             if wall["status"] != "stable" or not wall.get("qualifies", True):
                 continue
+            if (wall.get('qualification_state') == 'unknown'
+                    or (wall.get('qualification_valid_until') is not None
+                        and now >= wall['qualification_valid_until'])):
+                continue
 
-            age = now - wall["first_seen"]
+            age = self.qualification_age(wall, now)
 
             stable.append({
                 **wall,

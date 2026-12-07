@@ -643,7 +643,9 @@ class TradingEngine:
             key: value for key, value in result.get("filter_counts", {}).items()
             if key not in {"input_levels", "candidates"} and value
         }
-        if not result.get("nearby_levels"):
+        if not result.get('qualification_available', True):
+            rejected['qualification_unavailable'] = 1
+        elif not result.get("nearby_levels"):
             rejected["no_levels_within_search_distance"] = 1
         stable = result.get("stable_walls", [])
         health = self.get_market_data_health(symbol)
@@ -684,7 +686,9 @@ class TradingEngine:
                     "distance_bps": float(level.get("distance_bps", 0.0)),
                     "rejection": rejection,
                 }
-        if not result.get("nearby_levels"):
+        if not result.get('qualification_available', True):
+            reason = 'Квалификация временно недоступна: нет актуальной ATR-геометрии.'
+        elif not result.get("nearby_levels"):
             reason = "Нет уровней в дистанции поиска."
         elif not result.get("candidates"):
             reason = "Кандидаты отклонены текущими фильтрами."
@@ -705,6 +709,7 @@ class TradingEngine:
             "scanner_diagnostics": result.get("scanner_diagnostics", {}),
             "atr_geometry_id": result.get("atr_geometry_id"),
             "atr_geometry_error": result.get("atr_error"),
+            "qualification_available": result.get('qualification_available', True),
             "tracked_walls_by_id": tracked_by_id,
             "wall_level_diagnostics": level_diagnostics,
             "qualification_transitions": dict(
@@ -1715,6 +1720,8 @@ class TradingEngine:
                     not self._has_market_data_metadata(symbol)
                     or (health["fresh"] and health["book_synchronized"] and price_matches)
                 )
+                snapshot_current = snapshot_current and self.wall_diagnostics.get(symbol, {}).get(
+                    'qualification_available', True)
                 if snapshot_current:
                     expired_blocks = self.trade_manager.get_expired_manual_wall_block_ids(
                         symbol, tuple(stable_walls) + tuple(wall_candidates)

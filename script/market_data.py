@@ -447,7 +447,7 @@ def analyze_synced_orderbook(
     nearby = [] if atr_error else find_nearby_levels(
         orderbook, last_price, pair_settings.max_wall_distance_bps)
     filter_counts = {}
-    candidates = find_walls(
+    candidates = None if atr_error else find_walls(
         nearby,
         flow,
         min_wall_ratio=pair_settings.min_wall_ratio,
@@ -459,9 +459,39 @@ def analyze_synced_orderbook(
         min_wall_notional=pair_settings.min_wall_notional_usdt,
         min_wall_ratio=pair_settings.min_wall_ratio,
     )
+    if atr_required and not atr_error:
+        try:
+            # A large synchronous scan can straddle the candle boundary.
+            # Its old-geometry result must become unknown, not a reset/credit.
+            atr_geometry.require_current(datetime.now(timezone.utc))
+        except ATRGeometryError as error:
+            atr_error = str(error)
+            geometry_id = None
+            candidates = None
+            nearby = []
+            scanner_diagnostics = {}
+            filter_counts.clear()
+    continuity_candidates = None
+    previous_criteria = wall_tracker.qualification_context
+    if (atr_error and previous_criteria is not None
+            and previous_criteria.get('connection_generation') == connection_generation):
+        # Evidence about the OLD predicates only. Never publish these as new
+        # Scanner candidates or use them to credit time while ATR is unknown.
+        previous_nearby = find_nearby_levels(
+            orderbook, last_price, previous_criteria['max_wall_distance_bps'])
+        continuity_candidates = find_walls(
+            previous_nearby, flow, min_wall_ratio=previous_criteria['min_wall_ratio'],
+            min_wall_notional=previous_criteria['min_wall_notional_usdt'])
+    valid_for = None
+    if atr_required and not atr_error:
+        valid_for = max(0.0, (datetime.fromisoformat(atr_geometry.candle_end).timestamp()
+                            + BAR_MS/1000 - datetime.now(timezone.utc).timestamp()))
     wall_events = wall_tracker.update(
         candidates, orderbook, flow,
+        continuity_candidates=continuity_candidates,
         diagnostic_context={
+            "atr_geometry_id": geometry_id,
+            "qualification_valid_for_seconds": valid_for,
             "symbol": pair_settings.symbol,
             "connection_generation": connection_generation,
             "last_price": last_price,
@@ -480,7 +510,7 @@ def analyze_synced_orderbook(
     for wall in wall_tracker.walls.values():
         current_notional = float(wall.get("current_size", 0.0))
         initial_notional = float(wall.get("initial_size", current_notional))
-        age_seconds = max(0.0, observed_at - float(wall.get("first_seen", observed_at)))
+        age_seconds = wall_tracker.qualification_age(wall, observed_at)
         stability_seconds = max(40.0, pair_settings.min_wall_age_seconds)
         tracked_walls.append({
             "wall_id": (
@@ -496,15 +526,21 @@ def analyze_synced_orderbook(
             "age_seconds": age_seconds,
             "stability_seconds": stability_seconds,
             "progress_percent": min(100.0, age_seconds / stability_seconds * 100),
-            "status": str(wall["status"]).upper() if wall.get("qualifies", True) else "BELOW_FILTER",
+            "status": ('QUALIFICATION_PAUSED' if wall.get('qualification_state') == 'unknown'
+                       else str(wall["status"]).upper() if wall.get("qualifies", True) else "BELOW_FILTER"),
+            "qualification_state": wall.get('qualification_state', 'verified'),
             "qualifies": bool(wall.get("qualifies", True)),
         })
     return {
         "atr_geometry_id": geometry_id,
         "atr_error": atr_error,
+        "qualification_available": not bool(atr_error),
         "applied_scanner_distance_bps": None if atr_error else pair_settings.max_wall_distance_bps,
         "nearby_levels": nearby,
-        "candidates": candidates,
+        # Existing scenarios still receive market/price updates. This list is
+        # admission output, not negative evidence; qualification_available is
+        # false above, and WallTracker receives None rather than [].
+        "candidates": candidates if candidates is not None else [],
         "filter_counts": filter_counts,
         "scanner_diagnostics": scanner_diagnostics,
         "wall_events": wall_events,
@@ -569,7 +605,9 @@ def _log_analysis_if_due(
             key: value for key, value in result["filter_counts"].items()
             if key not in {"input_levels", "candidates"} and value
         }
-        if not result["nearby_levels"]:
+        if not result.get('qualification_available', True):
+            rejected['qualification_unavailable'] = 1
+        elif not result["nearby_levels"]:
             rejected["no_levels_within_search_distance"] = 1
         logger.info(
             "%s wall analysis complete at %s: price=%s depth(bid=%d,ask=%d) "

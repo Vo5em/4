@@ -1,0 +1,41 @@
+{
+  "baseline_commit": "9927413fa878200519ba7c12fb44c57dbbf42f08",
+  "tests_passed": 432,
+  "tests_skipped": 0,
+  "new_pause_tests_passed": 18,
+  "postgres": {
+    "database": "atr_geometry_test",
+    "port": 65439,
+    "data_directory": "C:/Users/Egor/PycharmProjects/vnaturetorgoviybot/research/atr_implementation_2026-12-07/pg_test_data",
+    "version": "18.4",
+    "schema": "atr_b_5788922cf75f4b62a6ecd4851a20c249",
+    "rows": 15,
+    "symbols": 15,
+    "closed": 15,
+    "ATR_snapshots": 15
+  },
+  "test_cluster_stopped": true,
+  "patch_forward_apply": "PASS",
+  "changed_runtime_files": [
+    "script/engine.py",
+    "script/market_data.py",
+    "script/wall_tracker.py"
+  ],
+  "protected_files_unchanged": [
+    "script/strategies.py",
+    "script/atr_geometry.py",
+    "script/false_breakout_atr_reference.json",
+    "script/false_breakout_timeout.py",
+    "script/trade_manager.py",
+    "script/trade_levels.py",
+    "script/settings.py"
+  ],
+  "production_database_changed": false,
+  "deployment_or_VPS_restart": false,
+  "sha256": {
+    "script/engine.py": "46accbd323b353797ebe7484e79f166d18a333a67adedacda035cbabedc666fd",
+    "script/market_data.py": "79cb3bad47414eba703f192d9f780f68515d9358a89ca2e3226db8df332e7fcf",
+    "script/wall_tracker.py": "9235a0f34585b1e9602dc802e4d83b90acdf84dfa2485819154a0b78f0ed1967",
+    "tests/test_wall_tracker_atr_pause.py": "606f880e22668537bba15d6662b871f0804f3eb5098bb39a84862ed000770165"
+  }
+}

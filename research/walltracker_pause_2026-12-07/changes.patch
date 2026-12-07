@@ -1,0 +1,576 @@
+diff --git a/script/engine.py b/script/engine.py
+index c81a00d..75f403a 100644
+--- a/script/engine.py
++++ b/script/engine.py
+@@ -643,7 +643,9 @@ class TradingEngine:
+             key: value for key, value in result.get("filter_counts", {}).items()
+             if key not in {"input_levels", "candidates"} and value
+         }
+-        if not result.get("nearby_levels"):
++        if not result.get('qualification_available', True):
++            rejected['qualification_unavailable'] = 1
++        elif not result.get("nearby_levels"):
+             rejected["no_levels_within_search_distance"] = 1
+         stable = result.get("stable_walls", [])
+         health = self.get_market_data_health(symbol)
+@@ -684,7 +686,9 @@ class TradingEngine:
+                     "distance_bps": float(level.get("distance_bps", 0.0)),
+                     "rejection": rejection,
+                 }
+-        if not result.get("nearby_levels"):
++        if not result.get('qualification_available', True):
++            reason = 'Квалификация временно недоступна: нет актуальной ATR-геометрии.'
++        elif not result.get("nearby_levels"):
+             reason = "Нет уровней в дистанции поиска."
+         elif not result.get("candidates"):
+             reason = "Кандидаты отклонены текущими фильтрами."
+@@ -705,6 +709,7 @@ class TradingEngine:
+             "scanner_diagnostics": result.get("scanner_diagnostics", {}),
+             "atr_geometry_id": result.get("atr_geometry_id"),
+             "atr_geometry_error": result.get("atr_error"),
++            "qualification_available": result.get('qualification_available', True),
+             "tracked_walls_by_id": tracked_by_id,
+             "wall_level_diagnostics": level_diagnostics,
+             "qualification_transitions": dict(
+@@ -1715,6 +1720,8 @@ class TradingEngine:
+                     not self._has_market_data_metadata(symbol)
+                     or (health["fresh"] and health["book_synchronized"] and price_matches)
+                 )
++                snapshot_current = snapshot_current and self.wall_diagnostics.get(symbol, {}).get(
++                    'qualification_available', True)
+                 if snapshot_current:
+                     expired_blocks = self.trade_manager.get_expired_manual_wall_block_ids(
+                         symbol, tuple(stable_walls) + tuple(wall_candidates)
+diff --git a/script/market_data.py b/script/market_data.py
+index aacf3f9..588a78c 100644
+--- a/script/market_data.py
++++ b/script/market_data.py
+@@ -447,7 +447,7 @@ def analyze_synced_orderbook(
+     nearby = [] if atr_error else find_nearby_levels(
+         orderbook, last_price, pair_settings.max_wall_distance_bps)
+     filter_counts = {}
+-    candidates = find_walls(
++    candidates = None if atr_error else find_walls(
+         nearby,
+         flow,
+         min_wall_ratio=pair_settings.min_wall_ratio,
+@@ -459,9 +459,39 @@ def analyze_synced_orderbook(
+         min_wall_notional=pair_settings.min_wall_notional_usdt,
+         min_wall_ratio=pair_settings.min_wall_ratio,
+     )
++    if atr_required and not atr_error:
++        try:
++            # A large synchronous scan can straddle the candle boundary.
++            # Its old-geometry result must become unknown, not a reset/credit.
++            atr_geometry.require_current(datetime.now(timezone.utc))
++        except ATRGeometryError as error:
++            atr_error = str(error)
++            geometry_id = None
++            candidates = None
++            nearby = []
++            scanner_diagnostics = {}
++            filter_counts.clear()
++    continuity_candidates = None
++    previous_criteria = wall_tracker.qualification_context
++    if (atr_error and previous_criteria is not None
++            and previous_criteria.get('connection_generation') == connection_generation):
++        # Evidence about the OLD predicates only. Never publish these as new
++        # Scanner candidates or use them to credit time while ATR is unknown.
++        previous_nearby = find_nearby_levels(
++            orderbook, last_price, previous_criteria['max_wall_distance_bps'])
++        continuity_candidates = find_walls(
++            previous_nearby, flow, min_wall_ratio=previous_criteria['min_wall_ratio'],
++            min_wall_notional=previous_criteria['min_wall_notional_usdt'])
++    valid_for = None
++    if atr_required and not atr_error:
++        valid_for = max(0.0, (datetime.fromisoformat(atr_geometry.candle_end).timestamp()
++                            + BAR_MS/1000 - datetime.now(timezone.utc).timestamp()))
+     wall_events = wall_tracker.update(
+         candidates, orderbook, flow,
++        continuity_candidates=continuity_candidates,
+         diagnostic_context={
++            "atr_geometry_id": geometry_id,
++            "qualification_valid_for_seconds": valid_for,
+             "symbol": pair_settings.symbol,
+             "connection_generation": connection_generation,
+             "last_price": last_price,
+@@ -480,7 +510,7 @@ def analyze_synced_orderbook(
+     for wall in wall_tracker.walls.values():
+         current_notional = float(wall.get("current_size", 0.0))
+         initial_notional = float(wall.get("initial_size", current_notional))
+-        age_seconds = max(0.0, observed_at - float(wall.get("first_seen", observed_at)))
++        age_seconds = wall_tracker.qualification_age(wall, observed_at)
+         stability_seconds = max(40.0, pair_settings.min_wall_age_seconds)
+         tracked_walls.append({
+             "wall_id": (
+@@ -496,15 +526,21 @@ def analyze_synced_orderbook(
+             "age_seconds": age_seconds,
+             "stability_seconds": stability_seconds,
+             "progress_percent": min(100.0, age_seconds / stability_seconds * 100),
+-            "status": str(wall["status"]).upper() if wall.get("qualifies", True) else "BELOW_FILTER",
++            "status": ('QUALIFICATION_PAUSED' if wall.get('qualification_state') == 'unknown'
++                       else str(wall["status"]).upper() if wall.get("qualifies", True) else "BELOW_FILTER"),
++            "qualification_state": wall.get('qualification_state', 'verified'),
+             "qualifies": bool(wall.get("qualifies", True)),
+         })
+     return {
+         "atr_geometry_id": geometry_id,
+         "atr_error": atr_error,
++        "qualification_available": not bool(atr_error),
+         "applied_scanner_distance_bps": None if atr_error else pair_settings.max_wall_distance_bps,
+         "nearby_levels": nearby,
+-        "candidates": candidates,
++        # Existing scenarios still receive market/price updates. This list is
++        # admission output, not negative evidence; qualification_available is
++        # false above, and WallTracker receives None rather than [].
++        "candidates": candidates if candidates is not None else [],
+         "filter_counts": filter_counts,
+         "scanner_diagnostics": scanner_diagnostics,
+         "wall_events": wall_events,
+@@ -569,7 +605,9 @@ def _log_analysis_if_due(
+             key: value for key, value in result["filter_counts"].items()
+             if key not in {"input_levels", "candidates"} and value
+         }
+-        if not result["nearby_levels"]:
++        if not result.get('qualification_available', True):
++            rejected['qualification_unavailable'] = 1
++        elif not result["nearby_levels"]:
+             rejected["no_levels_within_search_distance"] = 1
+         logger.info(
+             "%s wall analysis complete at %s: price=%s depth(bid=%d,ask=%d) "
+diff --git a/script/wall_tracker.py b/script/wall_tracker.py
+index 67de03c..5537631 100644
+--- a/script/wall_tracker.py
++++ b/script/wall_tracker.py
+@@ -70,6 +70,31 @@ class WallTracker:
+         self._diagnostic_distance_bps = {}
+         self._restored_lifecycle_identities = {}
+         self.qualification_transitions = {"lost": 0, "restored": 0}
++        self._qualification_context = None
++
++    @property
++    def qualification_context(self):
++        """Last verified Scanner criteria, for continuity checks only."""
++        return dict(self._qualification_context) if self._qualification_context is not None else None
++
++    @staticmethod
++    def _criteria(context):
++        fields = ('max_wall_distance_bps', 'min_wall_ratio', 'min_wall_notional_usdt')
++        if any(context.get(k) is None for k in fields):
++            return None
++        return tuple(float(context[k]) for k in fields) + (context.get('connection_generation'),)
++
++    @staticmethod
++    def qualification_age(wall, now=None):
++        """Only verified time counts; neither pauses nor a quiet stale ATR grow age."""
++        now = time.monotonic() if now is None else now
++        if wall.get('qualification_paused_at') is not None:
++            end = wall['qualification_paused_at']
++        elif wall.get('qualification_geometry_id') is not None:
++            end = wall.get('qualification_checked_at', now)
++        else:
++            end = now  # Preserve the non-ATR Scanner contract.
++        return max(0.0, end - wall['first_seen'])
+ 
+     def seed_lifecycle_identities(self, identities):
+         """Reuse persisted identity on first sight of a wall after restart.
+@@ -90,9 +115,25 @@ class WallTracker:
+         trade_flow,
+         *,
+         diagnostic_context=None,
++        continuity_candidates=None,
+     ):
++        """[] is a checked negative; None means qualification is unavailable.
++
++        On None, continuity_candidates may attest only the PREVIOUS criteria
++        on a synchronized book. It never admits a new wall or advances time.
++        """
+         now = time.monotonic()
+         diagnostic_context = diagnostic_context or {}
++        available = detected_walls is not None
++        criteria = self._criteria(diagnostic_context) if available else None
++        geometry_id = diagnostic_context.get('atr_geometry_id')
++        valid_for = diagnostic_context.get('qualification_valid_for_seconds')
++        deadline = now + max(0.0, valid_for) if available and valid_for is not None else None
++        continuity = ({(w['side'], w['price']) for w in continuity_candidates}
++                      if continuity_candidates is not None else None)
++        book_verified = getattr(orderbook, 'synchronized', False) is True
++        if available:
++            self._qualification_context = dict(diagnostic_context) if criteria is not None else None
+ 
+         events = []
+ 
+@@ -102,14 +143,14 @@ class WallTracker:
+ 
+         current_candidates = {
+             (wall["side"], wall["price"]): wall
+-            for wall in detected_walls
++            for wall in (detected_walls or ())
+         }
+ 
+         # ---------------------------------------------
+         # 1. Добавляем новые стены-кандидаты
+         # ---------------------------------------------
+ 
+-        for wall in detected_walls:
++        for wall in (detected_walls or ()):
+ 
+             key = (
+                 wall["side"],
+@@ -134,6 +175,13 @@ class WallTracker:
+                     key, datetime.now(timezone.utc).isoformat()
+                 ),
+                 "last_seen": now,
++                "qualification_state": "verified",
++                "qualification_checked_at": now,
++                "qualification_paused_at": None,
++                "qualification_continuity": True,
++                "qualification_criteria": criteria,
++                "qualification_geometry_id": geometry_id,
++                "qualification_valid_until": deadline,
+ 
+                 "aggressive_volume": 0,
+                 "last_relevant_total": (
+@@ -167,6 +215,20 @@ class WallTracker:
+             previous_distance_bps = self._diagnostic_distance_bps.get(key)
+             previous_ratio = wall.get("wall_ratio")
+             previous_median = wall.get("median_notional")
++            previous_age = self.qualification_age(wall, now)
++            if not available:
++                if wall.get('qualification_paused_at') is None:
++                    wall['qualification_paused_at'] = wall.get('qualification_checked_at', now)
++                    wall['qualification_continuity'] = bool(wall.get('qualifies', True))
++                wall['qualification_state'] = 'unknown'
++                # Preserve credit only if every observed pause snapshot proves
++                # the old qualification. Current membership alone cannot do so.
++                if (not book_verified or continuity is None or key not in continuity
++                        or diagnostic_context.get('connection_generation') !=
++                        (wall.get('qualification_criteria') or (None,))[-1]):
++                    wall['qualification_continuity'] = False
++                if not book_verified:
++                    continue  # Absence in an unchecked book is not disappearance.
+             current_size = self._get_current_wall_size(
+                 wall,
+                 orderbook,
+@@ -178,7 +240,7 @@ class WallTracker:
+ 
+             if current_size is None:
+ 
+-                age = now - wall["first_seen"]
++                age = self.qualification_age(wall, now)
+                 if str(previous_status).lower() == "stable":
+                     self._log_stable_loss(
+                         wall, previous_status, "removed", "WALL_REMOVED",
+@@ -221,6 +283,44 @@ class WallTracker:
+             candidate = current_candidates.get(key)
+             was_qualified = bool(wall.get("qualifies", True))
+             is_qualified = candidate is not None
++            if available:
++                paused_at = wall.get('qualification_paused_at')
++                expired = (wall.get('qualification_valid_until') is not None
++                           and now >= wall['qualification_valid_until'])
++                same_criteria = wall.get('qualification_criteria') == criteria
++                if criteria is None and (geometry_id is not None or wall.get('qualification_geometry_id') is not None):
++                    same_criteria = False
++                restart = not same_criteria or (expired and paused_at is None)
++                if paused_at is not None:
++                    if wall.get('qualification_continuity', False) and same_criteria:
++                        wall['first_seen'] += max(0.0, now - paused_at)
++                    else:
++                        restart = True
++                if restart and was_qualified and is_qualified:
++                    if str(previous_status).lower() == 'stable':
++                        self._log_stable_loss(
++                            wall, previous_status, 'candidate',
++                            'QUALIFICATION_CRITERIA_CHANGED' if not same_criteria else 'QUALIFICATION_CONTINUITY_UNPROVEN',
++                            previous_size, current_size, previous_median, previous_ratio,
++                            previous_distance_bps, self._distance_bps(wall['price'], diagnostic_context.get('last_price')),
++                            previous_age, diagnostic_context,
++                            'Непрерывность квалификации по текущим критериям не доказана; новый отсчёт STABLE.')
++                    wall['first_seen'] = now
++                    wall['status'] = 'candidate'
++                wall['qualification_state'] = 'verified'
++                wall['qualification_paused_at'] = None
++                wall['qualification_continuity'] = True
++                wall['qualification_checked_at'] = now
++                wall['qualification_criteria'] = criteria
++                wall['qualification_geometry_id'] = geometry_id
++                wall['qualification_valid_until'] = deadline
++            if not available:
++                # Physical size and exact-price trade flow are still observed
++                # below, but no eligibility/status transition is inferred.
++                current_relevant_total = self._relevant_total(wall, trade_flow)
++                wall['aggressive_volume'] += self._flow_delta(current_relevant_total, wall['last_relevant_total'])
++                wall['last_relevant_total'] = current_relevant_total
++                continue
+             if was_qualified and not is_qualified:
+                 self.qualification_transitions["lost"] += 1
+                 if str(previous_status).lower() == "stable":
+@@ -282,11 +382,11 @@ class WallTracker:
+             # Проверяем возраст стены
+             # -----------------------------------------
+ 
+-            age = now - wall["first_seen"]
++            age = self.qualification_age(wall, now)
+ 
+             if (
+                 wall["status"] == "candidate"
+-                and age >= self.min_age_seconds
++                and is_qualified and age >= self.min_age_seconds
+             ):
+                 wall["status"] = "stable"
+ 
+@@ -475,8 +575,12 @@ class WallTracker:
+ 
+             if wall["status"] != "stable" or not wall.get("qualifies", True):
+                 continue
++            if (wall.get('qualification_state') == 'unknown'
++                    or (wall.get('qualification_valid_until') is not None
++                        and now >= wall['qualification_valid_until'])):
++                continue
+ 
+-            age = now - wall["first_seen"]
++            age = self.qualification_age(wall, now)
+ 
+             stable.append({
+                 **wall,
+diff --git a/tests/test_wall_tracker_atr_pause.py b/tests/test_wall_tracker_atr_pause.py
+new file mode 100644
+--- /dev/null
++++ b/tests/test_wall_tracker_atr_pause.py
+@@ -0,0 +1,235 @@
++"""Unknown qualification is a pause, not a checked negative Scanner result."""
++from copy import deepcopy
++from dataclasses import replace
++from datetime import timedelta
++from unittest.mock import patch
++import unittest
++
++from script.market_data import analyze_synced_orderbook
++from script.orderbook import LocalOrderBook
++from script.wall_tracker import WallTracker
++from script.trade_flow import TradeFlow
++from tests.test_atr_geometry import ATRHarness,Clock,T0,pair
++from tests.test_false_breakout_level_snapshot import run_immediate
++
++
++class WallTrackerATRPauseTests(ATRHarness):
++    def setUp(self):
++        super().setUp()
++        self.seconds=230.
++        for target in ['script.wall_tracker.time.monotonic','script.market_data.monotonic']:
++            p=patch(target,side_effect=lambda:self.seconds);p.start();self.addCleanup(p.stop)
++        p=patch('script.wall_tracker.datetime',Clock);p.start();self.addCleanup(p.stop)
++        self.at(230)
++        self.tracker=WallTracker(min_age_seconds=40)
++        self.book=LocalOrderBook()
++        self.book.load_snapshot({'u':1,'seq':1,'b':[[99.899,1]],
++            'a':[[100.,10000],[100.001,1],[100.002,1]]})
++        self.flow=TradeFlow().get_flow()
++
++    def at(self,seconds):
++        self.seconds=float(seconds);Clock.fixed=T0+timedelta(seconds=seconds)
++
++    def scan(self,g,settings=None,generation=1,last_price=99.9):
++        return analyze_synced_orderbook(self.book,last_price,self.flow,settings or pair(),self.tracker,
++            atr_required=True,atr_geometry=g,connection_generation=generation)
++
++    def wall(self):return self.tracker.walls[('sell',100.)]
++
++    def credit39(self):
++        g=self.geometry();self.scan(g);self.at(269);self.scan(g)
++        self.assertAlmostEqual(self.tracker.qualification_age(self.wall()),39)
++        return g
++
++    def credit40(self):
++        self.at(220);g=self.geometry();self.scan(g);self.at(260);result=self.scan(g)
++        self.assertEqual(len(result['stable_walls']),1)
++        return g
++
++    def test_boundary_missing_new_candle_freezes_instead_of_qualifying_or_resetting(self):
++        old=self.credit39();identity=self.wall()['first_seen_at'];start=self.wall()['first_seen']
++        self.at(270)
++        with patch.object(self.tracker,'update',wraps=self.tracker.update) as observe:
++            result=self.scan(old)  # Previous bar became stale exactly at10:05:00.
++        self.assertIsNone(observe.call_args.args[0])
++        self.assertFalse(result['qualification_available']);self.assertTrue(result['atr_error'])
++        self.assertEqual(result['wall_events'],[]);self.assertEqual(result['stable_walls'],())
++        self.assertEqual(self.wall()['qualification_state'],'unknown')
++        self.assertEqual(self.wall()['first_seen'],start)
++        self.assertEqual(self.wall()['first_seen_at'],identity)
++        self.assertEqual(self.tracker.qualification_transitions,{'lost':0,'restored':0})
++        self.at(310);self.scan(None)
++        self.assertAlmostEqual(self.tracker.qualification_age(self.wall()),39)
++        self.assertAlmostEqual(self.scan(None)['tracked_walls'][0]['age_seconds'],39)
++
++    def test_REST_delay_excluded_and_same_predicates_resume_only_after_new_check(self):
++        old=self.credit39();self.at(270);self.scan(None);self.at(290);self.scan(None)
++        self.at(300);new=self.geometry();self.assertNotEqual(old.snapshot_id,new.snapshot_id)
++        resumed=self.scan(new)
++        self.assertEqual(resumed['stable_walls'],())
++        self.assertAlmostEqual(self.tracker.qualification_age(self.wall()),39)
++        self.at(301);stable=self.scan(new)
++        self.assertEqual(len(stable['stable_walls']),1)
++        self.assertAlmostEqual(stable['stable_walls'][0]['age'],40)
++        self.assertEqual(stable['stable_walls'][0]['atr_geometry_id'],new.snapshot_id)
++
++    def test_boundary_during_scan_is_unknown_not_a_new_qualification(self):
++        from script import market_data
++        old=self.credit39();real_find=market_data.find_walls
++        def cross_boundary(*args,**kwargs):
++            result=real_find(*args,**kwargs);self.at(270);return result
++        with patch.object(market_data,'find_walls',side_effect=cross_boundary),patch.object(self.tracker,'update',wraps=self.tracker.update) as observe:
++            result=self.scan(old)
++        self.assertIsNone(observe.call_args.args[0]);self.assertFalse(result['qualification_available'])
++        self.assertAlmostEqual(self.tracker.qualification_age(self.wall()),39)
++        self.assertEqual(self.tracker.qualification_transitions,{'lost':0,'restored':0})
++
++    def test_already_STABLE_is_not_published_during_error_and_rechecked_on_resume(self):
++        old=self.credit40();identity=self.wall()['first_seen_at']
++        self.at(265);error=self.scan(None)  # HTTP/ATR error can occur within the same bar.
++        self.assertFalse(error['stable_walls']);self.assertFalse(self.tracker.get_stable_walls())
++        self.at(268);resumed=self.scan(old)
++        self.assertEqual(len(resumed['stable_walls']),1)
++        self.assertAlmostEqual(resumed['stable_walls'][0]['age'],40)
++        self.assertEqual(self.wall()['first_seen_at'],identity)
++
++    def test_new_scale_restarts_even_when_current_wall_passes_both_geometries(self):
++        for scale in [.75,2.]:
++            with self.subTest(scale=scale):
++                self.tracker=WallTracker(min_age_seconds=40)
++                self.credit40();identity=self.wall()['first_seen_at']
++                self.at(270);self.scan(None);self.at(300)
++                new=self.geometry(scale=scale);result=self.scan(new)
++                self.assertTrue(result['candidates']);self.assertFalse(result['stable_walls'])
++                self.assertAlmostEqual(self.tracker.qualification_age(self.wall()),0)
++                self.assertEqual(self.wall()['first_seen_at'],identity)
++                self.at(339);self.assertFalse(self.scan(new)['stable_walls'])
++                self.at(340);self.assertEqual(len(self.scan(new)['stable_walls']),1)
++
++    def test_scale_change_without_pause_also_revalidates_STABLE_history(self):
++        self.credit40();self.at(261);new=self.geometry(scale=2)
++        self.assertFalse(self.scan(new)['stable_walls'])
++        self.assertAlmostEqual(self.tracker.qualification_age(self.wall()),0)
++
++    def test_same_geometry_ID_does_not_hide_changed_nonATR_criteria_or_generation(self):
++        for change in ['ratio','notional','generation']:
++            with self.subTest(change=change):
++                self.tracker=WallTracker(min_age_seconds=40);g=self.credit40();self.at(261)
++                settings=replace(pair(),**({'min_wall_ratio':3} if change=='ratio' else
++                    {'min_wall_notional_usdt':200} if change=='notional' else {}))
++                result=self.scan(g,settings,2 if change=='generation' else 1)
++                self.assertTrue(result['candidates']);self.assertFalse(result['stable_walls'])
++                self.assertAlmostEqual(self.tracker.qualification_age(self.wall()),0)
++
++    def test_checked_empty_still_resets_qualification_normally(self):
++        g=self.credit40();self.at(261);self.book.asks[100.]=1
++        with patch.object(self.tracker,'update',wraps=self.tracker.update) as observe:
++            result=self.scan(g)
++        self.assertEqual(observe.call_args.args[0],[])
++        self.assertTrue(result['qualification_available']);self.assertIsNone(result['atr_error'])
++        self.assertFalse(self.wall()['qualifies']);self.assertEqual(self.wall()['qualification_state'],'verified')
++        self.assertEqual(self.tracker.qualification_transitions['lost'],1)
++        self.assertEqual(result['wall_events'],[])
++
++    def test_new_geometry_rejecting_wall_resets_without_fake_disappearance(self):
++        self.credit40();self.at(270);self.scan(None);self.at(300)
++        result=self.scan(self.geometry(scale=.1))  # Wall still exists, but outside new radius.
++        self.assertFalse(self.wall()['qualifies']);self.assertFalse(result['stable_walls'])
++        self.assertEqual(result['wall_events'],[])
++        self.assertEqual(self.tracker.qualification_transitions['lost'],1)
++
++    def test_real_disappearance_is_checked_even_during_ATR_pause(self):
++        self.credit40();old_identity=self.wall()['first_seen_at'];self.at(270);self.scan(None)
++        self.book.asks.pop(100.);self.at(280);result=self.scan(None)
++        self.assertEqual([e['event'] for e in result['wall_events']],['REMOVED'])
++        self.assertNotIn(('sell',100.),self.tracker.walls)
++        self.book.asks[100.]=10000;self.at(300);self.scan(self.geometry())
++        self.assertNotEqual(self.wall()['first_seen_at'],old_identity)
++        self.assertAlmostEqual(self.tracker.qualification_age(self.wall()),0)
++
++    def test_aggressive_flow_kept_once_across_pause_and_true_consumption(self):
++        self.credit40();self.at(270);self.scan(None)
++        self.flow['buy_volume_by_price_total']={100.:1000000.}
++        self.at(280);self.scan(None);self.at(290);self.scan(None)
++        self.assertEqual(self.wall()['aggressive_volume'],1000000.)
++        self.book.asks.pop(100.);self.at(295);result=self.scan(None)
++        self.assertEqual([e['event'] for e in result['wall_events']],['CONSUMED'])
++        self.assertEqual(result['wall_events'][0]['aggressive_volume'],1000000.)
++
++    def test_unchecked_book_never_asserts_removal_and_cannot_preserve_continuity(self):
++        self.credit40();self.at(270);self.book.synchronized=False;self.book.asks.pop(100.)
++        result=self.tracker.update(None,self.book,self.flow)
++        self.assertEqual(result,[]);self.assertIn(('sell',100.),self.tracker.walls)
++        self.assertFalse(self.wall()['qualification_continuity'])
++        self.book.synchronized=True;self.book.asks[100.]=10000;self.at(300)
++        self.assertFalse(self.scan(self.geometry())['stable_walls'])
++        self.assertAlmostEqual(self.tracker.qualification_age(self.wall()),0)
++
++    def test_ratio_break_during_pause_forbids_reusing_old_qualification(self):
++        self.credit40();self.at(270);self.book.asks[100.]=1;self.scan(None)
++        self.assertFalse(self.wall()['qualification_continuity'])
++        self.assertAlmostEqual(self.tracker.qualification_age(self.wall()),40)
++        self.book.asks[100.]=10000;self.at(300);result=self.scan(self.geometry())
++        self.assertTrue(result['candidates']);self.assertFalse(result['stable_walls'])
++        self.assertAlmostEqual(self.tracker.qualification_age(self.wall()),0)
++
++    def test_median_break_while_wall_itself_unchanged_also_invalidates_history(self):
++        self.credit40();self.at(270)
++        self.book.asks[100.001]=10000;self.book.asks[100.002]=10000
++        self.scan(None);self.assertFalse(self.wall()['qualification_continuity'])
++        self.book.asks[100.001]=1;self.book.asks[100.002]=1;self.at(300)
++        self.assertFalse(self.scan(self.geometry())['stable_walls'])
++        self.assertAlmostEqual(self.tracker.qualification_age(self.wall()),0)
++
++    def test_quiet_ATR_expiry_does_not_keep_publishing_or_credit_unknown_gap(self):
++        self.credit40();self.at(300)
++        self.assertFalse(self.tracker.get_stable_walls())
++        self.assertAlmostEqual(self.tracker.qualification_age(self.wall()),40)
++        self.assertFalse(self.scan(self.geometry())['stable_walls'])
++        self.assertAlmostEqual(self.tracker.qualification_age(self.wall()),0)
++
++    def test_unknown_initial_ATR_creates_no_walls_or_scenarios(self):
++        result=self.scan(None)
++        self.assertEqual(self.tracker.walls,{})
++        self.assertEqual(result['wall_events'],[]);self.assertEqual(result['stable_walls'],())
++        self.assertFalse(result['qualification_available'])
++
++    def test_pause_at_monotonic_zero_does_not_accrue_time(self):
++        self.at(0);g=self.geometry();self.scan(g)
++        self.at(1);self.scan(None)
++        self.assertEqual(self.wall()['qualification_paused_at'],0.)
++        self.at(100);self.scan(None)
++        self.assertEqual(self.tracker.qualification_age(self.wall()),0.)
++        self.at(200);self.assertFalse(self.scan(g)['stable_walls'])
++        self.assertEqual(self.tracker.qualification_age(self.wall()),0.)
++        self.at(240);self.assertEqual(len(self.scan(g)['stable_walls']),1)
++
++    def test_existing_PENDING_geometry_and_entry_survive_pause_without_new_admissions(self):
++        e,w,g,_=self.engine();p,scenario=self.pending(e,w)
++        frozen=deepcopy(p['strategy_metadata']['atr_geometry'])
++        self.tracker.seed_lifecycle_identities({('sell',100.):w['first_seen_at']})
++        self.scan(g);self.at(240);e.set_historical_levels('BTCUSDT',(),'ATR_TEST_FAILURE')
++        for price in [scenario['point_2'],scenario['point_1']]:
++            self.record_tick(e,w,price)
++            result=self.scan(None,last_price=price)
++            e.record_wall_analysis('BTCUSDT',price,result)
++            with patch.object(e.trade_manager,'get_expired_manual_wall_block_ids') as release:
++                run_immediate(e.process_market_update('BTCUSDT',price,result['stable_walls'],
++                    result['wall_events'],result['candidates'],event_source='ticker'))
++                release.assert_not_called()
++        self.assertEqual(p['status'],'open')
++        self.assertEqual(p['strategy_metadata']['atr_geometry'],frozen)
++        state=e.export_strategy_states('BTCUSDT')['false_breakout']
++        current=next(iter(state['scenarios'].values()))
++        self.assertEqual(current['point_1'],scenario['point_1']);self.assertEqual(current['point_2'],scenario['point_2'])
++        self.record_tick(e,w,p['take_profit'])
++        result=self.scan(None,last_price=p['take_profit'])
++        e.record_wall_analysis('BTCUSDT',p['take_profit'],result)
++        run_immediate(e.process_market_update('BTCUSDT',p['take_profit'],result['stable_walls'],
++            result['wall_events'],result['candidates'],event_source='ticker'))
++        self.assertEqual(p['status'],'closed')
++        state=e.export_strategy_states('BTCUSDT')['false_breakout']
++        self.assertEqual(state['counters']['created'],1)
++        self.assertEqual(p['strategy_metadata']['atr_geometry'],frozen)
++
++if __name__=='__main__':unittest.main(verbosity=2)
