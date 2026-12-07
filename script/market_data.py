@@ -12,6 +12,7 @@ import aiohttp
 
 from .engine import EngineMode, MARKET_PRICE_SOURCE, TradingEngine
 from .historical_levels import fetch_historical_level_snapshot
+from .atr_geometry import ATRGeometryError, BAR_MS
 from .orderbook import LocalOrderBook
 from .scanner import diagnose_wall_levels, find_nearby_levels, find_walls
 from .settings import PairSettings
@@ -426,13 +427,25 @@ def analyze_synced_orderbook(
     *,
     connection_generation: int | None = None,
     active_pending_wall_ids: set[str] | None = None,
+    atr_required: bool = False,
+    atr_geometry=None,
 ) -> dict:
     """Run wall scanning only against a successfully synchronized local book."""
     if not orderbook.synchronized:
         raise RuntimeError("Cannot analyze an unsynchronized orderbook")
-    nearby = find_nearby_levels(
-        orderbook, last_price, pair_settings.max_wall_distance_bps
-    )
+    geometry_id = None
+    atr_error = None
+    if atr_required:
+        try:
+            if atr_geometry is None:
+                raise ATRGeometryError('No valid current ATR snapshot')
+            atr_geometry.require_current(datetime.now(timezone.utc))
+            pair_settings = atr_geometry.settings(pair_settings)
+            geometry_id = atr_geometry.snapshot_id
+        except ATRGeometryError as error:
+            atr_error = str(error)
+    nearby = [] if atr_error else find_nearby_levels(
+        orderbook, last_price, pair_settings.max_wall_distance_bps)
     filter_counts = {}
     candidates = find_walls(
         nearby,
@@ -460,6 +473,8 @@ def analyze_synced_orderbook(
         },
     )
     stable_walls = wall_tracker.get_nearest_stable_walls(last_price)
+    if atr_required:
+        stable_walls = tuple({**wall, 'atr_geometry_id': geometry_id} for wall in stable_walls) if not atr_error else ()
     observed_at = monotonic()
     tracked_walls = []
     for wall in wall_tracker.walls.values():
@@ -485,6 +500,9 @@ def analyze_synced_orderbook(
             "qualifies": bool(wall.get("qualifies", True)),
         })
     return {
+        "atr_geometry_id": geometry_id,
+        "atr_error": atr_error,
+        "applied_scanner_distance_bps": None if atr_error else pair_settings.max_wall_distance_bps,
         "nearby_levels": nearby,
         "candidates": candidates,
         "filter_counts": filter_counts,
@@ -881,6 +899,8 @@ async def _run_connection(
                 orderbook, last_price, flow, pair_settings, wall_tracker,
                 connection_generation=buffered_deltas.generation,
                 active_pending_wall_ids=_active_pending_wall_ids(engine, symbol),
+                atr_required=engine.uses_atr_geometry(symbol),
+                atr_geometry=engine.current_atr_geometry(symbol),
             )
             engine.record_wall_analysis(symbol, last_price, result)
             stable_walls = result["stable_walls"]
@@ -934,6 +954,8 @@ async def _run_connection(
                     orderbook, last_price, flow, pair_settings, wall_tracker,
                     connection_generation=buffered_deltas.generation,
                     active_pending_wall_ids=_active_pending_wall_ids(engine, symbol),
+                    atr_required=engine.uses_atr_geometry(symbol),
+                    atr_geometry=engine.current_atr_geometry(symbol),
                 )
                 engine.record_wall_analysis(symbol, last_price, result)
                 stable_walls = result["stable_walls"]
@@ -999,6 +1021,8 @@ async def _run_connection(
                 orderbook, last_price, flow, pair_settings, wall_tracker,
                 connection_generation=buffered_deltas.generation,
                 active_pending_wall_ids=_active_pending_wall_ids(engine, symbol),
+                atr_required=engine.uses_atr_geometry(symbol),
+                atr_geometry=engine.current_atr_geometry(symbol),
             )
             engine.record_wall_analysis(symbol, last_price, result)
             walls = result["candidates"]
@@ -1025,7 +1049,8 @@ async def _historical_level_worker(symbol: str, engine: TradingEngine) -> None:
         if settings is None:
             return
         try:
-            snapshot = await fetch_historical_level_snapshot(symbol, settings)
+            snapshot = await fetch_historical_level_snapshot(
+                symbol, settings, atr_enabled=engine.uses_atr_geometry(symbol))
         except asyncio.CancelledError:
             raise
         except Exception as error:
@@ -1047,7 +1072,15 @@ async def _historical_level_worker(symbol: str, engine: TradingEngine) -> None:
                 symbol, snapshot["settings"]["historical_level_timeframe"],
                 snapshot["candles_analyzed"], len(snapshot["levels"]),
             )
-        await asyncio.sleep(max(1.0, float(settings.historical_level_refresh_seconds)))
+        delay = float(settings.historical_level_refresh_seconds)
+        if engine.uses_atr_geometry(symbol):
+            # Refresh once at each new closed 5m bar, not 300s after the end
+            # of the preceding HTTP/CPU calculation (which would drift).
+            remaining = (BAR_MS - int(time()*1000) % BAR_MS)/1000 + 1.0
+            delay = min(delay, remaining)
+            if engine.current_atr_geometry(symbol) is None:
+                delay = min(delay, 5.0)  # Bounded recovery; new admissions remain closed.
+        await asyncio.sleep(max(1.0, delay))
 
 
 async def market_data_worker(

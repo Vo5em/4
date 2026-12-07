@@ -1,0 +1,73 @@
+{
+  "units": {
+    "price": "USDT per base unit",
+    "bps": "1 bps = 0.01%; return fields named returnN use log return ×10000",
+    "*_ms": "Unix milliseconds UTC; truncated timestamps are not exact timer evidence",
+    "*_seconds_exact": "computed from original full-resolution UTC timestamps",
+    "ATR14": "Wilder ATR14 from last closed 5m bar, expressed in bps",
+    "decision_ATR14": "same indicator at Entry decision, not scenario creation",
+    "wall_notional_usdt": "database wall_size is already USDT notional, not base coin quantity"
+  },
+  "origins": {
+    "direct_database": [
+      "id",
+      "signal_id",
+      "symbol",
+      "side",
+      "status",
+      "created_at",
+      "opened_at",
+      "closed_at",
+      "entry_plan",
+      "entry_fill",
+      "exit_fill",
+      "tp_price",
+      "sl_price",
+      "tp_bps",
+      "sl_bps",
+      "stake_usdt",
+      "leverage",
+      "net_usdt",
+      "fees_usdt",
+      "wall_price",
+      "wall_notional_usdt",
+      "wall_ratio",
+      "wall_level_bps",
+      "level_price",
+      "level_type",
+      "level_status",
+      "level_detected_at",
+      "point1",
+      "point2",
+      "point1_ms",
+      "point2_ms",
+      "mfe_bps_db",
+      "mae_bps_db",
+      "saved_p1_limit_seconds",
+      "saved_p1_deadline"
+    ],
+    "derived_from_database": [
+      "gross_formula_difference",
+      "net_accounting_difference",
+      "duration_minutes",
+      "p1_to_entry_seconds_exact",
+      "pending_wait_minutes",
+      "wall_age_at_scenario_seconds",
+      "wall_lifecycle_ended_before_pending",
+      "entry_outside_level"
+    ],
+    "causal_candle_features": "ATR/ADX/ER/return/regime/decision_/penetration_preentry_closed1m fields use only closed candles available at the named scenario/decision anchor",
+    "retrospective_only": "market_*mfe/mae, future_path_labels and CLOSED outcome use later data; never score predictors",
+    "reconstructed_level_status": "hypothetical_level_status_at_entry and formal_broken are re-evaluations using causal candles, NOT the saved ACTIVE status or a live gate the bot applied",
+    "learned": "score_probability_* and score_expected_net_* use frozen old119 training; no retraining on target"
+  },
+  "warnings": [
+    "status remains the actual virtual_trade lifecycle; hypothetical_level_status_at_entry is separate.",
+    "snapshot_complete checks four core level fields; historical_level_detected_at independently checked non-null for all54 in validation.",
+    "wall_age inferred from wall_id is approximate; wall_lifecycle_ended does not prove no other wall existed at same price.",
+    "market_fullminute excludes boundary partial candles; covering includes future parts of boundary candles and is diagnostic only.",
+    "MFE/MAE saved in metadata refer to ticker samples processed by bot; OHLC extrema are distinct estimates.",
+    "Formal BROKEN at Entry does not rewrite saved ACTIVE at initial admission.",
+    "Old missing lifecycle flag is unknown, not evidence that wall remained alive."
+  ]
+}

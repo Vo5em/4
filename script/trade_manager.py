@@ -6,6 +6,7 @@ from threading import RLock
 from .settings import PairSettings, TradingSettings
 from .commission import LEGACY_SAVED_RATE, maker_maker_simulation
 from .false_breakout_timeout import p1_expiry_reason
+from .atr_geometry import validate_frozen_trade, restore_frozen_pending_bps, ATRGeometryError
 from .trade_levels import (
     FALSE_BREAKOUT_PENDING_TIMEOUT_SECONDS, calculate_levels_from_entry,
 )
@@ -36,6 +37,14 @@ class TradeManager:
         current_manual_blocks = dict(self._manual_cancelled_wall_blocks)
         self.trades = [dict(trade) for trade in trades]
         for trade in self.trades:
+            # SQL bps columns have 8 decimals; exact immutable ATR parameters
+            # live in JSON. Recover only rounding on PENDING, not new ATR.
+            try:
+                restore_frozen_pending_bps(trade)
+            except (ATRGeometryError, KeyError, TypeError) as error:
+                # One damaged PENDING must not prevent monitoring other OPENs.
+                # Execution will reject it; never guess its missing geometry.
+                trade['atr_geometry_restore_error'] = str(error)
             if trade.get("accounting_version") is None:
                 # Existing deployed rows are initialized as version 1 by the
                 # additive schema migration; this also covers old in-memory
@@ -211,6 +220,12 @@ class TradeManager:
         wall_id = str(data.get("wall_id") or signal_id)
         strategy_id = str(data["strategy_id"])
         metadata = data.get("strategy_metadata")
+        if strategy_id == 'false_breakout':
+            try:
+                validate_frozen_trade(data)
+            except (ATRGeometryError, KeyError, TypeError):
+                self.last_create_rejection_reason = 'INVALID_ATR_GEOMETRY'
+                return None
         if strategy_id == "false_breakout" and (
             (isinstance(metadata, dict) and "scenario" in metadata) or data.get("entry_mode") == "market"
         ):
@@ -561,6 +576,7 @@ class TradeManager:
                 continue
             if trade.get("strategy_id") == "false_breakout":
                 try:
+                    validate_frozen_trade(trade)
                     actual_levels = calculate_levels_from_entry(
                         side=trade["side"], entry_price=numeric_price,
                         tick_size=trade["tick_size"],

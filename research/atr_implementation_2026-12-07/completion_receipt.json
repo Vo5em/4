@@ -1,0 +1,33 @@
+{
+  "tests": 414,
+  "passed": 414,
+  "skipped": 0,
+  "postgres": {
+    "database": "atr_geometry_test",
+    "port": 65439,
+    "data_directory": "C:/Users/Egor/PycharmProjects/vnaturetorgoviybot/research/atr_implementation_2026-12-07/pg_test_data",
+    "version": "18.4",
+    "schema": "atr_b_0e11737bd076448aa2db9cd5a2de541f",
+    "rows": 15,
+    "symbols": 15,
+    "closed": 15,
+    "ATR_snapshots": 15
+  },
+  "postgres_test_cluster_stopped": true,
+  "patch_forward_verified": true,
+  "approved_reference_verified": true,
+  "production_changed": false,
+  "drain_patch_applied": false,
+  "files": [
+    "script/engine.py",
+    "script/historical_levels.py",
+    "script/market_data.py",
+    "script/strategies.py",
+    "script/trade_manager.py",
+    "tests/level_snapshot_engine_fixture.py",
+    "tests/test_historical_strategies.py",
+    "script/atr_geometry.py",
+    "script/false_breakout_atr_reference.json",
+    "tests/test_atr_geometry.py"
+  ]
+}

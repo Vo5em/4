@@ -1,0 +1,33 @@
+{
+  "purpose": "Research only; no production writes/restarts/code changes",
+  "cohorts": {
+    "original323": "Frozen Dec3 audit",
+    "pre_reset": "Full final Dec5 backup snapshot:612closed; locate applied timer using saved metadata, not assumed deployment",
+    "new": "All DB trades after verified Dec5 reset; first46 chronological closures also reported separately"
+  },
+  "rules_fixed_before_new_trade_inspection": {
+    "A1": "wall_level_bps<=8; sensitivity7/9, no tuning",
+    "A2": "recorded trigger LastPrice reclaimed original historical level in trade direction (>=0); plannedP1 version separately",
+    "A3": "exclude prior3 closed5m closes >=20bps beyond original level; descriptive known-old hypothesis",
+    "A_primary": "A1 AND A2, fixed logical gate",
+    "B_primary": "countertrend 30m return/ATR14 <= pooled old-training Q90; relative-volatility adapted gate, label-free threshold",
+    "B_controls": "Q85/Q95 and wall-level/ATR <= old-training Q75; no target tuning",
+    "C_primary": "L2-logistic score, lambda10, fit only earliest70% elapsed eligible old entries; <=5 pre-entry features; accept expected net at captured TP/SL & actual fee >0",
+    "C_sensitivity": "lambda5/20, no target selection"
+  },
+  "score_features": [
+    "decision_reclaim_ATR",
+    "countertrend_return30_ATR",
+    "log_wall_ratio",
+    "wall_level_ATR",
+    "p1_age_fraction"
+  ],
+  "time": "All decision features use completed candles at or before original decision. Covering/partial candles and after-entry movement are evaluation labels only. Original scenario clock never reconstructed from candles.",
+  "old_training": "All available closed pre-reset records but keep native-600 vs older/no-snapshot cohorts separate. For quality-gate tests old eligibility P1age<600. Earliest70% elapsed as fit; later30% old reused validation; new period diagnostic extension. Purge 6h at training end for outcome fitting.",
+  "limits": "Only frozen-recorded-entry selection, no full new strategy replay without L2. Report accepted/excluded wins/losses/net/frequency/DD/coststress, count all explored fixed variants, no exact-optimal claims.",
+  "uncertainty": "Joint day blocks; fewer than3 observed dates => no defensible day-block CI. Serial historical moving windows only descriptive, not a significance p-value.",
+  "execution": "Saved virtual LastPrice fills/fees; archived prints are a different feed. Additional1/3bps each side stress. No TP/SL optimization.",
+  "created_local_date_moscow": "2026-12-06",
+  "initial_file_written_utc_from_mtime": "2026-12-05T23:57:30.669412+00:00",
+  "target_results_known_at_design": "User supplied aggregate12wins/34losses before design; no individual target rows inspected until protocol written. All additional post-hoc diagnostics labeled."
+}

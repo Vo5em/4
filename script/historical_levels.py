@@ -12,6 +12,7 @@ import aiohttp
 
 from .independent_touches import analyze_independent_touches
 from .level_phase import analyze_level_phase
+from .atr_geometry import geometry_from_candles, ATRGeometryError
 
 
 BYBIT_KLINE_URL = "https://api.bybit.com/v5/market/kline"
@@ -135,7 +136,7 @@ def calculate_horizontal_levels(
     return tuple(levels)
 
 
-async def fetch_historical_level_snapshot(symbol: str, settings) -> dict:
+async def fetch_historical_level_snapshot(symbol: str, settings, *, atr_enabled: bool = False) -> dict:
     """Fetch and calculate levels with the exact settings used for this snapshot."""
     applied_settings = {
         "historical_level_timeframe": settings.historical_level_timeframe,
@@ -155,6 +156,14 @@ async def fetch_historical_level_snapshot(symbol: str, settings) -> dict:
         symbol, settings.historical_level_timeframe,
         settings.historical_level_candle_count,
     )
+    geometry = None
+    if atr_enabled:
+        if settings.historical_level_timeframe != '5m':
+            raise ATRGeometryError('False Breakout ATR requires closed 5m candles')
+        geometry = geometry_from_candles(symbol, candles, now=datetime.now(timezone.utc))
+        settings = geometry.settings(settings)
+        applied_settings = {key: getattr(settings, key) for key in applied_settings}
+        applied_settings['atr_geometry'] = geometry.as_metadata()
     levels = await asyncio.to_thread(
         calculate_horizontal_levels,
         candles,
@@ -197,7 +206,11 @@ async def fetch_historical_level_snapshot(symbol: str, settings) -> dict:
             "current_phase_calculated_at": calculated_at,
         })
     enriched_levels = tuple(enriched)
+    if geometry is not None:
+        enriched_levels = tuple({**level, 'atr_geometry_id': geometry.snapshot_id}
+                                for level in enriched_levels)
     return {
+        "atr_geometry": geometry.as_metadata() if geometry is not None else None,
         "levels": enriched_levels,
         # Trendln output remains intact; phase facts are attached for the
         # opt-in trading filter and diagnostics.

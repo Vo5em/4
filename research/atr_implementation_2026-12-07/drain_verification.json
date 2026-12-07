@@ -1,0 +1,6 @@
+{
+  "new_admissions_blocked": true,
+  "existing_ATR_PENDING_opens_and_closes": true,
+  "no_new_cancelled_rows": true,
+  "patch_applied_to_working_code": false
+}

@@ -406,6 +406,10 @@ class FalseBreakoutTests(unittest.TestCase):
         active_level = {"price": 100.0, "type": "RESISTANCE", "timeframe": "5m", "touch_count": 1,
                         "trading_status": "ACTIVE", "price_position": "ABOVE",
                         "trading_filter_eligible": True}
+        # This fixed-bps fixture is a restored pre-ATR signal. Missing ATR may
+        # not admit a NEW signal, but must not stop its existing 1→2→1 lifecycle.
+        from tests.level_snapshot_engine_fixture import seed_legacy_observing
+        seed_legacy_observing(engine,wall,active_level)
         with patch.object(engine, "_historical_levels_for_market", return_value=(active_level,)):
             engine.on_market_update("ETHUSDT", 100.0, [wall], (), [wall], price_updated=True)
             engine.on_market_update("ETHUSDT", 100.06, [wall], (), [wall])

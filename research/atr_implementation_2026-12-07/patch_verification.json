@@ -1,0 +1,29 @@
+{
+  "forward_apply_to_baseline": "PASS",
+  "files": [
+    "script/engine.py",
+    "script/historical_levels.py",
+    "script/market_data.py",
+    "script/strategies.py",
+    "script/trade_manager.py",
+    "tests/level_snapshot_engine_fixture.py",
+    "tests/test_historical_strategies.py",
+    "script/atr_geometry.py",
+    "script/false_breakout_atr_reference.json",
+    "tests/test_atr_geometry.py"
+  ],
+  "sha256": {
+    "script/engine.py": "f191881108b1001aa7f9668094c3729dd5f5855aadcd024f3f2552a09474e4ca",
+    "script/historical_levels.py": "75c0ebfe902d3eaf67fa63933df353ebc07842902c2d5a796a3d6fb76fc364c8",
+    "script/market_data.py": "169aa7e4d2076862c9d585a5f8b60430e7492d360a7d07c9ca79cd4f20ae72eb",
+    "script/strategies.py": "56d8f62000f08389c1b5d4430cf4c3a59fe5a285072658362ba24b8e1d17ca13",
+    "script/trade_manager.py": "8d60b3e51cdd672453c7aadcb84c1ace83bf82a5007bfa39296f7f9f6a875c19",
+    "tests/level_snapshot_engine_fixture.py": "a5522e47c2230cacfc47f6b1a415513b37c803d0a11c399f77bc0bf5409fab49",
+    "tests/test_historical_strategies.py": "ecd2c2d9ee880b3af21f78b56437b08cd5e3fb23207b8c289753235a16b77362",
+    "script/atr_geometry.py": "f3ea83f62bb3e3df82aed2832a3ad7932f8682d30532d0fd9dd4ddb4a577bc9d",
+    "script/false_breakout_atr_reference.json": "d1ddb2fb8fd7e582176967a4fd5af0aacc7bc6c4fa39238835c0576965a82ba9",
+    "tests/test_atr_geometry.py": "a6cca7ce27a62918f4ac6c9f13bee72187b338aa9cff40a5d52c973a490419ef"
+  },
+  "baseline_commit": "1b6ba9a05f9b7111495b451e369cd04147e8421c",
+  "drain_patch_applied_to_working_code": false
+}

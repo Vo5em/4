@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "html_pages": 7,
+  "missing_local_links": [],
+  "catalog_closed_trades": 54,
+  "enriched_status_matches_closed": true,
+  "visual_qa": "Scientific figures and overview pages inspected separately; minimal DOM is not browser visual test."
+}

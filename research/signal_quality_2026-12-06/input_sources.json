@@ -1,0 +1,32 @@
+[
+  {
+    "workspace_path": "research/audit7d_2026-12-03/database_snapshot_20261203T113502Z.json",
+    "packaged_path": "inputs\\research__audit7d_2026-12-03__database_snapshot_20261203T113502Z.json",
+    "sha256": "f44820c37645e00771c1d9f1f7994a758e5888fe9e29df0542c6c2964ff4992d"
+  },
+  {
+    "workspace_path": "research/reset_2026-12-05/backup_manifest.json",
+    "packaged_path": "inputs\\research__reset_2026-12-05__backup_manifest.json",
+    "sha256": "feb873045042eb046bd64fddf4d44016558444dc643c3b65e98e78c1c79bf235"
+  },
+  {
+    "workspace_path": "research/reset_2026-12-05/execution_receipt.json",
+    "packaged_path": "inputs\\research__reset_2026-12-05__execution_receipt.json",
+    "sha256": "5b42082d78fe22a42d14affe1dc1d1c2bc8daa8e4654b022683d9d4488a13c79"
+  },
+  {
+    "workspace_path": "research/normalization_2026-11-30/study.py",
+    "packaged_path": "inputs\\research__normalization_2026-11-30__study.py",
+    "sha256": "933d1a8d7db3806150bd38ce37045a1a5cde7bd422f29e5e278c3968a1e5d4ee"
+  },
+  {
+    "workspace_path": "research/strict_levels_2026-11-30/experiment.py",
+    "packaged_path": "inputs\\research__strict_levels_2026-11-30__experiment.py",
+    "sha256": "08313f82bc45bad3f666f0d44423d7fb3aa684828abdca90e403ef0790762dd6"
+  },
+  {
+    "workspace_path": "script/level_phase.py",
+    "packaged_path": "inputs\\script__level_phase.py",
+    "sha256": "412221077619a006a03e3c378705b55020d813fe6201db8a3b999689108b8a16"
+  }
+]

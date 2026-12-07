@@ -1,0 +1,16 @@
+test_ATR_manual_wilder_and_last_closed_boundary (__main__.ResearchTests.test_ATR_manual_wilder_and_last_closed_boundary) ... ok
+test_C_boundaries_and_extremes (__main__.ResearchTests.test_C_boundaries_and_extremes) ... ok
+test_actual_money_and_settings_evidence (__main__.ResearchTests.test_actual_money_and_settings_evidence) ... ok
+test_all15_complete_reference_and_entry_causality (__main__.ResearchTests.test_all15_complete_reference_and_entry_causality) ... ok
+test_calendar_search_and_no_double_count (__main__.ResearchTests.test_calendar_search_and_no_double_count) ... ok
+test_full_scope_common_scale_and_fraction_units (__main__.ResearchTests.test_full_scope_common_scale_and_fraction_units) ... ok
+test_hashes_candle_continuity_and_no_open_candles (__main__.ResearchTests.test_hashes_candle_continuity_and_no_open_candles) ... ok
+test_immutable_scenario_and_serialized_restart (__main__.ResearchTests.test_immutable_scenario_and_serialized_restart) ... ok
+test_prefix_causality_and_future_perturbation (__main__.ResearchTests.test_prefix_causality_and_future_perturbation) ... ok
+test_production_source_unchanged_and_READ_ONLY (__main__.ResearchTests.test_production_source_unchanged_and_READ_ONLY) ... ok
+test_risk_and_rounding (__main__.ResearchTests.test_risk_and_rounding) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.831s
+
+OK

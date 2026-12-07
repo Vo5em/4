@@ -1,10 +1,25 @@
-"""Deterministic market inputs for the real Engine -> repository path."""
+"""Pre-ATR restored scenarios for level/timer compatibility regression tests.
+
+New ATR admissions are tested separately against the unmodified real Engine.
+"""
 from datetime import datetime,timezone
 from time import monotonic
 from script.engine import TradingEngine,MARKET_PRICE_SOURCE
 from script.settings import PairSettings, TradingSettings
+from script.strategies import FalseBreakoutStrategy, StrategyContext
 
 SYMBOL = 'ETHUSDT'
+
+
+def seed_legacy_observing(engine, wall, level):
+    strategy = FalseBreakoutStrategy()
+    context = StrategyContext(symbol=engine.pair_settings[next(iter(engine.pair_settings))].symbol,
+        last_price=float(wall['price']), stable_walls=(wall,), wall_events=(),
+        settings=next(iter(engine.pair_settings.values())),tick_size=.01,
+        historical_levels=({**level,'trading_status':'ACTIVE','trading_filter_eligible':True,
+                            'price_position':'ABOVE' if wall['side']=='sell' else 'BELOW'},))
+    strategy.evaluate(context)
+    engine.restore_strategy_states(context.symbol,{'false_breakout':strategy.export_symbol_state(context.symbol)})
 
 
 def make_engine(repository, *, side='sell', strategy_states=None):
@@ -26,6 +41,8 @@ def make_engine(repository, *, side='sell', strategy_states=None):
     engine.start()
     wall = {'side':side,'price':1000.,'first_seen_at':'engine-snapshot-test-'+side,
             'current_size':100_000.,'wall_ratio':900.,'age':60.}
+    if strategy_states is None:
+        seed_legacy_observing(engine,wall,level)
     return engine, wall, level
 
 

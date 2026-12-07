@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://public.bybit.com/trading/BTCUSDT/BTCUSDT2026-12-05.csv.gz",
+    "status": 404,
+    "bytes": null,
+    "checked_utc": "2026-12-06T00:08:49.957513+00:00"
+  },
+  {
+    "url": "https://public.bybit.com/trading/APTUSDT/APTUSDT2026-12-05.csv.gz",
+    "status": 404,
+    "bytes": null,
+    "checked_utc": "2026-12-06T00:08:58.135124+00:00"
+  },
+  {
+    "url": "https://public.bybit.com/trading/1000PEPEUSDT/1000PEPEUSDT2026-12-05.csv.gz",
+    "status": 404,
+    "bytes": null,
+    "checked_utc": "2026-12-06T00:09:03.293968+00:00"
+  },
+  {
+    "url": "https://public.bybit.com/trading/BTCUSDT/BTCUSDT2026-12-05.csv.gz",
+    "status": 404,
+    "bytes": null,
+    "checked_utc": "2026-12-06T00:37:28.946502+00:00"
+  },
+  {
+    "url": "https://public.bybit.com/trading/XRPUSDT/XRPUSDT2026-12-05.csv.gz",
+    "status": 404,
+    "bytes": "395",
+    "checked_utc": "2026-12-06T00:37:29.079828+00:00"
+  },
+  {
+    "url": "https://public.bybit.com/trading/APTUSDT/APTUSDT2026-12-05.csv.gz",
+    "status": 404,
+    "bytes": null,
+    "checked_utc": "2026-12-06T00:37:29.550401+00:00"
+  }
+]

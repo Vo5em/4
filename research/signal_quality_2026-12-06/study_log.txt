@@ -1,0 +1,7 @@
+frames ready
+old features 612
+new features 54
+phases ready
+cohorts [('old_all612', 612, 253, 73.32), ('old_original323', 323, 143, 117.65), ('old_fast', 339, 152, 147.68), ('new54', 54, 14, -76.33), ('new_first46', 46, 12, -65.93)]
+timer [] visible timeouts 292
+filters new [('baseline', 54, -76.33), ('A_primary_distance8_AND_reclaim', 1, -2.95), ('A1_distance8', 36, -52.89), ('A1_distance7', 31, -40.52), ('A1_distance9', 38, -51.0), ('A2_trigger_reclaimed', 3, -8.57), ('A2_plannedP1_reclaimed', 1, -2.8), ('A3_no_prior3_beyond20', 53, -72.49), ('B_primary_adverse_impulse_q90', 53, -72.63), ('B_sensitivity_q85', 52, -79.26), ('B_sensitivity_q95', 54, -76.33), ('B_control_wall_ATR_q75', 54, -76.33), ('C_primary_ridge10_expected_net_positive', 54, -76.33), ('C_sensitivity_ridge5', 54, -76.33), ('C_sensitivity_ridge20', 54, -76.33)]

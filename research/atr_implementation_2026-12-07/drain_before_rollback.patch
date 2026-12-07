@@ -1,0 +1,12 @@
+diff --git a/script/strategies.py b/script/strategies.py
+--- a/script/strategies.py
++++ b/script/strategies.py
+@@ -349,6 +349,8 @@
+                 atr_admission = True
+             except ATRGeometryError:
+                 atr_admission = False
++        # Temporary drain-only rollback: finish saved signals, admit no new ones.
++        atr_admission = False
+         point_1_bps = admission_settings.false_breakout_point_1_offset_bps
+         point_2_bps = admission_settings.false_breakout_point_2_distance_bps
+         observation_timeout = context.settings.false_breakout_observation_timeout_seconds

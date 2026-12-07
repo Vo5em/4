@@ -1,0 +1,159 @@
+{
+  "sources": [
+    {
+      "path": "research\\atr_geometry_2026-12-07\\current_snapshot.json",
+      "sha256": "d0e896e4d1a40f224a91675eed824933a8dbc54552b6b183deec56bbbd7b9a6d",
+      "rows": 109,
+      "closed": 109,
+      "has_pairs": true,
+      "top_keys": [
+        "identity",
+        "virtual_trades",
+        "trading_pairs",
+        "pair_strategy_configs",
+        "strategy_change_events",
+        "runtime_state",
+        "market_prices",
+        "git_head",
+        "source_sha256"
+      ]
+    },
+    {
+      "path": "research\\audit7d_2026-12-03\\database_snapshot_20261203T113502Z.json",
+      "sha256": "f44820c37645e00771c1d9f1f7994a758e5888fe9e29df0542c6c2964ff4992d",
+      "rows": 361,
+      "closed": 323,
+      "has_pairs": true,
+      "top_keys": [
+        "identity",
+        "virtual_trades",
+        "trading_pairs",
+        "pair_strategy_configs",
+        "runtime_state",
+        "strategy_change_events",
+        "market_prices",
+        "manual_plan_blocks",
+        "schema",
+        "vps_source_sha256",
+        "vps_trendln_sha256",
+        "service",
+        "journal_inventory",
+        "local_source_sha256",
+        "semantic_source_differences"
+      ]
+    },
+    {
+      "path": "research\\level_audit_2026-11-29\\database_snapshot_20261129T171515283083Z.json",
+      "sha256": "ab88da2e7f4b18f0889eb8ce8b30237cb99b6934719b3f260499c8a542e99d4b",
+      "rows": 106,
+      "closed": 105,
+      "has_pairs": true,
+      "top_keys": [
+        "identity",
+        "virtual_trades",
+        "trading_pairs",
+        "pair_strategy_configs",
+        "runtime_state",
+        "strategy_change_events",
+        "market_prices",
+        "schema"
+      ]
+    },
+    {
+      "path": "research\\normalization_2026-11-30\\database_snapshot_20261130T114557243619Z.json",
+      "sha256": "2b5276ac96847d0c986c16e77e406799815de9db41082e13032058349d59168c",
+      "rows": 158,
+      "closed": 155,
+      "has_pairs": true,
+      "top_keys": [
+        "identity",
+        "virtual_trades",
+        "trading_pairs",
+        "pair_strategy_configs",
+        "runtime_state",
+        "strategy_change_events",
+        "source_sha256"
+      ]
+    },
+    {
+      "path": "research\\reset_2026-12-05\\backup_manifest.json",
+      "sha256": "feb873045042eb046bd64fddf4d44016558444dc643c3b65e98e78c1c79bf235",
+      "rows": 613,
+      "closed": 612,
+      "has_pairs": true,
+      "top_keys": [
+        "phase",
+        "status",
+        "remote_archive",
+        "bytes",
+        "sha256",
+        "pg_dump_exit",
+        "toc_exit",
+        "decode_exit",
+        "snapshot",
+        "writers"
+      ]
+    },
+    {
+      "path": "research\\signal_quality_2026-12-06\\database_snapshot_20261205T235816Z.json",
+      "sha256": "0c29087ea84d724209fe72793e7159a3df9e2ff08118ff1e13e708452c09b7d2",
+      "rows": 136,
+      "closed": 54,
+      "has_pairs": true,
+      "top_keys": [
+        "identity",
+        "virtual_trades",
+        "trading_pairs",
+        "pair_strategy_configs",
+        "runtime_state",
+        "strategy_change_events",
+        "market_prices",
+        "manual_plan_blocks",
+        "schema",
+        "vps_source_sha256",
+        "source_stat",
+        "git_head",
+        "git_log",
+        "p1_limit_env_file",
+        "service_provenance",
+        "p1_limit_process_environment",
+        "service_history_markers",
+        "vps_trendln_sha256",
+        "service",
+        "journal_inventory",
+        "local_source_sha256",
+        "semantic_source_differences"
+      ]
+    },
+    {
+      "path": "research\\strict_levels_2026-11-30\\database_snapshot_20261130T125801Z.json",
+      "sha256": "c50f87558c4e312e7904d2c0a29baf561619ef6b19170f6465044362f64643e0",
+      "rows": 369,
+      "closed": 158,
+      "has_pairs": true,
+      "top_keys": [
+        "identity",
+        "virtual_trades",
+        "trading_pairs",
+        "pair_strategy_configs",
+        "runtime_state",
+        "strategy_change_events",
+        "vps_source_sha256",
+        "vps_trendln_sha256",
+        "local_source_sha256",
+        "local_vps_source_differences"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Egor\\Downloads\\virtual_trades.csv",
+      "sha256": "6d02d84657da633a707076e12e38b8e0dc9856a4e189388f6bbacce02703c186",
+      "rows": 946,
+      "closed": 496,
+      "has_pairs": false,
+      "top_keys": [
+        "source_kind"
+      ]
+    }
+  ],
+  "conflicts": []
+}

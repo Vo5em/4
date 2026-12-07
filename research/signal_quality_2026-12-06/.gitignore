@@ -1,0 +1,4 @@
+__pycache__/
+features_*.pkl.gz
+logs/
+*.zip

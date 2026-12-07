@@ -1,4 +1,5 @@
 from dataclasses import dataclass
+from copy import deepcopy
 from datetime import datetime, timezone
 import hashlib
 import re
@@ -6,6 +7,7 @@ from typing import Protocol
 import logging
 
 from .settings import PairSettings
+from .atr_geometry import ATRGeometry, ATRGeometryError
 from .adaptive_exits import plan_adaptive_exit
 from .trade_levels import (
     FALSE_BREAKOUT_PENDING_TIMEOUT_SECONDS,
@@ -41,6 +43,10 @@ class StrategyContext:
     default_stop_loss_bps: float = 5.0
     false_breakout_p1_to_entry_timeout_seconds: float = DEFAULT_P1_TO_ENTRY_TIMEOUT_SECONDS
     price_event_at: datetime | None = None
+    # Engine always requires ATR for new False Breakout scenarios. Pure legacy
+    # strategy callers/restored pre-ATR state keep their original geometry.
+    atr_required: bool = False
+    atr_geometry: ATRGeometry | None = None
 
 
 @dataclass(frozen=True)
@@ -210,7 +216,7 @@ class FalseBreakoutStrategy:
         symbol = symbol.upper()
         scenarios = (state or {}).get("scenarios", {})
         self._scenarios[symbol] = {
-            str(key): dict(value) for key, value in scenarios.items()
+            str(key): deepcopy(value) for key, value in scenarios.items()
             if isinstance(value, dict)
         }
         self._previous_prices.pop(symbol, None)
@@ -227,7 +233,7 @@ class FalseBreakoutStrategy:
         symbol = symbol.upper()
         state = {
             "scenarios": {
-                key: dict(value) for key, value in sorted(self._scenarios.get(symbol, {}).items())
+                key: deepcopy(value) for key, value in sorted(self._scenarios.get(symbol, {}).items())
             },
             "counters": dict(self._counters.get(symbol, {})),
         }
@@ -332,20 +338,33 @@ class FalseBreakoutStrategy:
             and trade.get("strategy_id") == self.strategy_id
         }
 
-        point_1_bps = context.settings.false_breakout_point_1_offset_bps
-        point_2_bps = context.settings.false_breakout_point_2_distance_bps
+        admission_settings = context.settings
+        geometry = context.atr_geometry
+        atr_admission = not context.atr_required
+        if geometry is not None:
+            try:
+                geometry.require_current(now, context.price_event_at)
+                geometry.require_current(now)
+                admission_settings = geometry.settings(context.settings)
+                atr_admission = True
+            except ATRGeometryError:
+                atr_admission = False
+        point_1_bps = admission_settings.false_breakout_point_1_offset_bps
+        point_2_bps = admission_settings.false_breakout_point_2_distance_bps
         observation_timeout = context.settings.false_breakout_observation_timeout_seconds
         created_this_update = set()
-        if (context.tick_size and point_1_bps is not None and point_2_bps is not None
+        if (atr_admission and context.tick_size and point_1_bps is not None and point_2_bps is not None
                 and observation_timeout is not None):
             for wall_id, wall in stable_by_id.items():
+                if geometry is not None and wall.get('atr_geometry_id') != geometry.snapshot_id:
+                    continue  # Never mix a new level/ATR with an older Scanner radius.
                 raw_level = nearest_matching_level(
                     wall, context.historical_levels,
-                    context.settings.max_wall_level_distance_bps,
+                    admission_settings.max_wall_level_distance_bps,
                 )
                 level = nearest_matching_level(
                     wall, context.historical_levels,
-                    context.settings.max_wall_level_distance_bps,
+                    admission_settings.max_wall_level_distance_bps,
                     active_only=True,
                 )
                 if level is None and raw_level is not None:
@@ -382,6 +401,8 @@ class FalseBreakoutStrategy:
                                               wall_id=wall_id, wall_side=wall.get("side"),
                                               wall_price=wall.get("price"), reason=reason)
                         rejected[wall_id] = reason
+                    continue
+                if geometry is not None and level.get('atr_geometry_id') != geometry.snapshot_id:
                     continue
                 rejected.pop(wall_id, None)
                 if wall_id in scenarios:
@@ -423,6 +444,10 @@ class FalseBreakoutStrategy:
                     "point_1": float(point_1), "point_2": float(point_2),
                     "point_1_offset_bps": float(point_1_bps),
                     "point_2_distance_bps": float(point_2_bps),
+                    "atr_geometry": geometry.as_metadata() if geometry is not None else None,
+                    "geometry_tick_size": float(context.tick_size) if geometry is not None else None,
+                    "take_profit_bps": admission_settings.false_breakout_take_profit_bps,
+                    "stop_loss_bps": admission_settings.false_breakout_stop_loss_bps,
                     "observation_timeout_seconds": float(observation_timeout) if observation_timeout else None,
                     "created_at": now.isoformat(), "status": "OBSERVING",
                     "p1_to_entry_timeout_seconds": context.false_breakout_p1_to_entry_timeout_seconds,
@@ -613,15 +638,31 @@ class FalseBreakoutStrategy:
             return None
         if not context.tick_size:
             return None
+        frozen = scenario.get('atr_geometry')
+        if frozen is not None:
+            try:
+                applied = dict(ATRGeometry.from_metadata(frozen).applied_parameters)
+            except ATRGeometryError:
+                return None  # Corrupt persisted geometry must not fall back to live bps.
+        else:
+            applied = {}
+        tick_size = scenario.get('geometry_tick_size') if frozen is not None else context.tick_size
+        # A legacy PENDING already contains the exact TP/SL in its trade row.
+        prior = next((t for t in context.trade_states if t.get('wall_id') == scenario['wall_id']
+                      and t.get('strategy_id') == self.strategy_id), {})
         side = "short" if scenario["wall_side"] == "sell" else "long"
         entry = float(scenario["point_1"])
         tp_bps = (
-            context.settings.false_breakout_take_profit_bps
+            applied.get('false_breakout_take_profit_bps')
+            or scenario.get('take_profit_bps') or prior.get('take_profit_bps')
+            or context.settings.false_breakout_take_profit_bps
             or context.settings.take_profit_bps
             or context.default_take_profit_bps
         )
         sl_bps = (
-            context.settings.false_breakout_stop_loss_bps
+            applied.get('false_breakout_stop_loss_bps')
+            or scenario.get('stop_loss_bps') or prior.get('stop_loss_bps')
+            or context.settings.false_breakout_stop_loss_bps
             or context.settings.stop_loss_bps
             or context.default_stop_loss_bps
         )
@@ -643,7 +684,7 @@ class FalseBreakoutStrategy:
             tp_bps = adaptive["take_profit_bps"]
         try:
             levels = calculate_levels_from_entry(
-                side=side, entry_price=entry, tick_size=context.tick_size,
+                side=side, entry_price=entry, tick_size=tick_size,
                 take_profit_bps=tp_bps, stop_loss_bps=sl_bps,
             )
         except (ValueError, ArithmeticError):
@@ -660,7 +701,7 @@ class FalseBreakoutStrategy:
             level_policy_strategy_id=self.strategy_id,
             take_profit_bps=float(tp_bps), stop_loss_bps=float(sl_bps),
             false_breakout_phase="PENDING",
-            tick_size=float(context.tick_size),
+            tick_size=float(tick_size),
             strategy_metadata={
                 "strategy_version": scenario.get("strategy_version", "V1"),
                 "adaptive_exit": adaptive,
@@ -668,7 +709,8 @@ class FalseBreakoutStrategy:
                 "phase_touch_count": scenario.get("level_phase_touch_count"),
                 "level_price_position": scenario.get("level_price_position"),
                 "trading_filter_eligible": scenario.get("trading_filter_eligible"),
-                "scenario": dict(scenario),
+                "scenario": deepcopy(scenario),
+                "atr_geometry": deepcopy(frozen),
                 "events": [{"event": "PENDING_CREATED", "at": datetime.now(timezone.utc).isoformat(), "reason": scenario.get("reclaim_reason", "V1 Point 2 reached")}],
             },
         )

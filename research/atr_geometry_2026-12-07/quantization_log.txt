@@ -1,0 +1,2 @@
+max rounding relative {'symbol': 'ADAUSDT', 'model': 'B', 'wall_side': 'sell', 'scale': 1.1354294446853181, 'component': 'P1', 'actual_bps': 23.51097178683562, 'ideal_bps': 15.896012225594454, 'ticks': 3.0000000000002247, 'rounding_error_bps': 7.6149595612411645, 'rounding_relative_error': 0.4790484212751285}
+ADA [('A', 'buy', 'P1', 14.0, 15.67, 2.0), ('A', 'sell', 'P1', 14.0, 15.67, 2.0), ('B', 'buy', 'P1', 15.9, 23.51, 3.0), ('B', 'sell', 'P1', 15.9, 23.51, 3.0), ('C', 'buy', 'P1', 15.9, 23.51, 3.0), ('C', 'sell', 'P1', 15.9, 23.51, 3.0)]

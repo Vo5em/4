@@ -1,0 +1,14 @@
+test_candle_hashes_spacing_snapshot (__main__.ResearchChecks.test_candle_hashes_spacing_snapshot) ... ok
+test_cohorts_and_user_prefix (__main__.ResearchChecks.test_cohorts_and_user_prefix) ... ok
+test_decision_information_cutoffs (__main__.ResearchChecks.test_decision_information_cutoffs) ... ok
+test_exact_level_fields_and_independent_position_intervals (__main__.ResearchChecks.test_exact_level_fields_and_independent_position_intervals) ... ok
+test_filter_accounting_and_no_hidden_retuning (__main__.ResearchChecks.test_filter_accounting_and_no_hidden_retuning) ... ok
+test_frozen_sources_and_scope (__main__.ResearchChecks.test_frozen_sources_and_scope) ... ok
+test_money_independent_raw_formula (__main__.ResearchChecks.test_money_independent_raw_formula) ... ok
+test_score_does_not_read_future_outcomes (__main__.ResearchChecks.test_score_does_not_read_future_outcomes) ... ok
+test_timer_invariants_from_original_timestamps (__main__.ResearchChecks.test_timer_invariants_from_original_timestamps) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 26.114s
+
+OK

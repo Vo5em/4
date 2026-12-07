@@ -1,0 +1,16 @@
+{
+  "created_local_date": "2026-12-07 Europe/Moscow",
+  "scope": "Research only; all production access read-only; no configuration/deployment/restart",
+  "day_search": "Calendar days by closed_at in UTC and Europe/Moscow; exact Net after fees. 160 is user recollection, not an optimisation target.",
+  "reference_candidate": "No +160 calendar day found in available snapshots and older user CSV. Use closest observed day 2026-11-30 Europe/Moscow only as explicitly provisional unit calibration; compare same-date UTC boundary sensitivity.",
+  "reference_primary": "Per-pair median ATR14_bps of closed 5m candles with start inside the reference local day. 288 bars. Known only after end of reference day; earlier history is descriptive/ex-post, never out-of-time validation.",
+  "signal_reference_alternative": "Median ATR at scenario creation of executed scenarios in reference day; selection biased and incomplete. Null if unavailable. Compare Entry-moment median separately.",
+  "ATR": "True Range=max(H-L,abs(H-prevC),abs(L-prevC)); Wilder RMA14 seeded with first14 TR, ample prehistory; ATR_bps=10000*ATR_price/last_closed_close. Last closed bar end<=event timestamp.",
+  "A": "Current frozen per-pair fixed bps. Actual historical PnL separately labeled observed configurations, not a replay of current A on all old data.",
+  "B": "One per-pair scenario factor s=ATR_bps_at_creation/reference_median; every applicable price-geometry bps multiplied by s, including Scanner/level zones/clustering and TP/SL. Points and factor immutable through Entry; no moving target.",
+  "C": "Same full geometry with common factor clip(s,0.5,2.0). Bounds are unoptimised engineering illustrations, not recommendations.",
+  "sensitivity": "C bounds [0.75,1.5] and [1/3,3] shown mechanically without profit-based selection; alternate reference UTC and executed-signal median reported without selecting best outcome.",
+  "financial_boundary": "Actual accounting and sampled virtual execution are observable for original trades only. B/C financial results, frequency and maxDD are unavailable without L2/Scanner replay; do not produce fabricated filtered-fill backtests.",
+  "risk": "Retain 750 USDT notional only for comparable risk illustration. Risk-neutral position resizing is a separate alternative, not silently included in B/C.",
+  "fitting": "No TP/SL optimisation, no learned coefficients, no selection of bounds using subsequent losing trades. Reference day itself was selected by outcome and is not validation."
+}

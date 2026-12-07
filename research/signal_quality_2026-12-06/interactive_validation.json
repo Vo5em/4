@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "trades": 54,
+  "charts_exercised": 108,
+  "checks": [
+    "query ID selection",
+    "all 1m and 5m charts render finite SVG",
+    "pair and ID filters",
+    "future TP/SL hidden before Entry",
+    "TP/SL shown after Entry"
+  ],
+  "limitation": "Minimal DOM; visual QA of scientific plots performed separately"
+}

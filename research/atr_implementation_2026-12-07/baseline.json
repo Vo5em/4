@@ -1,0 +1,12 @@
+{
+  "commit": "1b6ba9a05f9b7111495b451e369cd04147e8421c",
+  "archive": "baseline_code.zip",
+  "sha256": "6bfff848312c080638d45d500c0d9fac27082c249f0df9114d1c24a19caf1814",
+  "tracked_changes_before": false,
+  "preexisting_untracked_research": [
+    "atr_geometry_2026-12-07",
+    "reset_2026-12-05",
+    "signal_quality_2026-12-06"
+  ],
+  "CRC": "PASS"
+}

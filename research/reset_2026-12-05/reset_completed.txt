@@ -1,0 +1,10 @@
+Сброс выполнен 05.12.2026, 17:22 МСК. COMMIT и независимое чтение подтверждены.
+Баланс и начальный баланс: 1000 USDT. Все сделки / OPEN / PENDING / CLOSED / CANCELLED: 0.
+Net PnL, комиссии, победы и поражения: 0. manual_plan_blocks: 0. Все 15 strategy_state: {}.
+Настройки 15 пар, стратегии и их версии сохранены полностью; max OPEN=15, ставка=30, плечо=25 сохранены.
+market_prices, strategy_change_events и схема неизменны. Последовательности не сбрасывались.
+Бот оставлен остановленным: inactive/dead, MainPID=0. Deployment, запуск и перезапуск не выполнялись.
+Резервная копия: C:\Users\Egor\PycharmProjects\vnaturetorgoviybot\backups\cryptobase_reset_20261205T142148Z\cryptobase.dump
+Размер: 243342 байт.
+SHA256: a3e7a2dfd17873e4caa52ffa310dd810eb4e24c69069fc4b1fd9c2dcfe343a9c
+pg_dump, pg_restore TOC и полное декодирование: exit 0. Восстановление не выполнялось.

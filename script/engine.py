@@ -10,6 +10,7 @@ from math import isfinite
 from time import monotonic, time
 
 from .settings import PairSettings, TradingSettings
+from .atr_geometry import ATRGeometry, ATRGeometryError
 from .execution import ExecutionBackend
 from .strategies import (
     DEFAULT_STRATEGY_ID,
@@ -105,6 +106,7 @@ class TradingEngine:
         self.historical_level_errors: dict[str, str | None] = {}
         self.historical_level_candles_analyzed: dict[str, int | None] = {}
         self.historical_level_applied_settings: dict[str, dict | None] = {}
+        self._atr_geometry_snapshots: dict[str, ATRGeometry | None] = {}
         self.diagnostic_only = diagnostic_only
         self.diagnostic_symbols = {
             symbol.upper() for symbol in (diagnostic_symbols or set())
@@ -256,6 +258,16 @@ class TradingEngine:
         closed_candles: tuple[dict, ...] | None = None,
     ) -> None:
         symbol = symbol.upper()
+        geometry = None
+        if error is None and applied_settings and applied_settings.get('atr_geometry') is not None:
+            try:
+                geometry = ATRGeometry.from_metadata(applied_settings['atr_geometry'])
+                if geometry.symbol != symbol:
+                    raise ATRGeometryError('ATR symbol mismatch')
+            except ATRGeometryError as failure:
+                error = 'INVALID_ATR_GEOMETRY: '+str(failure)
+                levels = ()
+        self._atr_geometry_snapshots[symbol] = geometry if error is None else None
         self.historical_levels[symbol] = tuple(dict(level) for level in levels)
         if not hasattr(self, "historical_closed_candles"):
             self.historical_closed_candles = {}
@@ -281,6 +293,27 @@ class TradingEngine:
         diagnostics["historical_level_error"] = error
         diagnostics["historical_level_candles_analyzed"] = self.historical_level_candles_analyzed[symbol]
         diagnostics["historical_level_applied_settings"] = self.historical_level_applied_settings[symbol]
+
+    def uses_atr_geometry(self, symbol: str) -> bool:
+        return 'false_breakout' in self.get_enabled_strategy_ids(symbol.upper())
+
+    def current_atr_geometry(self, symbol: str):
+        """One coherent current level/Scanner snapshot; never a bps fallback."""
+        symbol = symbol.upper()
+        if not self.uses_atr_geometry(symbol) or self.historical_level_errors.get(symbol):
+            return None
+        geometry = self._atr_geometry_snapshots.get(symbol)
+        if geometry is None:
+            return None
+        try:
+            geometry.require_current(self._utc_now())
+            health = self.get_market_data_health(symbol) if self._has_market_data_metadata(symbol) else {}
+            event_ms = health.get('price_event_time_ms')
+            if event_ms:
+                geometry.require_current(self._utc_now(), datetime.fromtimestamp(event_ms/1000, timezone.utc))
+            return geometry
+        except (ATRGeometryError, TypeError, ValueError):
+            return None
 
     def _historical_levels_for_market(self, symbol: str, last_price: float) -> tuple[dict, ...]:
         """Attach current, freshness-aware phase status without mutating snapshots."""
@@ -670,6 +703,8 @@ class TradingEngine:
             "stable_count": len(stable),
             "rejected": rejected,
             "scanner_diagnostics": result.get("scanner_diagnostics", {}),
+            "atr_geometry_id": result.get("atr_geometry_id"),
+            "atr_geometry_error": result.get("atr_error"),
             "tracked_walls_by_id": tracked_by_id,
             "wall_level_diagnostics": level_diagnostics,
             "qualification_transitions": dict(
@@ -678,7 +713,7 @@ class TradingEngine:
             "scanner_filters": {
                 "min_wall_ratio": self.pair_settings[symbol].min_wall_ratio,
                 "min_wall_notional_usdt": self.pair_settings[symbol].min_wall_notional_usdt,
-                "max_wall_distance_bps": self.pair_settings[symbol].max_wall_distance_bps,
+                "max_wall_distance_bps": result.get("applied_scanner_distance_bps", self.pair_settings[symbol].max_wall_distance_bps),
             } if symbol in self.pair_settings else {},
             "reason": reason,
             "planner_decision": "обрабатывается",
@@ -1836,6 +1871,8 @@ class TradingEngine:
                 default_take_profit_bps=self.trading_settings.default_take_profit_bps,
                 default_stop_loss_bps=self.trading_settings.default_stop_loss_bps,
                 false_breakout_p1_to_entry_timeout_seconds=self.trading_settings.false_breakout_p1_to_entry_timeout_seconds,
+                atr_required=self.uses_atr_geometry(symbol),
+                atr_geometry=self.current_atr_geometry(symbol),
                 price_event_at=(datetime.fromtimestamp(health["price_event_time_ms"] / 1000, timezone.utc)
                                 if health and health.get("price_event_time_ms") else None),
             )
@@ -2092,6 +2129,8 @@ class TradingEngine:
             default_take_profit_bps=self.trading_settings.default_take_profit_bps,
             default_stop_loss_bps=self.trading_settings.default_stop_loss_bps,
             false_breakout_p1_to_entry_timeout_seconds=self.trading_settings.false_breakout_p1_to_entry_timeout_seconds,
+            atr_required=self.uses_atr_geometry(symbol),
+            atr_geometry=self.current_atr_geometry(symbol),
             price_event_at=(datetime.fromtimestamp(health["price_event_time_ms"] / 1000, timezone.utc)
                             if health and health.get("price_event_time_ms") else None),
         )
@@ -2159,6 +2198,8 @@ class TradingEngine:
             valid_wall_ids = set()
             tick_size = self.instrument_tick_sizes.get(symbol)
             for signal in signals:
+                signal_atr = (getattr(signal, 'strategy_metadata', None) or {}).get('atr_geometry')
+                tick_size = signal.tick_size if signal_atr is not None else self.instrument_tick_sizes.get(symbol)
                 wall_side = signal.wall_side
                 if self.trade_manager.is_wall_manually_cancelled(
                     symbol, strategy.strategy_id, signal.wall_id,

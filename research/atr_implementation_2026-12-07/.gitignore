@@ -1,0 +1,5 @@
+pg_test_data/
+logs/
+__pycache__/
+patch_check*/
+*.zip
