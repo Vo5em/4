@@ -1,0 +1,34 @@
+{
+  "cohort": 65,
+  "same_previous_cohort": true,
+  "pairs": 15,
+  "research_tests": 18,
+  "independent_raw_csv_cases": 230,
+  "raw_csv_errors": [],
+  "downloaded_raw_archive_bytes": 981240359,
+  "available_tick_days": 29,
+  "tick_only_original_trade_n": 58,
+  "figures": 8,
+  "HTML_tables": 18,
+  "HTML_column_counts_consistent": true,
+  "missing_local_links": [],
+  "visual_review": [
+    "pair MFE/MAE CDF",
+    "two-fee Net heatmaps",
+    "NEAR74614 first-stop/later-TP example",
+    "configuration Net chart"
+  ],
+  "browser_rendering_verified": false,
+  "protected_tracked_files_modified": [],
+  "production_changes": false,
+  "fee7.2_validation_errors": [],
+  "limitations": [
+    "Ideal barrier fills unconfirmed by maker queue",
+    "7 original trade trajectories use minute fallback",
+    "First partial minute and equal-timestamp ordering uncertainty retained",
+    "Forward unknown outcomes disclosed",
+    "Full-sample 15-pair fitted profits are overfit estimates",
+    "Funding not included",
+    "Raw daily archives retained separately, filtered data included"
+  ]
+}

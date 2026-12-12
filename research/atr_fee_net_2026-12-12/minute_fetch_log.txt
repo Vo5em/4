@@ -1,0 +1,15 @@
+APTUSDT_1m.json.gz
+AVAXUSDT_1m.json.gz
+ARBUSDT_1m.json.gz
+ADAUSDT_1m.json.gz
+1000PEPEUSDT_1m.json.gz
+BTCUSDT_1m.json.gz
+DOTUSDT_1m.json.gz
+LINKUSDT_1m.json.gz
+NEARUSDT_1m.json.gz
+LTCUSDT_1m.json.gz
+DOGEUSDT_1m.json.gz
+SUIUSDT_1m.json.gz
+SOLUSDT_1m.json.gz
+XRPUSDT_1m.json.gz
+OPUSDT_1m.json.gz

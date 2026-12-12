@@ -1,0 +1,188 @@
+{
+  "read_only_snapshot": true,
+  "production_changes": false,
+  "protected_tracked_file_changes": [],
+  "closed_ATR_trades": 65,
+  "pairs": 15,
+  "grid_combinations": 48,
+  "fully_determined_grid_combinations": 45,
+  "geometry_execution_checks": 2405,
+  "research_tests_passed": 14,
+  "embedded_charts": 10,
+  "HTML_tables": 27,
+  "HTML_row_columns_consistent": true,
+  "missing_links": [],
+  "public_candle_series": [
+    {
+      "file": "1000PEPEUSDT_1m.json.gz",
+      "rows": 5886,
+      "sha256": "eb84ba7e13c2462def2544cf6295d36011a8335e0465179410919821b0aabf94"
+    },
+    {
+      "file": "1000PEPEUSDT_5m.json.gz",
+      "rows": 37852,
+      "sha256": "643cceb9f698d5d7d0c42ad3c5893268f2e08221d9eb2093a25e61b22f35d671"
+    },
+    {
+      "file": "ADAUSDT_1m.json.gz",
+      "rows": 5886,
+      "sha256": "79918f310ac84b952db683a0db0ff462e19ae4564416e41a4fbfbc279c84d40e"
+    },
+    {
+      "file": "ADAUSDT_5m.json.gz",
+      "rows": 37852,
+      "sha256": "55ff34c0e5cf218ceeb37d974089fb0793d3f997a4d0ace9a1372dff0146f300"
+    },
+    {
+      "file": "APTUSDT_1m.json.gz",
+      "rows": 5886,
+      "sha256": "4492bce3e88bf7c60aa6383541b4beeff8368ac3ab3282e6a1aa89346c5f9c71"
+    },
+    {
+      "file": "APTUSDT_5m.json.gz",
+      "rows": 37852,
+      "sha256": "38a443306877a18486db5c663dac0bd3769534442007af2a6b82c39260ce0efa"
+    },
+    {
+      "file": "ARBUSDT_1m.json.gz",
+      "rows": 5886,
+      "sha256": "a191289e39fc9cb53c8beb3aef82f3bf1c46f920ae69038298ab8c1f9f520494"
+    },
+    {
+      "file": "ARBUSDT_5m.json.gz",
+      "rows": 37852,
+      "sha256": "d5f3a7042e95ce2c882c279951eb28dac91e418c22b2af085e1675ac5d881643"
+    },
+    {
+      "file": "AVAXUSDT_1m.json.gz",
+      "rows": 5886,
+      "sha256": "2aa2a1d38a7505bfdb03c35754ace163df48a9ec03839d9e003ba7fca9288172"
+    },
+    {
+      "file": "AVAXUSDT_5m.json.gz",
+      "rows": 37852,
+      "sha256": "d61c72883264c535d704c5900a8e40a89acd358953178049c386df4922a68a73"
+    },
+    {
+      "file": "BTCUSDT_1m.json.gz",
+      "rows": 5886,
+      "sha256": "98721416e350a113019c8b44da80a42f47a6a46eebb9614a8e7053a63767341a"
+    },
+    {
+      "file": "BTCUSDT_5m.json.gz",
+      "rows": 37852,
+      "sha256": "5408624099b4c06f97980377418137890bca5467f5821aef5d1e568da0c349eb"
+    },
+    {
+      "file": "DOGEUSDT_1m.json.gz",
+      "rows": 5886,
+      "sha256": "f025c4619c8795b3051017a5ce5a45a4758b4b47a0fbd7511d01625d50efa9f3"
+    },
+    {
+      "file": "DOGEUSDT_5m.json.gz",
+      "rows": 37852,
+      "sha256": "86e9a2cdae7738ad45655db965559c392c2f8acd3ee32b279a07765952c04a0d"
+    },
+    {
+      "file": "DOTUSDT_1m.json.gz",
+      "rows": 5886,
+      "sha256": "c230e567135e57235e9da1ea0d1bac615d78d9e13e8a6542d6e6b9dd7cf423ca"
+    },
+    {
+      "file": "DOTUSDT_5m.json.gz",
+      "rows": 37852,
+      "sha256": "37753e486f9fd9b9ff3aee4254391cb461bba7a8471819e395c9ea15825cb973"
+    },
+    {
+      "file": "LINKUSDT_1m.json.gz",
+      "rows": 5886,
+      "sha256": "7028e79d56a84dc882a6eccc51141755e171d9f16df5a631466dd3a5d86e5afd"
+    },
+    {
+      "file": "LINKUSDT_5m.json.gz",
+      "rows": 37852,
+      "sha256": "433f054dd1831100d024bb6d7b103ad6502f40c3f76cee172e1736e2199ea506"
+    },
+    {
+      "file": "LTCUSDT_1m.json.gz",
+      "rows": 5886,
+      "sha256": "140e833add9c1c5ba4322d9591a3bcf1e728573f1f309eca3430d92db76972df"
+    },
+    {
+      "file": "LTCUSDT_5m.json.gz",
+      "rows": 37852,
+      "sha256": "84597032204e0f10fa8a35ed09a2f555eb505a8a7ffa250f5d0136034d2e1efb"
+    },
+    {
+      "file": "NEARUSDT_1m.json.gz",
+      "rows": 5886,
+      "sha256": "23515d673005081a448ba4329f4c906119b9dc1b65b896d2b2f77b976e79b627"
+    },
+    {
+      "file": "NEARUSDT_5m.json.gz",
+      "rows": 37852,
+      "sha256": "49da4dc62208da881de5fcf93e6726d1cb8ea6e98fa320c7cb18db91da571918"
+    },
+    {
+      "file": "OPUSDT_1m.json.gz",
+      "rows": 5886,
+      "sha256": "729de19294b4552ee343a7131801fdbb46ac27eb610b4e6805636a831a5a9e7d"
+    },
+    {
+      "file": "OPUSDT_5m.json.gz",
+      "rows": 37852,
+      "sha256": "4e18518c24242416473c515ebf7d7a22ec4a41dbf5bda03eb7f5f9a9c9dfdf3b"
+    },
+    {
+      "file": "SOLUSDT_1m.json.gz",
+      "rows": 5886,
+      "sha256": "458444589409dbc6e4d472266b9e0dcf274850aa016c2d535949930d58ff6ee1"
+    },
+    {
+      "file": "SOLUSDT_5m.json.gz",
+      "rows": 37852,
+      "sha256": "18519928411ab0b04ca4b2c0c2a78e1c1513279b1319b17412816647101f6e35"
+    },
+    {
+      "file": "SUIUSDT_1m.json.gz",
+      "rows": 5886,
+      "sha256": "e62271967a1652256166b8642525236d62491a2406c2814dd159b0a3473d4697"
+    },
+    {
+      "file": "SUIUSDT_5m.json.gz",
+      "rows": 37852,
+      "sha256": "b286f41524f395e2d3a2ab657e72bd99f5b98a9aadbfa608a551a58e05e7b35d"
+    },
+    {
+      "file": "XRPUSDT_1m.json.gz",
+      "rows": 5886,
+      "sha256": "46bfe952e36ee5ee0442c95ae0cda6a4dd54573d5ea26a021a661d5f1b5bc0b0"
+    },
+    {
+      "file": "XRPUSDT_5m.json.gz",
+      "rows": 37852,
+      "sha256": "d1941f13761028d61f0840e95af0f6f15319eeb1e92210f48277308ab42ea572"
+    }
+  ],
+  "visual_review": [
+    "price excursion plots",
+    "joint TP/SL heatmaps",
+    "case BTC 76166"
+  ],
+  "browser_rendering_verified": false,
+  "Python": "3.14.6",
+  "libraries": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "requests": "2.34.2"
+  },
+  "honesty_checks": [
+    "No forced exit at original Exit",
+    "One unresolved BTC marked explicitly",
+    "No full-signal replay claim",
+    "Pair full-fit positives separated from forward holdout losses",
+    "OHLC envelope not claimed as guaranteed ticker fill bounds",
+    "No hidden historical mixing"
+  ]
+}

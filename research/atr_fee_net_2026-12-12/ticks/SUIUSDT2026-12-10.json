@@ -1,0 +1,22 @@
+{
+  "symbol": "SUIUSDT",
+  "day": "2026-12-10",
+  "url": "https://public.bybit.com/trading/SUIUSDT/SUIUSDT2026-12-10.csv.gz",
+  "available": true,
+  "filter_version": 3,
+  "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\SUIUSDT2026-12-10.csv.gz",
+  "bytes": 4714645,
+  "sha256_raw": "8578a21a9a7e9837f5edc95fa8fa76bbd34b0f3d69421f2f16c30f845e2ffc08",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 138211,
+  "first_us": 1796860800285200,
+  "last_us": 1796947198931700,
+  "kept_rows": 9534,
+  "window_ms": [
+    [
+      1796915521181,
+      1796947200000
+    ]
+  ],
+  "npz_sha256": "29bb2202b524d28255ed342807425520cdf8708a8c3619884f089bd99a57e4fe"
+}

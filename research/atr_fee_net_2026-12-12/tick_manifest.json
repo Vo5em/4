@@ -1,0 +1,1164 @@
+{
+  "series": [
+    {
+      "symbol": "1000PEPEUSDT",
+      "day": "2026-12-10",
+      "url": "https://public.bybit.com/trading/1000PEPEUSDT/1000PEPEUSDT2026-12-10.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\1000PEPEUSDT2026-12-10.csv.gz",
+      "bytes": 6987357,
+      "sha256_raw": "3090dfd1af91eccc050d42a893d7b9a1fb04189551eb38810cc00d2a61bd8c15",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 182468,
+      "first_us": 1796860800730800,
+      "last_us": 1796947199183900,
+      "kept_rows": 16005,
+      "window_ms": [
+        [
+          1796860800000,
+          1796893127424
+        ],
+        [
+          1796860800000,
+          1796905249017
+        ],
+        [
+          1796860800000,
+          1796924113360
+        ],
+        [
+          1796945492819,
+          1796947200000
+        ]
+      ],
+      "npz_sha256": "b3fe7b052fdfa26ded309e0a465f14404621100042c0405c00fd7d55a02e5822"
+    },
+    {
+      "symbol": "1000PEPEUSDT",
+      "day": "2026-12-08",
+      "url": "https://public.bybit.com/trading/1000PEPEUSDT/1000PEPEUSDT2026-12-08.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\1000PEPEUSDT2026-12-08.csv.gz",
+      "bytes": 8739656,
+      "sha256_raw": "2823ff69e008c6df4c5270a1f0ab18c4ab8f0d62da52e5800685ddb510871e0d",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 223359,
+      "first_us": 1796688000014700,
+      "last_us": 1796774397851900,
+      "kept_rows": 19571,
+      "window_ms": [
+        [
+          1796720325424,
+          1796774400000
+        ],
+        [
+          1796732447017,
+          1796774400000
+        ],
+        [
+          1796751311360,
+          1796774400000
+        ]
+      ],
+      "npz_sha256": "49d43b90f3c0e3833beed7699c2c9f08bc84bdfc585a60f6a37a3ce0f4c67a26"
+    },
+    {
+      "symbol": "1000PEPEUSDT",
+      "day": "2026-12-09",
+      "url": "https://public.bybit.com/trading/1000PEPEUSDT/1000PEPEUSDT2026-12-09.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\1000PEPEUSDT2026-12-09.csv.gz",
+      "bytes": 9192316,
+      "sha256_raw": "d21245a47b61ae530369656d6442a6d95805f4ac661157ddc7ccd705f9cc08a7",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 238058,
+      "first_us": 1796774401045400,
+      "last_us": 1796860798138400,
+      "kept_rows": 27940,
+      "window_ms": [
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ]
+      ],
+      "npz_sha256": "e46f1b1591fa35d575a85edb16f8b0ef5fe2ca769f2057c0cd835b8851b27ab4"
+    },
+    {
+      "symbol": "ARBUSDT",
+      "day": "2026-12-08",
+      "url": "https://public.bybit.com/trading/ARBUSDT/ARBUSDT2026-12-08.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\ARBUSDT2026-12-08.csv.gz",
+      "bytes": 7667877,
+      "sha256_raw": "6e2d0875f3668bb78de75c492b723ff05739886fab68028530a3f994c14a47ec",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 185015,
+      "first_us": 1796688000014200,
+      "last_us": 1796774389875000,
+      "kept_rows": 48527,
+      "window_ms": [
+        [
+          1796696406134,
+          1796774400000
+        ],
+        [
+          1796709454666,
+          1796774400000
+        ],
+        [
+          1796732018033,
+          1796774400000
+        ],
+        [
+          1796740996443,
+          1796774400000
+        ]
+      ],
+      "npz_sha256": "fac9fe13373b1236af60db93b90e3a12c7600ab8d786ebbb4200e94689890339"
+    },
+    {
+      "symbol": "ARBUSDT",
+      "day": "2026-12-09",
+      "url": "https://public.bybit.com/trading/ARBUSDT/ARBUSDT2026-12-09.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\ARBUSDT2026-12-09.csv.gz",
+      "bytes": 12360197,
+      "sha256_raw": "6a1ee7e75e22ec4788046dc755a9ece711c6115d8944b9d00218ef8c4ecad2d5",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 303186,
+      "first_us": 1796774401282500,
+      "last_us": 1796860798465100,
+      "kept_rows": 84673,
+      "window_ms": [
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796820363733,
+          1796860800000
+        ]
+      ],
+      "npz_sha256": "6727b759644b1c4b5c13394b9ad64c4152fbe397b8df39c7e05fd386ed256f81"
+    },
+    {
+      "symbol": "ARBUSDT",
+      "day": "2026-12-10",
+      "url": "https://public.bybit.com/trading/ARBUSDT/ARBUSDT2026-12-10.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\ARBUSDT2026-12-10.csv.gz",
+      "bytes": 9278738,
+      "sha256_raw": "84225f09a6f13ed67edee2e31a6232299e917cae2760619558d83b78eb7703f1",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 224872,
+      "first_us": 1796860800009300,
+      "last_us": 1796947198926200,
+      "kept_rows": 60162,
+      "window_ms": [
+        [
+          1796860800000,
+          1796869208134
+        ],
+        [
+          1796860800000,
+          1796882256666
+        ],
+        [
+          1796860800000,
+          1796904820033
+        ],
+        [
+          1796860800000,
+          1796913798443
+        ],
+        [
+          1796860800000,
+          1796947200000
+        ]
+      ],
+      "npz_sha256": "1220012c0672221be8e987218e181435daeea8291550ca5747bc6e2a7a1c813b"
+    },
+    {
+      "symbol": "1000PEPEUSDT",
+      "day": "2026-12-11",
+      "url": "https://public.bybit.com/trading/1000PEPEUSDT/1000PEPEUSDT2026-12-11.csv.gz",
+      "status": 404,
+      "available": false
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "day": "2026-12-11",
+      "url": "https://public.bybit.com/trading/AVAXUSDT/AVAXUSDT2026-12-11.csv.gz",
+      "status": 404,
+      "available": false
+    },
+    {
+      "symbol": "ARBUSDT",
+      "day": "2026-12-11",
+      "url": "https://public.bybit.com/trading/ARBUSDT/ARBUSDT2026-12-11.csv.gz",
+      "status": 404,
+      "available": false
+    },
+    {
+      "symbol": "BTCUSDT",
+      "day": "2026-12-08",
+      "url": "https://public.bybit.com/trading/BTCUSDT/BTCUSDT2026-12-08.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\BTCUSDT2026-12-08.csv.gz",
+      "bytes": 158146141,
+      "sha256_raw": "7fda64a1964e7c62413adad5b1c7d541bd7ff7a9409dd1794e9b0e34a14b4960",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 4619328,
+      "first_us": 1796688000001300,
+      "last_us": 1796774399907300,
+      "kept_rows": 1850972,
+      "window_ms": [
+        [
+          1796688000000,
+          1796774400000
+        ],
+        [
+          1796695900377,
+          1796774400000
+        ],
+        [
+          1796709322880,
+          1796774400000
+        ],
+        [
+          1796714409236,
+          1796774400000
+        ],
+        [
+          1796715126785,
+          1796774400000
+        ],
+        [
+          1796717951974,
+          1796774400000
+        ],
+        [
+          1796720042050,
+          1796774400000
+        ],
+        [
+          1796726897111,
+          1796774400000
+        ],
+        [
+          1796728812136,
+          1796774400000
+        ],
+        [
+          1796732189186,
+          1796774400000
+        ],
+        [
+          1796732486488,
+          1796774400000
+        ],
+        [
+          1796740481980,
+          1796774400000
+        ],
+        [
+          1796746097471,
+          1796774400000
+        ],
+        [
+          1796769482230,
+          1796774400000
+        ],
+        [
+          1796774379597,
+          1796774400000
+        ]
+      ],
+      "npz_sha256": "79b79bc108acd3eaa94eda500b402aa75a146b8fac689e3aa08b356e886457f2"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "day": "2026-12-07",
+      "url": "https://public.bybit.com/trading/BTCUSDT/BTCUSDT2026-12-07.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\BTCUSDT2026-12-07.csv.gz",
+      "bytes": 205799128,
+      "sha256_raw": "e8553f22187d2ff179a4a97b1c2ad24be642783cce79e98088aef8c62f804c58",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 6011502,
+      "first_us": 1796601600204300,
+      "last_us": 1796687999990900,
+      "kept_rows": 9565,
+      "window_ms": [
+        [
+          1796687636094,
+          1796688000000
+        ]
+      ],
+      "npz_sha256": "c619ce7b98c7e79b968dc4d8d9d136763293c830899370922eaad6083c998884"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "day": "2026-12-11",
+      "url": "https://public.bybit.com/trading/BTCUSDT/BTCUSDT2026-12-11.csv.gz",
+      "status": 404,
+      "available": false
+    },
+    {
+      "symbol": "LINKUSDT",
+      "day": "2026-12-07",
+      "url": "https://public.bybit.com/trading/LINKUSDT/LINKUSDT2026-12-07.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\LINKUSDT2026-12-07.csv.gz",
+      "bytes": 6854731,
+      "sha256_raw": "d8b92c4dbb51c8fc67539db8a5214d376ceee223903b74952747882685f823c1",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 181651,
+      "first_us": 1796601600800600,
+      "last_us": 1796687998169900,
+      "kept_rows": 983,
+      "window_ms": [
+        [
+          1796684648439,
+          1796688000000
+        ]
+      ],
+      "npz_sha256": "4d1e5a1ee39f05dc8aa5edc08bae790f15e342c50d2bb439bc852ed921280891"
+    },
+    {
+      "symbol": "LINKUSDT",
+      "day": "2026-12-08",
+      "url": "https://public.bybit.com/trading/LINKUSDT/LINKUSDT2026-12-08.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\LINKUSDT2026-12-08.csv.gz",
+      "bytes": 5472226,
+      "sha256_raw": "8d8cdc201306acc5fea3f23a68b6e5a3080cec73d6196d2feb462079e62665a9",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 144625,
+      "first_us": 1796688000431500,
+      "last_us": 1796774397508500,
+      "kept_rows": 26050,
+      "window_ms": [
+        [
+          1796688000000,
+          1796774400000
+        ],
+        [
+          1796692078518,
+          1796774400000
+        ],
+        [
+          1796706310244,
+          1796774400000
+        ],
+        [
+          1796732504621,
+          1796774400000
+        ],
+        [
+          1796771546559,
+          1796774400000
+        ]
+      ],
+      "npz_sha256": "41efd7d2af1d6a9186dbc05bbd77aeb9cfc4011467104eca6c3fc486c3e80c37"
+    },
+    {
+      "symbol": "LINKUSDT",
+      "day": "2026-12-09",
+      "url": "https://public.bybit.com/trading/LINKUSDT/LINKUSDT2026-12-09.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\LINKUSDT2026-12-09.csv.gz",
+      "bytes": 8122278,
+      "sha256_raw": "50cea0cd12cf1c4b5b9541a994c755b0d0ba279a065256b3dae5fc2715c84b4b",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 218364,
+      "first_us": 1796774401446400,
+      "last_us": 1796860798394000,
+      "kept_rows": 39339,
+      "window_ms": [
+        [
+          1796774400000,
+          1796857450439
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796799074885,
+          1796860800000
+        ]
+      ],
+      "npz_sha256": "56e90af92d3e47d00937f769d1d5b6081406458e8ddce14afe6b497a167bde19"
+    },
+    {
+      "symbol": "LINKUSDT",
+      "day": "2026-12-10",
+      "url": "https://public.bybit.com/trading/LINKUSDT/LINKUSDT2026-12-10.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\LINKUSDT2026-12-10.csv.gz",
+      "bytes": 6038495,
+      "sha256_raw": "20d1569d51ecb4aa5593ac15b6d1965fbda2aaa7c629c110b13151b18576b4ab",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 161104,
+      "first_us": 1796860800172400,
+      "last_us": 1796947199031200,
+      "kept_rows": 28249,
+      "window_ms": [
+        [
+          1796860800000,
+          1796864880518
+        ],
+        [
+          1796860800000,
+          1796879112244
+        ],
+        [
+          1796860800000,
+          1796905306621
+        ],
+        [
+          1796860800000,
+          1796944348559
+        ],
+        [
+          1796860800000,
+          1796947200000
+        ]
+      ],
+      "npz_sha256": "4bc6cfc8b5e6c56eacb8343562e8a88ae796ed7a6c5bbec6cecdbce917bae04d"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "day": "2026-12-09",
+      "url": "https://public.bybit.com/trading/BTCUSDT/BTCUSDT2026-12-09.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\BTCUSDT2026-12-09.csv.gz",
+      "bytes": 216731204,
+      "sha256_raw": "2f2a79168f272a2b32eadf9d7c69a04e27796d981bdc2ef9c985e022ae770a30",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 6346882,
+      "first_us": 1796774400049300,
+      "last_us": 1796860799847300,
+      "kept_rows": 2562658,
+      "window_ms": [
+        [
+          1796774400000,
+          1796860438094
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796781371928,
+          1796860800000
+        ],
+        [
+          1796784055090,
+          1796860800000
+        ],
+        [
+          1796787240259,
+          1796860800000
+        ],
+        [
+          1796799433421,
+          1796860800000
+        ],
+        [
+          1796847020059,
+          1796860800000
+        ]
+      ],
+      "npz_sha256": "03b6f77cfe93fbe85b560249967f90e8ade11cd0ac5f3f98845af96fa804f303"
+    },
+    {
+      "symbol": "LTCUSDT",
+      "day": "2026-12-08",
+      "url": "https://public.bybit.com/trading/LTCUSDT/LTCUSDT2026-12-08.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\LTCUSDT2026-12-08.csv.gz",
+      "bytes": 3334678,
+      "sha256_raw": "f0e2018be44956de7641414accb3bb36fcfd940cda4ddd10337773b9399fee92",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 92596,
+      "first_us": 1796688000101600,
+      "last_us": 1796774389582600,
+      "kept_rows": 5191,
+      "window_ms": [
+        [
+          1796732603960,
+          1796774400000
+        ]
+      ],
+      "npz_sha256": "2d0860854a3893fcaee23555a5d91e8351d3962e0e41ab702be4bcc4e865f7df"
+    },
+    {
+      "symbol": "LINKUSDT",
+      "day": "2026-12-11",
+      "url": "https://public.bybit.com/trading/LINKUSDT/LINKUSDT2026-12-11.csv.gz",
+      "status": 404,
+      "available": false
+    },
+    {
+      "symbol": "LTCUSDT",
+      "day": "2026-12-09",
+      "url": "https://public.bybit.com/trading/LTCUSDT/LTCUSDT2026-12-09.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\LTCUSDT2026-12-09.csv.gz",
+      "bytes": 3599911,
+      "sha256_raw": "e3345327421d67d0293052e7cf1cfb8bb3856fcf85378d59d7d3f5ac9f0e1243",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 102600,
+      "first_us": 1796774401448500,
+      "last_us": 1796860798394200,
+      "kept_rows": 13922,
+      "window_ms": [
+        [
+          1796774400000,
+          1796860800000
+        ]
+      ],
+      "npz_sha256": "71f26f4add89dcb496e045a66347f5785bf832895b8d18eff8e602ead93b96c6"
+    },
+    {
+      "symbol": "LTCUSDT",
+      "day": "2026-12-10",
+      "url": "https://public.bybit.com/trading/LTCUSDT/LTCUSDT2026-12-10.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\LTCUSDT2026-12-10.csv.gz",
+      "bytes": 3136107,
+      "sha256_raw": "31699eaca1ab641ef33229f26cf5334979aa531c1a36789ef49f19256e6a708e",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 89284,
+      "first_us": 1796860802178000,
+      "last_us": 1796947198915700,
+      "kept_rows": 4129,
+      "window_ms": [
+        [
+          1796860800000,
+          1796905405960
+        ]
+      ],
+      "npz_sha256": "454d2fdc513a2a768cf723d68d668300eaaa1a63ef5729aabf883878b092d760"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "day": "2026-12-08",
+      "url": "https://public.bybit.com/trading/NEARUSDT/NEARUSDT2026-12-08.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\NEARUSDT2026-12-08.csv.gz",
+      "bytes": 11873004,
+      "sha256_raw": "dc64ef1dddd997ff37fbede84695faf4dc7fb0a8f9935df54bcbab21bb088147",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 311048,
+      "first_us": 1796688000439900,
+      "last_us": 1796774397476300,
+      "kept_rows": 26273,
+      "window_ms": [
+        [
+          1796691894970,
+          1796774400000
+        ],
+        [
+          1796709322849,
+          1796774400000
+        ]
+      ],
+      "npz_sha256": "11152b7ed25a579b3b72443c5fcac1d5b84d8514a68ce6944b816cd319b307d6"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "day": "2026-12-09",
+      "url": "https://public.bybit.com/trading/NEARUSDT/NEARUSDT2026-12-09.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\NEARUSDT2026-12-09.csv.gz",
+      "bytes": 15137825,
+      "sha256_raw": "8899f15d61371cb39429f3c4d8df019e2e7e5abd5fb2582211e1e7bbf64e2f4c",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 399989,
+      "first_us": 1796774401121700,
+      "last_us": 1796860799630800,
+      "kept_rows": 34715,
+      "window_ms": [
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796823981285,
+          1796860800000
+        ],
+        [
+          1796827660920,
+          1796860800000
+        ],
+        [
+          1796835792421,
+          1796860800000
+        ]
+      ],
+      "npz_sha256": "7b79b30c14821aa93f81b46803d5cf4181543652a6c00e52870d02eed61cd1a4"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "day": "2026-12-10",
+      "url": "https://public.bybit.com/trading/NEARUSDT/NEARUSDT2026-12-10.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\NEARUSDT2026-12-10.csv.gz",
+      "bytes": 11410248,
+      "sha256_raw": "3f35c8d3835828cc8ec9f809f08b8dfe47141e3970a13712033c0fd6d019fb99",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 303013,
+      "first_us": 1796860800395000,
+      "last_us": 1796947198927600,
+      "kept_rows": 24653,
+      "window_ms": [
+        [
+          1796860800000,
+          1796864696970
+        ],
+        [
+          1796860800000,
+          1796882124849
+        ],
+        [
+          1796860800000,
+          1796947200000
+        ],
+        [
+          1796860800000,
+          1796947200000
+        ],
+        [
+          1796860800000,
+          1796947200000
+        ],
+        [
+          1796873450099,
+          1796947200000
+        ]
+      ],
+      "npz_sha256": "303263eca5522f58544a5b72c8794350a74b0c1f4384cca133c55c90df2c3177"
+    },
+    {
+      "symbol": "OPUSDT",
+      "day": "2026-12-08",
+      "url": "https://public.bybit.com/trading/OPUSDT/OPUSDT2026-12-08.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\OPUSDT2026-12-08.csv.gz",
+      "bytes": 4929896,
+      "sha256_raw": "cd7c8266ff010c69ebdeac162144f9257ed8f3732cbd4df5136978d1ca639499",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 119842,
+      "first_us": 1796688000633000,
+      "last_us": 1796774392757700,
+      "kept_rows": 25030,
+      "window_ms": [
+        [
+          1796706309830,
+          1796774400000
+        ],
+        [
+          1796709445880,
+          1796774400000
+        ],
+        [
+          1796719624067,
+          1796774400000
+        ],
+        [
+          1796737253415,
+          1796774400000
+        ]
+      ],
+      "npz_sha256": "caa298511c23f10f997541b15d06b79d67cdd3bda03938f0e090a45f2c43b8e8"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "day": "2026-12-11",
+      "url": "https://public.bybit.com/trading/NEARUSDT/NEARUSDT2026-12-11.csv.gz",
+      "status": 404,
+      "available": false
+    },
+    {
+      "symbol": "OPUSDT",
+      "day": "2026-12-09",
+      "url": "https://public.bybit.com/trading/OPUSDT/OPUSDT2026-12-09.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\OPUSDT2026-12-09.csv.gz",
+      "bytes": 7028047,
+      "sha256_raw": "ad79d9549ec1f1fca69320a564aca04e1480182deb23000cccb3b76cf13f1adb",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 171545,
+      "first_us": 1796774400960000,
+      "last_us": 1796860781283000,
+      "kept_rows": 42779,
+      "window_ms": [
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ],
+        [
+          1796778634000,
+          1796860800000
+        ]
+      ],
+      "npz_sha256": "d3a7936989b4bace86d1ac946d7e2e0135121589a216ca6e8836bd3aa309f614"
+    },
+    {
+      "symbol": "OPUSDT",
+      "day": "2026-12-10",
+      "url": "https://public.bybit.com/trading/OPUSDT/OPUSDT2026-12-10.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\OPUSDT2026-12-10.csv.gz",
+      "bytes": 4848374,
+      "sha256_raw": "45cacf0d2f49f3d61368b27a83ca4361dfccf28ced42314ac49ed2e9103e4419",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 117498,
+      "first_us": 1796860800503700,
+      "last_us": 1796947198924500,
+      "kept_rows": 29791,
+      "window_ms": [
+        [
+          1796860800000,
+          1796879111830
+        ],
+        [
+          1796860800000,
+          1796882247880
+        ],
+        [
+          1796860800000,
+          1796892426067
+        ],
+        [
+          1796860800000,
+          1796910055415
+        ],
+        [
+          1796860800000,
+          1796947200000
+        ],
+        [
+          1796888324133,
+          1796947200000
+        ]
+      ],
+      "npz_sha256": "93587f12cf5d7c0c6f55d01669cfc6d8482125037e49471697a229052699ba80"
+    },
+    {
+      "symbol": "OPUSDT",
+      "day": "2026-12-11",
+      "url": "https://public.bybit.com/trading/OPUSDT/OPUSDT2026-12-11.csv.gz",
+      "status": 404,
+      "available": false
+    },
+    {
+      "symbol": "SOLUSDT",
+      "day": "2026-12-07",
+      "url": "https://public.bybit.com/trading/SOLUSDT/SOLUSDT2026-12-07.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\SOLUSDT2026-12-07.csv.gz",
+      "bytes": 24113285,
+      "sha256_raw": "aa7a5c1891fa92c7eb465400edcf5343706c9896e61e6b2af7972e6ff8b35eb4",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 701350,
+      "first_us": 1796601600803100,
+      "last_us": 1796687999648800,
+      "kept_rows": 2210,
+      "window_ms": [
+        [
+          1796684553101,
+          1796688000000
+        ]
+      ],
+      "npz_sha256": "ba95a281f2300c9715a2538a926fd1592cf44cf93d3e8bfe109d012c07e15b33"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "day": "2026-12-08",
+      "url": "https://public.bybit.com/trading/SOLUSDT/SOLUSDT2026-12-08.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\SOLUSDT2026-12-08.csv.gz",
+      "bytes": 16469440,
+      "sha256_raw": "4efd6740d917b714696605e9a2d9110dcc22eb646b5cb3188b419c7ca92d10fa",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 475467,
+      "first_us": 1796688000014000,
+      "last_us": 1796774398026200,
+      "kept_rows": 50470,
+      "window_ms": [
+        [
+          1796688000000,
+          1796774400000
+        ],
+        [
+          1796741454192,
+          1796774400000
+        ]
+      ],
+      "npz_sha256": "3647964b6b281d08896e66bc9747aee82ea0c5fb7e8f77f365a7efe6b7022e6b"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "day": "2026-12-09",
+      "url": "https://public.bybit.com/trading/SOLUSDT/SOLUSDT2026-12-09.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\SOLUSDT2026-12-09.csv.gz",
+      "bytes": 20571988,
+      "sha256_raw": "333c6eee4701b4e7102d18949f4a1426e7286c17ea4069adebbae8c818b15703",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 605673,
+      "first_us": 1796774400025800,
+      "last_us": 1796860799798300,
+      "kept_rows": 65441,
+      "window_ms": [
+        [
+          1796774400000,
+          1796857355101
+        ],
+        [
+          1796774400000,
+          1796860800000
+        ]
+      ],
+      "npz_sha256": "f3a6d3062f110610a4721f29d354e3d3931f0137250855bdb2f2b885d7c8e7af"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "day": "2026-12-10",
+      "url": "https://public.bybit.com/trading/SOLUSDT/SOLUSDT2026-12-10.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\SOLUSDT2026-12-10.csv.gz",
+      "bytes": 17026569,
+      "sha256_raw": "1d0ea553abfa04c2e4d2b259995d8b041199b859ef0c47230d6f9a385456ec1a",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 496282,
+      "first_us": 1796860800109000,
+      "last_us": 1796947199345300,
+      "kept_rows": 51582,
+      "window_ms": [
+        [
+          1796860800000,
+          1796914256192
+        ],
+        [
+          1796866628767,
+          1796947200000
+        ],
+        [
+          1796867813891,
+          1796947200000
+        ]
+      ],
+      "npz_sha256": "0b6339336b8da031f02485ddcb1a5b3ddd4717dec44a68097b5ec6c687916533"
+    },
+    {
+      "symbol": "SUIUSDT",
+      "day": "2026-12-10",
+      "url": "https://public.bybit.com/trading/SUIUSDT/SUIUSDT2026-12-10.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\SUIUSDT2026-12-10.csv.gz",
+      "bytes": 4714645,
+      "sha256_raw": "8578a21a9a7e9837f5edc95fa8fa76bbd34b0f3d69421f2f16c30f845e2ffc08",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 138211,
+      "first_us": 1796860800285200,
+      "last_us": 1796947198931700,
+      "kept_rows": 9534,
+      "window_ms": [
+        [
+          1796915521181,
+          1796947200000
+        ]
+      ],
+      "npz_sha256": "29bb2202b524d28255ed342807425520cdf8708a8c3619884f089bd99a57e4fe"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "day": "2026-12-10",
+      "url": "https://public.bybit.com/trading/BTCUSDT/BTCUSDT2026-12-10.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\BTCUSDT2026-12-10.csv.gz",
+      "bytes": 155353406,
+      "sha256_raw": "cf392eff275813a131d1a6265afe75427fbd8d02dcf09ad6c7518d5d93091c0a",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 4545243,
+      "first_us": 1796860800009000,
+      "last_us": 1796947199984100,
+      "kept_rows": 1769666,
+      "window_ms": [
+        [
+          1796860800000,
+          1796868702377
+        ],
+        [
+          1796860800000,
+          1796882124880
+        ],
+        [
+          1796860800000,
+          1796887211236
+        ],
+        [
+          1796860800000,
+          1796887928785
+        ],
+        [
+          1796860800000,
+          1796890753974
+        ],
+        [
+          1796860800000,
+          1796892844050
+        ],
+        [
+          1796860800000,
+          1796899699111
+        ],
+        [
+          1796860800000,
+          1796901614136
+        ],
+        [
+          1796860800000,
+          1796904991186
+        ],
+        [
+          1796860800000,
+          1796905288488
+        ],
+        [
+          1796860800000,
+          1796913283980
+        ],
+        [
+          1796860800000,
+          1796918899471
+        ],
+        [
+          1796860800000,
+          1796942284230
+        ],
+        [
+          1796860800000,
+          1796947181597
+        ],
+        [
+          1796860800000,
+          1796947200000
+        ],
+        [
+          1796860800000,
+          1796947200000
+        ],
+        [
+          1796860800000,
+          1796947200000
+        ],
+        [
+          1796860800000,
+          1796947200000
+        ],
+        [
+          1796860800000,
+          1796947200000
+        ],
+        [
+          1796879220314,
+          1796947200000
+        ],
+        [
+          1796887522059,
+          1796947200000
+        ],
+        [
+          1796890713659,
+          1796947200000
+        ]
+      ],
+      "npz_sha256": "085d25f53f41eef3babc92fe205c9addc026217bcdd30a37812984d8d07e90d9"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "day": "2026-12-11",
+      "url": "https://public.bybit.com/trading/SOLUSDT/SOLUSDT2026-12-11.csv.gz",
+      "status": 404,
+      "available": false
+    },
+    {
+      "symbol": "SUIUSDT",
+      "day": "2026-12-11",
+      "url": "https://public.bybit.com/trading/SUIUSDT/SUIUSDT2026-12-11.csv.gz",
+      "status": 404,
+      "available": false
+    },
+    {
+      "symbol": "XRPUSDT",
+      "day": "2026-12-10",
+      "url": "https://public.bybit.com/trading/XRPUSDT/XRPUSDT2026-12-10.csv.gz",
+      "available": true,
+      "filter_version": 3,
+      "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\XRPUSDT2026-12-10.csv.gz",
+      "bytes": 16302592,
+      "sha256_raw": "476880234448fa31154e7caa67c9cbdb93bac99ecfde78002e16b1c053465f83",
+      "gzip_CRC_EOF": true,
+      "raw_rows": 424490,
+      "first_us": 1796860800078100,
+      "last_us": 1796947199740300,
+      "kept_rows": 46311,
+      "window_ms": [
+        [
+          1796867712144,
+          1796947200000
+        ],
+        [
+          1796873459887,
+          1796947200000
+        ]
+      ],
+      "npz_sha256": "3703f279f6736bf03cb93461cdec7f1e1dda7a09061754cd47e52d1651786fa5"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "day": "2026-12-11",
+      "url": "https://public.bybit.com/trading/XRPUSDT/XRPUSDT2026-12-11.csv.gz",
+      "status": 404,
+      "available": false
+    }
+  ],
+  "tasks": 39,
+  "cutoff": "2026-12-11T23:09:00+00:00",
+  "source": "https://public.bybit.com/trading/",
+  "compression_note": "Consecutive price changes plus first prints at declared query start times; equal timestamps not assumed ordered."
+}

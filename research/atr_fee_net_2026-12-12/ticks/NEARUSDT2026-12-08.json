@@ -1,0 +1,26 @@
+{
+  "symbol": "NEARUSDT",
+  "day": "2026-12-08",
+  "url": "https://public.bybit.com/trading/NEARUSDT/NEARUSDT2026-12-08.csv.gz",
+  "available": true,
+  "filter_version": 3,
+  "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\NEARUSDT2026-12-08.csv.gz",
+  "bytes": 11873004,
+  "sha256_raw": "dc64ef1dddd997ff37fbede84695faf4dc7fb0a8f9935df54bcbab21bb088147",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 311048,
+  "first_us": 1796688000439900,
+  "last_us": 1796774397476300,
+  "kept_rows": 26273,
+  "window_ms": [
+    [
+      1796691894970,
+      1796774400000
+    ],
+    [
+      1796709322849,
+      1796774400000
+    ]
+  ],
+  "npz_sha256": "11152b7ed25a579b3b72443c5fcac1d5b84d8514a68ce6944b816cd319b307d6"
+}

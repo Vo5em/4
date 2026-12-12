@@ -9,6 +9,7 @@ import logging
 from .settings import PairSettings
 from .atr_geometry import ATRGeometry, ATRGeometryError
 from .adaptive_exits import plan_adaptive_exit
+from .atr_exits import freeze_exit_policy, scenario_policy, policy_bps, policy_levels
 from .trade_levels import (
     FALSE_BREAKOUT_PENDING_TIMEOUT_SECONDS,
     calculate_false_breakout_points, calculate_levels_from_entry,
@@ -452,6 +453,10 @@ class FalseBreakoutStrategy:
                     "created_at": now.isoformat(), "status": "OBSERVING",
                     "p1_to_entry_timeout_seconds": context.false_breakout_p1_to_entry_timeout_seconds,
                 }
+                policy = freeze_exit_policy(geometry)
+                if policy is not None:
+                    scenario['exit_policy'] = policy
+                    scenario.update(policy_bps(policy, scenario['point_1']))
                 scenarios[wall_id] = scenario
                 created_this_update.add(wall_id)
                 counters["created"] = counters.get("created", 0) + 1
@@ -683,11 +688,17 @@ class FalseBreakoutStrategy:
                 return None
             tp_bps = adaptive["take_profit_bps"]
         try:
-            levels = calculate_levels_from_entry(
-                side=side, entry_price=entry, tick_size=tick_size,
-                take_profit_bps=tp_bps, stop_loss_bps=sl_bps,
-            )
-        except (ValueError, ArithmeticError):
+            policy = scenario_policy(scenario, ATRGeometry.from_metadata(frozen) if frozen else None)
+            if policy is not None:
+                bps = policy_bps(policy, entry)
+                tp_bps, sl_bps = bps['take_profit_bps'], bps['stop_loss_bps']
+                levels = policy_levels(policy, side=side, entry_price=entry, tick_size=tick_size)
+            else:
+                levels = calculate_levels_from_entry(
+                    side=side, entry_price=entry, tick_size=tick_size,
+                    take_profit_bps=tp_bps, stop_loss_bps=sl_bps,
+                )
+        except (KeyError, TypeError, ValueError, ArithmeticError):
             return None
         trigger = "cross_down" if scenario["wall_side"] == "sell" else "cross_up"
         return TradeSignal(

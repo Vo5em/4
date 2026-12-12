@@ -1,0 +1,30 @@
+{
+  "symbol": "1000PEPEUSDT",
+  "day": "2026-12-08",
+  "url": "https://public.bybit.com/trading/1000PEPEUSDT/1000PEPEUSDT2026-12-08.csv.gz",
+  "available": true,
+  "filter_version": 3,
+  "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\1000PEPEUSDT2026-12-08.csv.gz",
+  "bytes": 8739656,
+  "sha256_raw": "2823ff69e008c6df4c5270a1f0ab18c4ab8f0d62da52e5800685ddb510871e0d",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 223359,
+  "first_us": 1796688000014700,
+  "last_us": 1796774397851900,
+  "kept_rows": 19571,
+  "window_ms": [
+    [
+      1796720325424,
+      1796774400000
+    ],
+    [
+      1796732447017,
+      1796774400000
+    ],
+    [
+      1796751311360,
+      1796774400000
+    ]
+  ],
+  "npz_sha256": "49d43b90f3c0e3833beed7699c2c9f08bc84bdfc585a60f6a37a3ce0f4c67a26"
+}

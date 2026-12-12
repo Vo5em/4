@@ -1,0 +1,22 @@
+{
+  "symbol": "BTCUSDT",
+  "day": "2026-12-07",
+  "url": "https://public.bybit.com/trading/BTCUSDT/BTCUSDT2026-12-07.csv.gz",
+  "available": true,
+  "filter_version": 3,
+  "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\BTCUSDT2026-12-07.csv.gz",
+  "bytes": 205799128,
+  "sha256_raw": "e8553f22187d2ff179a4a97b1c2ad24be642783cce79e98088aef8c62f804c58",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 6011502,
+  "first_us": 1796601600204300,
+  "last_us": 1796687999990900,
+  "kept_rows": 9565,
+  "window_ms": [
+    [
+      1796687636094,
+      1796688000000
+    ]
+  ],
+  "npz_sha256": "c619ce7b98c7e79b968dc4d8d9d136763293c830899370922eaad6083c998884"
+}

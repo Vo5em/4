@@ -1,0 +1,542 @@
+[
+  {
+    "symbol": "OPUSDT",
+    "interval_minutes": 5,
+    "rows": 37852,
+    "start_ms": 1785671100000,
+    "end_ms": 1797026700000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\OPUSDT_5m.json.gz",
+        "sha256": "d6ae56a2b1d8bea3fbf7bdc7f2b1e65e3adb0358774f8a7b6ec3a3c1289adbb8"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:15.530196+00:00",
+    "sha256": "4e18518c24242416473c515ebf7d7a22ec4a41dbf5bda03eb7f5f9a9c9dfdf3b"
+  },
+  {
+    "symbol": "NEARUSDT",
+    "interval_minutes": 5,
+    "rows": 37852,
+    "start_ms": 1785671100000,
+    "end_ms": 1797026700000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\NEARUSDT_5m.json.gz",
+        "sha256": "e9310f402dfc5b19765e86657bd0b1883841e25e6c22d8445044afc00a8b18ce"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:15.594161+00:00",
+    "sha256": "49da4dc62208da881de5fcf93e6726d1cb8ea6e98fa320c7cb18db91da571918"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "interval_minutes": 5,
+    "rows": 37852,
+    "start_ms": 1785671100000,
+    "end_ms": 1797026700000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\SOLUSDT_5m.json.gz",
+        "sha256": "2451c513b72686fa765c0a0371127ce3855c9036c78c23ee86014d4181ef7ea1"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:16.452958+00:00",
+    "sha256": "18519928411ab0b04ca4b2c0c2a78e1c1513279b1319b17412816647101f6e35"
+  },
+  {
+    "symbol": "NEARUSDT",
+    "interval_minutes": 1,
+    "rows": 5886,
+    "start_ms": 1796673600000,
+    "end_ms": 1797026760000,
+    "gaps": [],
+    "api_calls": 5,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\NEARUSDT_1m.json.gz",
+        "sha256": "10e7d9b45042f9b2d7817027025efd008f0b8ba296a8496ee5b4d757cd9234f1"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:17.811862+00:00",
+    "sha256": "23515d673005081a448ba4329f4c906119b9dc1b65b896d2b2f77b976e79b627"
+  },
+  {
+    "symbol": "OPUSDT",
+    "interval_minutes": 1,
+    "rows": 5886,
+    "start_ms": 1796673600000,
+    "end_ms": 1797026760000,
+    "gaps": [],
+    "api_calls": 5,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\OPUSDT_1m.json.gz",
+        "sha256": "59196574f353f618ca53bf0eb67cdf6d1f3cf5ca185b8d72b8703a63149ad72a"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:18.276705+00:00",
+    "sha256": "729de19294b4552ee343a7131801fdbb46ac27eb610b4e6805636a831a5a9e7d"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "interval_minutes": 1,
+    "rows": 5886,
+    "start_ms": 1796673600000,
+    "end_ms": 1797026760000,
+    "gaps": [],
+    "api_calls": 5,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\SOLUSDT_1m.json.gz",
+        "sha256": "a242b3a6bf90b15d381c52f494e7717a09904a6f8bcb6f8d98782bcfdb81c91d"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:18.546030+00:00",
+    "sha256": "458444589409dbc6e4d472266b9e0dcf274850aa016c2d535949930d58ff6ee1"
+  },
+  {
+    "symbol": "SUIUSDT",
+    "interval_minutes": 5,
+    "rows": 37852,
+    "start_ms": 1785671100000,
+    "end_ms": 1797026700000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\SUIUSDT_5m.json.gz",
+        "sha256": "48253799c44c6bdc3a106c22b59868c18b70bc619ed2492ffe959b1825072f0c"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:18.574516+00:00",
+    "sha256": "b286f41524f395e2d3a2ab657e72bd99f5b98a9aadbfa608a551a58e05e7b35d"
+  },
+  {
+    "symbol": "SUIUSDT",
+    "interval_minutes": 1,
+    "rows": 5886,
+    "start_ms": 1796673600000,
+    "end_ms": 1797026760000,
+    "gaps": [],
+    "api_calls": 5,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\SUIUSDT_1m.json.gz",
+        "sha256": "c3f1ac478c6cf19f320f0927c45e3f81c1a1817cc1be5224e340f1ccc9283a44"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:19.420217+00:00",
+    "sha256": "e62271967a1652256166b8642525236d62491a2406c2814dd159b0a3473d4697"
+  },
+  {
+    "symbol": "XRPUSDT",
+    "interval_minutes": 5,
+    "rows": 37852,
+    "start_ms": 1785671100000,
+    "end_ms": 1797026700000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\XRPUSDT_5m.json.gz",
+        "sha256": "0e0235c14155b8bc71d61ae3752f817bbbef6803b0c197a8f65bf237e0b4b966"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:19.239063+00:00",
+    "sha256": "d1941f13761028d61f0840e95af0f6f15319eeb1e92210f48277308ab42ea572"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "interval_minutes": 5,
+    "rows": 37852,
+    "start_ms": 1785671100000,
+    "end_ms": 1797026700000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\BTCUSDT_5m.json.gz",
+        "sha256": "d5653fa35fe9185957be0356eb8a399d237a84e795fa98b9460ece8534908cbe"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:20.090895+00:00",
+    "sha256": "5408624099b4c06f97980377418137890bca5467f5821aef5d1e568da0c349eb"
+  },
+  {
+    "symbol": "1000PEPEUSDT",
+    "interval_minutes": 5,
+    "rows": 37852,
+    "start_ms": 1785671100000,
+    "end_ms": 1797026700000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\1000PEPEUSDT_5m.json.gz",
+        "sha256": "10f30ee9cd1247cfc340afbe58d5fe859d8cbc3c33c0ba2d8a318cb13c2fd365"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:21.005993+00:00",
+    "sha256": "643cceb9f698d5d7d0c42ad3c5893268f2e08221d9eb2093a25e61b22f35d671"
+  },
+  {
+    "symbol": "XRPUSDT",
+    "interval_minutes": 1,
+    "rows": 5886,
+    "start_ms": 1796673600000,
+    "end_ms": 1797026760000,
+    "gaps": [],
+    "api_calls": 5,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\XRPUSDT_1m.json.gz",
+        "sha256": "37d7ca535c20497b52314833b99f05a73a11788e4ac817421945c57ec1dc7718"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:21.393837+00:00",
+    "sha256": "46bfe952e36ee5ee0442c95ae0cda6a4dd54573d5ea26a021a661d5f1b5bc0b0"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "interval_minutes": 1,
+    "rows": 5886,
+    "start_ms": 1796673600000,
+    "end_ms": 1797026760000,
+    "gaps": [],
+    "api_calls": 5,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\BTCUSDT_1m.json.gz",
+        "sha256": "19e1b2be41d7f4dc1a3834aed87233869107bc4ef0c6eaf70aaf23291ec0e8cd"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:22.079643+00:00",
+    "sha256": "98721416e350a113019c8b44da80a42f47a6a46eebb9614a8e7053a63767341a"
+  },
+  {
+    "symbol": "ADAUSDT",
+    "interval_minutes": 5,
+    "rows": 37852,
+    "start_ms": 1785671100000,
+    "end_ms": 1797026700000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\ADAUSDT_5m.json.gz",
+        "sha256": "2c2b2f25ad096e4f333bd58a3316168d153c3a05f8cf955c7a77496920a305e0"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:22.015849+00:00",
+    "sha256": "55ff34c0e5cf218ceeb37d974089fb0793d3f997a4d0ace9a1372dff0146f300"
+  },
+  {
+    "symbol": "1000PEPEUSDT",
+    "interval_minutes": 1,
+    "rows": 5886,
+    "start_ms": 1796673600000,
+    "end_ms": 1797026760000,
+    "gaps": [],
+    "api_calls": 5,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\1000PEPEUSDT_1m.json.gz",
+        "sha256": "aaafd1d6544f93d63c313e9a239b749d2a5a4b7392690fcff53a97b1ea3e1150"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:22.402126+00:00",
+    "sha256": "eb84ba7e13c2462def2544cf6295d36011a8335e0465179410919821b0aabf94"
+  },
+  {
+    "symbol": "APTUSDT",
+    "interval_minutes": 5,
+    "rows": 37852,
+    "start_ms": 1785671100000,
+    "end_ms": 1797026700000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\APTUSDT_5m.json.gz",
+        "sha256": "d6400ab65266476756a8fcb446b31d30f73b6d0c3ffa2bbbe6bc1d0a90829c14"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:22.849612+00:00",
+    "sha256": "38a443306877a18486db5c663dac0bd3769534442007af2a6b82c39260ce0efa"
+  },
+  {
+    "symbol": "ARBUSDT",
+    "interval_minutes": 5,
+    "rows": 37852,
+    "start_ms": 1785671100000,
+    "end_ms": 1797026700000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\ARBUSDT_5m.json.gz",
+        "sha256": "c3a18817b43e1dcdf094d17573c776cb30348ad5be6def0c68bd7a7886855ad4"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:23.698342+00:00",
+    "sha256": "d5f3a7042e95ce2c882c279951eb28dac91e418c22b2af085e1675ac5d881643"
+  },
+  {
+    "symbol": "ADAUSDT",
+    "interval_minutes": 1,
+    "rows": 5886,
+    "start_ms": 1796673600000,
+    "end_ms": 1797026760000,
+    "gaps": [],
+    "api_calls": 5,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\ADAUSDT_1m.json.gz",
+        "sha256": "bb98c2a2402346f8c1f6d706715a03cc26ab4507e2cb73632ae0aea3829d7e23"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:24.329062+00:00",
+    "sha256": "79918f310ac84b952db683a0db0ff462e19ae4564416e41a4fbfbc279c84d40e"
+  },
+  {
+    "symbol": "APTUSDT",
+    "interval_minutes": 1,
+    "rows": 5886,
+    "start_ms": 1796673600000,
+    "end_ms": 1797026760000,
+    "gaps": [],
+    "api_calls": 5,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\APTUSDT_1m.json.gz",
+        "sha256": "a848bf9152b1ed0afdfed0edbe723ba6e71a3a2ab771be25aebc787a5b9a240f"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:25.037407+00:00",
+    "sha256": "4492bce3e88bf7c60aa6383541b4beeff8368ac3ab3282e6a1aa89346c5f9c71"
+  },
+  {
+    "symbol": "LTCUSDT",
+    "interval_minutes": 5,
+    "rows": 37852,
+    "start_ms": 1785671100000,
+    "end_ms": 1797026700000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\LTCUSDT_5m.json.gz",
+        "sha256": "1f5fadf857c42417d576df65faa2e1c2f0f366de13a535cb20c1474a18155a88"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:24.969004+00:00",
+    "sha256": "84597032204e0f10fa8a35ed09a2f555eb505a8a7ffa250f5d0136034d2e1efb"
+  },
+  {
+    "symbol": "ARBUSDT",
+    "interval_minutes": 1,
+    "rows": 5886,
+    "start_ms": 1796673600000,
+    "end_ms": 1797026760000,
+    "gaps": [],
+    "api_calls": 5,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\ARBUSDT_1m.json.gz",
+        "sha256": "cac754dafe9bd867545ea9ed6e6953a2dd9b5a098ab2b3d14289e6ec6e5debc8"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:25.356805+00:00",
+    "sha256": "a191289e39fc9cb53c8beb3aef82f3bf1c46f920ae69038298ab8c1f9f520494"
+  },
+  {
+    "symbol": "LINKUSDT",
+    "interval_minutes": 5,
+    "rows": 37852,
+    "start_ms": 1785671100000,
+    "end_ms": 1797026700000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\LINKUSDT_5m.json.gz",
+        "sha256": "0a47bc93d4d01c424a1edfcdc7944abb21f86f15e8216246c766f48e2fe88576"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:25.831746+00:00",
+    "sha256": "433f054dd1831100d024bb6d7b103ad6502f40c3f76cee172e1736e2199ea506"
+  },
+  {
+    "symbol": "AVAXUSDT",
+    "interval_minutes": 5,
+    "rows": 37852,
+    "start_ms": 1785671100000,
+    "end_ms": 1797026700000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\AVAXUSDT_5m.json.gz",
+        "sha256": "82b07886b62931aba8c9cecc1705e76f09e850baf83fad1805bf411a09bf0fde"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:26.686400+00:00",
+    "sha256": "d61c72883264c535d704c5900a8e40a89acd358953178049c386df4922a68a73"
+  },
+  {
+    "symbol": "LTCUSDT",
+    "interval_minutes": 1,
+    "rows": 5886,
+    "start_ms": 1796673600000,
+    "end_ms": 1797026760000,
+    "gaps": [],
+    "api_calls": 5,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\LTCUSDT_1m.json.gz",
+        "sha256": "7c434ddd048f36b2c0b65d0b2cdc60a420b7542679a1b485cd511f68910d8742"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:26.969371+00:00",
+    "sha256": "140e833add9c1c5ba4322d9591a3bcf1e728573f1f309eca3430d92db76972df"
+  },
+  {
+    "symbol": "DOGEUSDT",
+    "interval_minutes": 5,
+    "rows": 37852,
+    "start_ms": 1785671100000,
+    "end_ms": 1797026700000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\DOGEUSDT_5m.json.gz",
+        "sha256": "cd1d5ebdfecad53367f262f8a274c239ac1279087c6af6cbf5f858defc9707fe"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:27.602565+00:00",
+    "sha256": "86e9a2cdae7738ad45655db965559c392c2f8acd3ee32b279a07765952c04a0d"
+  },
+  {
+    "symbol": "LINKUSDT",
+    "interval_minutes": 1,
+    "rows": 5886,
+    "start_ms": 1796673600000,
+    "end_ms": 1797026760000,
+    "gaps": [],
+    "api_calls": 5,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\LINKUSDT_1m.json.gz",
+        "sha256": "51103f9a3473687435759edbb4c389aaf5512b1402ab0daded6e09e57ed17aa7"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:27.837622+00:00",
+    "sha256": "7028e79d56a84dc882a6eccc51141755e171d9f16df5a631466dd3a5d86e5afd"
+  },
+  {
+    "symbol": "AVAXUSDT",
+    "interval_minutes": 1,
+    "rows": 5886,
+    "start_ms": 1796673600000,
+    "end_ms": 1797026760000,
+    "gaps": [],
+    "api_calls": 5,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\AVAXUSDT_1m.json.gz",
+        "sha256": "aa8eb155a26b2fa3aeb073bb74a3271e7ffb364b5588da43b47ecccc31dd22fd"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:28.114930+00:00",
+    "sha256": "2aa2a1d38a7505bfdb03c35754ace163df48a9ec03839d9e003ba7fca9288172"
+  },
+  {
+    "symbol": "DOTUSDT",
+    "interval_minutes": 5,
+    "rows": 37852,
+    "start_ms": 1785671100000,
+    "end_ms": 1797026700000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\DOTUSDT_5m.json.gz",
+        "sha256": "ba7d608db9883cf28c3042dee6f036f6703c01b16ba3c3d9a6a961724d25e540"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:28.473986+00:00",
+    "sha256": "37753e486f9fd9b9ff3aee4254391cb461bba7a8471819e395c9ea15825cb973"
+  },
+  {
+    "symbol": "DOGEUSDT",
+    "interval_minutes": 1,
+    "rows": 5886,
+    "start_ms": 1796673600000,
+    "end_ms": 1797026760000,
+    "gaps": [],
+    "api_calls": 5,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\DOGEUSDT_1m.json.gz",
+        "sha256": "1d587c7f33752a620c57ee733d6f9958a4cac1f845d35301f35a4cdae4a60382"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:29.796723+00:00",
+    "sha256": "f025c4619c8795b3051017a5ce5a45a4758b4b47a0fbd7511d01625d50efa9f3"
+  },
+  {
+    "symbol": "DOTUSDT",
+    "interval_minutes": 1,
+    "rows": 5886,
+    "start_ms": 1796673600000,
+    "end_ms": 1797026760000,
+    "gaps": [],
+    "api_calls": 5,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_live_audit_2026-12-09\\candles\\DOTUSDT_1m.json.gz",
+        "sha256": "0f7a776d5372ac671b1ac6644e53d09c78ac003bcd94d3d177e5dff17c8908e4"
+      }
+    ],
+    "retrieved_at": "2026-12-11T22:08:30.959962+00:00",
+    "sha256": "c230e567135e57235e9da1ea0d1bac615d78d9e13e8a6542d6e6b9dd7cf423ca"
+  }
+]

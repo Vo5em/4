@@ -1,0 +1,4 @@
+Paths built 65
+Fee 4 global (2.5, 0.15) hybrid 145.51973326914805
+Fee 7.2 global (2.5, 0.15) hybrid 129.92859652413486
+Done 16480 trade-config calculations

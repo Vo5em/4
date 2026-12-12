@@ -1,0 +1,9 @@
+Reset committed and independently read back.
+Balance / initial balance: 1000 USDT.
+Trades, OPEN, PENDING, CLOSED, CANCELLED, PnL, fees, wins, losses: 0.
+manual_plan_blocks empty; all 15 strategy_state empty.
+All pair, strategy and global settings unchanged. Schema unchanged.
+Bot remains stopped; no deployment or restart.
+Backup: C:\Users\Egor\PycharmProjects\vnaturetorgoviybot\backups\cryptobase_reset_20261207T211544Z\cryptobase.dump
+Bytes: 174221
+SHA256: 04f6ec8c34b78414ff17fe3b140d0dfa2f03648a6ddb2576c817f0becdae39c5

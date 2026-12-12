@@ -240,3 +240,25 @@ def calculate_levels_from_entry(
         if not take_profit < entry < stop_loss:
             raise ValueError("Rounded SHORT TP/SL are not ordered around fill")
     return {"entry_price": entry, "take_profit": take_profit, "stop_loss": stop_loss}
+
+
+def calculate_levels_from_distances(
+    *, side: str, entry_price, tick_size, take_profit_distance, stop_loss_distance,
+) -> dict:
+    """Absolute frozen price distances, with the same outward tick rounding."""
+    entry, tick = Decimal(str(entry_price)), Decimal(str(tick_size))
+    tp, sl = Decimal(str(take_profit_distance)), Decimal(str(stop_loss_distance))
+    if (side not in {'long', 'short'} or
+            any(not x.is_finite() or x <= 0 for x in (entry, tick, tp, sl))):
+        raise ValueError('Invalid absolute exit distances')
+    if side == 'long':
+        take_profit = _round_to_tick(entry + tp, tick, ROUND_CEILING)
+        stop_loss = _round_to_tick(entry - sl, tick, ROUND_FLOOR)
+        valid = 0 < stop_loss < entry < take_profit
+    else:
+        take_profit = _round_to_tick(entry - tp, tick, ROUND_FLOOR)
+        stop_loss = _round_to_tick(entry + sl, tick, ROUND_CEILING)
+        valid = 0 < take_profit < entry < stop_loss
+    if not valid:
+        raise ValueError('Absolute exit prices are invalid')
+    return {'entry_price': entry, 'take_profit': take_profit, 'stop_loss': stop_loss}

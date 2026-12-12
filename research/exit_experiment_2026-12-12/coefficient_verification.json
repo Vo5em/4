@@ -1,0 +1,98 @@
+{
+  "csv_sha256": "328661b16f3b25fcfdf44fecb310a3c2f094603c6ab0c7f09e02f161047fd940",
+  "research_results_sha256": "e5a9774eafe0c2c44984689134ed39b4f2656012333676575a0f97285f9ca682",
+  "fit_fee_bps": "7.2",
+  "all_match": true,
+  "pairs": [
+    {
+      "symbol": "1000PEPEUSDT",
+      "tp_ATR": "3.6",
+      "sl_ATR": "3.6",
+      "individual": true
+    },
+    {
+      "symbol": "ADAUSDT",
+      "tp_ATR": "4.4",
+      "sl_ATR": "4",
+      "individual": false
+    },
+    {
+      "symbol": "APTUSDT",
+      "tp_ATR": "4.4",
+      "sl_ATR": "4",
+      "individual": false
+    },
+    {
+      "symbol": "ARBUSDT",
+      "tp_ATR": "4.8",
+      "sl_ATR": "2",
+      "individual": true
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "tp_ATR": "4.4",
+      "sl_ATR": "4",
+      "individual": false
+    },
+    {
+      "symbol": "BTCUSDT",
+      "tp_ATR": "2.5",
+      "sl_ATR": "0.15",
+      "individual": true
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "tp_ATR": "4.4",
+      "sl_ATR": "4",
+      "individual": false
+    },
+    {
+      "symbol": "DOTUSDT",
+      "tp_ATR": "4.4",
+      "sl_ATR": "4",
+      "individual": false
+    },
+    {
+      "symbol": "LINKUSDT",
+      "tp_ATR": "2.75",
+      "sl_ATR": "1.8",
+      "individual": true
+    },
+    {
+      "symbol": "LTCUSDT",
+      "tp_ATR": "4.4",
+      "sl_ATR": "4",
+      "individual": false
+    },
+    {
+      "symbol": "NEARUSDT",
+      "tp_ATR": "4.4",
+      "sl_ATR": "3.2",
+      "individual": true
+    },
+    {
+      "symbol": "OPUSDT",
+      "tp_ATR": "0.36",
+      "sl_ATR": "0.135",
+      "individual": true
+    },
+    {
+      "symbol": "SOLUSDT",
+      "tp_ATR": "4",
+      "sl_ATR": "4",
+      "individual": true
+    },
+    {
+      "symbol": "SUIUSDT",
+      "tp_ATR": "4.4",
+      "sl_ATR": "4",
+      "individual": false
+    },
+    {
+      "symbol": "XRPUSDT",
+      "tp_ATR": "4.4",
+      "sl_ATR": "4",
+      "individual": false
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\backups\\exit_experiment_20261212T000415Z\\cryptobase.dump", "bytes": 885505, "sha256": "496b54c9777a6496c44e24024c5ebba94d70fd8e9bf841daf575553972be0b42", "counts": [{"status": "closed", "n": 65}], "active": 0, "service": "MainPID=287697\nExecMainStartTimestamp=Wed 2026-12-09 06:11:43 UTC\nActiveState=active\n"}

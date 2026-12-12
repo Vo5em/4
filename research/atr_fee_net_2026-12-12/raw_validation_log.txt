@@ -1,0 +1,1 @@
+{"tested_trade_model_pairs": 230, "raw_daily_files": 24, "errors": [], "passed": true, "method": "Independent raw CSV scan of every public print up to first passage, no record-high/low acceleration."}

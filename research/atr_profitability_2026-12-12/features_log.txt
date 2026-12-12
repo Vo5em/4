@@ -1,0 +1,157 @@
+{
+  "performance": {
+    "n": 65,
+    "wins": 23,
+    "losses": 42,
+    "win_rate": 0.35384615384615387,
+    "win_rate_wilson_95": [
+      0.24875289260022027,
+      0.47525119794967974
+    ],
+    "net": -42.631771789999995,
+    "gross": -7.51329275,
+    "fees": 35.118479050000005,
+    "PF": 0.7335509545145057,
+    "mean_win": 5.102954126086956,
+    "mean_loss": -3.8095170640476193,
+    "mean_net": -0.6558734121538461,
+    "closed_equity_drawdown": 52.41596157999999,
+    "first_entry": "2026-12-07 23:02:35.101698+00:00",
+    "last_exit": "2026-12-11 19:55:54.872220+00:00"
+  },
+  "previous_fixed": {
+    "n": 109,
+    "wins": 35,
+    "losses": 74,
+    "win_rate": 0.3211009174311927,
+    "win_rate_wilson_95": [
+      0.24082843883410393,
+      0.4135543419843177
+    ],
+    "net": -115.02131047,
+    "gross": -56.14263777,
+    "fees": 58.87867276,
+    "PF": 0.5717295784132977,
+    "mean_win": 4.387153672,
+    "mean_loss": -3.629347148513513,
+    "mean_net": -1.0552413804587155,
+    "closed_equity_drawdown": 126.85978075,
+    "first_entry": "2026-12-05T15:16:40.277004+00:00",
+    "last_exit": "2026-12-06T12:10:03.537734+00:00"
+  },
+  "checks": 2405,
+  "failed_checks": [],
+  "suspicious_ids": [
+    73062,
+    73451,
+    73642,
+    73656,
+    73808,
+    74570,
+    74614,
+    74627,
+    74797,
+    75568
+  ],
+  "losers": {
+    "n": 42,
+    "threshold_counts": {
+      "0.25": 20,
+      "0.5": 6,
+      "0.75": 2,
+      "0.9": 1,
+      "0.95": 0
+    },
+    "never_observed_net_positive": 12,
+    "observed_net_positive": 30,
+    "near90_then_SL": 1,
+    "near95_then_SL": 0
+  },
+  "split": {
+    "development_n": 43,
+    "holdout_n": 22,
+    "embargo_ids": [],
+    "first_holdout_entry": "2026-12-09T13:46:25.073000+00:00",
+    "development_actual": {
+      "n": 43,
+      "wins": 17,
+      "losses": 26,
+      "win_rate": 0.3953488372093023,
+      "win_rate_wilson_95": [
+        0.263651061984564,
+        0.5442120340668091
+      ],
+      "net": -9.430449249999999,
+      "gross": 13.80254175,
+      "fees": 23.23299099,
+      "PF": 0.8989797094023594,
+      "mean_win": 4.936563603529412,
+      "mean_loss": -3.590462711923077,
+      "mean_net": -0.21931277325581391,
+      "closed_equity_drawdown": 27.991773879999997,
+      "first_entry": "2026-12-07 23:02:35.101698+00:00",
+      "last_exit": "2026-12-09 12:49:09.078417+00:00"
+    },
+    "holdout_actual": {
+      "n": 22,
+      "wins": 6,
+      "losses": 16,
+      "win_rate": 0.2727272727272727,
+      "win_rate_wilson_95": [
+        0.1315058201581444,
+        0.4815212369900198
+      ],
+      "net": -33.20132254,
+      "gross": -21.3158345,
+      "fees": 11.88548806,
+      "PF": 0.5018383316364368,
+      "mean_win": 5.57439394,
+      "mean_loss": -4.16548038625,
+      "mean_net": -1.5091510245454545,
+      "closed_equity_drawdown": 33.20132254000001,
+      "first_entry": "2026-12-09 13:46:25.073134+00:00",
+      "last_exit": "2026-12-11 19:55:54.872220+00:00"
+    }
+  },
+  "correlations": {
+    "mfe_bps": {
+      "rho": 0.17395865220515364,
+      "p_exploratory_unadjusted": 0.16578391884826393
+    },
+    "mfe_tp": {
+      "rho": 0.045718781458942384,
+      "p_exploratory_unadjusted": 0.7176256843193003
+    },
+    "candle_mfe_lower": {
+      "rho": 0.24200439254495953,
+      "p_exploratory_unadjusted": 0.05211041391855427
+    },
+    "market_mfe_tp_lower": {
+      "rho": 0.0699308340386374,
+      "p_exploratory_unadjusted": 0.5798942136329956
+    },
+    "profit_usdt": {
+      "rho": -0.2902534965034965,
+      "p_exploratory_unadjusted": 0.01900514006387693
+    },
+    "scale_above_reference_TP": {
+      "table_high_low": [
+        [
+          13,
+          24
+        ],
+        [
+          10,
+          18
+        ]
+      ],
+      "fisher_p": 1.0
+    }
+  },
+  "entry_gap_max_ticks": 178.0000000000291,
+  "median_mfe_tp": 0.3870967741935461,
+  "sensitivity": {
+    "one_bps_per_side_net": -52.381771789999995,
+    "taker_SL_instead_of_maker_net": -62.81043380488008
+  }
+}

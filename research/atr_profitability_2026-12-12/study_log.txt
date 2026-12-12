@@ -1,0 +1,243 @@
+CURRENT net -47.10056706407484 unknown 0
+TP0.25_SL0.25 net -67.78397133551074 unknown 0
+TP0.25_SL0.5 net -72.2090177329452 unknown 0
+TP0.25_SL0.75 net -55.23074505973459 unknown 0
+TP0.25_SL1 net -48.48293920014895 unknown 0
+TP0.25_SL1.5 net -46.357431714371 unknown 0
+TP0.25_SL2 net -39.49475214813908 unknown 0
+TP0.5_SL0.25 net -67.78556538277061 unknown 0
+TP0.5_SL0.5 net -74.08517936043395 unknown 0
+TP0.5_SL0.75 net -54.83785081932884 unknown 0
+TP0.5_SL1 net -43.09663202562001 unknown 0
+TP0.5_SL1.5 net -44.945441735017575 unknown 0
+TP0.5_SL2 net -35.77415652882545 unknown 0
+TP0.75_SL0.25 net -69.18388498404171 unknown 0
+TP0.75_SL0.5 net -75.07155499081148 unknown 0
+TP0.75_SL0.75 net -51.8300280265094 unknown 0
+TP0.75_SL1 net -30.535205898438992 unknown 0
+TP0.75_SL1.5 net -30.134671632763464 unknown 0
+TP0.75_SL2 net -20.83138176880408 unknown 0
+TP1_SL0.25 net -66.99299574513557 unknown 0
+TP1_SL0.5 net -82.0963312488132 unknown 0
+TP1_SL0.75 net -66.39431335196926 unknown 0
+TP1_SL1 net -52.469966486788856 unknown 0
+TP1_SL1.5 net -55.785003109098184 unknown 0
+TP1_SL2 net -47.739725362705116 unknown 0
+TP1.5_SL0.25 net -67.63271353010592 unknown 0
+TP1.5_SL0.5 net -84.2508856085278 unknown 0
+TP1.5_SL0.75 net -60.528903668368656 unknown 0
+TP1.5_SL1 net -60.54093487276108 unknown 0
+TP1.5_SL1.5 net -68.2105073413473 unknown 0
+TP1.5_SL2 net -36.32205486003285 unknown 0
+TP2_SL0.25 net -64.6188991356103 unknown 0
+TP2_SL0.5 net -82.39889622363786 unknown 0
+TP2_SL0.75 net -59.24976451552574 unknown 0
+TP2_SL1 net -54.888843740757636 unknown 0
+TP2_SL1.5 net -65.8146790644112 unknown 0
+TP2_SL2 net -26.40770261360202 unknown 1
+TP2.5_SL0.25 net -61.39627037985664 unknown 0
+TP2.5_SL0.5 net -80.61715872981888 unknown 0
+TP2.5_SL0.75 net -68.99028438935933 unknown 0
+TP2.5_SL1 net -60.866321018872306 unknown 0
+TP2.5_SL1.5 net -58.692777929388264 unknown 0
+TP2.5_SL2 net -3.045065873619684 unknown 1
+TP3_SL0.25 net -64.32470156561362 unknown 0
+TP3_SL0.5 net -97.06701360949067 unknown 0
+TP3_SL0.75 net -79.5059629030363 unknown 0
+TP3_SL1 net -66.81786386162926 unknown 0
+TP3_SL1.5 net -59.78093350204642 unknown 0
+TP3_SL2 net -12.461945127006235 unknown 1
+TIME15 net -32.81736447549701 unknown 0
+TIME30 net -56.29417752441947 unknown 0
+TIME60 net -64.12585060514414 unknown 0
+FIX_05ATR net -46.38450544307656 unknown 0
+BE_05ATR net -68.13130718401953 unknown 0
+TRAIL_075_05ATR net -46.94716951586374 unknown 0
+PARTIAL50_05ATR net -47.48822958597404 unknown 0
+MIRROR_CURRENT net -3.252753057149728 unknown 0
+{
+  "actual": {
+    "n": 65,
+    "net": -42.631771789999995,
+    "gross": -7.51329275,
+    "fees": 35.118479050000005,
+    "WR": 0.35384615384615387,
+    "wins": 23,
+    "losses": 42,
+    "PF": 0.7335509545145057,
+    "KD": 0.5476190476190477,
+    "mean_win": 5.102954126086956,
+    "mean_loss": -3.8095170640476193,
+    "expectancy": -0.6558734121538461,
+    "drawdown": 52.41596157999999,
+    "mean_duration": 27.21510153846154
+  },
+  "split": {
+    "boundary": "2026-12-09T13:46:25.073000+00:00",
+    "initial_development_n": 43,
+    "development_n": 43,
+    "holdout_n": 22,
+    "purged_ids": [],
+    "new_since_prior_audit_n": 28,
+    "old_inspected_n": 37
+  },
+  "selections": {
+    "historical_full_best": "TP0.75_SL2",
+    "development_best": "TP3_SL2",
+    "stable_development": "TP3_SL2"
+  },
+  "categories": {
+    "A": {
+      "actual": {
+        "n": 10,
+        "net": -33.5602076,
+        "gross": -28.15966597,
+        "fees": 5.40054164,
+        "WR": 0.0,
+        "wins": 0,
+        "losses": 10,
+        "PF": 0.0,
+        "KD": 0.0,
+        "mean_win": null,
+        "mean_loss": -3.35602076,
+        "expectancy": -3.35602076,
+        "drawdown": 33.5602076,
+        "mean_duration": 10.151671666666667
+      },
+      "ids": [
+        73023,
+        73113,
+        73363,
+        73737,
+        74131,
+        74220,
+        74550,
+        75082,
+        75242,
+        76255
+      ]
+    },
+    "B": {
+      "actual": {
+        "n": 31,
+        "net": -123.53790904,
+        "gross": -106.78880317,
+        "fees": 16.74910587,
+        "WR": 0.0,
+        "wins": 0,
+        "losses": 31,
+        "PF": 0.0,
+        "KD": 0.0,
+        "mean_win": null,
+        "mean_loss": -3.98509384,
+        "expectancy": -3.98509384,
+        "drawdown": 123.53790904000002,
+        "mean_duration": 25.519206451612906
+      },
+      "ids": [
+        73060,
+        73110,
+        73144,
+        73145,
+        73245,
+        73263,
+        73359,
+        73442,
+        73451,
+        73568,
+        73572,
+        73656,
+        73683,
+        73780,
+        73808,
+        74050,
+        74325,
+        74434,
+        74570,
+        74614,
+        74627,
+        74930,
+        75060,
+        75061,
+        75193,
+        75200,
+        75568,
+        75627,
+        76166,
+        76281,
+        76358
+      ]
+    },
+    "C": {
+      "actual": {
+        "n": 23,
+        "net": 117.3679449,
+        "gross": 129.79592657,
+        "fees": 12.427981670000001,
+        "WR": 1.0,
+        "wins": 23,
+        "losses": 0,
+        "PF": null,
+        "KD": null,
+        "mean_win": 5.102954126086956,
+        "mean_loss": null,
+        "expectancy": 5.102954126086956,
+        "drawdown": 0,
+        "mean_duration": 38.032296376811594
+      },
+      "ids": [
+        72957,
+        72955,
+        73062,
+        73253,
+        73264,
+        73349,
+        73362,
+        73564,
+        73642,
+        73633,
+        73625,
+        73636,
+        73792,
+        74037,
+        74122,
+        74342,
+        74389,
+        74797,
+        75044,
+        75051,
+        75711,
+        76033,
+        76253
+      ]
+    },
+    "U": {
+      "actual": {
+        "n": 1,
+        "net": -2.90160005,
+        "gross": -2.36075018,
+        "fees": 0.54084987,
+        "WR": 0.0,
+        "wins": 0,
+        "losses": 1,
+        "PF": 0.0,
+        "KD": 0.0,
+        "mean_win": null,
+        "mean_loss": -2.90160005,
+        "expectancy": -2.90160005,
+        "drawdown": 2.90160005,
+        "mean_duration": 1.6266666666666667
+      },
+      "ids": [
+        73597
+      ]
+    }
+  },
+  "first_025_touch": {
+    "favourable_definite": 8,
+    "adverse_definite": 30,
+    "ambiguous_or_unresolved": 27
+  },
+  "profitable_grid_cells_all": 0,
+  "profitable_grid_cells_holdout": 0
+}

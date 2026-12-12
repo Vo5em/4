@@ -1,0 +1,12 @@
+test_all_observed_geometry_checks_pass (__main__.AuditTests.test_all_observed_geometry_checks_pass) ... ok
+test_baseline_levels_match_but_ideal_fill_is_not_actual_tick_fill (__main__.AuditTests.test_baseline_levels_match_but_ideal_fill_is_not_actual_tick_fill) ... ok
+test_bounds_and_fee_identity (__main__.AuditTests.test_bounds_and_fee_identity) ... ok
+test_chronological_embargo (__main__.AuditTests.test_chronological_embargo) ... ok
+test_replay_both_barriers_branches (__main__.AuditTests.test_replay_both_barriers_branches) ... ok
+test_replay_partial_bar_does_not_assume_pre_entry_high (__main__.AuditTests.test_replay_partial_bar_does_not_assume_pre_entry_high) ... ok
+test_restart_MFE_loss_reproducer_real_engine_persistence (__main__.AuditTests.test_restart_MFE_loss_reproducer_real_engine_persistence) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.034s
+
+OK

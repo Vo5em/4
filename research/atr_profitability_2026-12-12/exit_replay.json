@@ -1,0 +1,6182 @@
+{
+  "baseline": {
+    "hypothesis": {
+      "name": "baseline",
+      "tp_multiplier": 1.0,
+      "sl_multiplier": 1.0
+    },
+    "all": {
+      "n": 65,
+      "net_lower": -50.892966823200304,
+      "net_upper": -38.02698902433378,
+      "ambiguous": 47,
+      "both_barriers_same_bar": 0,
+      "partial_bars": 47,
+      "censored": 0
+    },
+    "development": {
+      "n": 43,
+      "net_lower": -18.224812697818418,
+      "net_upper": -15.075559399205476,
+      "ambiguous": 34,
+      "both_barriers_same_bar": 0,
+      "partial_bars": 34,
+      "censored": 0
+    },
+    "holdout": {
+      "n": 22,
+      "net_lower": -32.66815412538189,
+      "net_upper": -22.951429625128306,
+      "ambiguous": 13,
+      "both_barriers_same_bar": 0,
+      "partial_bars": 13,
+      "censored": 0
+    },
+    "details": [
+      {
+        "id": 72957,
+        "lower": 5.67288178589536,
+        "upper": 5.67288178589536,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 5.67288178589536,
+            "reason": "TP_ideal_barrier",
+            "at": 1796685360000
+          }
+        ]
+      },
+      {
+        "id": 72955,
+        "lower": 3.789625302175626,
+        "upper": 3.789625302175626,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.789625302175626,
+            "reason": "TP_partial_possible",
+            "at": 1796685420000
+          },
+          {
+            "net": 3.789625302175626,
+            "reason": "TP_observed_exit",
+            "at": 1796685431513
+          }
+        ]
+      },
+      {
+        "id": 73023,
+        "lower": -3.745086014925552,
+        "upper": -3.738779893892791,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.738779893892791,
+            "reason": "SL_partial_possible",
+            "at": 1796689140000
+          },
+          {
+            "net": -3.745086014925552,
+            "reason": "SL_observed_exit",
+            "at": 1796689157369
+          }
+        ]
+      },
+      {
+        "id": 73062,
+        "lower": 7.2292227979274895,
+        "upper": 7.2292227979274895,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 7.2292227979274895,
+            "reason": "TP_partial_possible",
+            "at": 1796695680000
+          },
+          {
+            "net": 7.2292227979274895,
+            "reason": "TP_observed_exit",
+            "at": 1796695736047
+          }
+        ]
+      },
+      {
+        "id": 73060,
+        "lower": -3.2892475892978728,
+        "upper": -3.2892475892978728,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.2892475892978728,
+            "reason": "SL_partial_possible",
+            "at": 1796694420000
+          },
+          {
+            "net": -3.2892475892978728,
+            "reason": "SL_observed_exit",
+            "at": 1796694445432
+          }
+        ]
+      },
+      {
+        "id": 73110,
+        "lower": -4.077980479667927,
+        "upper": -3.622596853572088,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.622596853572088,
+            "reason": "SL_partial_possible",
+            "at": 1796697000000
+          },
+          {
+            "net": -4.077980479667927,
+            "reason": "SL_observed_exit",
+            "at": 1796697028001
+          }
+        ]
+      },
+      {
+        "id": 73113,
+        "lower": -3.3808557364633907,
+        "upper": -3.3808557364633907,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.3808557364633907,
+            "reason": "SL_partial_possible",
+            "at": 1796696820000
+          },
+          {
+            "net": -3.3808557364633907,
+            "reason": "SL_observed_exit",
+            "at": 1796696836156
+          }
+        ]
+      },
+      {
+        "id": 73144,
+        "lower": -2.8834952366077196,
+        "upper": -2.8834952366077196,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.8834952366077196,
+            "reason": "SL_partial_possible",
+            "at": 1796706900000
+          },
+          {
+            "net": -2.8834952366077196,
+            "reason": "SL_observed_exit",
+            "at": 1796706924566
+          }
+        ]
+      },
+      {
+        "id": 73145,
+        "lower": -3.2631200430166056,
+        "upper": -2.960551149347983,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.960551149347983,
+            "reason": "SL_partial_possible",
+            "at": 1796711160000
+          },
+          {
+            "net": -3.2631200430166056,
+            "reason": "SL_observed_exit",
+            "at": 1796711202833
+          }
+        ]
+      },
+      {
+        "id": 73245,
+        "lower": -4.077817446951845,
+        "upper": -4.077817446951845,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.077817446951845,
+            "reason": "SL_partial_possible",
+            "at": 1796710800000
+          },
+          {
+            "net": -4.077817446951845,
+            "reason": "SL_observed_exit",
+            "at": 1796710816171
+          }
+        ]
+      },
+      {
+        "id": 73253,
+        "lower": 3.5057721607303645,
+        "upper": 3.510502213919054,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.5057721607303645,
+            "reason": "TP_partial_possible",
+            "at": 1796714160000
+          },
+          {
+            "net": 3.510502213919054,
+            "reason": "TP_observed_exit",
+            "at": 1796714184615
+          }
+        ]
+      },
+      {
+        "id": 73263,
+        "lower": -3.115029641185557,
+        "upper": -3.115029641185557,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.115029641185557,
+            "reason": "SL_partial_possible",
+            "at": 1796709720000
+          },
+          {
+            "net": -3.115029641185557,
+            "reason": "SL_observed_exit",
+            "at": 1796709737385
+          }
+        ]
+      },
+      {
+        "id": 73264,
+        "lower": 5.5757584559169,
+        "upper": 5.856942752740636,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 5.5757584559169,
+            "reason": "TP_partial_possible",
+            "at": 1796718780000
+          },
+          {
+            "net": 5.856942752740636,
+            "reason": "TP_observed_exit",
+            "at": 1796718797154
+          }
+        ]
+      },
+      {
+        "id": 73349,
+        "lower": 2.847903903587015,
+        "upper": 2.892210914002894,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.847903903587015,
+            "reason": "TP_partial_possible",
+            "at": 1796715000000
+          },
+          {
+            "net": 2.892210914002894,
+            "reason": "TP_observed_exit",
+            "at": 1796715039154
+          }
+        ]
+      },
+      {
+        "id": 73359,
+        "lower": -3.0547286396001585,
+        "upper": -2.849509102156316,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.849509102156316,
+            "reason": "SL_partial_possible",
+            "at": 1796717820000
+          },
+          {
+            "net": -3.0547286396001585,
+            "reason": "SL_observed_exit",
+            "at": 1796717862198
+          }
+        ]
+      },
+      {
+        "id": 73362,
+        "lower": 3.2996525553821257,
+        "upper": 3.3232860343852795,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.2996525553821257,
+            "reason": "TP_partial_possible",
+            "at": 1796718540000
+          },
+          {
+            "net": 3.3232860343852795,
+            "reason": "TP_observed_exit",
+            "at": 1796718564142
+          }
+        ]
+      },
+      {
+        "id": 73363,
+        "lower": -3.0954946586159506,
+        "upper": -3.0954946586159506,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.0954946586159506,
+            "reason": "SL_partial_possible",
+            "at": 1796719680000
+          },
+          {
+            "net": -3.0954946586159506,
+            "reason": "SL_observed_exit",
+            "at": 1796719706726
+          }
+        ]
+      },
+      {
+        "id": 73442,
+        "lower": -3.167278257395098,
+        "upper": -3.093513575138669,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.093513575138669,
+            "reason": "SL_partial_possible",
+            "at": 1796721840000
+          },
+          {
+            "net": -3.167278257395098,
+            "reason": "SL_observed_exit",
+            "at": 1796721860783
+          }
+        ]
+      },
+      {
+        "id": 73451,
+        "lower": -5.396116504854478,
+        "upper": -5.396116504854478,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -5.396116504854478,
+            "reason": "SL_partial_possible",
+            "at": 1796720640000
+          },
+          {
+            "net": -5.396116504854478,
+            "reason": "SL_observed_exit",
+            "at": 1796720698691
+          }
+        ]
+      },
+      {
+        "id": 73564,
+        "lower": 3.419356776494867,
+        "upper": 3.555449775207409,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.419356776494867,
+            "reason": "TP_partial_possible",
+            "at": 1796727600000
+          },
+          {
+            "net": 3.555449775207409,
+            "reason": "TP_observed_exit",
+            "at": 1796727629911
+          }
+        ]
+      },
+      {
+        "id": 73568,
+        "lower": -3.1982226330880934,
+        "upper": -3.135454684254821,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.135454684254821,
+            "reason": "SL_partial_possible",
+            "at": 1796732100000
+          },
+          {
+            "net": -3.1982226330880934,
+            "reason": "SL_observed_exit",
+            "at": 1796732116316
+          }
+        ]
+      },
+      {
+        "id": 73572,
+        "lower": -3.56698536310753,
+        "upper": -3.4965903546631187,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.4965903546631187,
+            "reason": "SL_partial_possible",
+            "at": 1796732280000
+          },
+          {
+            "net": -3.56698536310753,
+            "reason": "SL_observed_exit",
+            "at": 1796732322825
+          }
+        ]
+      },
+      {
+        "id": 73597,
+        "lower": -2.901600050095546,
+        "upper": -2.900034002316797,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.900034002316797,
+            "reason": "SL_partial_possible",
+            "at": 1796732280000
+          },
+          {
+            "net": -2.901600050095546,
+            "reason": "SL_observed_exit",
+            "at": 1796732288786
+          }
+        ]
+      },
+      {
+        "id": 73642,
+        "lower": 8.329392799570162,
+        "upper": 8.329392799570162,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 8.329392799570162,
+            "reason": "TP_partial_possible",
+            "at": 1796735700000
+          },
+          {
+            "net": 8.329392799570162,
+            "reason": "TP_observed_exit",
+            "at": 1796735719925
+          }
+        ]
+      },
+      {
+        "id": 73633,
+        "lower": 3.381236352795729,
+        "upper": 3.381236352795729,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.381236352795729,
+            "reason": "TP_ideal_barrier",
+            "at": 1796733540000
+          }
+        ]
+      },
+      {
+        "id": 73625,
+        "lower": 3.832434437086079,
+        "upper": 3.832434437086079,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.832434437086079,
+            "reason": "TP_partial_possible",
+            "at": 1796734320000
+          },
+          {
+            "net": 3.832434437086079,
+            "reason": "TP_observed_exit",
+            "at": 1796734328743
+          }
+        ]
+      },
+      {
+        "id": 73636,
+        "lower": 4.680359031450012,
+        "upper": 4.680359031450012,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 4.680359031450012,
+            "reason": "TP_ideal_barrier",
+            "at": 1796734500000
+          }
+        ]
+      },
+      {
+        "id": 73656,
+        "lower": -4.527319556298335,
+        "upper": -4.413396140404155,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.413396140404155,
+            "reason": "SL_partial_possible",
+            "at": 1796739900000
+          },
+          {
+            "net": -4.527319556298335,
+            "reason": "SL_observed_exit",
+            "at": 1796739924313
+          }
+        ]
+      },
+      {
+        "id": 73683,
+        "lower": -3.3554714712180393,
+        "upper": -3.3554714712180393,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.3554714712180393,
+            "reason": "SL_partial_possible",
+            "at": 1796740440000
+          },
+          {
+            "net": -3.3554714712180393,
+            "reason": "SL_ideal_barrier",
+            "at": 1796740680000
+          }
+        ]
+      },
+      {
+        "id": 73737,
+        "lower": -3.4032041244987328,
+        "upper": -3.2600439182738956,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.2600439182738956,
+            "reason": "SL_partial_possible",
+            "at": 1796741100000
+          },
+          {
+            "net": -3.4032041244987328,
+            "reason": "SL_observed_exit",
+            "at": 1796741135667
+          }
+        ]
+      },
+      {
+        "id": 73780,
+        "lower": -4.330982639474087,
+        "upper": -4.330982639474087,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.330982639474087,
+            "reason": "SL_partial_possible",
+            "at": 1796741400000
+          },
+          {
+            "net": -4.330982639474087,
+            "reason": "SL_partial_possible",
+            "at": 1796741880000
+          },
+          {
+            "net": -4.330982639474087,
+            "reason": "SL_observed_exit",
+            "at": 1796741923009
+          }
+        ]
+      },
+      {
+        "id": 73792,
+        "lower": 6.454500591570685,
+        "upper": 6.7356378294854045,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 6.454500591570685,
+            "reason": "TP_partial_possible",
+            "at": 1796750940000
+          },
+          {
+            "net": 6.7356378294854045,
+            "reason": "TP_observed_exit",
+            "at": 1796750972036
+          }
+        ]
+      },
+      {
+        "id": 73808,
+        "lower": -6.983542673107919,
+        "upper": -6.379460547504052,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -6.379460547504052,
+            "reason": "SL_partial_possible",
+            "at": 1796753460000
+          },
+          {
+            "net": -6.983542673107919,
+            "reason": "SL_observed_exit",
+            "at": 1796753492867
+          }
+        ]
+      },
+      {
+        "id": 74037,
+        "lower": 2.680700176548667,
+        "upper": 2.680700176548667,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.680700176548667,
+            "reason": "TP_ideal_barrier",
+            "at": 1796772300000
+          }
+        ]
+      },
+      {
+        "id": 74050,
+        "lower": -2.9008693866375106,
+        "upper": -2.9008693866375106,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.9008693866375106,
+            "reason": "SL_ideal_barrier",
+            "at": 1796772300000
+          }
+        ]
+      },
+      {
+        "id": 74122,
+        "lower": 2.769768935399608,
+        "upper": 2.791950249471119,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.769768935399608,
+            "reason": "TP_partial_possible",
+            "at": 1796776860000
+          },
+          {
+            "net": 2.791950249471119,
+            "reason": "TP_observed_exit",
+            "at": 1796776917023
+          }
+        ]
+      },
+      {
+        "id": 74131,
+        "lower": -2.7751906480464306,
+        "upper": -2.7751906480464306,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.7751906480464306,
+            "reason": "SL_ideal_barrier",
+            "at": 1796779200000
+          }
+        ]
+      },
+      {
+        "id": 74220,
+        "lower": -2.8517016060649194,
+        "upper": -2.7619420750392747,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.7619420750392747,
+            "reason": "SL_partial_possible",
+            "at": 1796781660000
+          },
+          {
+            "net": -2.8517016060649194,
+            "reason": "SL_observed_exit",
+            "at": 1796781673995
+          }
+        ]
+      },
+      {
+        "id": 74325,
+        "lower": -3.027452656677837,
+        "upper": -3.027452656677837,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.027452656677837,
+            "reason": "SL_ideal_barrier",
+            "at": 1796785500000
+          }
+        ]
+      },
+      {
+        "id": 74342,
+        "lower": 3.645500651773791,
+        "upper": 3.645500651773791,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.645500651773791,
+            "reason": "TP_ideal_barrier",
+            "at": 1796788080000
+          }
+        ]
+      },
+      {
+        "id": 74389,
+        "lower": 3.0211651299245177,
+        "upper": 3.0211651299245177,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.0211651299245177,
+            "reason": "TP_ideal_barrier",
+            "at": 1796800080000
+          }
+        ]
+      },
+      {
+        "id": 74434,
+        "lower": -2.2414604195845995,
+        "upper": -2.2383095669555235,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.2383095669555235,
+            "reason": "SL_partial_possible",
+            "at": 1796799720000
+          },
+          {
+            "net": -2.2414604195845995,
+            "reason": "SL_observed_exit",
+            "at": 1796799735199
+          }
+        ]
+      },
+      {
+        "id": 74550,
+        "lower": -3.749791065565681,
+        "upper": -3.525852154014502,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.525852154014502,
+            "reason": "SL_partial_possible",
+            "at": 1796820540000
+          },
+          {
+            "net": -3.749791065565681,
+            "reason": "SL_observed_exit",
+            "at": 1796820549078
+          }
+        ]
+      },
+      {
+        "id": 74570,
+        "lower": -4.662362637362622,
+        "upper": -4.662362637362622,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.662362637362622,
+            "reason": "SL_partial_possible",
+            "at": 1796824860000
+          },
+          {
+            "net": -4.662362637362622,
+            "reason": "SL_observed_exit",
+            "at": 1796824899654
+          }
+        ]
+      },
+      {
+        "id": 74614,
+        "lower": -5.588923283983851,
+        "upper": -5.336477119784674,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -5.336477119784674,
+            "reason": "SL_partial_possible",
+            "at": 1796827980000
+          },
+          {
+            "net": -5.588923283983851,
+            "reason": "SL_observed_exit",
+            "at": 1796828013157
+          }
+        ]
+      },
+      {
+        "id": 74627,
+        "lower": -5.261882435269494,
+        "upper": -4.7372288313506346,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.7372288313506346,
+            "reason": "SL_partial_possible",
+            "at": 1796836800000
+          },
+          {
+            "net": -5.261882435269494,
+            "reason": "SL_observed_exit",
+            "at": 1796836829316
+          }
+        ]
+      },
+      {
+        "id": 74797,
+        "lower": 8.765716291292264,
+        "upper": 8.801726802577395,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 8.765716291292264,
+            "reason": "TP_partial_possible",
+            "at": 1796847600000
+          },
+          {
+            "net": 8.801726802577395,
+            "reason": "TP_observed_exit",
+            "at": 1796847652893
+          }
+        ]
+      },
+      {
+        "id": 74930,
+        "lower": -3.4950862210543763,
+        "upper": -3.4950862210543763,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.4950862210543763,
+            "reason": "SL_ideal_barrier",
+            "at": 1796867100000
+          }
+        ]
+      },
+      {
+        "id": 75044,
+        "lower": 3.8520366446465935,
+        "upper": 3.945484232830561,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.8520366446465935,
+            "reason": "TP_partial_possible",
+            "at": 1796869080000
+          },
+          {
+            "net": 3.945484232830561,
+            "reason": "TP_observed_exit",
+            "at": 1796869114642
+          }
+        ]
+      },
+      {
+        "id": 75051,
+        "lower": 5.53118988596921,
+        "upper": 5.53118988596921,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 5.53118988596921,
+            "reason": "TP_partial_possible",
+            "at": 1796869080000
+          },
+          {
+            "net": 5.53118988596921,
+            "reason": "TP_observed_exit",
+            "at": 1796869103497
+          }
+        ]
+      },
+      {
+        "id": 75060,
+        "lower": -4.033377507163338,
+        "upper": -4.033377507163338,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.033377507163338,
+            "reason": "SL_ideal_barrier",
+            "at": 1796876400000
+          }
+        ]
+      },
+      {
+        "id": 75061,
+        "lower": -3.3208376575240797,
+        "upper": -3.3208376575240797,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.3208376575240797,
+            "reason": "SL_ideal_barrier",
+            "at": 1796876400000
+          }
+        ]
+      },
+      {
+        "id": 75082,
+        "lower": -3.2335285334184523,
+        "upper": -2.918720466513778,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.918720466513778,
+            "reason": "SL_partial_possible",
+            "at": 1796880360000
+          },
+          {
+            "net": -3.2335285334184523,
+            "reason": "SL_observed_exit",
+            "at": 1796880413209
+          }
+        ]
+      },
+      {
+        "id": 75193,
+        "lower": -2.785504594521152,
+        "upper": -2.785504594521152,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.785504594521152,
+            "reason": "SL_ideal_barrier",
+            "at": 1796887800000
+          }
+        ]
+      },
+      {
+        "id": 75200,
+        "lower": -4.063497182216596,
+        "upper": -4.063497182216596,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.063497182216596,
+            "reason": "SL_ideal_barrier",
+            "at": 1796888640000
+          }
+        ]
+      },
+      {
+        "id": 75242,
+        "lower": -2.8657551641661563,
+        "upper": -2.8657551641661563,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.8657551641661563,
+            "reason": "SL_ideal_barrier",
+            "at": 1796891460000
+          }
+        ]
+      },
+      {
+        "id": 75568,
+        "lower": -5.075419257267607,
+        "upper": -5.075419257267607,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -5.075419257267607,
+            "reason": "SL_ideal_barrier",
+            "at": 1796916240000
+          }
+        ]
+      },
+      {
+        "id": 75627,
+        "lower": -4.449799780581503,
+        "upper": -4.244020844761398,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.244020844761398,
+            "reason": "SL_partial_possible",
+            "at": 1796946180000
+          },
+          {
+            "net": -4.449799780581503,
+            "reason": "SL_observed_exit",
+            "at": 1796946195563
+          }
+        ]
+      },
+      {
+        "id": 75711,
+        "lower": -3.2209583407830924,
+        "upper": 4.687868764526976,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.2209583407830924,
+            "reason": "SL_partial_possible",
+            "at": 1796958420000
+          },
+          {
+            "net": 4.687868764526976,
+            "reason": "TP_partial_possible",
+            "at": 1796962200000
+          },
+          {
+            "net": 4.687868764526976,
+            "reason": "TP_observed_exit",
+            "at": 1796962249367
+          }
+        ]
+      },
+      {
+        "id": 76033,
+        "lower": 3.2657428727252005,
+        "upper": 3.2705380128420853,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.2657428727252005,
+            "reason": "TP_partial_possible",
+            "at": 1796985540000
+          },
+          {
+            "net": 3.2705380128420853,
+            "reason": "TP_observed_exit",
+            "at": 1796985554727
+          }
+        ]
+      },
+      {
+        "id": 76166,
+        "lower": 3.0422604563269373,
+        "upper": 3.0422604563269373,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.0422604563269373,
+            "reason": "TP_ideal_barrier",
+            "at": 1796998800000
+          }
+        ]
+      },
+      {
+        "id": 76253,
+        "lower": 6.972324649298521,
+        "upper": 7.2095559540132985,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 6.972324649298521,
+            "reason": "TP_partial_possible",
+            "at": 1797002520000
+          },
+          {
+            "net": 7.2095559540132985,
+            "reason": "TP_observed_exit",
+            "at": 1797002529678
+          }
+        ]
+      },
+      {
+        "id": 76255,
+        "lower": -4.459600052025774,
+        "upper": -4.409181960070269,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.409181960070269,
+            "reason": "SL_partial_possible",
+            "at": 1797003240000
+          },
+          {
+            "net": -4.459600052025774,
+            "reason": "SL_observed_exit",
+            "at": 1797003295783
+          }
+        ]
+      },
+      {
+        "id": 76281,
+        "lower": -4.717589398104159,
+        "upper": -4.717589398104159,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.717589398104159,
+            "reason": "SL_ideal_barrier",
+            "at": 1797006240000
+          }
+        ]
+      },
+      {
+        "id": 76358,
+        "lower": -2.8633028801983635,
+        "upper": -2.7749948923539285,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.7749948923539285,
+            "reason": "SL_partial_possible",
+            "at": 1797018900000
+          },
+          {
+            "net": -2.8633028801983635,
+            "reason": "SL_observed_exit",
+            "at": 1797018954872
+          }
+        ]
+      }
+    ]
+  },
+  "TP75_SL100": {
+    "hypothesis": {
+      "name": "TP75_SL100",
+      "tp_multiplier": 0.75,
+      "sl_multiplier": 1.0
+    },
+    "all": {
+      "n": 65,
+      "net_lower": -62.55051548338133,
+      "net_upper": -48.010333076826484,
+      "ambiguous": 33,
+      "both_barriers_same_bar": 0,
+      "partial_bars": 33,
+      "censored": 0
+    },
+    "development": {
+      "n": 43,
+      "net_lower": -29.88219795422019,
+      "net_upper": -23.480824250265947,
+      "ambiguous": 25,
+      "both_barriers_same_bar": 0,
+      "partial_bars": 25,
+      "censored": 0
+    },
+    "holdout": {
+      "n": 22,
+      "net_lower": -32.66831752916114,
+      "net_upper": -24.529508826560534,
+      "ambiguous": 8,
+      "both_barriers_same_bar": 0,
+      "partial_bars": 8,
+      "censored": 0
+    },
+    "details": [
+      {
+        "id": 72957,
+        "lower": 4.151359715880306,
+        "upper": 4.151359715880306,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 4.151359715880306,
+            "reason": "TP_ideal_barrier",
+            "at": 1796685360000
+          }
+        ]
+      },
+      {
+        "id": 72955,
+        "lower": 2.7827356970185466,
+        "upper": 2.7827356970185466,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.7827356970185466,
+            "reason": "TP_ideal_barrier",
+            "at": 1796685360000
+          }
+        ]
+      },
+      {
+        "id": 73023,
+        "lower": -3.745086014925552,
+        "upper": -3.738779893892791,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.738779893892791,
+            "reason": "SL_partial_possible",
+            "at": 1796689140000
+          },
+          {
+            "net": -3.745086014925552,
+            "reason": "SL_observed_exit",
+            "at": 1796689157369
+          }
+        ]
+      },
+      {
+        "id": 73062,
+        "lower": 5.416404145077831,
+        "upper": 5.416404145077831,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 5.416404145077831,
+            "reason": "TP_ideal_barrier",
+            "at": 1796694660000
+          }
+        ]
+      },
+      {
+        "id": 73060,
+        "lower": -3.2892475892978728,
+        "upper": -3.2892475892978728,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.2892475892978728,
+            "reason": "SL_partial_possible",
+            "at": 1796694420000
+          },
+          {
+            "net": -3.2892475892978728,
+            "reason": "SL_observed_exit",
+            "at": 1796694445432
+          }
+        ]
+      },
+      {
+        "id": 73110,
+        "lower": -4.077980479667927,
+        "upper": -3.622596853572088,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.622596853572088,
+            "reason": "SL_partial_possible",
+            "at": 1796697000000
+          },
+          {
+            "net": -4.077980479667927,
+            "reason": "SL_observed_exit",
+            "at": 1796697028001
+          }
+        ]
+      },
+      {
+        "id": 73113,
+        "lower": -3.3808557364633907,
+        "upper": -3.3808557364633907,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.3808557364633907,
+            "reason": "SL_partial_possible",
+            "at": 1796696820000
+          },
+          {
+            "net": -3.3808557364633907,
+            "reason": "SL_observed_exit",
+            "at": 1796696836156
+          }
+        ]
+      },
+      {
+        "id": 73144,
+        "lower": -2.8834952366077196,
+        "upper": -2.8834952366077196,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.8834952366077196,
+            "reason": "SL_partial_possible",
+            "at": 1796706900000
+          },
+          {
+            "net": -2.8834952366077196,
+            "reason": "SL_observed_exit",
+            "at": 1796706924566
+          }
+        ]
+      },
+      {
+        "id": 73145,
+        "lower": -3.2631200430166056,
+        "upper": -2.960551149347983,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.960551149347983,
+            "reason": "SL_partial_possible",
+            "at": 1796711160000
+          },
+          {
+            "net": -3.2631200430166056,
+            "reason": "SL_observed_exit",
+            "at": 1796711202833
+          }
+        ]
+      },
+      {
+        "id": 73245,
+        "lower": 4.766726170427766,
+        "upper": 4.766726170427766,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 4.766726170427766,
+            "reason": "TP_ideal_barrier",
+            "at": 1796709840000
+          }
+        ]
+      },
+      {
+        "id": 73253,
+        "lower": 2.4951174627458323,
+        "upper": 2.4951174627458323,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.4951174627458323,
+            "reason": "TP_ideal_barrier",
+            "at": 1796714100000
+          }
+        ]
+      },
+      {
+        "id": 73263,
+        "lower": -3.115029641185557,
+        "upper": -3.115029641185557,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.115029641185557,
+            "reason": "SL_partial_possible",
+            "at": 1796709720000
+          },
+          {
+            "net": -3.115029641185557,
+            "reason": "SL_observed_exit",
+            "at": 1796709737385
+          }
+        ]
+      },
+      {
+        "id": 73264,
+        "lower": 4.029244823386229,
+        "upper": 4.029244823386229,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 4.029244823386229,
+            "reason": "TP_ideal_barrier",
+            "at": 1796710440000
+          }
+        ]
+      },
+      {
+        "id": 73349,
+        "lower": 2.0013235259974835,
+        "upper": 2.892210914002894,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.0013235259974835,
+            "reason": "TP_partial_possible",
+            "at": 1796715000000
+          },
+          {
+            "net": 2.892210914002894,
+            "reason": "TP_observed_exit",
+            "at": 1796715039154
+          }
+        ]
+      },
+      {
+        "id": 73359,
+        "lower": -3.0547286396001585,
+        "upper": -2.849509102156316,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.849509102156316,
+            "reason": "SL_partial_possible",
+            "at": 1796717820000
+          },
+          {
+            "net": -3.0547286396001585,
+            "reason": "SL_observed_exit",
+            "at": 1796717862198
+          }
+        ]
+      },
+      {
+        "id": 73362,
+        "lower": 2.3401333078533275,
+        "upper": 2.3401333078533275,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.3401333078533275,
+            "reason": "TP_ideal_barrier",
+            "at": 1796718060000
+          }
+        ]
+      },
+      {
+        "id": 73363,
+        "lower": -3.0954946586159506,
+        "upper": -3.0954946586159506,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.0954946586159506,
+            "reason": "SL_partial_possible",
+            "at": 1796719680000
+          },
+          {
+            "net": -3.0954946586159506,
+            "reason": "SL_observed_exit",
+            "at": 1796719706726
+          }
+        ]
+      },
+      {
+        "id": 73442,
+        "lower": -3.167278257395098,
+        "upper": -3.093513575138669,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.093513575138669,
+            "reason": "SL_partial_possible",
+            "at": 1796721840000
+          },
+          {
+            "net": -3.167278257395098,
+            "reason": "SL_observed_exit",
+            "at": 1796721860783
+          }
+        ]
+      },
+      {
+        "id": 73451,
+        "lower": -5.396116504854478,
+        "upper": -5.396116504854478,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -5.396116504854478,
+            "reason": "SL_partial_possible",
+            "at": 1796720640000
+          },
+          {
+            "net": -5.396116504854478,
+            "reason": "SL_observed_exit",
+            "at": 1796720698691
+          }
+        ]
+      },
+      {
+        "id": 73564,
+        "lower": 2.430308820735734,
+        "upper": 3.555449775207409,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.430308820735734,
+            "reason": "TP_partial_possible",
+            "at": 1796727600000
+          },
+          {
+            "net": 3.555449775207409,
+            "reason": "TP_observed_exit",
+            "at": 1796727629911
+          }
+        ]
+      },
+      {
+        "id": 73568,
+        "lower": -3.1982226330880934,
+        "upper": -3.135454684254821,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.135454684254821,
+            "reason": "SL_partial_possible",
+            "at": 1796732100000
+          },
+          {
+            "net": -3.1982226330880934,
+            "reason": "SL_observed_exit",
+            "at": 1796732116316
+          }
+        ]
+      },
+      {
+        "id": 73572,
+        "lower": -3.56698536310753,
+        "upper": -3.4965903546631187,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.4965903546631187,
+            "reason": "SL_partial_possible",
+            "at": 1796732280000
+          },
+          {
+            "net": -3.56698536310753,
+            "reason": "SL_observed_exit",
+            "at": 1796732322825
+          }
+        ]
+      },
+      {
+        "id": 73597,
+        "lower": -2.901600050095546,
+        "upper": -2.900034002316797,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.900034002316797,
+            "reason": "SL_partial_possible",
+            "at": 1796732280000
+          },
+          {
+            "net": -2.901600050095546,
+            "reason": "SL_observed_exit",
+            "at": 1796732288786
+          }
+        ]
+      },
+      {
+        "id": 73642,
+        "lower": 6.112044599677579,
+        "upper": 6.112044599677579,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 6.112044599677579,
+            "reason": "TP_ideal_barrier",
+            "at": 1796733240000
+          }
+        ]
+      },
+      {
+        "id": 73633,
+        "lower": 2.400536235842018,
+        "upper": 2.400536235842018,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.400536235842018,
+            "reason": "TP_ideal_barrier",
+            "at": 1796732760000
+          }
+        ]
+      },
+      {
+        "id": 73625,
+        "lower": 2.739325827814496,
+        "upper": 2.739325827814496,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.739325827814496,
+            "reason": "TP_ideal_barrier",
+            "at": 1796733720000
+          }
+        ]
+      },
+      {
+        "id": 73636,
+        "lower": 3.4274728639019614,
+        "upper": 3.4274728639019614,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.4274728639019614,
+            "reason": "TP_ideal_barrier",
+            "at": 1796734500000
+          }
+        ]
+      },
+      {
+        "id": 73656,
+        "lower": -4.527319556298335,
+        "upper": -4.413396140404155,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.413396140404155,
+            "reason": "SL_partial_possible",
+            "at": 1796739900000
+          },
+          {
+            "net": -4.527319556298335,
+            "reason": "SL_observed_exit",
+            "at": 1796739924313
+          }
+        ]
+      },
+      {
+        "id": 73683,
+        "lower": -3.3554714712180393,
+        "upper": -3.3554714712180393,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.3554714712180393,
+            "reason": "SL_partial_possible",
+            "at": 1796740440000
+          },
+          {
+            "net": -3.3554714712180393,
+            "reason": "SL_ideal_barrier",
+            "at": 1796740680000
+          }
+        ]
+      },
+      {
+        "id": 73737,
+        "lower": -3.4032041244987328,
+        "upper": -3.2600439182738956,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.2600439182738956,
+            "reason": "SL_partial_possible",
+            "at": 1796741100000
+          },
+          {
+            "net": -3.4032041244987328,
+            "reason": "SL_observed_exit",
+            "at": 1796741135667
+          }
+        ]
+      },
+      {
+        "id": 73780,
+        "lower": -4.330982639474087,
+        "upper": -4.330982639474087,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.330982639474087,
+            "reason": "SL_partial_possible",
+            "at": 1796741400000
+          },
+          {
+            "net": -4.330982639474087,
+            "reason": "SL_partial_possible",
+            "at": 1796741880000
+          },
+          {
+            "net": -4.330982639474087,
+            "reason": "SL_observed_exit",
+            "at": 1796741923009
+          }
+        ]
+      },
+      {
+        "id": 73792,
+        "lower": 4.7062793764909605,
+        "upper": 6.7356378294854045,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 4.7062793764909605,
+            "reason": "TP_partial_possible",
+            "at": 1796750940000
+          },
+          {
+            "net": 6.7356378294854045,
+            "reason": "TP_observed_exit",
+            "at": 1796750972036
+          }
+        ]
+      },
+      {
+        "id": 73808,
+        "lower": -6.983542673107919,
+        "upper": -6.379460547504052,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -6.379460547504052,
+            "reason": "SL_partial_possible",
+            "at": 1796753460000
+          },
+          {
+            "net": -6.983542673107919,
+            "reason": "SL_observed_exit",
+            "at": 1796753492867
+          }
+        ]
+      },
+      {
+        "id": 74037,
+        "lower": 1.8755251324114794,
+        "upper": 1.8755251324114794,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 1.8755251324114794,
+            "reason": "TP_ideal_barrier",
+            "at": 1796771160000
+          }
+        ]
+      },
+      {
+        "id": 74050,
+        "lower": -2.9008693866375106,
+        "upper": -2.9008693866375106,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.9008693866375106,
+            "reason": "SL_ideal_barrier",
+            "at": 1796772300000
+          }
+        ]
+      },
+      {
+        "id": 74122,
+        "lower": 1.9427227964438045,
+        "upper": 1.9427227964438045,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 1.9427227964438045,
+            "reason": "TP_ideal_barrier",
+            "at": 1796775180000
+          }
+        ]
+      },
+      {
+        "id": 74131,
+        "lower": -2.7751906480464306,
+        "upper": -2.7751906480464306,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.7751906480464306,
+            "reason": "SL_ideal_barrier",
+            "at": 1796779200000
+          }
+        ]
+      },
+      {
+        "id": 74220,
+        "lower": -2.8517016060649194,
+        "upper": -2.7619420750392747,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.7619420750392747,
+            "reason": "SL_partial_possible",
+            "at": 1796781660000
+          },
+          {
+            "net": -2.8517016060649194,
+            "reason": "SL_observed_exit",
+            "at": 1796781673995
+          }
+        ]
+      },
+      {
+        "id": 74325,
+        "lower": -3.027452656677837,
+        "upper": -3.027452656677837,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.027452656677837,
+            "reason": "SL_ideal_barrier",
+            "at": 1796785500000
+          }
+        ]
+      },
+      {
+        "id": 74342,
+        "lower": 2.5995247162866204,
+        "upper": 2.5995247162866204,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.5995247162866204,
+            "reason": "TP_ideal_barrier",
+            "at": 1796787540000
+          }
+        ]
+      },
+      {
+        "id": 74389,
+        "lower": 2.1832439228834057,
+        "upper": 2.1832439228834057,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.1832439228834057,
+            "reason": "TP_ideal_barrier",
+            "at": 1796800080000
+          }
+        ]
+      },
+      {
+        "id": 74434,
+        "lower": -2.2414604195845995,
+        "upper": -2.2383095669555235,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.2383095669555235,
+            "reason": "SL_partial_possible",
+            "at": 1796799720000
+          },
+          {
+            "net": -2.2414604195845995,
+            "reason": "SL_observed_exit",
+            "at": 1796799735199
+          }
+        ]
+      },
+      {
+        "id": 74550,
+        "lower": -3.749791065565681,
+        "upper": -3.525852154014502,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.525852154014502,
+            "reason": "SL_partial_possible",
+            "at": 1796820540000
+          },
+          {
+            "net": -3.749791065565681,
+            "reason": "SL_observed_exit",
+            "at": 1796820549078
+          }
+        ]
+      },
+      {
+        "id": 74570,
+        "lower": -4.662362637362622,
+        "upper": -4.662362637362622,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.662362637362622,
+            "reason": "SL_partial_possible",
+            "at": 1796824860000
+          },
+          {
+            "net": -4.662362637362622,
+            "reason": "SL_observed_exit",
+            "at": 1796824899654
+          }
+        ]
+      },
+      {
+        "id": 74614,
+        "lower": -5.588923283983851,
+        "upper": -5.336477119784674,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -5.336477119784674,
+            "reason": "SL_partial_possible",
+            "at": 1796827980000
+          },
+          {
+            "net": -5.588923283983851,
+            "reason": "SL_observed_exit",
+            "at": 1796828013157
+          }
+        ]
+      },
+      {
+        "id": 74627,
+        "lower": -5.261882435269494,
+        "upper": -4.7372288313506346,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.7372288313506346,
+            "reason": "SL_partial_possible",
+            "at": 1796836800000
+          },
+          {
+            "net": -5.261882435269494,
+            "reason": "SL_observed_exit",
+            "at": 1796836829316
+          }
+        ]
+      },
+      {
+        "id": 74797,
+        "lower": 6.440037437454342,
+        "upper": 6.440037437454342,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 6.440037437454342,
+            "reason": "TP_ideal_barrier",
+            "at": 1796847540000
+          }
+        ]
+      },
+      {
+        "id": 74930,
+        "lower": -3.4950862210543763,
+        "upper": -3.4950862210543763,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.4950862210543763,
+            "reason": "SL_ideal_barrier",
+            "at": 1796867100000
+          }
+        ]
+      },
+      {
+        "id": 75044,
+        "lower": 2.7306655864389953,
+        "upper": 2.7306655864389953,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.7306655864389953,
+            "reason": "TP_ideal_barrier",
+            "at": 1796869020000
+          }
+        ]
+      },
+      {
+        "id": 75051,
+        "lower": 4.044367873078856,
+        "upper": 4.044367873078856,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 4.044367873078856,
+            "reason": "TP_ideal_barrier",
+            "at": 1796869020000
+          }
+        ]
+      },
+      {
+        "id": 75060,
+        "lower": 4.5657055873924355,
+        "upper": 4.5657055873924355,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 4.5657055873924355,
+            "reason": "TP_ideal_barrier",
+            "at": 1796874360000
+          }
+        ]
+      },
+      {
+        "id": 75061,
+        "lower": -3.3208376575240797,
+        "upper": -3.3208376575240797,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.3208376575240797,
+            "reason": "SL_ideal_barrier",
+            "at": 1796876400000
+          }
+        ]
+      },
+      {
+        "id": 75082,
+        "lower": -3.2335285334184523,
+        "upper": -2.918720466513778,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.918720466513778,
+            "reason": "SL_partial_possible",
+            "at": 1796880360000
+          },
+          {
+            "net": -3.2335285334184523,
+            "reason": "SL_observed_exit",
+            "at": 1796880413209
+          }
+        ]
+      },
+      {
+        "id": 75193,
+        "lower": -2.785504594521152,
+        "upper": -2.785504594521152,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.785504594521152,
+            "reason": "SL_ideal_barrier",
+            "at": 1796887800000
+          }
+        ]
+      },
+      {
+        "id": 75200,
+        "lower": -4.063497182216596,
+        "upper": -4.063497182216596,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.063497182216596,
+            "reason": "SL_ideal_barrier",
+            "at": 1796888640000
+          }
+        ]
+      },
+      {
+        "id": 75242,
+        "lower": -2.8657551641661563,
+        "upper": -2.8657551641661563,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.8657551641661563,
+            "reason": "SL_ideal_barrier",
+            "at": 1796891460000
+          }
+        ]
+      },
+      {
+        "id": 75568,
+        "lower": -5.075419257267607,
+        "upper": -5.075419257267607,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -5.075419257267607,
+            "reason": "SL_ideal_barrier",
+            "at": 1796916240000
+          }
+        ]
+      },
+      {
+        "id": 75627,
+        "lower": -4.449799780581503,
+        "upper": -4.244020844761398,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.244020844761398,
+            "reason": "SL_partial_possible",
+            "at": 1796946180000
+          },
+          {
+            "net": -4.449799780581503,
+            "reason": "SL_observed_exit",
+            "at": 1796946195563
+          }
+        ]
+      },
+      {
+        "id": 75711,
+        "lower": -3.2209583407830924,
+        "upper": 3.4814375111747644,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.2209583407830924,
+            "reason": "SL_partial_possible",
+            "at": 1796958420000
+          },
+          {
+            "net": 3.4814375111747644,
+            "reason": "TP_ideal_barrier",
+            "at": 1796959800000
+          }
+        ]
+      },
+      {
+        "id": 76033,
+        "lower": 2.3147067495536335,
+        "upper": 2.3147067495536335,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.3147067495536335,
+            "reason": "TP_ideal_barrier",
+            "at": 1796984940000
+          }
+        ]
+      },
+      {
+        "id": 76166,
+        "lower": 2.1466953422452444,
+        "upper": 2.1466953422452444,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.1466953422452444,
+            "reason": "TP_ideal_barrier",
+            "at": 1796998620000
+          }
+        ]
+      },
+      {
+        "id": 76253,
+        "lower": 5.153551313152627,
+        "upper": 5.153551313152627,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 5.153551313152627,
+            "reason": "TP_ideal_barrier",
+            "at": 1797001920000
+          }
+        ]
+      },
+      {
+        "id": 76255,
+        "lower": -4.459600052025774,
+        "upper": -4.409181960070269,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.409181960070269,
+            "reason": "SL_partial_possible",
+            "at": 1797003240000
+          },
+          {
+            "net": -4.459600052025774,
+            "reason": "SL_observed_exit",
+            "at": 1797003295783
+          }
+        ]
+      },
+      {
+        "id": 76281,
+        "lower": -4.717589398104159,
+        "upper": -4.717589398104159,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.717589398104159,
+            "reason": "SL_ideal_barrier",
+            "at": 1797006240000
+          }
+        ]
+      },
+      {
+        "id": 76358,
+        "lower": -2.8633028801983635,
+        "upper": -2.7749948923539285,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.7749948923539285,
+            "reason": "SL_partial_possible",
+            "at": 1797018900000
+          },
+          {
+            "net": -2.8633028801983635,
+            "reason": "SL_observed_exit",
+            "at": 1797018954872
+          }
+        ]
+      }
+    ]
+  },
+  "TP50_SL100": {
+    "hypothesis": {
+      "name": "TP50_SL100",
+      "tp_multiplier": 0.5,
+      "sl_multiplier": 1.0
+    },
+    "all": {
+      "n": 65,
+      "net_lower": -74.04625333845269,
+      "net_upper": -63.97518960076391,
+      "ambiguous": 27,
+      "both_barriers_same_bar": 0,
+      "partial_bars": 27,
+      "censored": 0
+    },
+    "development": {
+      "n": 43,
+      "net_lower": -31.179231279369077,
+      "net_upper": -27.906497073889323,
+      "ambiguous": 19,
+      "both_barriers_same_bar": 0,
+      "partial_bars": 19,
+      "censored": 0
+    },
+    "holdout": {
+      "n": 22,
+      "net_lower": -42.86702205908362,
+      "net_upper": -36.06869252687459,
+      "ambiguous": 8,
+      "both_barriers_same_bar": 0,
+      "partial_bars": 8,
+      "censored": 0
+    },
+    "details": [
+      {
+        "id": 72957,
+        "lower": 2.6298376458650847,
+        "upper": 2.6298376458650847,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.6298376458650847,
+            "reason": "TP_ideal_barrier",
+            "at": 1796684700000
+          }
+        ]
+      },
+      {
+        "id": 72955,
+        "lower": 1.6751571313456424,
+        "upper": 1.6751571313456424,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 1.6751571313456424,
+            "reason": "TP_ideal_barrier",
+            "at": 1796684940000
+          }
+        ]
+      },
+      {
+        "id": 73023,
+        "lower": -3.745086014925552,
+        "upper": -3.738779893892791,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.738779893892791,
+            "reason": "SL_partial_possible",
+            "at": 1796689140000
+          },
+          {
+            "net": -3.745086014925552,
+            "reason": "SL_observed_exit",
+            "at": 1796689157369
+          }
+        ]
+      },
+      {
+        "id": 73062,
+        "lower": 3.3446113989637443,
+        "upper": 3.3446113989637443,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.3446113989637443,
+            "reason": "TP_ideal_barrier",
+            "at": 1796692680000
+          }
+        ]
+      },
+      {
+        "id": 73060,
+        "lower": 2.107423604509007,
+        "upper": 2.107423604509007,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.107423604509007,
+            "reason": "TP_ideal_barrier",
+            "at": 1796692560000
+          }
+        ]
+      },
+      {
+        "id": 73110,
+        "lower": 2.029892211604004,
+        "upper": 2.029892211604004,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.029892211604004,
+            "reason": "TP_ideal_barrier",
+            "at": 1796696580000
+          }
+        ]
+      },
+      {
+        "id": 73113,
+        "lower": -3.3808557364633907,
+        "upper": -3.3808557364633907,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.3808557364633907,
+            "reason": "SL_partial_possible",
+            "at": 1796696820000
+          },
+          {
+            "net": -3.3808557364633907,
+            "reason": "SL_observed_exit",
+            "at": 1796696836156
+          }
+        ]
+      },
+      {
+        "id": 73144,
+        "lower": -2.8834952366077196,
+        "upper": -2.8834952366077196,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.8834952366077196,
+            "reason": "SL_partial_possible",
+            "at": 1796706900000
+          },
+          {
+            "net": -2.8834952366077196,
+            "reason": "SL_observed_exit",
+            "at": 1796706924566
+          }
+        ]
+      },
+      {
+        "id": 73145,
+        "lower": 1.7796948514585251,
+        "upper": 1.7796948514585251,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 1.7796948514585251,
+            "reason": "TP_ideal_barrier",
+            "at": 1796707800000
+          }
+        ]
+      },
+      {
+        "id": 73245,
+        "lower": 2.9978174469517618,
+        "upper": 2.9978174469517618,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.9978174469517618,
+            "reason": "TP_ideal_barrier",
+            "at": 1796709600000
+          }
+        ]
+      },
+      {
+        "id": 73253,
+        "lower": 1.4828860803651822,
+        "upper": 1.4828860803651822,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 1.4828860803651822,
+            "reason": "TP_ideal_barrier",
+            "at": 1796710200000
+          }
+        ]
+      },
+      {
+        "id": 73263,
+        "lower": -3.115029641185557,
+        "upper": -3.115029641185557,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.115029641185557,
+            "reason": "SL_partial_possible",
+            "at": 1796709720000
+          },
+          {
+            "net": -3.115029641185557,
+            "reason": "SL_observed_exit",
+            "at": 1796709737385
+          }
+        ]
+      },
+      {
+        "id": 73264,
+        "lower": 2.5530272650614276,
+        "upper": 2.5530272650614276,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.5530272650614276,
+            "reason": "TP_ideal_barrier",
+            "at": 1796710440000
+          }
+        ]
+      },
+      {
+        "id": 73349,
+        "lower": 1.1547431484081185,
+        "upper": 2.892210914002894,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 1.1547431484081185,
+            "reason": "TP_partial_possible",
+            "at": 1796715000000
+          },
+          {
+            "net": 2.892210914002894,
+            "reason": "TP_observed_exit",
+            "at": 1796715039154
+          }
+        ]
+      },
+      {
+        "id": 73359,
+        "lower": -3.0547286396001585,
+        "upper": -2.849509102156316,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.849509102156316,
+            "reason": "SL_partial_possible",
+            "at": 1796717820000
+          },
+          {
+            "net": -3.0547286396001585,
+            "reason": "SL_observed_exit",
+            "at": 1796717862198
+          }
+        ]
+      },
+      {
+        "id": 73362,
+        "lower": 1.380614060324529,
+        "upper": 1.380614060324529,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 1.380614060324529,
+            "reason": "TP_ideal_barrier",
+            "at": 1796718000000
+          }
+        ]
+      },
+      {
+        "id": 73363,
+        "lower": -3.0954946586159506,
+        "upper": -3.0954946586159506,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.0954946586159506,
+            "reason": "SL_partial_possible",
+            "at": 1796719680000
+          },
+          {
+            "net": -3.0954946586159506,
+            "reason": "SL_observed_exit",
+            "at": 1796719706726
+          }
+        ]
+      },
+      {
+        "id": 73442,
+        "lower": -3.167278257395098,
+        "upper": -3.093513575138669,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.093513575138669,
+            "reason": "SL_partial_possible",
+            "at": 1796721840000
+          },
+          {
+            "net": -3.167278257395098,
+            "reason": "SL_observed_exit",
+            "at": 1796721860783
+          }
+        ]
+      },
+      {
+        "id": 73451,
+        "lower": -5.396116504854478,
+        "upper": -5.396116504854478,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -5.396116504854478,
+            "reason": "SL_partial_possible",
+            "at": 1796720640000
+          },
+          {
+            "net": -5.396116504854478,
+            "reason": "SL_observed_exit",
+            "at": 1796720698691
+          }
+        ]
+      },
+      {
+        "id": 73564,
+        "lower": 1.4396783882474335,
+        "upper": 1.4396783882474335,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 1.4396783882474335,
+            "reason": "TP_ideal_barrier",
+            "at": 1796727540000
+          }
+        ]
+      },
+      {
+        "id": 73568,
+        "lower": 1.623925036026303,
+        "upper": 1.623925036026303,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 1.623925036026303,
+            "reason": "TP_ideal_barrier",
+            "at": 1796731320000
+          }
+        ]
+      },
+      {
+        "id": 73572,
+        "lower": -3.56698536310753,
+        "upper": -3.4965903546631187,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.4965903546631187,
+            "reason": "SL_partial_possible",
+            "at": 1796732280000
+          },
+          {
+            "net": -3.56698536310753,
+            "reason": "SL_observed_exit",
+            "at": 1796732322825
+          }
+        ]
+      },
+      {
+        "id": 73597,
+        "lower": -2.901600050095546,
+        "upper": -2.900034002316797,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.900034002316797,
+            "reason": "SL_partial_possible",
+            "at": 1796732280000
+          },
+          {
+            "net": -2.901600050095546,
+            "reason": "SL_observed_exit",
+            "at": 1796732288786
+          }
+        ]
+      },
+      {
+        "id": 73642,
+        "lower": 3.8946963997850808,
+        "upper": 3.8946963997850808,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.8946963997850808,
+            "reason": "TP_ideal_barrier",
+            "at": 1796733060000
+          }
+        ]
+      },
+      {
+        "id": 73633,
+        "lower": 1.421400233907338,
+        "upper": 1.421400233907338,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 1.421400233907338,
+            "reason": "TP_ideal_barrier",
+            "at": 1796732580000
+          }
+        ]
+      },
+      {
+        "id": 73625,
+        "lower": 1.646217218543081,
+        "upper": 1.646217218543081,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 1.646217218543081,
+            "reason": "TP_ideal_barrier",
+            "at": 1796733600000
+          }
+        ]
+      },
+      {
+        "id": 73636,
+        "lower": 2.174586696354079,
+        "upper": 2.174586696354079,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.174586696354079,
+            "reason": "TP_ideal_barrier",
+            "at": 1796733540000
+          }
+        ]
+      },
+      {
+        "id": 73656,
+        "lower": -4.527319556298335,
+        "upper": -4.413396140404155,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.413396140404155,
+            "reason": "SL_partial_possible",
+            "at": 1796739900000
+          },
+          {
+            "net": -4.527319556298335,
+            "reason": "SL_observed_exit",
+            "at": 1796739924313
+          }
+        ]
+      },
+      {
+        "id": 73683,
+        "lower": -3.3554714712180393,
+        "upper": -3.3554714712180393,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.3554714712180393,
+            "reason": "SL_partial_possible",
+            "at": 1796740440000
+          },
+          {
+            "net": -3.3554714712180393,
+            "reason": "SL_ideal_barrier",
+            "at": 1796740680000
+          }
+        ]
+      },
+      {
+        "id": 73737,
+        "lower": -3.4032041244987328,
+        "upper": -3.2600439182738956,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.2600439182738956,
+            "reason": "SL_partial_possible",
+            "at": 1796741100000
+          },
+          {
+            "net": -3.4032041244987328,
+            "reason": "SL_observed_exit",
+            "at": 1796741135667
+          }
+        ]
+      },
+      {
+        "id": 73780,
+        "lower": -4.330982639474087,
+        "upper": -4.330982639474087,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.330982639474087,
+            "reason": "SL_partial_possible",
+            "at": 1796741400000
+          },
+          {
+            "net": -4.330982639474087,
+            "reason": "SL_partial_possible",
+            "at": 1796741880000
+          },
+          {
+            "net": -4.330982639474087,
+            "reason": "SL_observed_exit",
+            "at": 1796741923009
+          }
+        ]
+      },
+      {
+        "id": 73792,
+        "lower": 2.9580581614115675,
+        "upper": 2.9580581614115675,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.9580581614115675,
+            "reason": "TP_ideal_barrier",
+            "at": 1796750640000
+          }
+        ]
+      },
+      {
+        "id": 73808,
+        "lower": -6.983542673107919,
+        "upper": -6.379460547504052,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -6.379460547504052,
+            "reason": "SL_partial_possible",
+            "at": 1796753460000
+          },
+          {
+            "net": -6.983542673107919,
+            "reason": "SL_observed_exit",
+            "at": 1796753492867
+          }
+        ]
+      },
+      {
+        "id": 74037,
+        "lower": 1.0703500882743753,
+        "upper": 1.0703500882743753,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 1.0703500882743753,
+            "reason": "TP_ideal_barrier",
+            "at": 1796771160000
+          }
+        ]
+      },
+      {
+        "id": 74050,
+        "lower": -2.9008693866375106,
+        "upper": -2.9008693866375106,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.9008693866375106,
+            "reason": "SL_ideal_barrier",
+            "at": 1796772300000
+          }
+        ]
+      },
+      {
+        "id": 74122,
+        "lower": 1.115676657488001,
+        "upper": 1.115676657488001,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 1.115676657488001,
+            "reason": "TP_ideal_barrier",
+            "at": 1796774640000
+          }
+        ]
+      },
+      {
+        "id": 74131,
+        "lower": -2.7751906480464306,
+        "upper": -2.7751906480464306,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.7751906480464306,
+            "reason": "SL_ideal_barrier",
+            "at": 1796779200000
+          }
+        ]
+      },
+      {
+        "id": 74220,
+        "lower": -2.8517016060649194,
+        "upper": -2.7619420750392747,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.7619420750392747,
+            "reason": "SL_partial_possible",
+            "at": 1796781660000
+          },
+          {
+            "net": -2.8517016060649194,
+            "reason": "SL_observed_exit",
+            "at": 1796781673995
+          }
+        ]
+      },
+      {
+        "id": 74325,
+        "lower": -3.027452656677837,
+        "upper": -3.027452656677837,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.027452656677837,
+            "reason": "SL_ideal_barrier",
+            "at": 1796785500000
+          }
+        ]
+      },
+      {
+        "id": 74342,
+        "lower": 1.55354878079945,
+        "upper": 1.55354878079945,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 1.55354878079945,
+            "reason": "TP_ideal_barrier",
+            "at": 1796787480000
+          }
+        ]
+      },
+      {
+        "id": 74389,
+        "lower": 1.2405825649622588,
+        "upper": 1.2405825649622588,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 1.2405825649622588,
+            "reason": "TP_ideal_barrier",
+            "at": 1796799660000
+          }
+        ]
+      },
+      {
+        "id": 74434,
+        "lower": -2.2414604195845995,
+        "upper": -2.2383095669555235,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.2383095669555235,
+            "reason": "SL_partial_possible",
+            "at": 1796799720000
+          },
+          {
+            "net": -2.2414604195845995,
+            "reason": "SL_observed_exit",
+            "at": 1796799735199
+          }
+        ]
+      },
+      {
+        "id": 74550,
+        "lower": -3.749791065565681,
+        "upper": -3.525852154014502,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.525852154014502,
+            "reason": "SL_partial_possible",
+            "at": 1796820540000
+          },
+          {
+            "net": -3.749791065565681,
+            "reason": "SL_observed_exit",
+            "at": 1796820549078
+          }
+        ]
+      },
+      {
+        "id": 74570,
+        "lower": -4.662362637362622,
+        "upper": -4.662362637362622,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.662362637362622,
+            "reason": "SL_partial_possible",
+            "at": 1796824860000
+          },
+          {
+            "net": -4.662362637362622,
+            "reason": "SL_observed_exit",
+            "at": 1796824899654
+          }
+        ]
+      },
+      {
+        "id": 74614,
+        "lower": -5.588923283983851,
+        "upper": -5.336477119784674,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -5.336477119784674,
+            "reason": "SL_partial_possible",
+            "at": 1796827980000
+          },
+          {
+            "net": -5.588923283983851,
+            "reason": "SL_observed_exit",
+            "at": 1796828013157
+          }
+        ]
+      },
+      {
+        "id": 74627,
+        "lower": -5.261882435269494,
+        "upper": -4.7372288313506346,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.7372288313506346,
+            "reason": "SL_partial_possible",
+            "at": 1796836800000
+          },
+          {
+            "net": -5.261882435269494,
+            "reason": "SL_observed_exit",
+            "at": 1796836829316
+          }
+        ]
+      },
+      {
+        "id": 74797,
+        "lower": 4.112858145646092,
+        "upper": 4.112858145646092,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 4.112858145646092,
+            "reason": "TP_ideal_barrier",
+            "at": 1796847360000
+          }
+        ]
+      },
+      {
+        "id": 74930,
+        "lower": -3.4950862210543763,
+        "upper": -3.4950862210543763,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.4950862210543763,
+            "reason": "SL_ideal_barrier",
+            "at": 1796867100000
+          }
+        ]
+      },
+      {
+        "id": 75044,
+        "lower": 1.7027421164151968,
+        "upper": 1.7027421164151968,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 1.7027421164151968,
+            "reason": "TP_ideal_barrier",
+            "at": 1796868420000
+          }
+        ]
+      },
+      {
+        "id": 75051,
+        "lower": 2.557545860188335,
+        "upper": 2.557545860188335,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.557545860188335,
+            "reason": "TP_ideal_barrier",
+            "at": 1796868360000
+          }
+        ]
+      },
+      {
+        "id": 75060,
+        "lower": 2.9533775071633377,
+        "upper": 2.9533775071633377,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.9533775071633377,
+            "reason": "TP_ideal_barrier",
+            "at": 1796874240000
+          }
+        ]
+      },
+      {
+        "id": 75061,
+        "lower": -3.3208376575240797,
+        "upper": -3.3208376575240797,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.3208376575240797,
+            "reason": "SL_ideal_barrier",
+            "at": 1796876400000
+          }
+        ]
+      },
+      {
+        "id": 75082,
+        "lower": -3.2335285334184523,
+        "upper": -2.918720466513778,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.918720466513778,
+            "reason": "SL_partial_possible",
+            "at": 1796880360000
+          },
+          {
+            "net": -3.2335285334184523,
+            "reason": "SL_observed_exit",
+            "at": 1796880413209
+          }
+        ]
+      },
+      {
+        "id": 75193,
+        "lower": -2.785504594521152,
+        "upper": -2.785504594521152,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.785504594521152,
+            "reason": "SL_ideal_barrier",
+            "at": 1796887800000
+          }
+        ]
+      },
+      {
+        "id": 75200,
+        "lower": -4.063497182216596,
+        "upper": -4.063497182216596,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.063497182216596,
+            "reason": "SL_ideal_barrier",
+            "at": 1796888640000
+          }
+        ]
+      },
+      {
+        "id": 75242,
+        "lower": -2.8657551641661563,
+        "upper": -2.8657551641661563,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.8657551641661563,
+            "reason": "SL_ideal_barrier",
+            "at": 1796891460000
+          }
+        ]
+      },
+      {
+        "id": 75568,
+        "lower": -5.075419257267607,
+        "upper": -5.075419257267607,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -5.075419257267607,
+            "reason": "SL_ideal_barrier",
+            "at": 1796916240000
+          }
+        ]
+      },
+      {
+        "id": 75627,
+        "lower": -4.449799780581503,
+        "upper": -4.244020844761398,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.244020844761398,
+            "reason": "SL_partial_possible",
+            "at": 1796946180000
+          },
+          {
+            "net": -4.449799780581503,
+            "reason": "SL_observed_exit",
+            "at": 1796946195563
+          }
+        ]
+      },
+      {
+        "id": 75711,
+        "lower": -3.2209583407830924,
+        "upper": 2.140958340783176,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.2209583407830924,
+            "reason": "SL_partial_possible",
+            "at": 1796958420000
+          },
+          {
+            "net": 2.140958340783176,
+            "reason": "TP_ideal_barrier",
+            "at": 1796959740000
+          }
+        ]
+      },
+      {
+        "id": 76033,
+        "lower": 1.363670626382067,
+        "upper": 1.363670626382067,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 1.363670626382067,
+            "reason": "TP_ideal_barrier",
+            "at": 1796984280000
+          }
+        ]
+      },
+      {
+        "id": 76166,
+        "lower": 1.251130228163552,
+        "upper": 1.251130228163552,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 1.251130228163552,
+            "reason": "TP_ideal_barrier",
+            "at": 1796998560000
+          }
+        ]
+      },
+      {
+        "id": 76253,
+        "lower": 3.2557008754350845,
+        "upper": 3.2557008754350845,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.2557008754350845,
+            "reason": "TP_ideal_barrier",
+            "at": 1797001800000
+          }
+        ]
+      },
+      {
+        "id": 76255,
+        "lower": -4.459600052025774,
+        "upper": -4.409181960070269,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.409181960070269,
+            "reason": "SL_partial_possible",
+            "at": 1797003240000
+          },
+          {
+            "net": -4.459600052025774,
+            "reason": "SL_observed_exit",
+            "at": 1797003295783
+          }
+        ]
+      },
+      {
+        "id": 76281,
+        "lower": -4.717589398104159,
+        "upper": -4.717589398104159,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.717589398104159,
+            "reason": "SL_ideal_barrier",
+            "at": 1797006240000
+          }
+        ]
+      },
+      {
+        "id": 76358,
+        "lower": -2.8633028801983635,
+        "upper": -2.7749948923539285,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.7749948923539285,
+            "reason": "SL_partial_possible",
+            "at": 1797018900000
+          },
+          {
+            "net": -2.8633028801983635,
+            "reason": "SL_observed_exit",
+            "at": 1797018954872
+          }
+        ]
+      }
+    ]
+  },
+  "TP100_SL75": {
+    "hypothesis": {
+      "name": "TP100_SL75",
+      "tp_multiplier": 1.0,
+      "sl_multiplier": 0.75
+    },
+    "all": {
+      "n": 65,
+      "net_lower": -35.66982750146026,
+      "net_upper": -18.440580259256834,
+      "ambiguous": 31,
+      "both_barriers_same_bar": 0,
+      "partial_bars": 31,
+      "censored": 0
+    },
+    "development": {
+      "n": 43,
+      "net_lower": -16.316886184087032,
+      "net_upper": -1.0330842979409478,
+      "ambiguous": 23,
+      "both_barriers_same_bar": 0,
+      "partial_bars": 23,
+      "censored": 0
+    },
+    "holdout": {
+      "n": 22,
+      "net_lower": -19.35294131737323,
+      "net_upper": -17.407495961315885,
+      "ambiguous": 8,
+      "both_barriers_same_bar": 0,
+      "partial_bars": 8,
+      "censored": 0
+    },
+    "details": [
+      {
+        "id": 72957,
+        "lower": -3.0758701166920344,
+        "upper": 5.67288178589536,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.0758701166920344,
+            "reason": "SL_partial_possible",
+            "at": 1796684520000
+          },
+          {
+            "net": 5.67288178589536,
+            "reason": "TP_ideal_barrier",
+            "at": 1796685360000
+          }
+        ]
+      },
+      {
+        "id": 72955,
+        "lower": 3.789625302175626,
+        "upper": 3.789625302175626,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.789625302175626,
+            "reason": "TP_partial_possible",
+            "at": 1796685420000
+          },
+          {
+            "net": 3.789625302175626,
+            "reason": "TP_observed_exit",
+            "at": 1796685431513
+          }
+        ]
+      },
+      {
+        "id": 73023,
+        "lower": -2.939479052984131,
+        "upper": -2.939479052984131,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.939479052984131,
+            "reason": "SL_ideal_barrier",
+            "at": 1796687940000
+          }
+        ]
+      },
+      {
+        "id": 73062,
+        "lower": 7.2292227979274895,
+        "upper": 7.2292227979274895,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 7.2292227979274895,
+            "reason": "TP_partial_possible",
+            "at": 1796695680000
+          },
+          {
+            "net": 7.2292227979274895,
+            "reason": "TP_observed_exit",
+            "at": 1796695736047
+          }
+        ]
+      },
+      {
+        "id": 73060,
+        "lower": -2.5764796957762295,
+        "upper": -2.5764796957762295,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.5764796957762295,
+            "reason": "SL_ideal_barrier",
+            "at": 1796694000000
+          }
+        ]
+      },
+      {
+        "id": 73110,
+        "lower": -4.077980479667927,
+        "upper": -2.8519476401790658,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.8519476401790658,
+            "reason": "SL_partial_possible",
+            "at": 1796697000000
+          },
+          {
+            "net": -4.077980479667927,
+            "reason": "SL_observed_exit",
+            "at": 1796697028001
+          }
+        ]
+      },
+      {
+        "id": 73113,
+        "lower": -2.6706418023476264,
+        "upper": -2.6706418023476264,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.6706418023476264,
+            "reason": "SL_ideal_barrier",
+            "at": 1796696520000
+          }
+        ]
+      },
+      {
+        "id": 73144,
+        "lower": -2.297621427455831,
+        "upper": -2.297621427455831,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.297621427455831,
+            "reason": "SL_ideal_barrier",
+            "at": 1796706840000
+          }
+        ]
+      },
+      {
+        "id": 73145,
+        "lower": -2.3554133620110704,
+        "upper": -2.3554133620110704,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.3554133620110704,
+            "reason": "SL_ideal_barrier",
+            "at": 1796709000000
+          }
+        ]
+      },
+      {
+        "id": 73245,
+        "lower": -3.31971370831939,
+        "upper": -3.31971370831939,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.31971370831939,
+            "reason": "SL_ideal_barrier",
+            "at": 1796710740000
+          }
+        ]
+      },
+      {
+        "id": 73253,
+        "lower": 3.5057721607303645,
+        "upper": 3.510502213919054,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.5057721607303645,
+            "reason": "TP_partial_possible",
+            "at": 1796714160000
+          },
+          {
+            "net": 3.510502213919054,
+            "reason": "TP_observed_exit",
+            "at": 1796714184615
+          }
+        ]
+      },
+      {
+        "id": 73263,
+        "lower": -3.115029641185557,
+        "upper": -2.4127488299530566,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.4127488299530566,
+            "reason": "SL_partial_possible",
+            "at": 1796709720000
+          },
+          {
+            "net": -3.115029641185557,
+            "reason": "SL_observed_exit",
+            "at": 1796709737385
+          }
+        ]
+      },
+      {
+        "id": 73264,
+        "lower": 5.5757584559169,
+        "upper": 5.856942752740636,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 5.5757584559169,
+            "reason": "TP_partial_possible",
+            "at": 1796718780000
+          },
+          {
+            "net": 5.856942752740636,
+            "reason": "TP_observed_exit",
+            "at": 1796718797154
+          }
+        ]
+      },
+      {
+        "id": 73349,
+        "lower": 2.847903903587015,
+        "upper": 2.892210914002894,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.847903903587015,
+            "reason": "TP_partial_possible",
+            "at": 1796715000000
+          },
+          {
+            "net": 2.892210914002894,
+            "reason": "TP_observed_exit",
+            "at": 1796715039154
+          }
+        ]
+      },
+      {
+        "id": 73359,
+        "lower": -2.2733157854870605,
+        "upper": -2.2733157854870605,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.2733157854870605,
+            "reason": "SL_ideal_barrier",
+            "at": 1796716020000
+          }
+        ]
+      },
+      {
+        "id": 73362,
+        "lower": 3.2996525553821257,
+        "upper": 3.3232860343852795,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.2996525553821257,
+            "reason": "TP_partial_possible",
+            "at": 1796718540000
+          },
+          {
+            "net": 3.3232860343852795,
+            "reason": "TP_observed_exit",
+            "at": 1796718564142
+          }
+        ]
+      },
+      {
+        "id": 73363,
+        "lower": -3.0954946586159506,
+        "upper": -2.5147004180213486,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.5147004180213486,
+            "reason": "SL_partial_possible",
+            "at": 1796719680000
+          },
+          {
+            "net": -3.0954946586159506,
+            "reason": "SL_observed_exit",
+            "at": 1796719706726
+          }
+        ]
+      },
+      {
+        "id": 73442,
+        "lower": -2.4547428160227653,
+        "upper": -2.4547428160227653,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.4547428160227653,
+            "reason": "SL_ideal_barrier",
+            "at": 1796720100000
+          }
+        ]
+      },
+      {
+        "id": 73451,
+        "lower": -4.182087378640775,
+        "upper": -4.182087378640775,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.182087378640775,
+            "reason": "SL_ideal_barrier",
+            "at": 1796720580000
+          }
+        ]
+      },
+      {
+        "id": 73564,
+        "lower": 3.419356776494867,
+        "upper": 3.555449775207409,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.419356776494867,
+            "reason": "TP_partial_possible",
+            "at": 1796727600000
+          },
+          {
+            "net": 3.555449775207409,
+            "reason": "TP_observed_exit",
+            "at": 1796727629911
+          }
+        ]
+      },
+      {
+        "id": 73568,
+        "lower": -2.487375612551538,
+        "upper": -2.487375612551538,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.487375612551538,
+            "reason": "SL_ideal_barrier",
+            "at": 1796732040000
+          }
+        ]
+      },
+      {
+        "id": 73572,
+        "lower": -3.56698536310753,
+        "upper": -2.7926402702195032,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.7926402702195032,
+            "reason": "SL_partial_possible",
+            "at": 1796732280000
+          },
+          {
+            "net": -3.56698536310753,
+            "reason": "SL_observed_exit",
+            "at": 1796732322825
+          }
+        ]
+      },
+      {
+        "id": 73597,
+        "lower": -2.309633989793036,
+        "upper": -2.309633989793036,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.309633989793036,
+            "reason": "SL_partial_possible",
+            "at": 1796732160000
+          },
+          {
+            "net": -2.309633989793036,
+            "reason": "SL_ideal_barrier",
+            "at": 1796732220000
+          }
+        ]
+      },
+      {
+        "id": 73642,
+        "lower": 8.329392799570162,
+        "upper": 8.329392799570162,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 8.329392799570162,
+            "reason": "TP_partial_possible",
+            "at": 1796735700000
+          },
+          {
+            "net": 8.329392799570162,
+            "reason": "TP_observed_exit",
+            "at": 1796735719925
+          }
+        ]
+      },
+      {
+        "id": 73633,
+        "lower": 3.381236352795729,
+        "upper": 3.381236352795729,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.381236352795729,
+            "reason": "TP_ideal_barrier",
+            "at": 1796733540000
+          }
+        ]
+      },
+      {
+        "id": 73625,
+        "lower": 3.832434437086079,
+        "upper": 3.832434437086079,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.832434437086079,
+            "reason": "TP_partial_possible",
+            "at": 1796734320000
+          },
+          {
+            "net": 3.832434437086079,
+            "reason": "TP_observed_exit",
+            "at": 1796734328743
+          }
+        ]
+      },
+      {
+        "id": 73636,
+        "lower": 4.680359031450012,
+        "upper": 4.680359031450012,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 4.680359031450012,
+            "reason": "TP_ideal_barrier",
+            "at": 1796734500000
+          }
+        ]
+      },
+      {
+        "id": 73656,
+        "lower": -4.527319556298335,
+        "upper": -3.502008813250206,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.502008813250206,
+            "reason": "SL_partial_possible",
+            "at": 1796739900000
+          },
+          {
+            "net": -4.527319556298335,
+            "reason": "SL_observed_exit",
+            "at": 1796739924313
+          }
+        ]
+      },
+      {
+        "id": 73683,
+        "lower": -2.6516036034135713,
+        "upper": -2.6516036034135713,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.6516036034135713,
+            "reason": "SL_partial_possible",
+            "at": 1796740440000
+          },
+          {
+            "net": -2.6516036034135713,
+            "reason": "SL_ideal_barrier",
+            "at": 1796740560000
+          }
+        ]
+      },
+      {
+        "id": 73737,
+        "lower": -3.4032041244987328,
+        "upper": -2.6158229902615897,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.6158229902615897,
+            "reason": "SL_partial_possible",
+            "at": 1796741100000
+          },
+          {
+            "net": -3.4032041244987328,
+            "reason": "SL_observed_exit",
+            "at": 1796741135667
+          }
+        ]
+      },
+      {
+        "id": 73780,
+        "lower": -3.320053935614335,
+        "upper": -3.320053935614335,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.320053935614335,
+            "reason": "SL_partial_possible",
+            "at": 1796741400000
+          },
+          {
+            "net": -3.320053935614335,
+            "reason": "SL_ideal_barrier",
+            "at": 1796741580000
+          }
+        ]
+      },
+      {
+        "id": 73792,
+        "lower": 6.454500591570685,
+        "upper": 6.7356378294854045,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 6.454500591570685,
+            "reason": "TP_partial_possible",
+            "at": 1796750940000
+          },
+          {
+            "net": 6.7356378294854045,
+            "reason": "TP_observed_exit",
+            "at": 1796750972036
+          }
+        ]
+      },
+      {
+        "id": 73808,
+        "lower": -4.969935587761694,
+        "upper": -4.969935587761694,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.969935587761694,
+            "reason": "SL_ideal_barrier",
+            "at": 1796753160000
+          }
+        ]
+      },
+      {
+        "id": 74037,
+        "lower": -1.9893150794468712,
+        "upper": -1.9893150794468712,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -1.9893150794468712,
+            "reason": "SL_ideal_barrier",
+            "at": 1796770080000
+          }
+        ]
+      },
+      {
+        "id": 74050,
+        "lower": -2.2849904162103707,
+        "upper": -2.2849904162103707,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.2849904162103707,
+            "reason": "SL_ideal_barrier",
+            "at": 1796772240000
+          }
+        ]
+      },
+      {
+        "id": 74122,
+        "lower": 2.769768935399608,
+        "upper": 2.791950249471119,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.769768935399608,
+            "reason": "TP_partial_possible",
+            "at": 1796776860000
+          },
+          {
+            "net": 2.791950249471119,
+            "reason": "TP_observed_exit",
+            "at": 1796776917023
+          }
+        ]
+      },
+      {
+        "id": 74131,
+        "lower": -2.304624195826138,
+        "upper": -2.304624195826138,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.304624195826138,
+            "reason": "SL_partial_possible",
+            "at": 1796778600000
+          },
+          {
+            "net": -2.304624195826138,
+            "reason": "SL_ideal_barrier",
+            "at": 1796778840000
+          }
+        ]
+      },
+      {
+        "id": 74220,
+        "lower": -2.8517016060649194,
+        "upper": -2.2060628741257204,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.2060628741257204,
+            "reason": "SL_partial_possible",
+            "at": 1796781660000
+          },
+          {
+            "net": -2.8517016060649194,
+            "reason": "SL_observed_exit",
+            "at": 1796781673995
+          }
+        ]
+      },
+      {
+        "id": 74325,
+        "lower": -2.405589492508377,
+        "upper": -2.405589492508377,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.405589492508377,
+            "reason": "SL_ideal_barrier",
+            "at": 1796785140000
+          }
+        ]
+      },
+      {
+        "id": 74342,
+        "lower": 3.645500651773791,
+        "upper": 3.645500651773791,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.645500651773791,
+            "reason": "TP_ideal_barrier",
+            "at": 1796788080000
+          }
+        ]
+      },
+      {
+        "id": 74389,
+        "lower": 3.0211651299245177,
+        "upper": 3.0211651299245177,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.0211651299245177,
+            "reason": "TP_ideal_barrier",
+            "at": 1796800080000
+          }
+        ]
+      },
+      {
+        "id": 74434,
+        "lower": -1.8129444620594153,
+        "upper": -1.8129444620594153,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -1.8129444620594153,
+            "reason": "SL_ideal_barrier",
+            "at": 1796799660000
+          }
+        ]
+      },
+      {
+        "id": 74550,
+        "lower": -2.779389115510793,
+        "upper": -2.779389115510793,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.779389115510793,
+            "reason": "SL_ideal_barrier",
+            "at": 1796820420000
+          }
+        ]
+      },
+      {
+        "id": 74570,
+        "lower": -3.631771978021967,
+        "upper": -3.631771978021967,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.631771978021967,
+            "reason": "SL_ideal_barrier",
+            "at": 1796824800000
+          }
+        ]
+      },
+      {
+        "id": 74614,
+        "lower": -4.326692462987971,
+        "upper": -4.326692462987971,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.326692462987971,
+            "reason": "SL_ideal_barrier",
+            "at": 1796827920000
+          }
+        ]
+      },
+      {
+        "id": 74627,
+        "lower": -5.261882435269494,
+        "upper": -3.6879216235129126,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.6879216235129126,
+            "reason": "SL_partial_possible",
+            "at": 1796836800000
+          },
+          {
+            "net": -5.261882435269494,
+            "reason": "SL_observed_exit",
+            "at": 1796836829316
+          }
+        ]
+      },
+      {
+        "id": 74797,
+        "lower": 8.765716291292264,
+        "upper": 8.801726802577395,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 8.765716291292264,
+            "reason": "TP_partial_possible",
+            "at": 1796847600000
+          },
+          {
+            "net": 8.801726802577395,
+            "reason": "TP_observed_exit",
+            "at": 1796847652893
+          }
+        ]
+      },
+      {
+        "id": 74930,
+        "lower": -2.7563146657907613,
+        "upper": -2.7563146657907613,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.7563146657907613,
+            "reason": "SL_ideal_barrier",
+            "at": 1796867040000
+          }
+        ]
+      },
+      {
+        "id": 75044,
+        "lower": 3.8520366446465935,
+        "upper": 3.945484232830561,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.8520366446465935,
+            "reason": "TP_partial_possible",
+            "at": 1796869080000
+          },
+          {
+            "net": 3.945484232830561,
+            "reason": "TP_observed_exit",
+            "at": 1796869114642
+          }
+        ]
+      },
+      {
+        "id": 75051,
+        "lower": 5.53118988596921,
+        "upper": 5.53118988596921,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 5.53118988596921,
+            "reason": "TP_partial_possible",
+            "at": 1796869080000
+          },
+          {
+            "net": 5.53118988596921,
+            "reason": "TP_observed_exit",
+            "at": 1796869103497
+          }
+        ]
+      },
+      {
+        "id": 75060,
+        "lower": -3.227213467048747,
+        "upper": -3.227213467048747,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.227213467048747,
+            "reason": "SL_ideal_barrier",
+            "at": 1796876400000
+          }
+        ]
+      },
+      {
+        "id": 75061,
+        "lower": -2.579280948850925,
+        "upper": -2.579280948850925,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.579280948850925,
+            "reason": "SL_ideal_barrier",
+            "at": 1796876400000
+          }
+        ]
+      },
+      {
+        "id": 75082,
+        "lower": -2.3244242621620357,
+        "upper": -2.3244242621620357,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.3244242621620357,
+            "reason": "SL_ideal_barrier",
+            "at": 1796879400000
+          }
+        ]
+      },
+      {
+        "id": 75193,
+        "lower": -2.2252859224859622,
+        "upper": -2.2252859224859622,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.2252859224859622,
+            "reason": "SL_ideal_barrier",
+            "at": 1796887800000
+          }
+        ]
+      },
+      {
+        "id": 75200,
+        "lower": -3.1238979336255372,
+        "upper": -3.1238979336255372,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.1238979336255372,
+            "reason": "SL_ideal_barrier",
+            "at": 1796888640000
+          }
+        ]
+      },
+      {
+        "id": 75242,
+        "lower": -2.2850926598950365,
+        "upper": -2.2850926598950365,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.2850926598950365,
+            "reason": "SL_ideal_barrier",
+            "at": 1796891400000
+          }
+        ]
+      },
+      {
+        "id": 75568,
+        "lower": -3.941564442950664,
+        "upper": -3.941564442950664,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.941564442950664,
+            "reason": "SL_ideal_barrier",
+            "at": 1796916240000
+          }
+        ]
+      },
+      {
+        "id": 75627,
+        "lower": -3.215126165661037,
+        "upper": -3.215126165661037,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.215126165661037,
+            "reason": "SL_ideal_barrier",
+            "at": 1796946060000
+          }
+        ]
+      },
+      {
+        "id": 75711,
+        "lower": -2.5507187555872988,
+        "upper": -2.5507187555872988,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.5507187555872988,
+            "reason": "SL_partial_possible",
+            "at": 1796958420000
+          },
+          {
+            "net": -2.5507187555872988,
+            "reason": "SL_ideal_barrier",
+            "at": 1796958840000
+          }
+        ]
+      },
+      {
+        "id": 76033,
+        "lower": 3.2657428727252005,
+        "upper": 3.2705380128420853,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.2657428727252005,
+            "reason": "TP_partial_possible",
+            "at": 1796985540000
+          },
+          {
+            "net": 3.2705380128420853,
+            "reason": "TP_observed_exit",
+            "at": 1796985554727
+          }
+        ]
+      },
+      {
+        "id": 76166,
+        "lower": 3.0422604563269373,
+        "upper": 3.0422604563269373,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.0422604563269373,
+            "reason": "TP_ideal_barrier",
+            "at": 1796998800000
+          }
+        ]
+      },
+      {
+        "id": 76253,
+        "lower": 6.972324649298521,
+        "upper": 7.2095559540132985,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 6.972324649298521,
+            "reason": "TP_partial_possible",
+            "at": 1797002520000
+          },
+          {
+            "net": 7.2095559540132985,
+            "reason": "TP_observed_exit",
+            "at": 1797002529678
+          }
+        ]
+      },
+      {
+        "id": 76255,
+        "lower": -3.4431062626000553,
+        "upper": -3.4431062626000553,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.4431062626000553,
+            "reason": "SL_partial_possible",
+            "at": 1797002820000
+          },
+          {
+            "net": -3.4431062626000553,
+            "reason": "SL_ideal_barrier",
+            "at": 1797003120000
+          }
+        ]
+      },
+      {
+        "id": 76281,
+        "lower": -3.673593585429057,
+        "upper": -3.673593585429057,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.673593585429057,
+            "reason": "SL_ideal_barrier",
+            "at": 1797006240000
+          }
+        ]
+      },
+      {
+        "id": 76358,
+        "lower": -2.2162461692654047,
+        "upper": -2.2162461692654047,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.2162461692654047,
+            "reason": "SL_ideal_barrier",
+            "at": 1797018840000
+          }
+        ]
+      }
+    ]
+  },
+  "TP75_SL75": {
+    "hypothesis": {
+      "name": "TP75_SL75",
+      "tp_multiplier": 0.75,
+      "sl_multiplier": 0.75
+    },
+    "all": {
+      "n": 65,
+      "net_lower": -46.564946826236095,
+      "net_upper": -27.97658579300718,
+      "ambiguous": 18,
+      "both_barriers_same_bar": 0,
+      "partial_bars": 18,
+      "censored": 0
+    },
+    "development": {
+      "n": 43,
+      "net_lower": -26.40567806496902,
+      "net_upper": -9.391277843496688,
+      "ambiguous": 15,
+      "both_barriers_same_bar": 0,
+      "partial_bars": 15,
+      "censored": 0
+    },
+    "holdout": {
+      "n": 22,
+      "net_lower": -20.159268761267075,
+      "net_upper": -18.585307949510494,
+      "ambiguous": 3,
+      "both_barriers_same_bar": 0,
+      "partial_bars": 3,
+      "censored": 0
+    },
+    "details": [
+      {
+        "id": 72957,
+        "lower": -3.0758701166920344,
+        "upper": 4.151359715880306,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.0758701166920344,
+            "reason": "SL_partial_possible",
+            "at": 1796684520000
+          },
+          {
+            "net": 4.151359715880306,
+            "reason": "TP_ideal_barrier",
+            "at": 1796685360000
+          }
+        ]
+      },
+      {
+        "id": 72955,
+        "lower": 2.7827356970185466,
+        "upper": 2.7827356970185466,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.7827356970185466,
+            "reason": "TP_ideal_barrier",
+            "at": 1796685360000
+          }
+        ]
+      },
+      {
+        "id": 73023,
+        "lower": -2.939479052984131,
+        "upper": -2.939479052984131,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.939479052984131,
+            "reason": "SL_ideal_barrier",
+            "at": 1796687940000
+          }
+        ]
+      },
+      {
+        "id": 73062,
+        "lower": 5.416404145077831,
+        "upper": 5.416404145077831,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 5.416404145077831,
+            "reason": "TP_ideal_barrier",
+            "at": 1796694660000
+          }
+        ]
+      },
+      {
+        "id": 73060,
+        "lower": -2.5764796957762295,
+        "upper": -2.5764796957762295,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.5764796957762295,
+            "reason": "SL_ideal_barrier",
+            "at": 1796694000000
+          }
+        ]
+      },
+      {
+        "id": 73110,
+        "lower": -4.077980479667927,
+        "upper": -2.8519476401790658,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.8519476401790658,
+            "reason": "SL_partial_possible",
+            "at": 1796697000000
+          },
+          {
+            "net": -4.077980479667927,
+            "reason": "SL_observed_exit",
+            "at": 1796697028001
+          }
+        ]
+      },
+      {
+        "id": 73113,
+        "lower": -2.6706418023476264,
+        "upper": -2.6706418023476264,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.6706418023476264,
+            "reason": "SL_ideal_barrier",
+            "at": 1796696520000
+          }
+        ]
+      },
+      {
+        "id": 73144,
+        "lower": -2.297621427455831,
+        "upper": -2.297621427455831,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.297621427455831,
+            "reason": "SL_ideal_barrier",
+            "at": 1796706840000
+          }
+        ]
+      },
+      {
+        "id": 73145,
+        "lower": -2.3554133620110704,
+        "upper": -2.3554133620110704,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.3554133620110704,
+            "reason": "SL_ideal_barrier",
+            "at": 1796709000000
+          }
+        ]
+      },
+      {
+        "id": 73245,
+        "lower": 4.766726170427766,
+        "upper": 4.766726170427766,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 4.766726170427766,
+            "reason": "TP_ideal_barrier",
+            "at": 1796709840000
+          }
+        ]
+      },
+      {
+        "id": 73253,
+        "lower": 2.4951174627458323,
+        "upper": 2.4951174627458323,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.4951174627458323,
+            "reason": "TP_ideal_barrier",
+            "at": 1796714100000
+          }
+        ]
+      },
+      {
+        "id": 73263,
+        "lower": -3.115029641185557,
+        "upper": -2.4127488299530566,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.4127488299530566,
+            "reason": "SL_partial_possible",
+            "at": 1796709720000
+          },
+          {
+            "net": -3.115029641185557,
+            "reason": "SL_observed_exit",
+            "at": 1796709737385
+          }
+        ]
+      },
+      {
+        "id": 73264,
+        "lower": 4.029244823386229,
+        "upper": 4.029244823386229,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 4.029244823386229,
+            "reason": "TP_ideal_barrier",
+            "at": 1796710440000
+          }
+        ]
+      },
+      {
+        "id": 73349,
+        "lower": 2.0013235259974835,
+        "upper": 2.892210914002894,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.0013235259974835,
+            "reason": "TP_partial_possible",
+            "at": 1796715000000
+          },
+          {
+            "net": 2.892210914002894,
+            "reason": "TP_observed_exit",
+            "at": 1796715039154
+          }
+        ]
+      },
+      {
+        "id": 73359,
+        "lower": -2.2733157854870605,
+        "upper": -2.2733157854870605,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.2733157854870605,
+            "reason": "SL_ideal_barrier",
+            "at": 1796716020000
+          }
+        ]
+      },
+      {
+        "id": 73362,
+        "lower": 2.3401333078533275,
+        "upper": 2.3401333078533275,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.3401333078533275,
+            "reason": "TP_ideal_barrier",
+            "at": 1796718060000
+          }
+        ]
+      },
+      {
+        "id": 73363,
+        "lower": -3.0954946586159506,
+        "upper": -2.5147004180213486,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.5147004180213486,
+            "reason": "SL_partial_possible",
+            "at": 1796719680000
+          },
+          {
+            "net": -3.0954946586159506,
+            "reason": "SL_observed_exit",
+            "at": 1796719706726
+          }
+        ]
+      },
+      {
+        "id": 73442,
+        "lower": -2.4547428160227653,
+        "upper": -2.4547428160227653,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.4547428160227653,
+            "reason": "SL_ideal_barrier",
+            "at": 1796720100000
+          }
+        ]
+      },
+      {
+        "id": 73451,
+        "lower": -4.182087378640775,
+        "upper": -4.182087378640775,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.182087378640775,
+            "reason": "SL_ideal_barrier",
+            "at": 1796720580000
+          }
+        ]
+      },
+      {
+        "id": 73564,
+        "lower": 2.430308820735734,
+        "upper": 3.555449775207409,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.430308820735734,
+            "reason": "TP_partial_possible",
+            "at": 1796727600000
+          },
+          {
+            "net": 3.555449775207409,
+            "reason": "TP_observed_exit",
+            "at": 1796727629911
+          }
+        ]
+      },
+      {
+        "id": 73568,
+        "lower": -2.487375612551538,
+        "upper": -2.487375612551538,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.487375612551538,
+            "reason": "SL_ideal_barrier",
+            "at": 1796732040000
+          }
+        ]
+      },
+      {
+        "id": 73572,
+        "lower": -3.56698536310753,
+        "upper": -2.7926402702195032,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.7926402702195032,
+            "reason": "SL_partial_possible",
+            "at": 1796732280000
+          },
+          {
+            "net": -3.56698536310753,
+            "reason": "SL_observed_exit",
+            "at": 1796732322825
+          }
+        ]
+      },
+      {
+        "id": 73597,
+        "lower": -2.309633989793036,
+        "upper": -2.309633989793036,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.309633989793036,
+            "reason": "SL_partial_possible",
+            "at": 1796732160000
+          },
+          {
+            "net": -2.309633989793036,
+            "reason": "SL_ideal_barrier",
+            "at": 1796732220000
+          }
+        ]
+      },
+      {
+        "id": 73642,
+        "lower": 6.112044599677579,
+        "upper": 6.112044599677579,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 6.112044599677579,
+            "reason": "TP_ideal_barrier",
+            "at": 1796733240000
+          }
+        ]
+      },
+      {
+        "id": 73633,
+        "lower": 2.400536235842018,
+        "upper": 2.400536235842018,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.400536235842018,
+            "reason": "TP_ideal_barrier",
+            "at": 1796732760000
+          }
+        ]
+      },
+      {
+        "id": 73625,
+        "lower": 2.739325827814496,
+        "upper": 2.739325827814496,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.739325827814496,
+            "reason": "TP_ideal_barrier",
+            "at": 1796733720000
+          }
+        ]
+      },
+      {
+        "id": 73636,
+        "lower": 3.4274728639019614,
+        "upper": 3.4274728639019614,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 3.4274728639019614,
+            "reason": "TP_ideal_barrier",
+            "at": 1796734500000
+          }
+        ]
+      },
+      {
+        "id": 73656,
+        "lower": -4.527319556298335,
+        "upper": -3.502008813250206,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.502008813250206,
+            "reason": "SL_partial_possible",
+            "at": 1796739900000
+          },
+          {
+            "net": -4.527319556298335,
+            "reason": "SL_observed_exit",
+            "at": 1796739924313
+          }
+        ]
+      },
+      {
+        "id": 73683,
+        "lower": -2.6516036034135713,
+        "upper": -2.6516036034135713,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.6516036034135713,
+            "reason": "SL_partial_possible",
+            "at": 1796740440000
+          },
+          {
+            "net": -2.6516036034135713,
+            "reason": "SL_ideal_barrier",
+            "at": 1796740560000
+          }
+        ]
+      },
+      {
+        "id": 73737,
+        "lower": -3.4032041244987328,
+        "upper": -2.6158229902615897,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.6158229902615897,
+            "reason": "SL_partial_possible",
+            "at": 1796741100000
+          },
+          {
+            "net": -3.4032041244987328,
+            "reason": "SL_observed_exit",
+            "at": 1796741135667
+          }
+        ]
+      },
+      {
+        "id": 73780,
+        "lower": -3.320053935614335,
+        "upper": -3.320053935614335,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.320053935614335,
+            "reason": "SL_partial_possible",
+            "at": 1796741400000
+          },
+          {
+            "net": -3.320053935614335,
+            "reason": "SL_ideal_barrier",
+            "at": 1796741580000
+          }
+        ]
+      },
+      {
+        "id": 73792,
+        "lower": 4.7062793764909605,
+        "upper": 6.7356378294854045,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 4.7062793764909605,
+            "reason": "TP_partial_possible",
+            "at": 1796750940000
+          },
+          {
+            "net": 6.7356378294854045,
+            "reason": "TP_observed_exit",
+            "at": 1796750972036
+          }
+        ]
+      },
+      {
+        "id": 73808,
+        "lower": -4.969935587761694,
+        "upper": -4.969935587761694,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.969935587761694,
+            "reason": "SL_ideal_barrier",
+            "at": 1796753160000
+          }
+        ]
+      },
+      {
+        "id": 74037,
+        "lower": -1.9893150794468712,
+        "upper": -1.9893150794468712,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -1.9893150794468712,
+            "reason": "SL_ideal_barrier",
+            "at": 1796770080000
+          }
+        ]
+      },
+      {
+        "id": 74050,
+        "lower": -2.2849904162103707,
+        "upper": -2.2849904162103707,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.2849904162103707,
+            "reason": "SL_ideal_barrier",
+            "at": 1796772240000
+          }
+        ]
+      },
+      {
+        "id": 74122,
+        "lower": 1.9427227964438045,
+        "upper": 1.9427227964438045,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 1.9427227964438045,
+            "reason": "TP_ideal_barrier",
+            "at": 1796775180000
+          }
+        ]
+      },
+      {
+        "id": 74131,
+        "lower": -2.304624195826138,
+        "upper": -2.304624195826138,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.304624195826138,
+            "reason": "SL_partial_possible",
+            "at": 1796778600000
+          },
+          {
+            "net": -2.304624195826138,
+            "reason": "SL_ideal_barrier",
+            "at": 1796778840000
+          }
+        ]
+      },
+      {
+        "id": 74220,
+        "lower": -2.8517016060649194,
+        "upper": -2.2060628741257204,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.2060628741257204,
+            "reason": "SL_partial_possible",
+            "at": 1796781660000
+          },
+          {
+            "net": -2.8517016060649194,
+            "reason": "SL_observed_exit",
+            "at": 1796781673995
+          }
+        ]
+      },
+      {
+        "id": 74325,
+        "lower": -2.405589492508377,
+        "upper": -2.405589492508377,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.405589492508377,
+            "reason": "SL_ideal_barrier",
+            "at": 1796785140000
+          }
+        ]
+      },
+      {
+        "id": 74342,
+        "lower": 2.5995247162866204,
+        "upper": 2.5995247162866204,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.5995247162866204,
+            "reason": "TP_ideal_barrier",
+            "at": 1796787540000
+          }
+        ]
+      },
+      {
+        "id": 74389,
+        "lower": 2.1832439228834057,
+        "upper": 2.1832439228834057,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.1832439228834057,
+            "reason": "TP_ideal_barrier",
+            "at": 1796800080000
+          }
+        ]
+      },
+      {
+        "id": 74434,
+        "lower": -1.8129444620594153,
+        "upper": -1.8129444620594153,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -1.8129444620594153,
+            "reason": "SL_ideal_barrier",
+            "at": 1796799660000
+          }
+        ]
+      },
+      {
+        "id": 74550,
+        "lower": -2.779389115510793,
+        "upper": -2.779389115510793,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.779389115510793,
+            "reason": "SL_ideal_barrier",
+            "at": 1796820420000
+          }
+        ]
+      },
+      {
+        "id": 74570,
+        "lower": -3.631771978021967,
+        "upper": -3.631771978021967,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.631771978021967,
+            "reason": "SL_ideal_barrier",
+            "at": 1796824800000
+          }
+        ]
+      },
+      {
+        "id": 74614,
+        "lower": -4.326692462987971,
+        "upper": -4.326692462987971,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -4.326692462987971,
+            "reason": "SL_ideal_barrier",
+            "at": 1796827920000
+          }
+        ]
+      },
+      {
+        "id": 74627,
+        "lower": -5.261882435269494,
+        "upper": -3.6879216235129126,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.6879216235129126,
+            "reason": "SL_partial_possible",
+            "at": 1796836800000
+          },
+          {
+            "net": -5.261882435269494,
+            "reason": "SL_observed_exit",
+            "at": 1796836829316
+          }
+        ]
+      },
+      {
+        "id": 74797,
+        "lower": 6.440037437454342,
+        "upper": 6.440037437454342,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 6.440037437454342,
+            "reason": "TP_ideal_barrier",
+            "at": 1796847540000
+          }
+        ]
+      },
+      {
+        "id": 74930,
+        "lower": -2.7563146657907613,
+        "upper": -2.7563146657907613,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.7563146657907613,
+            "reason": "SL_ideal_barrier",
+            "at": 1796867040000
+          }
+        ]
+      },
+      {
+        "id": 75044,
+        "lower": 2.7306655864389953,
+        "upper": 2.7306655864389953,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.7306655864389953,
+            "reason": "TP_ideal_barrier",
+            "at": 1796869020000
+          }
+        ]
+      },
+      {
+        "id": 75051,
+        "lower": 4.044367873078856,
+        "upper": 4.044367873078856,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 4.044367873078856,
+            "reason": "TP_ideal_barrier",
+            "at": 1796869020000
+          }
+        ]
+      },
+      {
+        "id": 75060,
+        "lower": 4.5657055873924355,
+        "upper": 4.5657055873924355,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 4.5657055873924355,
+            "reason": "TP_ideal_barrier",
+            "at": 1796874360000
+          }
+        ]
+      },
+      {
+        "id": 75061,
+        "lower": -2.579280948850925,
+        "upper": -2.579280948850925,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.579280948850925,
+            "reason": "SL_ideal_barrier",
+            "at": 1796876400000
+          }
+        ]
+      },
+      {
+        "id": 75082,
+        "lower": -2.3244242621620357,
+        "upper": -2.3244242621620357,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.3244242621620357,
+            "reason": "SL_ideal_barrier",
+            "at": 1796879400000
+          }
+        ]
+      },
+      {
+        "id": 75193,
+        "lower": -2.2252859224859622,
+        "upper": -2.2252859224859622,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.2252859224859622,
+            "reason": "SL_ideal_barrier",
+            "at": 1796887800000
+          }
+        ]
+      },
+      {
+        "id": 75200,
+        "lower": -3.1238979336255372,
+        "upper": -3.1238979336255372,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.1238979336255372,
+            "reason": "SL_ideal_barrier",
+            "at": 1796888640000
+          }
+        ]
+      },
+      {
+        "id": 75242,
+        "lower": -2.2850926598950365,
+        "upper": -2.2850926598950365,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.2850926598950365,
+            "reason": "SL_ideal_barrier",
+            "at": 1796891400000
+          }
+        ]
+      },
+      {
+        "id": 75568,
+        "lower": -3.941564442950664,
+        "upper": -3.941564442950664,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.941564442950664,
+            "reason": "SL_ideal_barrier",
+            "at": 1796916240000
+          }
+        ]
+      },
+      {
+        "id": 75627,
+        "lower": -3.215126165661037,
+        "upper": -3.215126165661037,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.215126165661037,
+            "reason": "SL_ideal_barrier",
+            "at": 1796946060000
+          }
+        ]
+      },
+      {
+        "id": 75711,
+        "lower": -2.5507187555872988,
+        "upper": -2.5507187555872988,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.5507187555872988,
+            "reason": "SL_partial_possible",
+            "at": 1796958420000
+          },
+          {
+            "net": -2.5507187555872988,
+            "reason": "SL_ideal_barrier",
+            "at": 1796958840000
+          }
+        ]
+      },
+      {
+        "id": 76033,
+        "lower": 2.3147067495536335,
+        "upper": 2.3147067495536335,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.3147067495536335,
+            "reason": "TP_ideal_barrier",
+            "at": 1796984940000
+          }
+        ]
+      },
+      {
+        "id": 76166,
+        "lower": 2.1466953422452444,
+        "upper": 2.1466953422452444,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 2.1466953422452444,
+            "reason": "TP_ideal_barrier",
+            "at": 1796998620000
+          }
+        ]
+      },
+      {
+        "id": 76253,
+        "lower": 5.153551313152627,
+        "upper": 5.153551313152627,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": 5.153551313152627,
+            "reason": "TP_ideal_barrier",
+            "at": 1797001920000
+          }
+        ]
+      },
+      {
+        "id": 76255,
+        "lower": -3.4431062626000553,
+        "upper": -3.4431062626000553,
+        "ambiguous": true,
+        "partial_bar": true,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.4431062626000553,
+            "reason": "SL_partial_possible",
+            "at": 1797002820000
+          },
+          {
+            "net": -3.4431062626000553,
+            "reason": "SL_ideal_barrier",
+            "at": 1797003120000
+          }
+        ]
+      },
+      {
+        "id": 76281,
+        "lower": -3.673593585429057,
+        "upper": -3.673593585429057,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -3.673593585429057,
+            "reason": "SL_ideal_barrier",
+            "at": 1797006240000
+          }
+        ]
+      },
+      {
+        "id": 76358,
+        "lower": -2.2162461692654047,
+        "upper": -2.2162461692654047,
+        "ambiguous": false,
+        "partial_bar": false,
+        "both_barriers_same_bar": false,
+        "censored_branch": false,
+        "outcomes": [
+          {
+            "net": -2.2162461692654047,
+            "reason": "SL_ideal_barrier",
+            "at": 1797018840000
+          }
+        ]
+      }
+    ]
+  }
+}

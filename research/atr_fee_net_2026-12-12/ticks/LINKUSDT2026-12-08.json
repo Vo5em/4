@@ -1,0 +1,38 @@
+{
+  "symbol": "LINKUSDT",
+  "day": "2026-12-08",
+  "url": "https://public.bybit.com/trading/LINKUSDT/LINKUSDT2026-12-08.csv.gz",
+  "available": true,
+  "filter_version": 3,
+  "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\LINKUSDT2026-12-08.csv.gz",
+  "bytes": 5472226,
+  "sha256_raw": "8d8cdc201306acc5fea3f23a68b6e5a3080cec73d6196d2feb462079e62665a9",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 144625,
+  "first_us": 1796688000431500,
+  "last_us": 1796774397508500,
+  "kept_rows": 26050,
+  "window_ms": [
+    [
+      1796688000000,
+      1796774400000
+    ],
+    [
+      1796692078518,
+      1796774400000
+    ],
+    [
+      1796706310244,
+      1796774400000
+    ],
+    [
+      1796732504621,
+      1796774400000
+    ],
+    [
+      1796771546559,
+      1796774400000
+    ]
+  ],
+  "npz_sha256": "41efd7d2af1d6a9186dbc05bbd77aeb9cfc4011467104eca6c3fc486c3e80c37"
+}

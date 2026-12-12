@@ -1,0 +1,38 @@
+{
+  "symbol": "OPUSDT",
+  "day": "2026-12-09",
+  "url": "https://public.bybit.com/trading/OPUSDT/OPUSDT2026-12-09.csv.gz",
+  "available": true,
+  "filter_version": 3,
+  "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\OPUSDT2026-12-09.csv.gz",
+  "bytes": 7028047,
+  "sha256_raw": "ad79d9549ec1f1fca69320a564aca04e1480182deb23000cccb3b76cf13f1adb",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 171545,
+  "first_us": 1796774400960000,
+  "last_us": 1796860781283000,
+  "kept_rows": 42779,
+  "window_ms": [
+    [
+      1796774400000,
+      1796860800000
+    ],
+    [
+      1796774400000,
+      1796860800000
+    ],
+    [
+      1796774400000,
+      1796860800000
+    ],
+    [
+      1796774400000,
+      1796860800000
+    ],
+    [
+      1796778634000,
+      1796860800000
+    ]
+  ],
+  "npz_sha256": "d3a7936989b4bace86d1ac946d7e2e0135121589a216ca6e8836bd3aa309f614"
+}

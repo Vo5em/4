@@ -25,6 +25,7 @@ from script.settings import PairSettings, TradingSettings
 from script.engine import TradingEngine, MARKET_PRICE_SOURCE
 from script.strategies import FalseBreakoutStrategy, StrategyContext
 from script.trade_levels import calculate_false_breakout_points, calculate_levels_from_entry
+from script.atr_exits import policy_levels, policy_bps
 from script.market_data import analyze_synced_orderbook
 from script.orderbook import LocalOrderBook
 from script.wall_tracker import WallTracker
@@ -239,14 +240,15 @@ class ATREngineTests(ATRHarness):
                 with self.subTest(symbol=symbol,side=side):
                     pending,scenario=self.pending(e,wall,symbol)
                     self.assertEqual(pending['strategy_metadata']['atr_geometry'],g.as_metadata())
-                    self.assertAlmostEqual(pending['take_profit_bps'],dict(g.applied_parameters)['false_breakout_take_profit_bps'])
+                    policy=pending['strategy_metadata']['scenario']['exit_policy']
+                    self.assertAlmostEqual(pending['take_profit_bps'],policy_bps(policy,pending['entry_price'])['take_profit_bps'])
                     self.assertEqual(pending['strategy_metadata']['scenario']['strategy_version'],'V1')
                     self.assertEqual(pending['stake_usdt'],30);self.assertEqual(pending['leverage'],25)
                     frozen=deepcopy(pending['strategy_metadata']['scenario']);Clock.fixed+=timedelta(seconds=300)
                     changed=self.geometry(symbol,4);self.publish(e,symbol,changed,side);wall={**wall,'atr_geometry_id':changed.snapshot_id}
                     self.tick(e,wall,frozen['point_2'],symbol);self.tick(e,wall,frozen['point_1'],symbol)
                     opened,=e.trade_manager.get_open_trades();self.assertEqual(opened['strategy_metadata']['atr_geometry'],g.as_metadata())
-                    expected=calculate_levels_from_entry(side=opened['side'],entry_price=opened['entry_fill_price'],tick_size=opened['tick_size'],take_profit_bps=opened['take_profit_bps'],stop_loss_bps=opened['stop_loss_bps'])
+                    expected=policy_levels(policy,side=opened['side'],entry_price=opened['entry_fill_price'],tick_size=opened['tick_size'])
                     self.assertEqual(opened['take_profit'],float(expected['take_profit']));self.assertEqual(opened['stop_loss'],float(expected['stop_loss']))
                     self.tick(e,wall,opened['take_profit'],symbol);self.assertEqual(opened['status'],'closed')
                     self.assertEqual(opened['strategy_metadata']['scenario']['atr_geometry'],g.as_metadata())
@@ -355,7 +357,8 @@ class ATRPostgreSQLTests(ATRHarness):
                             self.assertEqual(opened['strategy_metadata']['atr_geometry'],g.as_metadata())
                             await tick(r,w2,opened['take_profit'],s);closed=await read(p['signal_id'])
                             self.assertEqual(closed['status'],'closed');self.assertEqual(closed['strategy_metadata']['atr_geometry'],g.as_metadata())
-                            self.assertAlmostEqual(closed['take_profit_bps'],dict(g.applied_parameters)['false_breakout_take_profit_bps'])
+                            policy=closed['strategy_metadata']['scenario']['exit_policy']
+                            self.assertAlmostEqual(closed['take_profit_bps'],policy_bps(policy,closed['entry_fill_price'])['take_profit_bps'])
                 async with scoped.connect() as conn:
                     self.assertEqual(await conn.scalar(select(__import__('sqlalchemy').func.count()).select_from(VirtualTrade)),15)
                 print('ATR PostgreSQL evidence schema:',schema)

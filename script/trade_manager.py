@@ -7,6 +7,7 @@ from .settings import PairSettings, TradingSettings
 from .commission import LEGACY_SAVED_RATE, maker_maker_simulation
 from .false_breakout_timeout import p1_expiry_reason
 from .atr_geometry import validate_frozen_trade, restore_frozen_pending_bps, ATRGeometryError
+from .atr_exits import policy_levels, policy_bps
 from .trade_levels import (
     FALSE_BREAKOUT_PENDING_TIMEOUT_SECONDS, calculate_levels_from_entry,
 )
@@ -577,12 +578,17 @@ class TradeManager:
             if trade.get("strategy_id") == "false_breakout":
                 try:
                     validate_frozen_trade(trade)
-                    actual_levels = calculate_levels_from_entry(
-                        side=trade["side"], entry_price=numeric_price,
-                        tick_size=trade["tick_size"],
-                        take_profit_bps=trade["take_profit_bps"],
-                        stop_loss_bps=trade["stop_loss_bps"],
-                    )
+                    policy = ((trade.get('strategy_metadata') or {}).get('scenario') or {}).get('exit_policy')
+                    if policy is not None:
+                        actual_levels = policy_levels(policy, side=trade['side'],
+                            entry_price=numeric_price, tick_size=trade['tick_size'])
+                    else:
+                        actual_levels = calculate_levels_from_entry(
+                            side=trade["side"], entry_price=numeric_price,
+                            tick_size=trade["tick_size"],
+                            take_profit_bps=trade["take_profit_bps"],
+                            stop_loss_bps=trade["stop_loss_bps"],
+                        )
                 except (TypeError, ValueError, ArithmeticError):
                     trade.update(
                         status="cancelled", closed_at=datetime.now(timezone.utc),
@@ -610,6 +616,9 @@ class TradeManager:
             # A Last Price trigger is only a virtual fill assumption. This
             # model intentionally applies the configured Maker rate on both sides.
             trade["entry_fill_price"] = numeric_price
+            policy = ((trade.get('strategy_metadata') or {}).get('scenario') or {}).get('exit_policy')
+            if policy is not None:
+                trade.update(policy_bps(policy, numeric_price))
             trade["entry_fee"] = entry_fee
             trade["entry_fee_usdt"] = entry_fee
             self.balance_usdt -= entry_fee

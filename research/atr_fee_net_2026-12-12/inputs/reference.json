@@ -1,0 +1,235 @@
+{
+  "version": "FB_ATR_B_20261130_MSK_V1",
+  "reference_start_utc": "2026-11-29T21:00:00+00:00",
+  "reference_end_utc": "2026-11-30T21:00:00+00:00",
+  "atr_period": 14,
+  "timeframe": "5m",
+  "smoothing": "Wilder_RMA",
+  "pairs": {
+    "1000PEPEUSDT": {
+      "reference_atr_bps": 41.46348464342741,
+      "original": {
+        "max_wall_distance_bps": 50.0,
+        "false_breakout_point_1_offset_bps": 25.0,
+        "false_breakout_point_2_distance_bps": 50.0,
+        "max_wall_level_distance_bps": 13.0,
+        "historical_level_pctbound": 0.002,
+        "historical_level_touch_zone_bps": 10.0,
+        "historical_level_touch_reset_bps": 30.0,
+        "historical_level_break_confirm_bps": 20.0,
+        "false_breakout_take_profit_bps": 120.0,
+        "false_breakout_stop_loss_bps": 60.0
+      }
+    },
+    "ADAUSDT": {
+      "reference_atr_bps": 30.043225208430467,
+      "original": {
+        "max_wall_distance_bps": 40.0,
+        "false_breakout_point_1_offset_bps": 14.0,
+        "false_breakout_point_2_distance_bps": 28.0,
+        "max_wall_level_distance_bps": 13.0,
+        "historical_level_pctbound": 0.002,
+        "historical_level_touch_zone_bps": 10.0,
+        "historical_level_touch_reset_bps": 30.0,
+        "historical_level_break_confirm_bps": 20.0,
+        "false_breakout_take_profit_bps": 70.0,
+        "false_breakout_stop_loss_bps": 35.0
+      }
+    },
+    "APTUSDT": {
+      "reference_atr_bps": 34.26435978672055,
+      "original": {
+        "max_wall_distance_bps": 45.0,
+        "false_breakout_point_1_offset_bps": 25.0,
+        "false_breakout_point_2_distance_bps": 45.0,
+        "max_wall_level_distance_bps": 13.0,
+        "historical_level_pctbound": 0.002,
+        "historical_level_touch_zone_bps": 10.0,
+        "historical_level_touch_reset_bps": 30.0,
+        "historical_level_break_confirm_bps": 20.0,
+        "false_breakout_take_profit_bps": 90.0,
+        "false_breakout_stop_loss_bps": 45.0
+      }
+    },
+    "ARBUSDT": {
+      "reference_atr_bps": 37.907808584995735,
+      "original": {
+        "max_wall_distance_bps": 45.0,
+        "false_breakout_point_1_offset_bps": 22.0,
+        "false_breakout_point_2_distance_bps": 42.0,
+        "max_wall_level_distance_bps": 13.0,
+        "historical_level_pctbound": 0.002,
+        "historical_level_touch_zone_bps": 10.0,
+        "historical_level_touch_reset_bps": 30.0,
+        "historical_level_break_confirm_bps": 20.0,
+        "false_breakout_take_profit_bps": 85.0,
+        "false_breakout_stop_loss_bps": 42.0
+      }
+    },
+    "AVAXUSDT": {
+      "reference_atr_bps": 29.824864269087048,
+      "original": {
+        "max_wall_distance_bps": 40.0,
+        "false_breakout_point_1_offset_bps": 20.0,
+        "false_breakout_point_2_distance_bps": 40.0,
+        "max_wall_level_distance_bps": 13.0,
+        "historical_level_pctbound": 0.002,
+        "historical_level_touch_zone_bps": 10.0,
+        "historical_level_touch_reset_bps": 30.0,
+        "historical_level_break_confirm_bps": 20.0,
+        "false_breakout_take_profit_bps": 80.0,
+        "false_breakout_stop_loss_bps": 40.0
+      }
+    },
+    "BTCUSDT": {
+      "reference_atr_bps": 25.352945847228398,
+      "original": {
+        "max_wall_distance_bps": 35.0,
+        "false_breakout_point_1_offset_bps": 12.0,
+        "false_breakout_point_2_distance_bps": 25.0,
+        "max_wall_level_distance_bps": 13.0,
+        "historical_level_pctbound": 0.002,
+        "historical_level_touch_zone_bps": 10.0,
+        "historical_level_touch_reset_bps": 30.0,
+        "historical_level_break_confirm_bps": 20.0,
+        "false_breakout_take_profit_bps": 50.0,
+        "false_breakout_stop_loss_bps": 30.0
+      }
+    },
+    "DOGEUSDT": {
+      "reference_atr_bps": 29.71358024624942,
+      "original": {
+        "max_wall_distance_bps": 45.0,
+        "false_breakout_point_1_offset_bps": 25.0,
+        "false_breakout_point_2_distance_bps": 50.0,
+        "max_wall_level_distance_bps": 13.0,
+        "historical_level_pctbound": 0.002,
+        "historical_level_touch_zone_bps": 10.0,
+        "historical_level_touch_reset_bps": 30.0,
+        "historical_level_break_confirm_bps": 20.0,
+        "false_breakout_take_profit_bps": 100.0,
+        "false_breakout_stop_loss_bps": 50.0
+      }
+    },
+    "DOTUSDT": {
+      "reference_atr_bps": 32.13524501780113,
+      "original": {
+        "max_wall_distance_bps": 40.0,
+        "false_breakout_point_1_offset_bps": 18.0,
+        "false_breakout_point_2_distance_bps": 35.0,
+        "max_wall_level_distance_bps": 13.0,
+        "historical_level_pctbound": 0.002,
+        "historical_level_touch_zone_bps": 10.0,
+        "historical_level_touch_reset_bps": 30.0,
+        "historical_level_break_confirm_bps": 20.0,
+        "false_breakout_take_profit_bps": 75.0,
+        "false_breakout_stop_loss_bps": 40.0
+      }
+    },
+    "LINKUSDT": {
+      "reference_atr_bps": 28.769366638975377,
+      "original": {
+        "max_wall_distance_bps": 35.0,
+        "false_breakout_point_1_offset_bps": 16.0,
+        "false_breakout_point_2_distance_bps": 32.0,
+        "max_wall_level_distance_bps": 13.0,
+        "historical_level_pctbound": 0.002,
+        "historical_level_touch_zone_bps": 10.0,
+        "historical_level_touch_reset_bps": 30.0,
+        "historical_level_break_confirm_bps": 20.0,
+        "false_breakout_take_profit_bps": 70.0,
+        "false_breakout_stop_loss_bps": 36.0
+      }
+    },
+    "LTCUSDT": {
+      "reference_atr_bps": 28.106282229115266,
+      "original": {
+        "max_wall_distance_bps": 35.0,
+        "false_breakout_point_1_offset_bps": 16.0,
+        "false_breakout_point_2_distance_bps": 32.0,
+        "max_wall_level_distance_bps": 13.0,
+        "historical_level_pctbound": 0.002,
+        "historical_level_touch_zone_bps": 10.0,
+        "historical_level_touch_reset_bps": 30.0,
+        "historical_level_break_confirm_bps": 20.0,
+        "false_breakout_take_profit_bps": 65.0,
+        "false_breakout_stop_loss_bps": 34.0
+      }
+    },
+    "NEARUSDT": {
+      "reference_atr_bps": 44.50360393135098,
+      "original": {
+        "max_wall_distance_bps": 40.0,
+        "false_breakout_point_1_offset_bps": 20.0,
+        "false_breakout_point_2_distance_bps": 40.0,
+        "max_wall_level_distance_bps": 13.0,
+        "historical_level_pctbound": 0.002,
+        "historical_level_touch_zone_bps": 10.0,
+        "historical_level_touch_reset_bps": 30.0,
+        "historical_level_break_confirm_bps": 20.0,
+        "false_breakout_take_profit_bps": 80.0,
+        "false_breakout_stop_loss_bps": 40.0
+      }
+    },
+    "OPUSDT": {
+      "reference_atr_bps": 38.129112157999145,
+      "original": {
+        "max_wall_distance_bps": 45.0,
+        "false_breakout_point_1_offset_bps": 22.0,
+        "false_breakout_point_2_distance_bps": 42.0,
+        "max_wall_level_distance_bps": 13.0,
+        "historical_level_pctbound": 0.002,
+        "historical_level_touch_zone_bps": 10.0,
+        "historical_level_touch_reset_bps": 30.0,
+        "historical_level_break_confirm_bps": 20.0,
+        "false_breakout_take_profit_bps": 85.0,
+        "false_breakout_stop_loss_bps": 43.0
+      }
+    },
+    "SOLUSDT": {
+      "reference_atr_bps": 28.41613209031405,
+      "original": {
+        "max_wall_distance_bps": 35.0,
+        "false_breakout_point_1_offset_bps": 18.0,
+        "false_breakout_point_2_distance_bps": 35.0,
+        "max_wall_level_distance_bps": 13.0,
+        "historical_level_pctbound": 0.002,
+        "historical_level_touch_zone_bps": 10.0,
+        "historical_level_touch_reset_bps": 30.0,
+        "historical_level_break_confirm_bps": 20.0,
+        "false_breakout_take_profit_bps": 75.0,
+        "false_breakout_stop_loss_bps": 40.0
+      }
+    },
+    "SUIUSDT": {
+      "reference_atr_bps": 30.490011135389956,
+      "original": {
+        "max_wall_distance_bps": 45.0,
+        "false_breakout_point_1_offset_bps": 24.0,
+        "false_breakout_point_2_distance_bps": 48.0,
+        "max_wall_level_distance_bps": 13.0,
+        "historical_level_pctbound": 0.002,
+        "historical_level_touch_zone_bps": 10.0,
+        "historical_level_touch_reset_bps": 30.0,
+        "historical_level_break_confirm_bps": 20.0,
+        "false_breakout_take_profit_bps": 95.0,
+        "false_breakout_stop_loss_bps": 48.0
+      }
+    },
+    "XRPUSDT": {
+      "reference_atr_bps": 27.599417387615198,
+      "original": {
+        "max_wall_distance_bps": 35.0,
+        "false_breakout_point_1_offset_bps": 15.0,
+        "false_breakout_point_2_distance_bps": 30.0,
+        "max_wall_level_distance_bps": 13.0,
+        "historical_level_pctbound": 0.002,
+        "historical_level_touch_zone_bps": 10.0,
+        "historical_level_touch_reset_bps": 30.0,
+        "historical_level_break_confirm_bps": 20.0,
+        "false_breakout_take_profit_bps": 65.0,
+        "false_breakout_stop_loss_bps": 34.0
+      }
+    }
+  }
+}

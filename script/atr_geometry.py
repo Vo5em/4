@@ -11,6 +11,7 @@ from math import isclose, isfinite
 from pathlib import Path
 from types import MappingProxyType
 from functools import cached_property, lru_cache
+from .atr_exits import scenario_policy, policy_bps
 
 BAR_MS = 300_000
 MIN_HISTORY = 250  # RMA seed error decays for >230 updates before use.
@@ -22,6 +23,13 @@ REFERENCE_PAIRS = MappingProxyType(REFERENCE['pairs'])
 
 class ATRGeometryError(ValueError):
     pass
+
+
+def _saved_exit_policy(metadata, geometry):
+    try:
+        return scenario_policy(metadata.get('scenario') or {}, geometry)
+    except (KeyError, TypeError, ValueError, ArithmeticError) as error:
+        raise ATRGeometryError(str(error)) from error
 
 
 def _time(value):
@@ -161,6 +169,9 @@ def validate_frozen_trade(trade):
     scenario = metadata.get('scenario') or {}
     frozen = scenario.get('atr_geometry')
     top = metadata.get('atr_geometry')
+    if scenario.get('exit_policy') is not None:
+        if frozen is None:
+            raise ATRGeometryError('Trade lost its frozen ATR provenance')
     if frozen is None and top is None:
         return  # Pre-ATR records remain pre-ATR; never invent their snapshot.
     if frozen is None or top != frozen:
@@ -169,8 +180,12 @@ def validate_frozen_trade(trade):
     if geometry.symbol != str(trade['symbol']).upper():
         raise ATRGeometryError('Frozen trade symbol mismatch')
     applied = dict(geometry.applied_parameters)
+    policy = _saved_exit_policy(metadata, geometry)
+    anchor = trade.get('entry_fill_price') if trade.get('status') in {'open', 'closed'} else None
+    expected = (policy_bps(policy, anchor or trade['entry_price']) if policy is not None else
+                {key: applied['false_breakout_'+key] for key in ('take_profit_bps', 'stop_loss_bps')})
     for field in ('take_profit_bps', 'stop_loss_bps'):
-        if not isclose(_positive(trade[field]), applied['false_breakout_'+field], rel_tol=1e-12):
+        if not isclose(_positive(trade[field]), expected[field], rel_tol=1e-12):
             raise ATRGeometryError('Trade levels disagree with frozen ATR')
 
 
@@ -192,9 +207,12 @@ def restore_frozen_pending_bps(trade):
     if geometry.symbol != str(trade['symbol']).upper():
         raise ATRGeometryError('Frozen pending symbol mismatch')
     applied = dict(geometry.applied_parameters)
+    policy = _saved_exit_policy(metadata, geometry)
+    expected = (policy_bps(policy, trade['entry_price']) if policy is not None else
+                {key: applied['false_breakout_'+key] for key in ('take_profit_bps', 'stop_loss_bps')})
     restored = {}
     for field in ('take_profit_bps', 'stop_loss_bps'):
-        exact = applied['false_breakout_'+field]
+        exact = expected[field]
         if not isclose(_positive(trade[field]), exact, rel_tol=1e-14, abs_tol=5.01e-9):
             raise ATRGeometryError('Saved bps differ by more than SQL rounding')
         restored[field] = exact

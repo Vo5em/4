@@ -1,0 +1,1313 @@
+{
+  "snapshot": {
+    "database": "cryptobase",
+    "snapshot_at": "2026-12-09 01:44:48.108501+00:00",
+    "read_only": "on",
+    "server_version": "16.16 (Ubuntu 16.16-0ubuntu0.24.04.1)",
+    "server_address": "127.0.0.1/32",
+    "postgres_started": "2026-12-08 06:16:24.856789+00:00"
+  },
+  "git_head": "240d954d1ba1efa594909e43610ec4c687d9b801",
+  "source_differences": [],
+  "service": "MainPID=271492\nExecMainStartTimestamp=Tue 2026-12-08 06:17:20 UTC\nWorkingDirectory=/root/4\nActiveState=active\n",
+  "post_reset_start_utc": "2026-12-07T21:18:23.826457+00:00",
+  "first_post_ATR_file_restart_utc": "2026-12-07T19:08:54.423634+00:00",
+  "performance": {
+    "n": 37,
+    "wins": 15,
+    "losses": 22,
+    "win_rate": 0.40540540540540543,
+    "win_rate_wilson_95": [
+      0.26346295839940137,
+      0.565143168686707
+    ],
+    "net": -12.253679009999999,
+    "gross": 7.7319279100000005,
+    "fees": 19.985606920000002,
+    "PF": 0.8494761140314584,
+    "mean_win": 4.610212995333333,
+    "mean_loss": -3.700312451818182,
+    "mean_net": -0.33118051378378377,
+    "closed_equity_drawdown": 26.040333009999998,
+    "first_entry": "2026-12-07 23:02:35.101698+00:00",
+    "last_exit": "2026-12-09 01:22:17.085915+00:00"
+  },
+  "previous_fixed": {
+    "n": 109,
+    "wins": 35,
+    "losses": 74,
+    "win_rate": 0.3211009174311927,
+    "win_rate_wilson_95": [
+      0.24082843883410393,
+      0.4135543419843177
+    ],
+    "net": -115.02131047,
+    "gross": -56.14263777,
+    "fees": 58.87867276,
+    "PF": 0.5717295784132977,
+    "mean_win": 4.387153672,
+    "mean_loss": -3.629347148513513,
+    "mean_net": -1.0552413804587155,
+    "closed_equity_drawdown": 126.85978075,
+    "first_entry": "2026-12-05T15:16:40.277004+00:00",
+    "last_exit": "2026-12-06T12:10:03.537734+00:00"
+  },
+  "null_counts": {},
+  "excluded": [
+    {
+      "id": 74129,
+      "status": "cancelled",
+      "has_atr": true,
+      "reason": "P1_TO_ENTRY_TIMEOUT"
+    },
+    {
+      "id": 74130,
+      "status": "cancelled",
+      "has_atr": true,
+      "reason": "P1_TO_ENTRY_TIMEOUT"
+    },
+    {
+      "id": 74132,
+      "status": "cancelled",
+      "has_atr": true,
+      "reason": "P1_TO_ENTRY_TIMEOUT"
+    }
+  ],
+  "checks": 1369,
+  "failed_checks": [],
+  "reference_checks": [
+    {
+      "symbol": "1000PEPEUSDT",
+      "n": 288,
+      "stored": 41.46348464342741,
+      "recomputed": 41.46348464342741,
+      "relative_error": 0.0
+    },
+    {
+      "symbol": "ADAUSDT",
+      "n": 288,
+      "stored": 30.043225208430467,
+      "recomputed": 30.043225208430467,
+      "relative_error": 0.0
+    },
+    {
+      "symbol": "APTUSDT",
+      "n": 288,
+      "stored": 34.26435978672055,
+      "recomputed": 34.26435978672055,
+      "relative_error": 0.0
+    },
+    {
+      "symbol": "ARBUSDT",
+      "n": 288,
+      "stored": 37.907808584995735,
+      "recomputed": 37.907808584995735,
+      "relative_error": 0.0
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "n": 288,
+      "stored": 29.824864269087048,
+      "recomputed": 29.824864269087048,
+      "relative_error": 0.0
+    },
+    {
+      "symbol": "BTCUSDT",
+      "n": 288,
+      "stored": 25.352945847228398,
+      "recomputed": 25.352945847228398,
+      "relative_error": 0.0
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "n": 288,
+      "stored": 29.71358024624942,
+      "recomputed": 29.71358024624942,
+      "relative_error": 0.0
+    },
+    {
+      "symbol": "DOTUSDT",
+      "n": 288,
+      "stored": 32.13524501780113,
+      "recomputed": 32.13524501780113,
+      "relative_error": 0.0
+    },
+    {
+      "symbol": "LINKUSDT",
+      "n": 288,
+      "stored": 28.769366638975377,
+      "recomputed": 28.769366638975377,
+      "relative_error": 0.0
+    },
+    {
+      "symbol": "LTCUSDT",
+      "n": 288,
+      "stored": 28.106282229115266,
+      "recomputed": 28.106282229115266,
+      "relative_error": 0.0
+    },
+    {
+      "symbol": "NEARUSDT",
+      "n": 288,
+      "stored": 44.50360393135098,
+      "recomputed": 44.50360393135098,
+      "relative_error": 0.0
+    },
+    {
+      "symbol": "OPUSDT",
+      "n": 288,
+      "stored": 38.129112157999145,
+      "recomputed": 38.129112157999145,
+      "relative_error": 0.0
+    },
+    {
+      "symbol": "SOLUSDT",
+      "n": 288,
+      "stored": 28.41613209031405,
+      "recomputed": 28.41613209031405,
+      "relative_error": 0.0
+    },
+    {
+      "symbol": "SUIUSDT",
+      "n": 288,
+      "stored": 30.490011135389956,
+      "recomputed": 30.490011135389956,
+      "relative_error": 0.0
+    },
+    {
+      "symbol": "XRPUSDT",
+      "n": 288,
+      "stored": 27.599417387615198,
+      "recomputed": 27.599417387615198,
+      "relative_error": 0.0
+    }
+  ],
+  "pairs": [
+    {
+      "symbol": "1000PEPEUSDT",
+      "n": 3,
+      "wins": 1,
+      "losses": 2,
+      "win_rate": 0.3333333333333333,
+      "win_rate_wilson_95": [
+        0.0614903152761605,
+        0.7923450448735121
+      ],
+      "net": -4.050266369999999,
+      "gross": -2.4293917900000004,
+      "fees": 1.6208745800000002,
+      "PF": 0.6728289273249839,
+      "mean_win": 8.3293928,
+      "mean_loss": -6.189829585,
+      "mean_net": -1.3500887899999998,
+      "closed_equity_drawdown": 6.98354267,
+      "first_entry": "2026-12-08 08:58:47.424784+00:00",
+      "last_exit": "2026-12-08 18:11:32.867567+00:00",
+      "median_scale": 1.0400541341790006,
+      "median_TP": 124.80649610148008,
+      "median_SL": 62.40324805074004,
+      "median_MFE_TP": 0.4137931034482766,
+      "median_MAE_SL": 0.999999999999984
+    },
+    {
+      "symbol": "ADAUSDT",
+      "n": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "win_rate_wilson_95": null,
+      "net": 0,
+      "gross": 0,
+      "fees": 0,
+      "PF": null,
+      "mean_win": null,
+      "mean_loss": null,
+      "mean_net": null,
+      "closed_equity_drawdown": 0,
+      "first_entry": null,
+      "last_exit": null,
+      "median_scale": null,
+      "median_TP": null,
+      "median_SL": null,
+      "median_MFE_TP": null,
+      "median_MAE_SL": null
+    },
+    {
+      "symbol": "APTUSDT",
+      "n": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "win_rate_wilson_95": null,
+      "net": 0,
+      "gross": 0,
+      "fees": 0,
+      "PF": null,
+      "mean_win": null,
+      "mean_loss": null,
+      "mean_net": null,
+      "closed_equity_drawdown": 0,
+      "first_entry": null,
+      "last_exit": null,
+      "median_scale": null,
+      "median_TP": null,
+      "median_SL": null,
+      "median_MFE_TP": null,
+      "median_MAE_SL": null
+    },
+    {
+      "symbol": "ARBUSDT",
+      "n": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_rate": 0.25,
+      "win_rate_wilson_95": [
+        0.045586062644636216,
+        0.6993639475573634
+      ],
+      "net": -4.49410247,
+      "gross": -2.33532401,
+      "fees": 2.15877847,
+      "PF": 0.5658310465771494,
+      "mean_win": 5.85694275,
+      "mean_loss": -3.4503484066666665,
+      "mean_net": -1.1235256175,
+      "closed_equity_drawdown": 6.97018948,
+      "first_entry": "2026-12-08 02:20:08.134459+00:00",
+      "last_exit": "2026-12-08 14:45:35.667858+00:00",
+      "median_scale": 0.9095368644925685,
+      "median_TP": 77.31063348186832,
+      "median_SL": 38.20054830868788,
+      "median_MFE_TP": 0.053552330022914076,
+      "median_MAE_SL": 1.011904761904779
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "n": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "win_rate_wilson_95": null,
+      "net": 0,
+      "gross": 0,
+      "fees": 0,
+      "PF": null,
+      "mean_win": null,
+      "mean_loss": null,
+      "mean_net": null,
+      "closed_equity_drawdown": 0,
+      "first_entry": null,
+      "last_exit": null,
+      "median_scale": null,
+      "median_TP": null,
+      "median_SL": null,
+      "median_MFE_TP": null,
+      "median_MAE_SL": null
+    },
+    {
+      "symbol": "BTCUSDT",
+      "n": 15,
+      "wins": 8,
+      "losses": 7,
+      "win_rate": 0.5333333333333333,
+      "win_rate_wilson_95": [
+        0.3011663015105079,
+        0.7519077474025355
+      ],
+      "net": 4.69414323,
+      "gross": 12.79767505,
+      "fees": 8.10353183,
+      "PF": 1.1930557962510333,
+      "mean_win": 3.62613742875,
+      "mean_loss": -3.4735651714285716,
+      "mean_net": 0.312942882,
+      "closed_equity_drawdown": 7.82306649,
+      "first_entry": "2026-12-07 23:53:58.094514+00:00",
+      "last_exit": "2026-12-09 00:41:57.023497+00:00",
+      "median_scale": 1.0561041474533446,
+      "median_TP": 52.805207372667226,
+      "median_SL": 31.683124423600336,
+      "median_MFE_TP": 1.0011691348402103,
+      "median_MAE_SL": 0.7214052287581962
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "n": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "win_rate_wilson_95": null,
+      "net": 0,
+      "gross": 0,
+      "fees": 0,
+      "PF": null,
+      "mean_win": null,
+      "mean_loss": null,
+      "mean_net": null,
+      "closed_equity_drawdown": 0,
+      "first_entry": null,
+      "last_exit": null,
+      "median_scale": null,
+      "median_TP": null,
+      "median_SL": null,
+      "median_MFE_TP": null,
+      "median_MAE_SL": null
+    },
+    {
+      "symbol": "DOTUSDT",
+      "n": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "win_rate_wilson_95": null,
+      "net": 0,
+      "gross": 0,
+      "fees": 0,
+      "PF": null,
+      "mean_win": null,
+      "mean_loss": null,
+      "mean_net": null,
+      "closed_equity_drawdown": 0,
+      "first_entry": null,
+      "last_exit": null,
+      "median_scale": null,
+      "median_TP": null,
+      "median_SL": null,
+      "median_MFE_TP": null,
+      "median_MAE_SL": null
+    },
+    {
+      "symbol": "LINKUSDT",
+      "n": 5,
+      "wins": 2,
+      "losses": 3,
+      "win_rate": 0.4,
+      "win_rate_wilson_95": [
+        0.1176182311592533,
+        0.769280067791163
+      ],
+      "net": -1.93382377,
+      "gross": 0.7652646499999998,
+      "fees": 2.69908841,
+      "PF": 0.7976300393389788,
+      "mean_win": 3.81102987,
+      "mean_loss": -3.1852945033333335,
+      "mean_net": -0.386764754,
+      "closed_equity_drawdown": 6.55236763,
+      "first_entry": "2026-12-07 23:04:10.439352+00:00",
+      "last_exit": "2026-12-08 23:26:01.423760+00:00",
+      "median_scale": 0.8413887215060285,
+      "median_TP": 58.897210505421995,
+      "median_SL": 30.289993974217026,
+      "median_MFE_TP": 0.5686274509804021,
+      "median_MAE_SL": 0.9999999999999932
+    },
+    {
+      "symbol": "LTCUSDT",
+      "n": 1,
+      "wins": 1,
+      "losses": 0,
+      "win_rate": 1.0,
+      "win_rate_wilson_95": [
+        0.20654329147389294,
+        1
+      ],
+      "net": 5.30680212,
+      "gross": 5.84469802,
+      "fees": 0.53789591,
+      "PF": null,
+      "mean_win": 5.30680212,
+      "mean_loss": null,
+      "mean_net": 5.30680212,
+      "closed_equity_drawdown": 0,
+      "first_entry": "2026-12-08 12:23:25.960160+00:00",
+      "last_exit": "2026-12-08 12:56:14.766782+00:00",
+      "median_scale": 1.0421531510918889,
+      "median_TP": 67.73995482097278,
+      "median_SL": 35.43320713712422,
+      "median_MFE_TP": 1.1200000000000112,
+      "median_MAE_SL": 0.15384615384617464
+    },
+    {
+      "symbol": "NEARUSDT",
+      "n": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_rate": 0.5,
+      "win_rate_wilson_95": [
+        0.09452865480086614,
+        0.9054713451991339
+      ],
+      "net": 3.151405349999999,
+      "gross": 4.23547644,
+      "fees": 1.0840710900000001,
+      "PF": 1.7728166816295317,
+      "mean_win": 7.2292228,
+      "mean_loss": -4.07781745,
+      "mean_net": 1.5757026749999996,
+      "closed_equity_drawdown": 4.07781745,
+      "first_entry": "2026-12-08 01:04:56.970382+00:00",
+      "last_exit": "2026-12-08 06:20:16.171029+00:00",
+      "median_scale": 1.2247538239082436,
+      "median_TP": 97.98030591265947,
+      "median_SL": 48.99015295632974,
+      "median_MFE_TP": 0.499999999999995,
+      "median_MAE_SL": 0.766666666666673
+    },
+    {
+      "symbol": "OPUSDT",
+      "n": 5,
+      "wins": 0,
+      "losses": 5,
+      "win_rate": 0.0,
+      "win_rate_wilson_95": [
+        0,
+        0.43449149475208104
+      ],
+      "net": -16.39652975,
+      "gross": -13.69608097,
+      "fees": 2.70044877,
+      "PF": 0.0,
+      "mean_win": null,
+      "mean_loss": -3.27930595,
+      "mean_net": -3.27930595,
+      "closed_equity_drawdown": 16.39652975,
+      "first_entry": "2026-12-08 05:05:11.830307+00:00",
+      "last_exit": "2026-12-09 01:22:17.085915+00:00",
+      "median_scale": 0.7664026564517712,
+      "median_TP": 65.14422579840056,
+      "median_SL": 32.955314227426165,
+      "median_MFE_TP": 0.16666666666666732,
+      "median_MAE_SL": 1.000000000000026
+    },
+    {
+      "symbol": "SOLUSDT",
+      "n": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_rate": 0.5,
+      "win_rate_wilson_95": [
+        0.09452865480086614,
+        0.9054713451991339
+      ],
+      "net": 1.4686926499999995,
+      "gross": 2.5496105200000003,
+      "fees": 1.08091786,
+      "PF": 1.3391130309402486,
+      "mean_win": 5.79967529,
+      "mean_loss": -4.33098264,
+      "mean_net": 0.7343463249999997,
+      "closed_equity_drawdown": 4.33098264,
+      "first_entry": "2026-12-07 23:02:35.101698+00:00",
+      "last_exit": "2026-12-08 14:58:43.009359+00:00",
+      "median_scale": 1.161284870049995,
+      "median_TP": 87.09636525374961,
+      "median_SL": 46.4513948019998,
+      "median_MFE_TP": 0.5738404452690263,
+      "median_MAE_SL": 0.5769230769230741
+    },
+    {
+      "symbol": "SUIUSDT",
+      "n": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "win_rate_wilson_95": null,
+      "net": 0,
+      "gross": 0,
+      "fees": 0,
+      "PF": null,
+      "mean_win": null,
+      "mean_loss": null,
+      "mean_net": null,
+      "closed_equity_drawdown": 0,
+      "first_entry": null,
+      "last_exit": null,
+      "median_scale": null,
+      "median_TP": null,
+      "median_SL": null,
+      "median_MFE_TP": null,
+      "median_MAE_SL": null
+    },
+    {
+      "symbol": "XRPUSDT",
+      "n": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null,
+      "win_rate_wilson_95": null,
+      "net": 0,
+      "gross": 0,
+      "fees": 0,
+      "PF": null,
+      "mean_win": null,
+      "mean_loss": null,
+      "mean_net": null,
+      "closed_equity_drawdown": 0,
+      "first_entry": null,
+      "last_exit": null,
+      "median_scale": null,
+      "median_TP": null,
+      "median_SL": null,
+      "median_MFE_TP": null,
+      "median_MAE_SL": null
+    }
+  ],
+  "losers": {
+    "n": 22,
+    "threshold_counts": {
+      "0.25": 11,
+      "0.5": 3,
+      "0.75": 0,
+      "0.9": 0,
+      "0.95": 0
+    },
+    "never_observed_net_positive": 7,
+    "observed_net_positive": 15,
+    "near90_then_SL": 0,
+    "near95_then_SL": 0
+  },
+  "bootstrap_iid_mean_95_exploratory": [
+    -1.6991689586013512,
+    1.1035813303851347
+  ],
+  "groups": {
+    "scale": [
+      {
+        "group": 1,
+        "edges": [
+          0.9037156925774043,
+          1.0783115530905791
+        ],
+        "min": 0.6921632128599807,
+        "max": 0.9037156925774043,
+        "stats": {
+          "n": 13,
+          "wins": 5,
+          "losses": 8,
+          "win_rate": 0.38461538461538464,
+          "win_rate_wilson_95": [
+            0.17709446581236818,
+            0.6447751902773146
+          ],
+          "net": -8.880885329999998,
+          "gross": -1.8576727099999997,
+          "fees": 7.023212630000001,
+          "PF": 0.6436228394805618,
+          "mean_win": 3.2078041280000003,
+          "mean_loss": -3.11498824625,
+          "mean_net": -0.6831450253846152,
+          "closed_equity_drawdown": 15.42006997,
+          "first_entry": "2026-12-07 23:04:10.439352+00:00",
+          "last_exit": "2026-12-09 01:22:17.085915+00:00"
+        },
+        "median_mfe_tp": 0.2820512820512779,
+        "median_mfe_ATR": 0.6241297664969065,
+        "TP_exits": 5
+      },
+      {
+        "group": 2,
+        "edges": [
+          0.9037156925774043,
+          1.0783115530905791
+        ],
+        "min": 0.9293292954825519,
+        "max": 1.0783115530905791,
+        "stats": {
+          "n": 12,
+          "wins": 7,
+          "losses": 5,
+          "win_rate": 0.5833333333333334,
+          "win_rate_wilson_95": [
+            0.3195073356553728,
+            0.8067425380947535
+          ],
+          "net": 15.140960230000001,
+          "gross": 21.61414875,
+          "fees": 6.47318851,
+          "PF": 1.8315244035611253,
+          "mean_win": 4.764234052857143,
+          "mean_loss": -3.641735628,
+          "mean_net": 1.2617466858333335,
+          "closed_equity_drawdown": 8.309252129999999,
+          "first_entry": "2026-12-08 01:08:00.518227+00:00",
+          "last_exit": "2026-12-08 13:15:19.925483+00:00"
+        },
+        "median_mfe_tp": 1.0005845674201055,
+        "median_mfe_ATR": 1.8629181986990486,
+        "TP_exits": 7
+      },
+      {
+        "group": 3,
+        "edges": [
+          0.9037156925774043,
+          1.0783115530905791
+        ],
+        "min": 1.0949059196083473,
+        "max": 1.8657370604804495,
+        "stats": {
+          "n": 12,
+          "wins": 3,
+          "losses": 9,
+          "win_rate": 0.25,
+          "win_rate_wilson_95": [
+            0.08894003962896138,
+            0.53231033912066
+          ],
+          "net": -18.513753910000002,
+          "gross": -12.02454813,
+          "fees": 6.48920578,
+          "PF": 0.5163380079877513,
+          "mean_win": 6.58817864,
+          "mean_loss": -4.253143314444444,
+          "mean_net": -1.5428128258333336,
+          "closed_equity_drawdown": 27.797565990000003,
+          "first_entry": "2026-12-07 23:02:35.101698+00:00",
+          "last_exit": "2026-12-08 18:11:32.867567+00:00"
+        },
+        "median_mfe_tp": 0.5242044342523565,
+        "median_mfe_ATR": 1.0904022928449448,
+        "TP_exits": 3
+      }
+    ],
+    "tp_bps": [
+      {
+        "group": 1,
+        "edges": [
+          58.075793086963586,
+          73.05964334527805
+        ],
+        "min": 42.91296850224618,
+        "max": 58.075793086963586,
+        "stats": {
+          "n": 13,
+          "wins": 9,
+          "losses": 4,
+          "win_rate": 0.6923076923076923,
+          "win_rate_wilson_95": [
+            0.4236888781333764,
+            0.8731950283838191
+          ],
+          "net": 17.57369176,
+          "gross": 24.59577746,
+          "fees": 7.02208571,
+          "PF": 2.426224218238214,
+          "mean_win": 3.3217245933333337,
+          "mean_loss": -3.080457395,
+          "mean_net": 1.351822443076923,
+          "closed_equity_drawdown": 6.09982268,
+          "first_entry": "2026-12-07 23:04:10.439352+00:00",
+          "last_exit": "2026-12-09 00:41:57.023497+00:00"
+        },
+        "median_mfe_tp": 1.0011691348402103,
+        "median_mfe_ATR": 1.79063237552344,
+        "TP_exits": 9
+      },
+      {
+        "group": 2,
+        "edges": [
+          58.075793086963586,
+          73.05964334527805
+        ],
+        "min": 58.83387309309836,
+        "max": 73.05964334527805,
+        "stats": {
+          "n": 12,
+          "wins": 1,
+          "losses": 11,
+          "win_rate": 0.08333333333333333,
+          "win_rate_wilson_95": [
+            0.014864709450773478,
+            0.35388592179859524
+          ],
+          "net": -31.51462232,
+          "gross": -25.03795845,
+          "fees": 6.47666387,
+          "PF": 0.14412267316402602,
+          "mean_win": 5.30680212,
+          "mean_loss": -3.347402221818182,
+          "mean_net": -2.626218526666667,
+          "closed_equity_drawdown": 31.51462232,
+          "first_entry": "2026-12-07 23:53:58.094514+00:00",
+          "last_exit": "2026-12-09 01:22:17.085915+00:00"
+        },
+        "median_mfe_tp": 0.2660256410256435,
+        "median_mfe_ATR": 0.5839934458035136,
+        "TP_exits": 1
+      },
+      {
+        "group": 3,
+        "edges": [
+          58.075793086963586,
+          73.05964334527805
+        ],
+        "min": 75.62827684771973,
+        "max": 153.69678813571062,
+        "stats": {
+          "n": 12,
+          "wins": 5,
+          "losses": 7,
+          "win_rate": 0.4166666666666667,
+          "win_rate_wilson_95": [
+            0.19325746190524656,
+            0.6804926643446272
+          ],
+          "net": 1.68725155,
+          "gross": 8.1741089,
+          "fees": 6.48685734,
+          "PF": 1.0522957917984301,
+          "mean_win": 6.790174294000001,
+          "mean_loss": -4.609088559999999,
+          "mean_net": 0.14060429583333334,
+          "closed_equity_drawdown": 11.341646540000001,
+          "first_entry": "2026-12-07 23:02:35.101698+00:00",
+          "last_exit": "2026-12-08 18:11:32.867567+00:00"
+        },
+        "median_mfe_tp": 0.5997536945812753,
+        "median_mfe_ATR": 1.259655085696279,
+        "TP_exits": 5
+      }
+    ],
+    "tp_ATR": [
+      {
+        "group": 1,
+        "edges": [
+          1.9721574092923815,
+          2.242282083107378
+        ],
+        "min": 1.797607225774433,
+        "max": 1.9721574092923815,
+        "stats": {
+          "n": 13,
+          "wins": 7,
+          "losses": 6,
+          "win_rate": 0.5384615384615384,
+          "win_rate_wilson_95": [
+            0.2914343243183205,
+            0.7679424569851186
+          ],
+          "net": 8.52267665,
+          "gross": 15.5484142,
+          "fees": 7.02573757,
+          "PF": 1.3980105443517337,
+          "mean_win": 4.276552824285714,
+          "mean_loss": -3.5688655200000006,
+          "mean_net": 0.6555905115384615,
+          "closed_equity_drawdown": 4.4298977100000005,
+          "first_entry": "2026-12-07 23:53:58.094514+00:00",
+          "last_exit": "2026-12-08 23:26:01.552975+00:00"
+        },
+        "median_mfe_tp": 0.99999999999999,
+        "median_mfe_ATR": 1.7599752191234757,
+        "TP_exits": 7
+      },
+      {
+        "group": 2,
+        "edges": [
+          1.9721574092923815,
+          2.242282083107378
+        ],
+        "min": 1.9721574092923817,
+        "max": 2.242282083107378,
+        "stats": {
+          "n": 12,
+          "wins": 3,
+          "losses": 9,
+          "win_rate": 0.25,
+          "win_rate_wilson_95": [
+            0.08894003962896138,
+            0.53231033912066
+          ],
+          "net": -18.164556169999997,
+          "gross": -11.68243244,
+          "fees": 6.48212371,
+          "PF": 0.4009832049137127,
+          "mean_win": 4.053131736666667,
+          "mean_loss": -3.3693279311111106,
+          "mean_net": -1.5137130141666664,
+          "closed_equity_drawdown": 18.181315769999998,
+          "first_entry": "2026-12-08 02:11:42.377465+00:00",
+          "last_exit": "2026-12-09 01:22:17.085915+00:00"
+        },
+        "median_mfe_tp": 0.22435897435897512,
+        "median_mfe_ATR": 0.4993364615421768,
+        "TP_exits": 3
+      },
+      {
+        "group": 3,
+        "edges": [
+          1.9721574092923815,
+          2.242282083107378
+        ],
+        "min": 2.2422820831073786,
+        "max": 2.8941127604677055,
+        "stats": {
+          "n": 12,
+          "wins": 5,
+          "losses": 7,
+          "win_rate": 0.4166666666666667,
+          "win_rate_wilson_95": [
+            0.19325746190524656,
+            0.6804926643446272
+          ],
+          "net": -2.6117994899999992,
+          "gross": 3.8659461499999996,
+          "fees": 6.47774564,
+          "PF": 0.911970903028228,
+          "mean_win": 5.411585990000001,
+          "mean_loss": -4.238532777142857,
+          "mean_net": -0.21764995749999994,
+          "closed_equity_drawdown": 17.72124531,
+          "first_entry": "2026-12-07 23:02:35.101698+00:00",
+          "last_exit": "2026-12-08 23:26:01.423760+00:00"
+        },
+        "median_mfe_tp": 0.6104006820119433,
+        "median_mfe_ATR": 1.428027442058704,
+        "TP_exits": 5
+      }
+    ],
+    "sl_ATR": [
+      {
+        "group": 1,
+        "edges": [
+          1.1832944455754288,
+          1.183294445575429
+        ],
+        "min": 0.8988036128872166,
+        "max": 1.1832944455754288,
+        "stats": {
+          "n": 21,
+          "wins": 8,
+          "losses": 13,
+          "win_rate": 0.38095238095238093,
+          "win_rate_wilson_95": [
+            0.20750767797982506,
+            0.5912170418449848
+          ],
+          "net": -9.30093797,
+          "gross": 2.043045230000001,
+          "fees": 11.34398322,
+          "PF": 0.7932825836550585,
+          "mean_win": 4.4615689825,
+          "mean_loss": -3.4610376792307695,
+          "mean_net": -0.4429018080952381,
+          "closed_equity_drawdown": 22.27027193,
+          "first_entry": "2026-12-07 23:53:58.094514+00:00",
+          "last_exit": "2026-12-09 01:22:17.085915+00:00"
+        },
+        "median_mfe_tp": 0.38235294117648966,
+        "median_mfe_ATR": 0.8138841579559717,
+        "TP_exits": 8
+      },
+      {
+        "group": 2,
+        "edges": [
+          1.1832944455754288,
+          1.183294445575429
+        ],
+        "min": 1.183294445575429,
+        "max": 1.183294445575429,
+        "stats": {
+          "n": 5,
+          "wins": 2,
+          "losses": 3,
+          "win_rate": 0.4,
+          "win_rate_wilson_95": [
+            0.1176182311592533,
+            0.769280067791163
+          ],
+          "net": -3.7441456699999995,
+          "gross": -1.0412987200000003,
+          "fees": 2.7028469399999997,
+          "PF": 0.6310044568975419,
+          "mean_win": 3.20135656,
+          "mean_loss": -3.382286263333333,
+          "mean_net": -0.748829134,
+          "closed_equity_drawdown": 6.06887831,
+          "first_entry": "2026-12-08 02:11:42.377465+00:00",
+          "last_exit": "2026-12-08 12:18:08.786551+00:00"
+        },
+        "median_mfe_tp": 0.6138828633405667,
+        "median_mfe_ATR": 1.0722733458178444,
+        "TP_exits": 2
+      },
+      {
+        "group": 3,
+        "edges": [
+          1.1832944455754288,
+          1.183294445575429
+        ],
+        "min": 1.2096939653149659,
+        "max": 1.4470563802338527,
+        "stats": {
+          "n": 11,
+          "wins": 5,
+          "losses": 6,
+          "win_rate": 0.45454545454545453,
+          "win_rate_wilson_95": [
+            0.21270957543988045,
+            0.7199122443100118
+          ],
+          "net": 0.7914046300000006,
+          "gross": 6.730181399999999,
+          "fees": 5.9387767600000005,
+          "PF": 1.030129780028324,
+          "mean_win": 5.411585990000001,
+          "mean_loss": -4.37775422,
+          "mean_net": 0.0719458754545455,
+          "closed_equity_drawdown": 14.31804119,
+          "first_entry": "2026-12-07 23:02:35.101698+00:00",
+          "last_exit": "2026-12-08 23:26:01.423760+00:00"
+        },
+        "median_mfe_tp": 0.6521739130434845,
+        "median_mfe_ATR": 1.5812633559553642,
+        "TP_exits": 5
+      }
+    ],
+    "market_mfe_tp_lower": [
+      {
+        "group": 1,
+        "edges": [
+          0.2824401752612176,
+          1.0000000000000004
+        ],
+        "min": 0.0,
+        "max": 0.2824401752612176,
+        "stats": {
+          "n": 13,
+          "wins": 0,
+          "losses": 13,
+          "win_rate": 0.0,
+          "win_rate_wilson_95": [
+            0,
+            0.22810184305529166
+          ],
+          "net": -45.76761662,
+          "gross": -38.74676789,
+          "fees": 7.02084872,
+          "PF": 0.0,
+          "mean_win": null,
+          "mean_loss": -3.5205858938461536,
+          "mean_net": -3.5205858938461536,
+          "closed_equity_drawdown": 45.76761662,
+          "first_entry": "2026-12-07 23:53:58.094514+00:00",
+          "last_exit": "2026-12-09 01:22:17.085915+00:00"
+        },
+        "median_mfe_tp": 0.10526315789473095,
+        "median_mfe_ATR": 0.22130199514901028,
+        "TP_exits": 0
+      },
+      {
+        "group": 2,
+        "edges": [
+          0.2824401752612176,
+          1.0000000000000004
+        ],
+        "min": 0.35711357113571557,
+        "max": 1.0000000000000004,
+        "stats": {
+          "n": 12,
+          "wins": 3,
+          "losses": 9,
+          "win_rate": 0.25,
+          "win_rate_wilson_95": [
+            0.08894003962896138,
+            0.53231033912066
+          ],
+          "net": -16.24820728,
+          "gross": -9.763948469999999,
+          "fees": 6.48425881,
+          "PF": 0.5440924277936103,
+          "mean_win": 6.4636833466666666,
+          "mean_loss": -3.9599174799999997,
+          "mean_net": -1.3540172733333333,
+          "closed_equity_drawdown": 20.839147500000003,
+          "first_entry": "2026-12-08 01:04:56.970382+00:00",
+          "last_exit": "2026-12-08 18:11:32.867567+00:00"
+        },
+        "median_mfe_tp": 0.6235899626822524,
+        "median_mfe_ATR": 1.2569156153475927,
+        "TP_exits": 3
+      },
+      {
+        "group": 3,
+        "edges": [
+          0.2824401752612176,
+          1.0000000000000004
+        ],
+        "min": 1.0000000000000122,
+        "max": 1.1320303151176467,
+        "stats": {
+          "n": 12,
+          "wins": 12,
+          "losses": 0,
+          "win_rate": 1.0,
+          "win_rate_wilson_95": [
+            0.7574992425007574,
+            1
+          ],
+          "net": 49.76214489,
+          "gross": 56.24264427,
+          "fees": 6.48049939,
+          "PF": null,
+          "mean_win": 4.1468454075,
+          "mean_loss": null,
+          "mean_net": 4.1468454075,
+          "closed_equity_drawdown": 0,
+          "first_entry": "2026-12-07 23:02:35.101698+00:00",
+          "last_exit": "2026-12-09 00:41:57.023497+00:00"
+        },
+        "median_mfe_tp": 1.0224589835934526,
+        "median_mfe_ATR": 1.9478509125196295,
+        "TP_exits": 12
+      }
+    ],
+    "duration_minutes": [
+      {
+        "group": 1,
+        "edges": [
+          11.68475,
+          36.325116666666666
+        ],
+        "min": 1.3443166666666666,
+        "max": 11.68475,
+        "stats": {
+          "n": 13,
+          "wins": 2,
+          "losses": 11,
+          "win_rate": 0.15384615384615385,
+          "win_rate_wilson_95": [
+            0.04325726318273798,
+            0.4223517050863101
+          ],
+          "net": -32.80351779,
+          "gross": -25.78078186,
+          "fees": 7.022735920000001,
+          "PF": 0.15929405145182146,
+          "mean_win": 3.1077484699999998,
+          "mean_loss": -3.5471831572727273,
+          "mean_net": -2.5233475223076924,
+          "closed_equity_drawdown": 32.80351779,
+          "first_entry": "2026-12-08 02:20:08.134459+00:00",
+          "last_exit": "2026-12-09 01:22:17.085915+00:00"
+        },
+        "median_mfe_tp": 0.11624203821654984,
+        "median_mfe_ATR": 0.2263180842135477,
+        "TP_exits": 2
+      },
+      {
+        "group": 2,
+        "edges": [
+          11.68475,
+          36.325116666666666
+        ],
+        "min": 12.18,
+        "max": 36.325116666666666,
+        "stats": {
+          "n": 12,
+          "wins": 6,
+          "losses": 6,
+          "win_rate": 0.5,
+          "win_rate_wilson_95": [
+            0.2537781703934222,
+            0.7462218296065778
+          ],
+          "net": 0.6960288599999997,
+          "gross": 7.1799956300000005,
+          "fees": 6.48396678,
+          "PF": 1.027779793558594,
+          "mean_win": 4.291874935,
+          "mean_loss": -4.175870125,
+          "mean_net": 0.05800240499999998,
+          "closed_equity_drawdown": 15.0681622,
+          "first_entry": "2026-12-07 23:02:35.101698+00:00",
+          "last_exit": "2026-12-08 23:26:01.423760+00:00"
+        },
+        "median_mfe_tp": 0.8928571428571339,
+        "median_mfe_ATR": 1.6847648742384973,
+        "TP_exits": 6
+      },
+      {
+        "group": 3,
+        "edges": [
+          11.68475,
+          36.325116666666666
+        ],
+        "min": 39.41523333333333,
+        "max": 155.6748,
+        "stats": {
+          "n": 12,
+          "wins": 7,
+          "losses": 5,
+          "win_rate": 0.5833333333333334,
+          "win_rate_wilson_95": [
+            0.3195073356553728,
+            0.8067425380947535
+          ],
+          "net": 19.85380992,
+          "gross": 26.33271414,
+          "fees": 6.47890422,
+          "PF": 2.1454580308600057,
+          "mean_win": 5.312349768571429,
+          "mean_loss": -3.4665276919999997,
+          "mean_net": 1.65448416,
+          "closed_equity_drawdown": 4.52731956,
+          "first_entry": "2026-12-08 01:04:56.970382+00:00",
+          "last_exit": "2026-12-09 00:41:57.023497+00:00"
+        },
+        "median_mfe_tp": 0.9999999999999952,
+        "median_mfe_ATR": 1.7456247008397767,
+        "TP_exits": 7
+      }
+    ]
+  },
+  "correlations": {
+    "mfe_bps": {
+      "rho": 0.2378468172162559,
+      "p_exploratory_unadjusted": 0.15632353552645745
+    },
+    "mfe_tp": {
+      "rho": 0.14465260069981664,
+      "p_exploratory_unadjusted": 0.3929980439101531
+    },
+    "candle_mfe_lower": {
+      "rho": 0.3034793437848446,
+      "p_exploratory_unadjusted": 0.06785531270863743
+    },
+    "market_mfe_tp_lower": {
+      "rho": 0.1593266554870434,
+      "p_exploratory_unadjusted": 0.34623443838896806
+    },
+    "profit_usdt": {
+      "rho": -0.2126600284495021,
+      "p_exploratory_unadjusted": 0.20634646605776186
+    },
+    "scale_above_reference_TP": {
+      "table_high_low": [
+        [
+          8,
+          12
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "fisher_p": 1.0
+    }
+  },
+  "split": {
+    "development_n": 23,
+    "holdout_n": 13,
+    "embargo_ids": [
+      73642
+    ],
+    "first_holdout_entry": "2026-12-08T12:21:28.488000+00:00",
+    "development_actual": {
+      "n": 23,
+      "wins": 8,
+      "losses": 15,
+      "win_rate": 0.34782608695652173,
+      "win_rate_wilson_95": [
+        0.18811054636982238,
+        0.5511002309310836
+      ],
+      "net": -16.25614322,
+      "gross": -3.8203541499999996,
+      "fees": 12.43578905,
+      "PF": 0.6886575168665532,
+      "mean_win": 4.49461438375,
+      "mean_loss": -3.4808705526666666,
+      "mean_net": -0.7067888356521739,
+      "closed_equity_drawdown": 26.040333009999998,
+      "first_entry": "2026-12-07 23:02:35.101698+00:00",
+      "last_exit": "2026-12-08 12:18:42.825875+00:00"
+    },
+    "holdout_actual": {
+      "n": 13,
+      "wins": 6,
+      "losses": 7,
+      "win_rate": 0.46153846153846156,
+      "win_rate_wilson_95": [
+        0.2320575430148814,
+        0.7085656756816796
+      ],
+      "net": -4.32692859,
+      "gross": 2.6860810900000005,
+      "fees": 7.0130097000000005,
+      "PF": 0.8517861234079553,
+      "mean_win": 4.144481176666667,
+      "mean_loss": -4.170545092857143,
+      "mean_net": -0.33284066076923075,
+      "closed_equity_drawdown": 19.68298717,
+      "first_entry": "2026-12-08 12:21:28.488852+00:00",
+      "last_exit": "2026-12-09 01:22:17.085915+00:00"
+    }
+  },
+  "suspicious_ids": [
+    73062,
+    73451,
+    73642,
+    73656,
+    73808
+  ],
+  "median_mfe_tp": 0.42124677240870817,
+  "median_mae_sl": 1.0000000000000016,
+  "median_duration_minutes": 19.341216666666668,
+  "entry_gap_max_ticks": 176.9999999999709,
+  "entry_gap_nonzero": 22,
+  "all_maker": true,
+  "entry_latency_ATR_age_minutes": [
+    6.706283333333333,
+    15.81695,
+    33.43266666666667
+  ],
+  "sensitivity": {
+    "one_bps_per_side_net": -17.80367901,
+    "taker_SL_instead_of_maker_net": -22.826256695538977
+  },
+  "lifecycle_counts": {
+    "PENDING_CREATED": 1191,
+    "PENDING_DISARMED": 8022,
+    "PENDING_ARMED": 7938,
+    "PENDING_CANCELLED": 1154,
+    "ENTRY_CROSS_DETECTED": 330,
+    "OPEN_CREATED": 37,
+    "ENTRY_BLOCKED": 281
+  },
+  "market_losers": {
+    "n": 22,
+    "threshold_counts_lower": {
+      "0.25": 12,
+      "0.5": 5,
+      "0.75": 1,
+      "0.9": 0,
+      "0.95": 0
+    },
+    "threshold_counts_upper": {
+      "0.25": 12,
+      "0.5": 5,
+      "0.75": 1,
+      "0.9": 0,
+      "0.95": 0
+    },
+    "net_positive_lower": 16,
+    "net_positive_upper": 17
+  },
+  "restart_crossing_ids": [
+    73145,
+    73245,
+    73253,
+    73264
+  ],
+  "MFE_market_gaps_over_one_tick": [
+    73110,
+    73145,
+    73245,
+    73359,
+    73442,
+    73568,
+    73633,
+    74037
+  ]
+}

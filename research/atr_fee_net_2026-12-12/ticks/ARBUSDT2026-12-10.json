@@ -1,0 +1,38 @@
+{
+  "symbol": "ARBUSDT",
+  "day": "2026-12-10",
+  "url": "https://public.bybit.com/trading/ARBUSDT/ARBUSDT2026-12-10.csv.gz",
+  "available": true,
+  "filter_version": 3,
+  "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\ARBUSDT2026-12-10.csv.gz",
+  "bytes": 9278738,
+  "sha256_raw": "84225f09a6f13ed67edee2e31a6232299e917cae2760619558d83b78eb7703f1",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 224872,
+  "first_us": 1796860800009300,
+  "last_us": 1796947198926200,
+  "kept_rows": 60162,
+  "window_ms": [
+    [
+      1796860800000,
+      1796869208134
+    ],
+    [
+      1796860800000,
+      1796882256666
+    ],
+    [
+      1796860800000,
+      1796904820033
+    ],
+    [
+      1796860800000,
+      1796913798443
+    ],
+    [
+      1796860800000,
+      1796947200000
+    ]
+  ],
+  "npz_sha256": "1220012c0672221be8e987218e181435daeea8291550ca5747bc6e2a7a1c813b"
+}

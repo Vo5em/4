@@ -1,0 +1,40 @@
+{
+  "cohort": "Exactly same 65 closed ATR trades from prior frozen DB snapshot, IDs fixed. No new DB queries or trades added.",
+  "price_cutoff_utc": "2026-12-11T23:09:00+00:00",
+  "horizon_hours": 48,
+  "commission_models_roundtrip_bps": [
+    4,
+    7.2
+  ],
+  "primary_commission": "2+2 or 3.6+3.6 bps, respectively, on entry notional and exit notional. Never 4 or 7.2 bps per side. Also report exact flat roundtrip cost on initial notional as a convention sensitivity.",
+  "coarse_coefficients_independent_axes": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.75,
+    1,
+    1.5,
+    2,
+    2.5,
+    3,
+    4
+  ],
+  "refinement": "One 5x5 local refinement (multipliers 0.8,0.9,1,1.1,1.2 on each coefficient) around best coarse Net for each fee, pair/global, full/development fit independently. No holdout-based refinement for forward choices.",
+  "objective": "Maximize sum Net across a complete fixed sample, primary pessimistic chronology envelope. Also report optimistic optimum separately, never use Win Rate as target. Unresolved samples cannot silently be omitted or assigned zero.",
+  "chronology": "Exchange public-trade prints when complete daily archive exists; retain original timestamp/price order, ties of opposite barriers unresolved. Otherwise minute OHLC first-passage intervals with both possible orders, first-entry partial candle not assumed wholly post-Entry. Price horizon is fixed. Primary Entry start is recorded opened_at; exchange-trigger timestamp sensitivity is separate.",
+  "fills": "Primary ideal tick-rounded barrier fills; separate first-observed-public-print price sensitivity. Public prints are not proof of maker queue fill or bot accepted ticker stream.",
+  "validation": "Holdout last 22 Entry from previous audit, boundary 2026-12-09T13:46:25.073+00:00. Development first 43, purge entries whose +/-5 frozen ATR barriers remain unresolved at holdout boundary; this envelopes all searched coefficients <=4.8. Each forward refinement uses development only. These 65 were previously inspected, so this is historical holdout, not genuinely new future validation.",
+  "pair_guard": "N<3: no individual optimum. Compare individual-fit only subgroup, and full hybrid with global fallback. For forward pair fit also require >=3 eligible development trades, otherwise global fallback.",
+  "movement_analysis": "Both actual Entry..original Exit and fixed 6h post-Entry observation (truncated by cutoff), plus 48h exit replay. MFE/MAE use only their declared window. Local extrema from alternating record / candle-close pivots with fixed 0.25 ATR reversal, intervals rather than invented intraminute times.",
+  "costs_not_included": [
+    "funding",
+    "unconfirmed spread/queue/market impact; slippage is reported separately"
+  ],
+  "production_changes": false,
+  "attachment_note": "User file terminates mid-sentence after requirement to separate in-sample maximum from later-time validation. Chronological validation included; no missing instructions inferred beyond this.",
+  "hybrid_optimization": "Report both universal-all-65 fallback and joint maximum: individual >=3 fits plus a single pooled residual-cohort fit for remaining trades. Forward eligible pairs defined using development counts; residual shared coefficients fitted only on eligible development residual rows. Never individual fits for N<3."
+}

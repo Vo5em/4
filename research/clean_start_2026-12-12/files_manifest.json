@@ -1,0 +1,41 @@
+{
+  "script/atr_exits.py": {
+    "sha256": "0fb836d6d76f559faec59c0755993b4f1fe523ebca37cd411a16d87343a3861a",
+    "line": 16
+  },
+  "script/false_breakout_atr_exits.json": {
+    "sha256": "6aafd508ed1e9e6b6222c66aa6c60680f21c4f1997647c7a706ddc2a2b8553cd",
+    "line": 2
+  },
+  "script/strategies.py": {
+    "sha256": "3525fff210583ff459db59bcc594f84a15987691c7336af442c3809f68eecc46",
+    "line": 456
+  },
+  "script/trade_levels.py": {
+    "sha256": "ba1b64582588aa70552b7a7035dba1eb0c59c9b3bd00cd3b76ba689ff2601322",
+    "line": 245
+  },
+  "script/atr_geometry.py": {
+    "sha256": "2480954e3776a84912ec0e65544240aff078a1eb1cf45a9f79989d2685190b51",
+    "line": 28
+  },
+  "script/trade_manager.py": {
+    "sha256": "74a075be6842b67e630d6160493f2e498e71878402e3111e465864fb2293969b",
+    "line": 581
+  },
+  "tests/test_atr_exits.py": {
+    "sha256": "31ed9eb65f0029861feef53232488873673dc4b69254cc9903e55dc49d84b07f",
+    "line": 37
+  },
+  "tests/test_clean_start_reset.py": {
+    "sha256": "ae2ddd14ef17aa7402ae1d08b2b3136c411d6044791880c5fea64b50bff72c5d",
+    "line": 21
+  },
+  "tests/test_atr_geometry.py": {
+    "sha256": "cf879892731394c9652a908fac10d68d67a9d96c4bbfb45c49c3236e42d3a269",
+    "line": 28
+  },
+  "research/clean_start_2026-12-12/prepared_reset.sql": {
+    "sha256": "d2ee98f47187b7c5d1a653d523ec61d13de777d1bcfbd30262e588b443987d61"
+  }
+}

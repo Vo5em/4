@@ -1,0 +1,23 @@
+test_OHLC_both_orders (__main__.Tests.test_OHLC_both_orders) ... ok
+test_OHLC_open_precedes_extrema (__main__.Tests.test_OHLC_open_precedes_extrema) ... ok
+test_actual_recorded_fee_reconstruction (__main__.Tests.test_actual_recorded_fee_reconstruction) ... ok
+test_entry_partial_extrema_may_be_before_entry (__main__.Tests.test_entry_partial_extrema_may_be_before_entry) ... ok
+test_equal_timestamp_opposite_barriers_not_invented (__main__.Tests.test_equal_timestamp_opposite_barriers_not_invented) ... ok
+test_forward_labels_before_boundary (__main__.Tests.test_forward_labels_before_boundary) ... ok
+test_independent_raw_csv_validation (__main__.Tests.test_independent_raw_csv_validation) ... ok
+test_joint_hybrid_is_sum_of_individual_and_shared_pool (__main__.Tests.test_joint_hybrid_is_sum_of_individual_and_shared_pool) ... ok
+test_no_horizon_forced_exit_and_no_future (__main__.Tests.test_no_horizon_forced_exit_and_no_future) ... ok
+test_partial_optional_hit_and_later_definite_opposite (__main__.Tests.test_partial_optional_hit_and_later_definite_opposite) ... ok
+test_print_order_SL_first (__main__.Tests.test_print_order_SL_first) ... ok
+test_print_order_TP_first (__main__.Tests.test_print_order_TP_first) ... ok
+test_roundtrip_is_two_half_rates (__main__.Tests.test_roundtrip_is_two_half_rates) ... ok
+test_selected_global_is_maximum_net_among_its_search (__main__.Tests.test_selected_global_is_maximum_net_among_its_search) ... ok
+test_short_direction (__main__.Tests.test_short_direction) ... ok
+test_small_TP_can_be_net_loss (__main__.Tests.test_small_TP_can_be_net_loss) ... ok
+test_snapshot_and_small_pair_guards (__main__.Tests.test_snapshot_and_small_pair_guards) ... ok
+test_tick_rounding_independent_axes (__main__.Tests.test_tick_rounding_independent_axes) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.226s
+
+OK

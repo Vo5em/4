@@ -1,0 +1,467 @@
+[
+  {
+    "symbol": "NEARUSDT",
+    "interval_minutes": 5,
+    "rows": 37031,
+    "start_ms": 1785671100000,
+    "end_ms": 1796780400000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_geometry_2026-12-07\\candles\\NEARUSDT_5m.json.gz",
+        "sha256": "68d15dd3b4d7ac7e250bba3b60e1ed1e602ba4c91ebfee084cad4103df45f695"
+      }
+    ],
+    "retrieved_at": "2026-12-09T01:46:44.039918+00:00",
+    "sha256": "e9310f402dfc5b19765e86657bd0b1883841e25e6c22d8445044afc00a8b18ce"
+  },
+  {
+    "symbol": "OPUSDT",
+    "interval_minutes": 5,
+    "rows": 37031,
+    "start_ms": 1785671100000,
+    "end_ms": 1796780400000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_geometry_2026-12-07\\candles\\OPUSDT_5m.json.gz",
+        "sha256": "41dea0693ce614c0de16629542d2e253389a4bfffb318a6fc6d1943812700ac9"
+      }
+    ],
+    "retrieved_at": "2026-12-09T01:46:44.105234+00:00",
+    "sha256": "d6ae56a2b1d8bea3fbf7bdc7f2b1e65e3adb0358774f8a7b6ec3a3c1289adbb8"
+  },
+  {
+    "symbol": "OPUSDT",
+    "interval_minutes": 1,
+    "rows": 1784,
+    "start_ms": 1796673600000,
+    "end_ms": 1796780640000,
+    "gaps": [],
+    "api_calls": 2,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [],
+    "retrieved_at": "2026-12-09T01:46:44.488363+00:00",
+    "sha256": "59196574f353f618ca53bf0eb67cdf6d1f3cf5ca185b8d72b8703a63149ad72a"
+  },
+  {
+    "symbol": "NEARUSDT",
+    "interval_minutes": 1,
+    "rows": 1784,
+    "start_ms": 1796673600000,
+    "end_ms": 1796780640000,
+    "gaps": [],
+    "api_calls": 2,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [],
+    "retrieved_at": "2026-12-09T01:46:44.494518+00:00",
+    "sha256": "10e7d9b45042f9b2d7817027025efd008f0b8ba296a8496ee5b4d757cd9234f1"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "interval_minutes": 5,
+    "rows": 37031,
+    "start_ms": 1785671100000,
+    "end_ms": 1796780400000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_geometry_2026-12-07\\candles\\SOLUSDT_5m.json.gz",
+        "sha256": "8318392e01ec264f9d5f62890be0a92d37662710af610c65733d8c007f3496d2"
+      }
+    ],
+    "retrieved_at": "2026-12-09T01:46:44.717523+00:00",
+    "sha256": "2451c513b72686fa765c0a0371127ce3855c9036c78c23ee86014d4181ef7ea1"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "interval_minutes": 1,
+    "rows": 1784,
+    "start_ms": 1796673600000,
+    "end_ms": 1796780640000,
+    "gaps": [],
+    "api_calls": 2,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [],
+    "retrieved_at": "2026-12-09T01:46:45.082915+00:00",
+    "sha256": "a242b3a6bf90b15d381c52f494e7717a09904a6f8bcb6f8d98782bcfdb81c91d"
+  },
+  {
+    "symbol": "SUIUSDT",
+    "interval_minutes": 5,
+    "rows": 37031,
+    "start_ms": 1785671100000,
+    "end_ms": 1796780400000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_geometry_2026-12-07\\candles\\SUIUSDT_5m.json.gz",
+        "sha256": "d7931ec827e0252b26af81b0830a234efb1b42989556e8f1c964e9fca806adcc"
+      }
+    ],
+    "retrieved_at": "2026-12-09T01:46:44.911430+00:00",
+    "sha256": "48253799c44c6bdc3a106c22b59868c18b70bc619ed2492ffe959b1825072f0c"
+  },
+  {
+    "symbol": "SUIUSDT",
+    "interval_minutes": 1,
+    "rows": 1784,
+    "start_ms": 1796673600000,
+    "end_ms": 1796780640000,
+    "gaps": [],
+    "api_calls": 2,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [],
+    "retrieved_at": "2026-12-09T01:46:45.185037+00:00",
+    "sha256": "c3f1ac478c6cf19f320f0927c45e3f81c1a1817cc1be5224e340f1ccc9283a44"
+  },
+  {
+    "symbol": "XRPUSDT",
+    "interval_minutes": 1,
+    "rows": 1784,
+    "start_ms": 1796673600000,
+    "end_ms": 1796780640000,
+    "gaps": [],
+    "api_calls": 2,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [],
+    "retrieved_at": "2026-12-09T01:46:45.644990+00:00",
+    "sha256": "37d7ca535c20497b52314833b99f05a73a11788e4ac817421945c57ec1dc7718"
+  },
+  {
+    "symbol": "XRPUSDT",
+    "interval_minutes": 5,
+    "rows": 37031,
+    "start_ms": 1785671100000,
+    "end_ms": 1796780400000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_geometry_2026-12-07\\candles\\XRPUSDT_5m.json.gz",
+        "sha256": "a6c99302dc52000042e430ce6d3df7ca7f841d9ce131383b78a38d69985ad65c"
+      }
+    ],
+    "retrieved_at": "2026-12-09T01:46:45.494834+00:00",
+    "sha256": "0e0235c14155b8bc71d61ae3752f817bbbef6803b0c197a8f65bf237e0b4b966"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "interval_minutes": 5,
+    "rows": 37031,
+    "start_ms": 1785671100000,
+    "end_ms": 1796780400000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_geometry_2026-12-07\\candles\\BTCUSDT_5m.json.gz",
+        "sha256": "39217eb123b0d9519f3a04ac8c9417a876229e3d2f78440cafff8fa4a695d006"
+      }
+    ],
+    "retrieved_at": "2026-12-09T01:46:45.584636+00:00",
+    "sha256": "d5653fa35fe9185957be0356eb8a399d237a84e795fa98b9460ece8534908cbe"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "interval_minutes": 1,
+    "rows": 1784,
+    "start_ms": 1796673600000,
+    "end_ms": 1796780640000,
+    "gaps": [],
+    "api_calls": 2,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [],
+    "retrieved_at": "2026-12-09T01:46:45.966082+00:00",
+    "sha256": "19e1b2be41d7f4dc1a3834aed87233869107bc4ef0c6eaf70aaf23291ec0e8cd"
+  },
+  {
+    "symbol": "1000PEPEUSDT",
+    "interval_minutes": 5,
+    "rows": 37031,
+    "start_ms": 1785671100000,
+    "end_ms": 1796780400000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_geometry_2026-12-07\\candles\\1000PEPEUSDT_5m.json.gz",
+        "sha256": "2dd76e3ce0c262c750417d906b7685b32858fea7b6665f675459918a6949baf8"
+      }
+    ],
+    "retrieved_at": "2026-12-09T01:46:46.153907+00:00",
+    "sha256": "10f30ee9cd1247cfc340afbe58d5fe859d8cbc3c33c0ba2d8a318cb13c2fd365"
+  },
+  {
+    "symbol": "1000PEPEUSDT",
+    "interval_minutes": 1,
+    "rows": 1784,
+    "start_ms": 1796673600000,
+    "end_ms": 1796780640000,
+    "gaps": [],
+    "api_calls": 2,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [],
+    "retrieved_at": "2026-12-09T01:46:46.398671+00:00",
+    "sha256": "aaafd1d6544f93d63c313e9a239b749d2a5a4b7392690fcff53a97b1ea3e1150"
+  },
+  {
+    "symbol": "ADAUSDT",
+    "interval_minutes": 1,
+    "rows": 1784,
+    "start_ms": 1796673600000,
+    "end_ms": 1796780640000,
+    "gaps": [],
+    "api_calls": 2,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [],
+    "retrieved_at": "2026-12-09T01:46:46.508151+00:00",
+    "sha256": "bb98c2a2402346f8c1f6d706715a03cc26ab4507e2cb73632ae0aea3829d7e23"
+  },
+  {
+    "symbol": "ADAUSDT",
+    "interval_minutes": 5,
+    "rows": 37031,
+    "start_ms": 1785671100000,
+    "end_ms": 1796780400000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_geometry_2026-12-07\\candles\\ADAUSDT_5m.json.gz",
+        "sha256": "7535eb0ccdd58f32b3b29e188d92d9866d64573d00a48e35d0ae97e0b2b456cd"
+      }
+    ],
+    "retrieved_at": "2026-12-09T01:46:46.343596+00:00",
+    "sha256": "2c2b2f25ad096e4f333bd58a3316168d153c3a05f8cf955c7a77496920a305e0"
+  },
+  {
+    "symbol": "APTUSDT",
+    "interval_minutes": 5,
+    "rows": 37031,
+    "start_ms": 1785671100000,
+    "end_ms": 1796780400000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_geometry_2026-12-07\\candles\\APTUSDT_5m.json.gz",
+        "sha256": "6a55caa96c44b27877e91dffb5182f2fd39b6113c8aef439ce1c07f3fc5f2f68"
+      }
+    ],
+    "retrieved_at": "2026-12-09T01:46:46.790079+00:00",
+    "sha256": "d6400ab65266476756a8fcb446b31d30f73b6d0c3ffa2bbbe6bc1d0a90829c14"
+  },
+  {
+    "symbol": "APTUSDT",
+    "interval_minutes": 1,
+    "rows": 1784,
+    "start_ms": 1796673600000,
+    "end_ms": 1796780640000,
+    "gaps": [],
+    "api_calls": 2,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [],
+    "retrieved_at": "2026-12-09T01:46:47.076299+00:00",
+    "sha256": "a848bf9152b1ed0afdfed0edbe723ba6e71a3a2ab771be25aebc787a5b9a240f"
+  },
+  {
+    "symbol": "ARBUSDT",
+    "interval_minutes": 5,
+    "rows": 37031,
+    "start_ms": 1785671100000,
+    "end_ms": 1796780400000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_geometry_2026-12-07\\candles\\ARBUSDT_5m.json.gz",
+        "sha256": "0e7626102bc749665541779bb6da40fb1ffccec3eaebd815da7ee0d6538a6d1d"
+      }
+    ],
+    "retrieved_at": "2026-12-09T01:46:46.914595+00:00",
+    "sha256": "c3a18817b43e1dcdf094d17573c776cb30348ad5be6def0c68bd7a7886855ad4"
+  },
+  {
+    "symbol": "ARBUSDT",
+    "interval_minutes": 1,
+    "rows": 1784,
+    "start_ms": 1796673600000,
+    "end_ms": 1796780640000,
+    "gaps": [],
+    "api_calls": 2,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [],
+    "retrieved_at": "2026-12-09T01:46:47.222539+00:00",
+    "sha256": "cac754dafe9bd867545ea9ed6e6953a2dd9b5a098ab2b3d14289e6ec6e5debc8"
+  },
+  {
+    "symbol": "LTCUSDT",
+    "interval_minutes": 1,
+    "rows": 1784,
+    "start_ms": 1796673600000,
+    "end_ms": 1796780640000,
+    "gaps": [],
+    "api_calls": 2,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [],
+    "retrieved_at": "2026-12-09T01:46:48.686514+00:00",
+    "sha256": "7c434ddd048f36b2c0b65d0b2cdc60a420b7542679a1b485cd511f68910d8742"
+  },
+  {
+    "symbol": "LINKUSDT",
+    "interval_minutes": 1,
+    "rows": 1784,
+    "start_ms": 1796673600000,
+    "end_ms": 1796780640000,
+    "gaps": [],
+    "api_calls": 2,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [],
+    "retrieved_at": "2026-12-09T01:46:49.097253+00:00",
+    "sha256": "51103f9a3473687435759edbb4c389aaf5512b1402ab0daded6e09e57ed17aa7"
+  },
+  {
+    "symbol": "LTCUSDT",
+    "interval_minutes": 5,
+    "rows": 37031,
+    "start_ms": 1785671100000,
+    "end_ms": 1796780400000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_geometry_2026-12-07\\candles\\LTCUSDT_5m.json.gz",
+        "sha256": "7c13d1ca991ab75c0f4eff26d99788a3ef3ac4d62cc20ea0aba047c908ea7731"
+      }
+    ],
+    "retrieved_at": "2026-12-09T01:46:47.534735+00:00",
+    "sha256": "1f5fadf857c42417d576df65faa2e1c2f0f366de13a535cb20c1474a18155a88"
+  },
+  {
+    "symbol": "LINKUSDT",
+    "interval_minutes": 5,
+    "rows": 37031,
+    "start_ms": 1785671100000,
+    "end_ms": 1796780400000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_geometry_2026-12-07\\candles\\LINKUSDT_5m.json.gz",
+        "sha256": "a496994b0cdbf485a029023107671a45055193c318aa47173d2f8d4c6166a7e9"
+      }
+    ],
+    "retrieved_at": "2026-12-09T01:46:47.868022+00:00",
+    "sha256": "0a47bc93d4d01c424a1edfcdc7944abb21f86f15e8216246c766f48e2fe88576"
+  },
+  {
+    "symbol": "AVAXUSDT",
+    "interval_minutes": 1,
+    "rows": 1784,
+    "start_ms": 1796673600000,
+    "end_ms": 1796780640000,
+    "gaps": [],
+    "api_calls": 2,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [],
+    "retrieved_at": "2026-12-09T01:46:50.408707+00:00",
+    "sha256": "aa8eb155a26b2fa3aeb073bb74a3271e7ffb364b5588da43b47ecccc31dd22fd"
+  },
+  {
+    "symbol": "AVAXUSDT",
+    "interval_minutes": 5,
+    "rows": 37031,
+    "start_ms": 1785671100000,
+    "end_ms": 1796780400000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_geometry_2026-12-07\\candles\\AVAXUSDT_5m.json.gz",
+        "sha256": "6b86a44617f849017d82815cd9ccafbd444de30576f31e88cc233821b299b5ab"
+      }
+    ],
+    "retrieved_at": "2026-12-09T01:46:50.423769+00:00",
+    "sha256": "82b07886b62931aba8c9cecc1705e76f09e850baf83fad1805bf411a09bf0fde"
+  },
+  {
+    "symbol": "DOGEUSDT",
+    "interval_minutes": 5,
+    "rows": 37031,
+    "start_ms": 1785671100000,
+    "end_ms": 1796780400000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_geometry_2026-12-07\\candles\\DOGEUSDT_5m.json.gz",
+        "sha256": "df449d3b39c85fa97ea0b4b1ed8c63ae0afc939a8550c98b3af69b7a32e3c81f"
+      }
+    ],
+    "retrieved_at": "2026-12-09T01:46:50.783513+00:00",
+    "sha256": "cd1d5ebdfecad53367f262f8a274c239ac1279087c6af6cbf5f858defc9707fe"
+  },
+  {
+    "symbol": "DOGEUSDT",
+    "interval_minutes": 1,
+    "rows": 1784,
+    "start_ms": 1796673600000,
+    "end_ms": 1796780640000,
+    "gaps": [],
+    "api_calls": 2,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [],
+    "retrieved_at": "2026-12-09T01:46:51.188363+00:00",
+    "sha256": "1d587c7f33752a620c57ee733d6f9958a4cac1f845d35301f35a4cdae4a60382"
+  },
+  {
+    "symbol": "DOTUSDT",
+    "interval_minutes": 1,
+    "rows": 1784,
+    "start_ms": 1796673600000,
+    "end_ms": 1796780640000,
+    "gaps": [],
+    "api_calls": 2,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [],
+    "retrieved_at": "2026-12-09T01:46:51.560799+00:00",
+    "sha256": "0f7a776d5372ac671b1ac6644e53d09c78ac003bcd94d3d177e5dff17c8908e4"
+  },
+  {
+    "symbol": "DOTUSDT",
+    "interval_minutes": 5,
+    "rows": 37031,
+    "start_ms": 1785671100000,
+    "end_ms": 1796780400000,
+    "gaps": [],
+    "api_calls": 1,
+    "source": "https://api.bybit.com/v5/market/kline",
+    "cached_sources": [
+      {
+        "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_geometry_2026-12-07\\candles\\DOTUSDT_5m.json.gz",
+        "sha256": "33c92ded5af2a70ca00ec702827484aa1c603a7edfd36c9cccb4f71bb09fb5aa"
+      }
+    ],
+    "retrieved_at": "2026-12-09T01:46:51.444346+00:00",
+    "sha256": "ba7d608db9883cf28c3042dee6f036f6703c01b16ba3c3d9a6a961724d25e540"
+  }
+]

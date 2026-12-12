@@ -1,0 +1,24 @@
+{
+  "scope": "Closed trades with valid frozen model B FB_ATR_B_20261130_MSK_V1; fixed snapshot; no old trades mixed into main fit",
+  "units": "Absolute frozen ATR_price from scenario. TP=fill+direction*kTP*ATR_price; SL=fill-direction*kSL*ATR_price, rounded outward to saved tick. Current actual barrier coefficients also reported.",
+  "static_grid": {"TP_ATR":[0.25,0.5,0.75,1,1.5,2,2.5,3],"SL_ATR":[0.25,0.5,0.75,1,1.5,2]},
+  "horizon_hours": 48,
+  "simulation": "Fixed observed Entry tape; continuous OHLC leg simulation on minute bars. Full bars have O-H-L-C and O-L-H-C paths. First partial bar has five post-Entry possibilities (fill-C, fill-H-C, fill-L-C, fill-H-L-C, fill-L-H-C). Surviving states deduplicated; terminal outcomes retained. Min/max describe ordering envelope under ideal barrier/gap fills, not true ticker-fill or arbitrary intrabar oscillation bounds. Unresolved at horizon/cutoff stays unknown.",
+  "chronology": "First floor(2N/3) Entry are development, last N-floor(2N/3) holdout. Purge development whose latest static/dynamic label reaches holdout start. Report old Dec9 audited 37 separately as previously inspected, and newly accumulated trades as genuinely new evidence. No random split.",
+  "selection": "Historical best maximizes full-sample conservative Net for descriptive in-sample optimum only. Forward candidate selects on development conservative Net. Stable candidate maximizes median conservative mean Net over its 3x3 adjacent grid neighborhood, tie by own conservative Net. Pair fits require at least 3 closed trades; forward pair fit also requires at least 3 development trades, otherwise use global development candidate.",
+  "dynamic_hypotheses": [
+    {"name":"TIME15","minutes":15},
+    {"name":"TIME30","minutes":30},
+    {"name":"TIME60","minutes":60},
+    {"name":"FIX_05ATR","favorable_exit_ATR":0.5},
+    {"name":"BE_05ATR","arm_ATR":0.5,"stop":"fee_adjusted_break_even"},
+    {"name":"TRAIL_075_05ATR","arm_ATR":0.75,"trail_ATR":0.5},
+    {"name":"PARTIAL50_05ATR","fraction":0.5,"arm_ATR":0.5,"remainder":"current TP/SL"},
+    {"name":"MIRROR_CURRENT","side":"opposite","TP":"current distance","SL":"current distance"}
+  ],
+  "filters": ["wall_ratio>=3","wall_ratio>=5","wall_level_distance/ATR<=0.25","P1_to_Entry<=300s","scale<=1.5","LONG_only","SHORT_only","no_same_pair_side_level_within_0.1ATR_and_60min","no_correlated_same_side_OPEN_at_entry_rho>=0.7_from_preceding_closed_24h_5m_returns"],
+  "sensitivity": ["saved maker/maker","maker entry, taker SL/time/trailing/BE exits","taker both sides","1bp adverse slippage per side","2bp adverse slippage per side"],
+  "robustness": ["remove largest profitable trade","exclude BTC","one pair removed at a time","chronological holdout and newly added trades","scale<=1 vs >1","same-hour cluster bootstrap","15-pair correlation and overlapping positions"],
+  "no_production_changes": true,
+  "note": "Written before computing new fit results; not external preregistration. Previously inspected first 37 trades cannot serve as new unseen evidence. No parameter search outside declared finite families."
+}

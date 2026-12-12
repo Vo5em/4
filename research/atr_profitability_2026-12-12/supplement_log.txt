@@ -1,0 +1,362 @@
+{
+  "null_columns": {
+    "historical_level_price": 0,
+    "historical_level_type": 0,
+    "historical_level_status": 0,
+    "historical_level_detected_at": 0,
+    "wall_level_distance_bps": 0,
+    "strategy_metadata": 0
+  },
+  "loss_MFE_TP_thresholds": {
+    "0.25": {
+      "lower": 21,
+      "upper": 21
+    },
+    "0.5": {
+      "lower": 8,
+      "upper": 8
+    },
+    "0.75": {
+      "lower": 3,
+      "upper": 3
+    },
+    "0.9": {
+      "lower": 1,
+      "upper": 1
+    },
+    "0.95": {
+      "lower": 1,
+      "upper": 1
+    }
+  },
+  "sides": {
+    "long": {
+      "n": 30,
+      "net": 5.70081376,
+      "gross": 21.90870089,
+      "fees": 16.207887120000002,
+      "WR": 0.43333333333333335,
+      "wins": 13,
+      "losses": 17,
+      "PF": 1.0901521905921459,
+      "KD": 0.7647058823529411,
+      "mean_win": 5.302789024615384,
+      "mean_loss": -3.719731974117647,
+      "expectancy": 0.19002712533333332,
+      "drawdown": 16.43156645,
+      "mean_duration": 24.45278944444444
+    },
+    "short": {
+      "n": 35,
+      "net": -48.33258555,
+      "gross": -29.42199364,
+      "fees": 18.910591930000002,
+      "WR": 0.2857142857142857,
+      "wins": 10,
+      "losses": 25,
+      "PF": 0.5005120796487919,
+      "KD": 0.4,
+      "mean_win": 4.843168758,
+      "mean_loss": -3.8705709251999996,
+      "expectancy": -1.3809310157142856,
+      "drawdown": 48.33258555,
+      "mean_duration": 29.582797619047614
+    }
+  },
+  "entry_gap_cost_USDT_first_order": 5.705838188730494,
+  "nonzero_entry_gaps": 45,
+  "maximum_open_at_recorded_entry": 5,
+  "position_groups": {
+    "overlap_any": {
+      "n": 22,
+      "net": -7.164555819999999,
+      "gross": 4.719953819999999,
+      "fees": 11.884509640000001,
+      "WR": 0.4090909090909091,
+      "wins": 9,
+      "losses": 13,
+      "PF": 0.8396287421210792,
+      "KD": 0.6923076923076923,
+      "mean_win": 4.16780625888889,
+      "mean_loss": -3.4365240115384617,
+      "expectancy": -0.3256616281818181,
+      "drawdown": 17.12607046,
+      "mean_duration": 30.23787196969697
+    },
+    "alone": {
+      "n": 43,
+      "net": -35.46721597,
+      "gross": -12.233246569999999,
+      "fees": 23.23396941,
+      "WR": 0.32558139534883723,
+      "wins": 14,
+      "losses": 29,
+      "PF": 0.6924583106184291,
+      "KD": 0.4827586206896552,
+      "mean_win": 5.704120612142858,
+      "mean_loss": -3.976720846206897,
+      "expectancy": -0.8248189760465116,
+      "drawdown": 44.751028049999995,
+      "mean_duration": 25.668567829457363
+    },
+    "correlated_same_side": {
+      "n": 9,
+      "net": 18.16009944,
+      "gross": 23.01732432,
+      "fees": 4.85722488,
+      "WR": 0.6666666666666666,
+      "wins": 6,
+      "losses": 3,
+      "PF": 2.8784890010007835,
+      "KD": 2.0,
+      "mean_win": 4.637916118333334,
+      "mean_loss": -3.222465756666667,
+      "expectancy": 2.0177888266666666,
+      "drawdown": 9.667397269999999,
+      "mean_duration": 51.12007222222222
+    },
+    "repeat_level_60min": {
+      "n": 2,
+      "net": 6.7905487099999995,
+      "gross": 7.86771633,
+      "fees": 1.07716762,
+      "WR": 1.0,
+      "wins": 2,
+      "losses": 0,
+      "PF": null,
+      "KD": null,
+      "mean_win": 3.3952743549999997,
+      "mean_loss": null,
+      "expectancy": 3.3952743549999997,
+      "drawdown": 0,
+      "mean_duration": 14.755341666666666
+    }
+  },
+  "correlations": {
+    "scale": {
+      "rho": -0.2902534965034965,
+      "unadjusted_p": 0.01900514006387693
+    },
+    "wall_ratio": {
+      "rho": 0.13916083916083916,
+      "unadjusted_p": 0.26891228984034454
+    },
+    "wall_notional": {
+      "rho": 0.07744755244755244,
+      "unadjusted_p": 0.5397382706952044
+    },
+    "wall_level_ATR": {
+      "rho": 0.09371038952961039,
+      "unadjusted_p": 0.45778809723162994
+    },
+    "entry_signed_gap_bps": {
+      "rho": -0.03865593858331834,
+      "unadjusted_p": 0.759816833708689
+    },
+    "p1_entry_seconds": {
+      "rho": 0.07167832167832167,
+      "unadjusted_p": 0.5704378141435684
+    }
+  },
+  "mirrored_by_original_side": {
+    "long": {
+      "all": {
+        "n": 30,
+        "known": 30,
+        "unknown": 0,
+        "ambiguous": 0,
+        "ambiguity_fraction": 0.0,
+        "lower": {
+          "net": 23.560978092182754,
+          "wins": 15,
+          "losses": 15,
+          "WR": 0.5,
+          "KD": 1.0,
+          "PF": 1.4711536505147147,
+          "mean_win": 4.904531517781989,
+          "mean_loss": -3.3337996449698055,
+          "expectancy": 0.7853659364060918,
+          "drawdown_case": 15.240943685259403,
+          "mean_duration_low": 25.526436666666665,
+          "mean_duration_high": 26.526436666666665,
+          "TP": 15,
+          "SL": 15,
+          "other": 0
+        },
+        "upper": {
+          "net": 23.560978092182754,
+          "wins": 15,
+          "losses": 15,
+          "WR": 0.5,
+          "KD": 1.0,
+          "PF": 1.4711536505147147,
+          "mean_win": 4.904531517781989,
+          "mean_loss": -3.3337996449698055,
+          "expectancy": 0.7853659364060918,
+          "drawdown_case": 15.240943685259403,
+          "mean_duration_low": 25.526436666666665,
+          "mean_duration_high": 26.526436666666665,
+          "TP": 15,
+          "SL": 15,
+          "other": 0
+        }
+      },
+      "holdout": {
+        "n": 12,
+        "known": 12,
+        "unknown": 0,
+        "ambiguous": 0,
+        "ambiguity_fraction": 0.0,
+        "lower": {
+          "net": 17.061421222540098,
+          "wins": 7,
+          "losses": 5,
+          "WR": 0.5833333333333334,
+          "KD": 1.4,
+          "PF": 1.9969865967664087,
+          "mean_win": 4.882058683308368,
+          "mean_loss": -3.4225979121236962,
+          "expectancy": 1.4217851018783414,
+          "drawdown_case": 10.25384325090442,
+          "mean_duration_low": 32.521168055555556,
+          "mean_duration_high": 33.521168055555556,
+          "TP": 7,
+          "SL": 5,
+          "other": 0
+        },
+        "upper": {
+          "net": 17.061421222540098,
+          "wins": 7,
+          "losses": 5,
+          "WR": 0.5833333333333334,
+          "KD": 1.4,
+          "PF": 1.9969865967664087,
+          "mean_win": 4.882058683308368,
+          "mean_loss": -3.4225979121236962,
+          "expectancy": 1.4217851018783414,
+          "drawdown_case": 10.25384325090442,
+          "mean_duration_low": 32.521168055555556,
+          "mean_duration_high": 33.521168055555556,
+          "TP": 7,
+          "SL": 5,
+          "other": 0
+        }
+      }
+    },
+    "short": {
+      "all": {
+        "n": 35,
+        "known": 35,
+        "unknown": 0,
+        "ambiguous": 0,
+        "ambiguity_fraction": 0.0,
+        "lower": {
+          "net": -26.813731149332483,
+          "wins": 11,
+          "losses": 24,
+          "WR": 0.3142857142857143,
+          "KD": 0.4583333333333333,
+          "PF": 0.6955212191213423,
+          "mean_win": 5.568239636618386,
+          "mean_loss": -3.6693486313389467,
+          "expectancy": -0.7661066042666423,
+          "drawdown_case": 39.61351670359037,
+          "mean_duration_low": 28.247420952380953,
+          "mean_duration_high": 29.247420952380953,
+          "TP": 11,
+          "SL": 24,
+          "other": 0
+        },
+        "upper": {
+          "net": -26.813731149332483,
+          "wins": 11,
+          "losses": 24,
+          "WR": 0.3142857142857143,
+          "KD": 0.4583333333333333,
+          "PF": 0.6955212191213423,
+          "mean_win": 5.568239636618386,
+          "mean_loss": -3.6693486313389467,
+          "expectancy": -0.7661066042666423,
+          "drawdown_case": 39.61351670359037,
+          "mean_duration_low": 28.247420952380953,
+          "mean_duration_high": 29.247420952380953,
+          "TP": 11,
+          "SL": 24,
+          "other": 0
+        }
+      },
+      "holdout": {
+        "n": 10,
+        "known": 10,
+        "unknown": 0,
+        "ambiguous": 0,
+        "ambiguity_fraction": 0.0,
+        "lower": {
+          "net": -2.608819615381745,
+          "wins": 4,
+          "losses": 6,
+          "WR": 0.4,
+          "KD": 0.6666666666666666,
+          "PF": 0.9046170702584615,
+          "mean_win": 6.185547989808932,
+          "mean_loss": -4.5585019291029125,
+          "expectancy": -0.2608819615381745,
+          "drawdown_case": 15.753026655013016,
+          "mean_duration_low": 30.894761666666664,
+          "mean_duration_high": 31.894761666666664,
+          "TP": 4,
+          "SL": 6,
+          "other": 0
+        },
+        "upper": {
+          "net": -2.608819615381745,
+          "wins": 4,
+          "losses": 6,
+          "WR": 0.4,
+          "KD": 0.6666666666666666,
+          "PF": 0.9046170702584615,
+          "mean_win": 6.185547989808932,
+          "mean_loss": -4.5585019291029125,
+          "expectancy": -0.2608819615381745,
+          "drawdown_case": 15.753026655013016,
+          "mean_duration_low": 30.894761666666664,
+          "mean_duration_high": 31.894761666666664,
+          "TP": 4,
+          "SL": 6,
+          "other": 0
+        }
+      }
+    }
+  },
+  "median_MFE_ATR_lower": 1.2155149983831357,
+  "median_MAE_ATR_lower": 1.1678906685239994,
+  "largest_MFE_recording_gap_ids": [
+    73110,
+    73145,
+    73245,
+    73359,
+    73442,
+    73568,
+    73633,
+    74037,
+    74325,
+    74389,
+    74434,
+    74570,
+    74614,
+    74627,
+    74930,
+    75060,
+    75061,
+    75568,
+    76166,
+    76255,
+    76281,
+    76358
+  ],
+  "actual_window": [
+    "2026-12-07 23:02:35.101698+00:00",
+    "2026-12-11 19:55:54.872220+00:00"
+  ],
+  "cohort_days": 3.8703677199074074
+}

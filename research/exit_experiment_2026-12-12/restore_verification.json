@@ -1,0 +1,91 @@
+{
+  "virtual_trades": {
+    "expected": {
+      "rows": 65,
+      "all_columns_sha256": "fd557ae1a2bf858823877a3fa836a97222dfed6a180c3a245b288ab3b59bf391"
+    },
+    "restored": {
+      "rows": 65,
+      "all_columns_sha256": "fd557ae1a2bf858823877a3fa836a97222dfed6a180c3a245b288ab3b59bf391"
+    },
+    "match": true
+  },
+  "manual_plan_blocks": {
+    "expected": {
+      "rows": 0,
+      "all_columns_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "restored": {
+      "rows": 0,
+      "all_columns_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "match": true,
+    "all_columns_multiset_match": true,
+    "canonical_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "trading_pairs": {
+    "expected": {
+      "rows": 15,
+      "all_columns_sha256": "b41320ab4e1a5040fcd9359fe2d74289e2ea16f0b34243794775b89a57a6e127"
+    },
+    "restored": {
+      "rows": 15,
+      "all_columns_sha256": "b41320ab4e1a5040fcd9359fe2d74289e2ea16f0b34243794775b89a57a6e127"
+    },
+    "match": true,
+    "all_columns_multiset_match": true,
+    "canonical_sha256": "d619e3fdb5ba10886550de9934b8d100f2fcaa67303da932f0a09c60623a4571"
+  },
+  "pair_strategy_configs": {
+    "expected": {
+      "rows": 15,
+      "all_columns_sha256": "2fb9e77098e87a9ed3be7e183795479336cf08dfcd56b59aa6e428dccb5e6936"
+    },
+    "restored": {
+      "rows": 15,
+      "all_columns_sha256": "2fb9e77098e87a9ed3be7e183795479336cf08dfcd56b59aa6e428dccb5e6936"
+    },
+    "match": true,
+    "all_columns_multiset_match": true,
+    "canonical_sha256": "41e4efef978e2de87956f920d31852bc6cd1825f356eb8b571bd340ad471e5af"
+  },
+  "runtime_state": {
+    "expected": {
+      "rows": 1,
+      "all_columns_sha256": "df547f3d4a5069daacddd9baa21e7c7a54a49f7b3a39a805d4aead6761b14142"
+    },
+    "restored": {
+      "rows": 1,
+      "all_columns_sha256": "df547f3d4a5069daacddd9baa21e7c7a54a49f7b3a39a805d4aead6761b14142"
+    },
+    "match": true,
+    "all_columns_multiset_match": true,
+    "canonical_sha256": "c676ffceb1fe4f37f150f7b779dd78bd2ccbbc507e3306e864fa6f1e40dd3892"
+  },
+  "market_prices": {
+    "expected": {
+      "rows": 15,
+      "all_columns_sha256": "018e2eaebcb0107d0bc4dce6f85a987cc0cb1873f601bb8534aea67201a2b9be"
+    },
+    "restored": {
+      "rows": 15,
+      "all_columns_sha256": "018e2eaebcb0107d0bc4dce6f85a987cc0cb1873f601bb8534aea67201a2b9be"
+    },
+    "match": true,
+    "all_columns_multiset_match": true,
+    "canonical_sha256": "3633517347558cf8920e8df5cf4309e6fd8589f92854decd8296cca0f0c547ff"
+  },
+  "strategy_change_events": {
+    "expected": {
+      "rows": 19,
+      "all_columns_sha256": "5b113ac3b0a4bb885a90b874a41a1a79dd3c2ec3212ce186a36f930574bc05a2"
+    },
+    "restored": {
+      "rows": 19,
+      "all_columns_sha256": "7e832bd745b8d998351dd152e3fb0c8c048934c283acf2bbfdcc340c6ba2fb3c"
+    },
+    "match": true,
+    "all_columns_multiset_match": true,
+    "canonical_sha256": "0524673f9a32a8356484f4c96cfb1f83a16a5747b7b91c428f9fccfff8b30efd"
+  }
+}

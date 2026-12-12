@@ -1,0 +1,19 @@
+test_BE_fee_adjusted (__main__.ResearchTests.test_BE_fee_adjusted) ... ok
+test_both_barriers_branches (__main__.ResearchTests.test_both_barriers_branches) ... ok
+test_frozen_ATR_and_accounting (__main__.ResearchTests.test_frozen_ATR_and_accounting) ... ok
+test_gap_fills_open (__main__.ResearchTests.test_gap_fills_open) ... ok
+test_long_TP (__main__.ResearchTests.test_long_TP) ... ok
+test_no_forced_horizon_exit (__main__.ResearchTests.test_no_forced_horizon_exit) ... ok
+test_partial_first_bar_preserves_unknown_branch (__main__.ResearchTests.test_partial_first_bar_preserves_unknown_branch) ... ok
+test_partial_fraction_and_fees (__main__.ResearchTests.test_partial_fraction_and_fees) ... ok
+test_purged_selection_labels_precede_holdout (__main__.ResearchTests.test_purged_selection_labels_precede_holdout) ... ok
+test_saved_current_barriers_exact (__main__.ResearchTests.test_saved_current_barriers_exact) ... ok
+test_short_TP (__main__.ResearchTests.test_short_TP) ... ok
+test_small_pair_guard (__main__.ResearchTests.test_small_pair_guard) ... ok
+test_time_exit_uses_first_closed_minute_at_deadline (__main__.ResearchTests.test_time_exit_uses_first_closed_minute_at_deadline) ... ok
+test_trailing_has_order_uncertainty (__main__.ResearchTests.test_trailing_has_order_uncertainty) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.110s
+
+OK

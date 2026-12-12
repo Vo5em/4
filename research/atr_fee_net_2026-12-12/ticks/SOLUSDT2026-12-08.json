@@ -1,0 +1,26 @@
+{
+  "symbol": "SOLUSDT",
+  "day": "2026-12-08",
+  "url": "https://public.bybit.com/trading/SOLUSDT/SOLUSDT2026-12-08.csv.gz",
+  "available": true,
+  "filter_version": 3,
+  "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\SOLUSDT2026-12-08.csv.gz",
+  "bytes": 16469440,
+  "sha256_raw": "4efd6740d917b714696605e9a2d9110dcc22eb646b5cb3188b419c7ca92d10fa",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 475467,
+  "first_us": 1796688000014000,
+  "last_us": 1796774398026200,
+  "kept_rows": 50470,
+  "window_ms": [
+    [
+      1796688000000,
+      1796774400000
+    ],
+    [
+      1796741454192,
+      1796774400000
+    ]
+  ],
+  "npz_sha256": "3647964b6b281d08896e66bc9747aee82ea0c5fb7e8f77f365a7efe6b7022e6b"
+}

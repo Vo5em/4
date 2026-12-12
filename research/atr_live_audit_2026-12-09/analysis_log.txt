@@ -1,0 +1,154 @@
+{
+  "performance": {
+    "n": 37,
+    "wins": 15,
+    "losses": 22,
+    "win_rate": 0.40540540540540543,
+    "win_rate_wilson_95": [
+      0.26346295839940137,
+      0.565143168686707
+    ],
+    "net": -12.253679009999999,
+    "gross": 7.7319279100000005,
+    "fees": 19.985606920000002,
+    "PF": 0.8494761140314584,
+    "mean_win": 4.610212995333333,
+    "mean_loss": -3.700312451818182,
+    "mean_net": -0.33118051378378377,
+    "closed_equity_drawdown": 26.040333009999998,
+    "first_entry": "2026-12-07 23:02:35.101698+00:00",
+    "last_exit": "2026-12-09 01:22:17.085915+00:00"
+  },
+  "previous_fixed": {
+    "n": 109,
+    "wins": 35,
+    "losses": 74,
+    "win_rate": 0.3211009174311927,
+    "win_rate_wilson_95": [
+      0.24082843883410393,
+      0.4135543419843177
+    ],
+    "net": -115.02131047,
+    "gross": -56.14263777,
+    "fees": 58.87867276,
+    "PF": 0.5717295784132977,
+    "mean_win": 4.387153672,
+    "mean_loss": -3.629347148513513,
+    "mean_net": -1.0552413804587155,
+    "closed_equity_drawdown": 126.85978075,
+    "first_entry": "2026-12-05T15:16:40.277004+00:00",
+    "last_exit": "2026-12-06T12:10:03.537734+00:00"
+  },
+  "checks": 1369,
+  "failed_checks": [],
+  "suspicious_ids": [
+    73062,
+    73451,
+    73642,
+    73656,
+    73808
+  ],
+  "losers": {
+    "n": 22,
+    "threshold_counts": {
+      "0.25": 11,
+      "0.5": 3,
+      "0.75": 0,
+      "0.9": 0,
+      "0.95": 0
+    },
+    "never_observed_net_positive": 7,
+    "observed_net_positive": 15,
+    "near90_then_SL": 0,
+    "near95_then_SL": 0
+  },
+  "split": {
+    "development_n": 23,
+    "holdout_n": 13,
+    "embargo_ids": [
+      73642
+    ],
+    "first_holdout_entry": "2026-12-08T12:21:28.488000+00:00",
+    "development_actual": {
+      "n": 23,
+      "wins": 8,
+      "losses": 15,
+      "win_rate": 0.34782608695652173,
+      "win_rate_wilson_95": [
+        0.18811054636982238,
+        0.5511002309310836
+      ],
+      "net": -16.25614322,
+      "gross": -3.8203541499999996,
+      "fees": 12.43578905,
+      "PF": 0.6886575168665532,
+      "mean_win": 4.49461438375,
+      "mean_loss": -3.4808705526666666,
+      "mean_net": -0.7067888356521739,
+      "closed_equity_drawdown": 26.040333009999998,
+      "first_entry": "2026-12-07 23:02:35.101698+00:00",
+      "last_exit": "2026-12-08 12:18:42.825875+00:00"
+    },
+    "holdout_actual": {
+      "n": 13,
+      "wins": 6,
+      "losses": 7,
+      "win_rate": 0.46153846153846156,
+      "win_rate_wilson_95": [
+        0.2320575430148814,
+        0.7085656756816796
+      ],
+      "net": -4.32692859,
+      "gross": 2.6860810900000005,
+      "fees": 7.0130097000000005,
+      "PF": 0.8517861234079553,
+      "mean_win": 4.144481176666667,
+      "mean_loss": -4.170545092857143,
+      "mean_net": -0.33284066076923075,
+      "closed_equity_drawdown": 19.68298717,
+      "first_entry": "2026-12-08 12:21:28.488852+00:00",
+      "last_exit": "2026-12-09 01:22:17.085915+00:00"
+    }
+  },
+  "correlations": {
+    "mfe_bps": {
+      "rho": 0.2378468172162559,
+      "p_exploratory_unadjusted": 0.15632353552645745
+    },
+    "mfe_tp": {
+      "rho": 0.14465260069981664,
+      "p_exploratory_unadjusted": 0.3929980439101531
+    },
+    "candle_mfe_lower": {
+      "rho": 0.3034793437848446,
+      "p_exploratory_unadjusted": 0.06785531270863743
+    },
+    "market_mfe_tp_lower": {
+      "rho": 0.1593266554870434,
+      "p_exploratory_unadjusted": 0.34623443838896806
+    },
+    "profit_usdt": {
+      "rho": -0.2126600284495021,
+      "p_exploratory_unadjusted": 0.20634646605776186
+    },
+    "scale_above_reference_TP": {
+      "table_high_low": [
+        [
+          8,
+          12
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "fisher_p": 1.0
+    }
+  },
+  "entry_gap_max_ticks": 176.9999999999709,
+  "median_mfe_tp": 0.42124677240870817,
+  "sensitivity": {
+    "one_bps_per_side_net": -17.80367901,
+    "taker_SL_instead_of_maker_net": -22.826256695538977
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "html_local_links_missing": [],
+  "trade_cards": 37,
+  "embedded_charts": 39,
+  "tables": 84,
+  "candle_series": [
+    {
+      "file": "1000PEPEUSDT_1m.json.gz",
+      "rows": 1784,
+      "sha256": "aaafd1d6544f93d63c313e9a239b749d2a5a4b7392690fcff53a97b1ea3e1150"
+    },
+    {
+      "file": "1000PEPEUSDT_5m.json.gz",
+      "rows": 37031,
+      "sha256": "10f30ee9cd1247cfc340afbe58d5fe859d8cbc3c33c0ba2d8a318cb13c2fd365"
+    },
+    {
+      "file": "ADAUSDT_1m.json.gz",
+      "rows": 1784,
+      "sha256": "bb98c2a2402346f8c1f6d706715a03cc26ab4507e2cb73632ae0aea3829d7e23"
+    },
+    {
+      "file": "ADAUSDT_5m.json.gz",
+      "rows": 37031,
+      "sha256": "2c2b2f25ad096e4f333bd58a3316168d153c3a05f8cf955c7a77496920a305e0"
+    },
+    {
+      "file": "APTUSDT_1m.json.gz",
+      "rows": 1784,
+      "sha256": "a848bf9152b1ed0afdfed0edbe723ba6e71a3a2ab771be25aebc787a5b9a240f"
+    },
+    {
+      "file": "APTUSDT_5m.json.gz",
+      "rows": 37031,
+      "sha256": "d6400ab65266476756a8fcb446b31d30f73b6d0c3ffa2bbbe6bc1d0a90829c14"
+    },
+    {
+      "file": "ARBUSDT_1m.json.gz",
+      "rows": 1784,
+      "sha256": "cac754dafe9bd867545ea9ed6e6953a2dd9b5a098ab2b3d14289e6ec6e5debc8"
+    },
+    {
+      "file": "ARBUSDT_5m.json.gz",
+      "rows": 37031,
+      "sha256": "c3a18817b43e1dcdf094d17573c776cb30348ad5be6def0c68bd7a7886855ad4"
+    },
+    {
+      "file": "AVAXUSDT_1m.json.gz",
+      "rows": 1784,
+      "sha256": "aa8eb155a26b2fa3aeb073bb74a3271e7ffb364b5588da43b47ecccc31dd22fd"
+    },
+    {
+      "file": "AVAXUSDT_5m.json.gz",
+      "rows": 37031,
+      "sha256": "82b07886b62931aba8c9cecc1705e76f09e850baf83fad1805bf411a09bf0fde"
+    },
+    {
+      "file": "BTCUSDT_1m.json.gz",
+      "rows": 1784,
+      "sha256": "19e1b2be41d7f4dc1a3834aed87233869107bc4ef0c6eaf70aaf23291ec0e8cd"
+    },
+    {
+      "file": "BTCUSDT_5m.json.gz",
+      "rows": 37031,
+      "sha256": "d5653fa35fe9185957be0356eb8a399d237a84e795fa98b9460ece8534908cbe"
+    },
+    {
+      "file": "DOGEUSDT_1m.json.gz",
+      "rows": 1784,
+      "sha256": "1d587c7f33752a620c57ee733d6f9958a4cac1f845d35301f35a4cdae4a60382"
+    },
+    {
+      "file": "DOGEUSDT_5m.json.gz",
+      "rows": 37031,
+      "sha256": "cd1d5ebdfecad53367f262f8a274c239ac1279087c6af6cbf5f858defc9707fe"
+    },
+    {
+      "file": "DOTUSDT_1m.json.gz",
+      "rows": 1784,
+      "sha256": "0f7a776d5372ac671b1ac6644e53d09c78ac003bcd94d3d177e5dff17c8908e4"
+    },
+    {
+      "file": "DOTUSDT_5m.json.gz",
+      "rows": 37031,
+      "sha256": "ba7d608db9883cf28c3042dee6f036f6703c01b16ba3c3d9a6a961724d25e540"
+    },
+    {
+      "file": "LINKUSDT_1m.json.gz",
+      "rows": 1784,
+      "sha256": "51103f9a3473687435759edbb4c389aaf5512b1402ab0daded6e09e57ed17aa7"
+    },
+    {
+      "file": "LINKUSDT_5m.json.gz",
+      "rows": 37031,
+      "sha256": "0a47bc93d4d01c424a1edfcdc7944abb21f86f15e8216246c766f48e2fe88576"
+    },
+    {
+      "file": "LTCUSDT_1m.json.gz",
+      "rows": 1784,
+      "sha256": "7c434ddd048f36b2c0b65d0b2cdc60a420b7542679a1b485cd511f68910d8742"
+    },
+    {
+      "file": "LTCUSDT_5m.json.gz",
+      "rows": 37031,
+      "sha256": "1f5fadf857c42417d576df65faa2e1c2f0f366de13a535cb20c1474a18155a88"
+    },
+    {
+      "file": "NEARUSDT_1m.json.gz",
+      "rows": 1784,
+      "sha256": "10e7d9b45042f9b2d7817027025efd008f0b8ba296a8496ee5b4d757cd9234f1"
+    },
+    {
+      "file": "NEARUSDT_5m.json.gz",
+      "rows": 37031,
+      "sha256": "e9310f402dfc5b19765e86657bd0b1883841e25e6c22d8445044afc00a8b18ce"
+    },
+    {
+      "file": "OPUSDT_1m.json.gz",
+      "rows": 1784,
+      "sha256": "59196574f353f618ca53bf0eb67cdf6d1f3cf5ca185b8d72b8703a63149ad72a"
+    },
+    {
+      "file": "OPUSDT_5m.json.gz",
+      "rows": 37031,
+      "sha256": "d6ae56a2b1d8bea3fbf7bdc7f2b1e65e3adb0358774f8a7b6ec3a3c1289adbb8"
+    },
+    {
+      "file": "SOLUSDT_1m.json.gz",
+      "rows": 1784,
+      "sha256": "a242b3a6bf90b15d381c52f494e7717a09904a6f8bcb6f8d98782bcfdb81c91d"
+    },
+    {
+      "file": "SOLUSDT_5m.json.gz",
+      "rows": 37031,
+      "sha256": "2451c513b72686fa765c0a0371127ce3855c9036c78c23ee86014d4181ef7ea1"
+    },
+    {
+      "file": "SUIUSDT_1m.json.gz",
+      "rows": 1784,
+      "sha256": "c3f1ac478c6cf19f320f0927c45e3f81c1a1817cc1be5224e340f1ccc9283a44"
+    },
+    {
+      "file": "SUIUSDT_5m.json.gz",
+      "rows": 37031,
+      "sha256": "48253799c44c6bdc3a106c22b59868c18b70bc619ed2492ffe959b1825072f0c"
+    },
+    {
+      "file": "XRPUSDT_1m.json.gz",
+      "rows": 1784,
+      "sha256": "37d7ca535c20497b52314833b99f05a73a11788e4ac817421945c57ec1dc7718"
+    },
+    {
+      "file": "XRPUSDT_5m.json.gz",
+      "rows": 37031,
+      "sha256": "0e0235c14155b8bc71d61ae3752f817bbbef6803b0c197a8f65bf237e0b4b966"
+    }
+  ],
+  "research_tests": 7,
+  "geometry_execution_checks": 1369,
+  "confirmed_diagnostic_defect_reproduced": true,
+  "visual_QA": [
+    "equity/scale",
+    "excursion distribution",
+    "NEAR 73245 candlestick card"
+  ],
+  "browser_visual_QA": false,
+  "protected_tracked_files_modified": [],
+  "production_changes": false,
+  "limitations": [
+    "No full historical ticker/orderbook stream",
+    "No exact queue maker-fill simulation",
+    "First/last minute uncertainty and local/exchange clock difference",
+    "MFE checkpoints lost across restart",
+    "Holdout only 13 trades",
+    "No full signal or portfolio backtest"
+  ]
+}

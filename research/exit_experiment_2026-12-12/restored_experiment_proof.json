@@ -1,0 +1,51 @@
+{
+  "database": "isolated local restored copy",
+  "read_only": true,
+  "query_results": [
+    [
+      {
+        "experiment_id": "FB_ATR_NET72_20261212_V1",
+        "closed": 0,
+        "open": 0,
+        "pending": 0,
+        "net_pnl_usdt": "0"
+      }
+    ],
+    [
+      {
+        "cohort": "LEGACY",
+        "status": "closed",
+        "trades": 65,
+        "net_pnl_usdt": "-42.63177179"
+      }
+    ],
+    []
+  ],
+  "statistics": {
+    "statistics_experiment_id": "FB_ATR_NET72_20261212_V1",
+    "history_trades": 65,
+    "experiment_open_trades": 0,
+    "experiment_pending_trades": 0,
+    "balance_usdt": 957.3682282,
+    "equity_usdt": 957.3682282,
+    "available_balance_usdt": 957.3682282,
+    "reserved_margin_usdt": 0,
+    "unrealized_profit_usdt": 0,
+    "stake_usdt": 30.0,
+    "max_open_trades": 15,
+    "total_profit_usdt": 0,
+    "weekly_profit_usdt": 0,
+    "closed_trades": 0,
+    "open_trades": 0,
+    "pending_trades": 0,
+    "wins": 0,
+    "losses": 0,
+    "weekly_closed_trades": 0,
+    "weekly_wins": 0,
+    "weekly_losses": 0,
+    "kd_ratio": null,
+    "weekly_kd_ratio": null,
+    "total_return_percent": 0.0,
+    "win_rate_percent": 0.0
+  }
+}

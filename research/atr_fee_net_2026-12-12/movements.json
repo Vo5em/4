@@ -1,0 +1,5625 @@
+{
+  "features": [
+    {
+      "id": 72957,
+      "symbol": "SOLUSDT",
+      "side": "long",
+      "opened_at": "2026-12-07 23:02:35.101698+00:00",
+      "closed_at": "2026-12-07 23:17:11.462926+00:00",
+      "actual_net": 5.79967529,
+      "ATR_price": 0.18499784590149032,
+      "scale": 1.0949059196083473,
+      "observation_end_utc": "2026-12-08T05:02:35.101000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 2.8108435396425713,
+        "MFE_ATR_upper": 2.8108435396425713,
+        "MAE_ATR_lower": 0.2162187338186564,
+        "MAE_ATR_upper": 0.2162187338186564,
+        "MFE_time_us": [
+          1796685430842300,
+          1796685430842300
+        ],
+        "MAE_time_us": [
+          1796684588898900,
+          1796684588898900
+        ],
+        "retained_prints": 623,
+        "minute_bars": 0,
+        "actual_start_ms": 1796684555101,
+        "actual_end_ms": 1796685431462
+      },
+      "original_bps": {
+        "MFE_bps_lower": 87.94182310163977,
+        "MFE_bps_upper": 87.94182310163977,
+        "MAE_bps_lower": 6.7647556232029675,
+        "MAE_bps_upper": 6.7647556232029675
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 4.432484043282552,
+        "MFE_ATR_upper": 4.432484043282552,
+        "MAE_ATR_lower": 2.648679489278608,
+        "MAE_ATR_upper": 2.648679489278608,
+        "MFE_time_us": [
+          1796706121229600,
+          1796706121229600
+        ],
+        "MAE_time_us": [
+          1796691839295900,
+          1796691839295900
+        ],
+        "retained_prints": 11259,
+        "minute_bars": 0,
+        "actual_start_ms": 1796684555101,
+        "actual_end_ms": 1796706155101
+      },
+      "initial5min_MAE_ATR_lower": 0.2162187338186564,
+      "initial5min_MAE_ATR_upper": 0.2162187338186564,
+      "subsequent5min_to6h_MFE_ATR_lower": 4.432484043282552,
+      "subsequent5min_to6h_MFE_ATR_upper": 4.432484043282552,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 654,
+      "largest_confirmed_local_favourable_ATR": 4.432484043282552,
+      "largest_confirmed_local_adverse_ATR": 2.648679489278608
+    },
+    {
+      "id": 72955,
+      "symbol": "LINKUSDT",
+      "side": "long",
+      "opened_at": "2026-12-07 23:04:10.439352+00:00",
+      "closed_at": "2026-12-07 23:17:11.513045+00:00",
+      "actual_net": 3.7896253,
+      "ATR_price": 0.017628187713866605,
+      "scale": 0.8195019378167439,
+      "observation_end_utc": "2026-12-08T05:04:10.439000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 2.439275136954418,
+        "MFE_ATR_upper": 2.439275136954418,
+        "MAE_ATR_lower": 0.0,
+        "MAE_ATR_upper": 0.0,
+        "MFE_time_us": [
+          1796685430835500,
+          1796685430835500
+        ],
+        "MAE_time_us": null,
+        "retained_prints": 266,
+        "minute_bars": 0,
+        "actual_start_ms": 1796684650439,
+        "actual_end_ms": 1796685431513
+      },
+      "original_bps": {
+        "MFE_bps_lower": 57.74912704807971,
+        "MFE_bps_upper": 57.74912704807971,
+        "MAE_bps_lower": 0.0,
+        "MAE_bps_upper": 0.0
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 2.7796391095527206,
+        "MFE_ATR_upper": 2.7796391095527206,
+        "MAE_ATR_lower": 6.410188150601097,
+        "MAE_ATR_upper": 6.410188150601097,
+        "MFE_time_us": [
+          1796685501632600,
+          1796685501632600
+        ],
+        "MAE_time_us": [
+          1796691840071000,
+          1796691840071000
+        ],
+        "retained_prints": 6340,
+        "minute_bars": 0,
+        "actual_start_ms": 1796684650439,
+        "actual_end_ms": 1796706250439
+      },
+      "initial5min_MAE_ATR_lower": 0.0,
+      "initial5min_MAE_ATR_upper": 0.0,
+      "subsequent5min_to6h_MFE_ATR_lower": 2.7796391095527206,
+      "subsequent5min_to6h_MFE_ATR_upper": 2.7796391095527206,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 409,
+      "largest_confirmed_local_favourable_ATR": 2.7796391095527206,
+      "largest_confirmed_local_adverse_ATR": 6.410188150601097
+    },
+    {
+      "id": 73023,
+      "symbol": "BTCUSDT",
+      "side": "long",
+      "opened_at": "2026-12-07 23:53:58.094514+00:00",
+      "closed_at": "2026-12-08 00:19:17.369286+00:00",
+      "actual_net": -3.74508601,
+      "ATR_price": 172.42757258619676,
+      "scale": 1.4216287793803437,
+      "observation_end_utc": "2026-12-08T05:53:58.094000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.045816338312436866,
+        "MFE_ATR_upper": 0.045816338312436866,
+        "MAE_ATR_lower": 1.1790457694831011,
+        "MAE_ATR_upper": 1.1790457694831011,
+        "MFE_time_us": [
+          1796687643627400,
+          1796687643627400
+        ],
+        "MAE_time_us": [
+          1796689156269300,
+          1796689156269300
+        ],
+        "retained_prints": 34551,
+        "minute_bars": 0,
+        "actual_start_ms": 1796687638094,
+        "actual_end_ms": 1796689157369
+      },
+      "original_bps": {
+        "MFE_bps_lower": 1.6612099075403064,
+        "MFE_bps_upper": 1.6612099075403064,
+        "MAE_bps_lower": 42.74987015226264,
+        "MAE_bps_upper": 42.74987015226264
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 1.0618951322792294,
+        "MFE_ATR_upper": 1.0618951322792294,
+        "MAE_ATR_lower": 5.967723053606184,
+        "MAE_ATR_upper": 5.967723053606184,
+        "MFE_time_us": [
+          1796709055610400,
+          1796709055610400
+        ],
+        "MAE_time_us": [
+          1796699366199700,
+          1796699366199700
+        ],
+        "retained_prints": 447054,
+        "minute_bars": 0,
+        "actual_start_ms": 1796687638094,
+        "actual_end_ms": 1796709238094
+      },
+      "initial5min_MAE_ATR_lower": 0.5207983772728952,
+      "initial5min_MAE_ATR_upper": 0.5207983772728952,
+      "subsequent5min_to6h_MFE_ATR_lower": 1.0618951322792294,
+      "subsequent5min_to6h_MFE_ATR_upper": 1.0618951322792294,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 546,
+      "largest_confirmed_local_favourable_ATR": 1.0618951322792294,
+      "largest_confirmed_local_adverse_ATR": 5.967723053606184
+    },
+    {
+      "id": 73062,
+      "symbol": "NEARUSDT",
+      "side": "long",
+      "opened_at": "2026-12-08 01:04:56.970382+00:00",
+      "closed_at": "2026-12-08 02:08:56.047047+00:00",
+      "actual_net": 7.2292228,
+      "ATR_price": 0.016796510065879944,
+      "scale": 1.2907629900059334,
+      "observation_end_utc": "2026-12-08T07:04:56.970000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 1.7860853166718922,
+        "MFE_ATR_upper": 1.7860853166718922,
+        "MAE_ATR_lower": 0.4762894177791748,
+        "MAE_ATR_upper": 0.4762894177791748,
+        "MFE_time_us": [
+          1796695735122400,
+          1796695735122400
+        ],
+        "MAE_time_us": [
+          1796692084204400,
+          1796692084204400
+        ],
+        "retained_prints": 1155,
+        "minute_bars": 0,
+        "actual_start_ms": 1796691896970,
+        "actual_end_ms": 1796695736047
+      },
+      "original_bps": {
+        "MFE_bps_lower": 103.62694300518068,
+        "MFE_bps_upper": 103.62694300518068,
+        "MAE_bps_lower": 27.633851468048384,
+        "MAE_bps_upper": 27.633851468048384
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 5.8345453677948775,
+        "MFE_ATR_upper": 5.8345453677948775,
+        "MAE_ATR_lower": 1.0716511900031565,
+        "MAE_ATR_upper": 1.0716511900031565,
+        "MFE_time_us": [
+          1796710837919000,
+          1796710837919000
+        ],
+        "MAE_time_us": [
+          1796703929048300,
+          1796703929048300
+        ],
+        "retained_prints": 6281,
+        "minute_bars": 0,
+        "actual_start_ms": 1796691896970,
+        "actual_end_ms": 1796713496970
+      },
+      "initial5min_MAE_ATR_lower": 0.4762894177791748,
+      "initial5min_MAE_ATR_upper": 0.4762894177791748,
+      "subsequent5min_to6h_MFE_ATR_lower": 5.8345453677948775,
+      "subsequent5min_to6h_MFE_ATR_upper": 5.8345453677948775,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 331,
+      "largest_confirmed_local_favourable_ATR": 5.8345453677948775,
+      "largest_confirmed_local_adverse_ATR": 1.0716511900031565
+    },
+    {
+      "id": 73060,
+      "symbol": "LINKUSDT",
+      "side": "long",
+      "opened_at": "2026-12-08 01:08:00.518227+00:00",
+      "closed_at": "2026-12-08 01:47:25.432151+00:00",
+      "actual_net": -3.28924759,
+      "ATR_price": 0.021041407837178776,
+      "scale": 0.9879540453600655,
+      "observation_end_utc": "2026-12-08T07:08:00.518000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 1.3782347751826203,
+        "MFE_ATR_upper": 1.3782347751826203,
+        "MAE_ATR_lower": 1.283184101032105,
+        "MAE_ATR_upper": 1.283184101032105,
+        "MFE_time_us": [
+          1796692635987800,
+          1796692635987800
+        ],
+        "MAE_time_us": [
+          1796694444800800,
+          1796694444800800
+        ],
+        "retained_prints": 726,
+        "minute_bars": 0,
+        "actual_start_ms": 1796692080518,
+        "actual_end_ms": 1796694445432
+      },
+      "original_bps": {
+        "MFE_bps_lower": 39.386119788129726,
+        "MFE_bps_upper": 39.386119788129726,
+        "MAE_bps_lower": 36.66983566481072,
+        "MAE_bps_upper": 36.66983566481072
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 5.132736404128377,
+        "MFE_ATR_upper": 5.132736404128377,
+        "MAE_ATR_lower": 1.3307094381073836,
+        "MAE_ATR_upper": 1.3307094381073836,
+        "MFE_time_us": [
+          1796711356553900,
+          1796711356553900
+        ],
+        "MAE_time_us": [
+          1796695206769600,
+          1796695206769600
+        ],
+        "retained_prints": 5080,
+        "minute_bars": 0,
+        "actual_start_ms": 1796692080518,
+        "actual_end_ms": 1796713680518
+      },
+      "initial5min_MAE_ATR_lower": 0.3802026966021036,
+      "initial5min_MAE_ATR_upper": 0.3802026966021036,
+      "subsequent5min_to6h_MFE_ATR_lower": 5.132736404128377,
+      "subsequent5min_to6h_MFE_ATR_upper": 5.132736404128377,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 252,
+      "largest_confirmed_local_favourable_ATR": 5.132736404128377,
+      "largest_confirmed_local_adverse_ATR": 1.3307094381073836
+    },
+    {
+      "id": 73110,
+      "symbol": "BTCUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08 02:11:42.377465+00:00",
+      "closed_at": "2026-12-08 02:30:28.001645+00:00",
+      "actual_net": -4.07798048,
+      "ATR_price": 162.97618726507775,
+      "scale": 1.3694003512945474,
+      "observation_end_utc": "2026-12-08T08:11:42.377000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 1.215514998383123,
+        "MFE_ATR_upper": 1.215514998383123,
+        "MAE_ATR_lower": 1.5677136904941456,
+        "MAE_ATR_upper": 1.5677136904941456,
+        "MFE_time_us": [
+          1796696609999400,
+          1796696609999400
+        ],
+        "MAE_time_us": [
+          1796697027120100,
+          1796697027120100
+        ],
+        "retained_prints": 28270,
+        "minute_bars": 0,
+        "actual_start_ms": 1796695902377,
+        "actual_end_ms": 1796697028001
+      },
+      "original_bps": {
+        "MFE_bps_lower": 42.04150670308394,
+        "MFE_bps_upper": 42.04150670308394,
+        "MAE_bps_lower": 54.2231446877235,
+        "MAE_bps_upper": 54.2231446877235
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 3.641022716004807,
+        "MFE_ATR_upper": 3.641022716004807,
+        "MAE_ATR_lower": 3.7962601186251845,
+        "MAE_ATR_upper": 3.7962601186251845,
+        "MFE_time_us": [
+          1796699366199700,
+          1796699366199700
+        ],
+        "MAE_time_us": [
+          1796709055610400,
+          1796709055610400
+        ],
+        "retained_prints": 356704,
+        "minute_bars": 0,
+        "actual_start_ms": 1796695902377,
+        "actual_end_ms": 1796717502377
+      },
+      "initial5min_MAE_ATR_lower": 0.7528707233801898,
+      "initial5min_MAE_ATR_upper": 0.7528707233801898,
+      "subsequent5min_to6h_MFE_ATR_lower": 3.641022716004807,
+      "subsequent5min_to6h_MFE_ATR_upper": 3.641022716004807,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 448,
+      "largest_confirmed_local_favourable_ATR": 3.641022716004807,
+      "largest_confirmed_local_adverse_ATR": 3.7962601186251845
+    },
+    {
+      "id": 73113,
+      "symbol": "ARBUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08 02:20:08.134459+00:00",
+      "closed_at": "2026-12-08 02:27:16.156705+00:00",
+      "actual_net": -3.38085574,
+      "ATR_price": 0.0003541804758468802,
+      "scale": 0.8897444335025851,
+      "observation_end_utc": "2026-12-08T08:20:08.134000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.05646838649750608,
+        "MFE_ATR_upper": 0.05646838649750608,
+        "MAE_ATR_lower": 1.1293677299505525,
+        "MAE_ATR_upper": 1.1293677299505525,
+        "MFE_time_us": [
+          1796696409890100,
+          1796696409890100
+        ],
+        "MAE_time_us": [
+          1796696835013000,
+          1796696835013000
+        ],
+        "retained_prints": 263,
+        "minute_bars": 0,
+        "actual_start_ms": 1796696408134,
+        "actual_end_ms": 1796696836156
+      },
+      "original_bps": {
+        "MFE_bps_lower": 1.8932222642930943,
+        "MFE_bps_upper": 1.8932222642930943,
+        "MAE_bps_lower": 37.86444528587633,
+        "MAE_bps_upper": 37.86444528587633
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 0.6493864447215549,
+        "MFE_ATR_upper": 0.6493864447215549,
+        "MAE_ATR_lower": 4.5739393062997555,
+        "MAE_ATR_upper": 4.5739393062997555,
+        "MFE_time_us": [
+          1796703289159700,
+          1796703289159700
+        ],
+        "MAE_time_us": [
+          1796706138400500,
+          1796706138400500
+        ],
+        "retained_prints": 10887,
+        "minute_bars": 0,
+        "actual_start_ms": 1796696408134,
+        "actual_end_ms": 1796718008134
+      },
+      "initial5min_MAE_ATR_lower": 0.9599625704579952,
+      "initial5min_MAE_ATR_upper": 0.9599625704579952,
+      "subsequent5min_to6h_MFE_ATR_lower": 0.6493864447215549,
+      "subsequent5min_to6h_MFE_ATR_upper": 0.6493864447215549,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 360,
+      "largest_confirmed_local_favourable_ATR": 0.6493864447215549,
+      "largest_confirmed_local_adverse_ATR": 4.5739393062997555
+    },
+    {
+      "id": 73144,
+      "symbol": "OPUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08 05:05:11.830307+00:00",
+      "closed_at": "2026-12-08 05:15:24.566968+00:00",
+      "actual_net": -2.88349524,
+      "ATR_price": 0.00017124890658879512,
+      "scale": 0.7044056099471382,
+      "observation_end_utc": "2026-12-08T11:05:11.830000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.6423398676882199,
+        "MFE_ATR_upper": 0.6423398676882199,
+        "MAE_ATR_lower": 1.1678906685239994,
+        "MAE_ATR_upper": 1.1678906685239994,
+        "MFE_time_us": [
+          1796706389977300,
+          1796706389977300
+        ],
+        "MAE_time_us": [
+          1796706923976300,
+          1796706923976300
+        ],
+        "retained_prints": 136,
+        "minute_bars": 0,
+        "actual_start_ms": 1796706311830,
+        "actual_end_ms": 1796706924566
+      },
+      "original_bps": {
+        "MFE_bps_lower": 17.179447134155705,
+        "MFE_bps_upper": 17.179447134155705,
+        "MAE_bps_lower": 31.23535842573666,
+        "MAE_bps_upper": 31.23535842573666
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 1.9854141364909204,
+        "MFE_ATR_upper": 1.9854141364909204,
+        "MAE_ATR_lower": 13.2555590877479,
+        "MAE_ATR_upper": 13.2555590877479,
+        "MFE_time_us": [
+          1796708010027200,
+          1796708010027200
+        ],
+        "MAE_time_us": [
+          1796727746950100,
+          1796727746950100
+        ],
+        "retained_prints": 5844,
+        "minute_bars": 0,
+        "actual_start_ms": 1796706311830,
+        "actual_end_ms": 1796727911830
+      },
+      "initial5min_MAE_ATR_lower": 0.11678906685235942,
+      "initial5min_MAE_ATR_upper": 0.11678906685235942,
+      "subsequent5min_to6h_MFE_ATR_lower": 1.9854141364909204,
+      "subsequent5min_to6h_MFE_ATR_upper": 1.9854141364909204,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 381,
+      "largest_confirmed_local_favourable_ATR": 1.9854141364909204,
+      "largest_confirmed_local_adverse_ATR": 13.2555590877479
+    },
+    {
+      "id": 73145,
+      "symbol": "LINKUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08 05:05:12.244858+00:00",
+      "closed_at": "2026-12-08 06:26:42.833124+00:00",
+      "actual_net": -3.26312004,
+      "ATR_price": 0.01862659061251917,
+      "scale": 0.8728030184412964,
+      "observation_end_utc": "2026-12-08T11:05:12.244000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 1.6106007064887584,
+        "MFE_ATR_upper": 1.6106007064887584,
+        "MAE_ATR_lower": 1.4495406358398777,
+        "MAE_ATR_upper": 1.4495406358398777,
+        "MFE_time_us": [
+          1796708178191100,
+          1796708178191100
+        ],
+        "MAE_time_us": [
+          1796711201241100,
+          1796711201241100
+        ],
+        "retained_prints": 942,
+        "minute_bars": 0,
+        "actual_start_ms": 1796706312244,
+        "actual_end_ms": 1796711202833
+      },
+      "original_bps": {
+        "MFE_bps_lower": 40.328001075413695,
+        "MFE_bps_upper": 40.328001075413695,
+        "MAE_bps_lower": 36.295200967872205,
+        "MAE_bps_upper": 36.295200967872205
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 3.6506949347078015,
+        "MFE_ATR_upper": 3.6506949347078015,
+        "MAE_ATR_lower": 4.241248527087015,
+        "MAE_ATR_upper": 4.241248527087015,
+        "MFE_time_us": [
+          1796714253471100,
+          1796714253471100
+        ],
+        "MAE_time_us": [
+          1796722007639500,
+          1796722007639500
+        ],
+        "retained_prints": 4909,
+        "minute_bars": 0,
+        "actual_start_ms": 1796706312244,
+        "actual_end_ms": 1796727912244
+      },
+      "initial5min_MAE_ATR_lower": 0.0,
+      "initial5min_MAE_ATR_upper": 0.0,
+      "subsequent5min_to6h_MFE_ATR_lower": 3.6506949347078015,
+      "subsequent5min_to6h_MFE_ATR_upper": 3.6506949347078015,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 291,
+      "largest_confirmed_local_favourable_ATR": 3.6506949347078015,
+      "largest_confirmed_local_adverse_ATR": 4.241248527087015
+    },
+    {
+      "id": 73245,
+      "symbol": "NEARUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08 05:55:24.849838+00:00",
+      "closed_at": "2026-12-08 06:20:16.171029+00:00",
+      "actual_net": -4.07781745,
+      "ATR_price": 0.015207495594756185,
+      "scale": 1.1587446578105536,
+      "observation_end_utc": "2026-12-08T11:55:24.849000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 1.4466550302724261,
+        "MFE_ATR_upper": 1.4466550302724261,
+        "MAE_ATR_lower": 0.9205986556279315,
+        "MAE_ATR_upper": 0.9205986556279315,
+        "MFE_time_us": [
+          1796709854168300,
+          1796709854168300
+        ],
+        "MAE_time_us": [
+          1796710815120200,
+          1796710815120200
+        ],
+        "retained_prints": 443,
+        "minute_bars": 0,
+        "actual_start_ms": 1796709324849,
+        "actual_end_ms": 1796710816171
+      },
+      "original_bps": {
+        "MFE_bps_lower": 74.09902324014752,
+        "MFE_bps_upper": 74.09902324014752,
+        "MAE_bps_lower": 47.15392388009509,
+        "MAE_bps_upper": 47.15392388009509
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 4.734507371800715,
+        "MFE_ATR_upper": 4.734507371800715,
+        "MAE_ATR_lower": 4.668750324970158,
+        "MAE_ATR_upper": 4.668750324970158,
+        "MFE_time_us": [
+          1796714537953200,
+          1796714537953200
+        ],
+        "MAE_time_us": [
+          1796723064354500,
+          1796723064354500
+        ],
+        "retained_prints": 7262,
+        "minute_bars": 0,
+        "actual_start_ms": 1796709324849,
+        "actual_end_ms": 1796730924849
+      },
+      "initial5min_MAE_ATR_lower": 0.0,
+      "initial5min_MAE_ATR_upper": 0.0,
+      "subsequent5min_to6h_MFE_ATR_lower": 4.734507371800715,
+      "subsequent5min_to6h_MFE_ATR_upper": 4.734507371800715,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 569,
+      "largest_confirmed_local_favourable_ATR": 4.734507371800715,
+      "largest_confirmed_local_adverse_ATR": 4.668750324970158
+    },
+    {
+      "id": 73253,
+      "symbol": "BTCUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08 05:55:24.880207+00:00",
+      "closed_at": "2026-12-08 07:16:24.615812+00:00",
+      "actual_net": 3.51050221,
+      "ATR_price": 129.07212034363337,
+      "scale": 1.0783115530905791,
+      "observation_end_utc": "2026-12-08T11:55:24.880000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 2.080232348280657,
+        "MFE_ATR_upper": 2.080232348280657,
+        "MAE_ATR_lower": 0.7213021662008422,
+        "MAE_ATR_upper": 0.7213021662008422,
+        "MFE_time_us": [
+          1796714183524300,
+          1796714183524300
+        ],
+        "MAE_time_us": [
+          1796712771599400,
+          1796712771599400
+        ],
+        "retained_prints": 54734,
+        "minute_bars": 0,
+        "actual_start_ms": 1796709324880,
+        "actual_end_ms": 1796714184615
+      },
+      "original_bps": {
+        "MFE_bps_lower": 56.424988389271476,
+        "MFE_bps_upper": 56.424988389271476,
+        "MAE_bps_lower": 19.564865620264772,
+        "MAE_bps_upper": 19.564865620264772
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 2.7062389543926986,
+        "MFE_ATR_upper": 2.7062389543926986,
+        "MAE_ATR_lower": 3.3384436457136797,
+        "MAE_ATR_upper": 3.3384436457136797,
+        "MFE_time_us": [
+          1796726735739700,
+          1796726735739700
+        ],
+        "MAE_time_us": [
+          1796721869180500,
+          1796721869180500
+        ],
+        "retained_prints": 336191,
+        "minute_bars": 0,
+        "actual_start_ms": 1796709324880,
+        "actual_end_ms": 1796730924880
+      },
+      "initial5min_MAE_ATR_lower": 0.07980034706622602,
+      "initial5min_MAE_ATR_upper": 0.07980034706622602,
+      "subsequent5min_to6h_MFE_ATR_lower": 2.7062389543926986,
+      "subsequent5min_to6h_MFE_ATR_upper": 2.7062389543926986,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 730,
+      "largest_confirmed_local_favourable_ATR": 2.7062389543926986,
+      "largest_confirmed_local_adverse_ATR": 3.3384436457136797
+    },
+    {
+      "id": 73263,
+      "symbol": "OPUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08 05:57:27.880474+00:00",
+      "closed_at": "2026-12-08 06:02:17.385597+00:00",
+      "actual_net": -3.11502964,
+      "ATR_price": 0.00018643797315772288,
+      "scale": 0.7664026564517712,
+      "observation_end_utc": "2026-12-08T11:57:27.880000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.37545999248115614,
+        "MFE_ATR_upper": 0.37545999248115614,
+        "MAE_ATR_lower": 1.1800171192264695,
+        "MAE_ATR_upper": 1.1800171192264695,
+        "MFE_time_us": [
+          1796709618861600,
+          1796709618861600
+        ],
+        "MAE_time_us": [
+          1796709736535200,
+          1796709736535200
+        ],
+        "retained_prints": 62,
+        "minute_bars": 0,
+        "actual_start_ms": 1796709447880,
+        "actual_end_ms": 1796709737385
+      },
+      "original_bps": {
+        "MFE_bps_lower": 10.920436817472796,
+        "MFE_bps_upper": 10.920436817472796,
+        "MAE_bps_lower": 34.32137285491388,
+        "MAE_bps_upper": 34.32137285491388
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 1.8236628206227796,
+        "MFE_ATR_upper": 1.8236628206227796,
+        "MAE_ATR_lower": 13.73110829645355,
+        "MAE_ATR_upper": 13.73110829645355,
+        "MFE_time_us": [
+          1796714529267300,
+          1796714529267300
+        ],
+        "MAE_time_us": [
+          1796729678289700,
+          1796729678289700
+        ],
+        "retained_prints": 6555,
+        "minute_bars": 0,
+        "actual_start_ms": 1796709447880,
+        "actual_end_ms": 1796731047880
+      },
+      "initial5min_MAE_ATR_lower": 1.4482028281415489,
+      "initial5min_MAE_ATR_upper": 1.4482028281415489,
+      "subsequent5min_to6h_MFE_ATR_lower": 1.8236628206227796,
+      "subsequent5min_to6h_MFE_ATR_upper": 1.8236628206227796,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 434,
+      "largest_confirmed_local_favourable_ATR": 1.8236628206227796,
+      "largest_confirmed_local_adverse_ATR": 13.73110829645355
+    },
+    {
+      "id": 73264,
+      "symbol": "ARBUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08 05:57:36.666658+00:00",
+      "closed_at": "2026-12-08 08:33:17.154401+00:00",
+      "actual_net": 5.85694275,
+      "ATR_price": 0.00038309154903661143,
+      "scale": 0.9524857976322509,
+      "observation_end_utc": "2026-12-08T11:57:36.666000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 2.375411314314952,
+        "MFE_ATR_upper": 2.375411314314952,
+        "MAE_ATR_lower": 0.6264821048742419,
+        "MAE_ATR_upper": 0.6264821048742419,
+        "MFE_time_us": [
+          1796718795940500,
+          1796718795940500
+        ],
+        "MAE_time_us": [
+          1796716221017100,
+          1796716221017100
+        ],
+        "retained_prints": 4745,
+        "minute_bars": 0,
+        "actual_start_ms": 1796709456666,
+        "actual_end_ms": 1796718797154
+      },
+      "original_bps": {
+        "MFE_bps_lower": 85.2618757612675,
+        "MFE_bps_upper": 85.2618757612675,
+        "MAE_bps_lower": 22.48664855242108,
+        "MAE_bps_upper": 22.48664855242108
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 3.654478945099926,
+        "MFE_ATR_upper": 3.654478945099926,
+        "MAE_ATR_lower": 1.305171051821392,
+        "MAE_ATR_upper": 1.305171051821392,
+        "MFE_time_us": [
+          1796725833830500,
+          1796725833830500
+        ],
+        "MAE_time_us": [
+          1796719936377900,
+          1796719936377900
+        ],
+        "retained_prints": 11560,
+        "minute_bars": 0,
+        "actual_start_ms": 1796709456666,
+        "actual_end_ms": 1796731056666
+      },
+      "initial5min_MAE_ATR_lower": 0.4437581576192457,
+      "initial5min_MAE_ATR_upper": 0.4437581576192457,
+      "subsequent5min_to6h_MFE_ATR_lower": 3.654478945099926,
+      "subsequent5min_to6h_MFE_ATR_upper": 3.654478945099926,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 346,
+      "largest_confirmed_local_favourable_ATR": 3.654478945099926,
+      "largest_confirmed_local_adverse_ATR": 1.305171051821392
+    },
+    {
+      "id": 73349,
+      "symbol": "BTCUSDT",
+      "side": "long",
+      "opened_at": "2026-12-08 07:20:11.236668+00:00",
+      "closed_at": "2026-12-08 07:30:39.154628+00:00",
+      "actual_net": 2.89221091,
+      "ATR_price": 109.01231497684594,
+      "scale": 0.9037156925774043,
+      "observation_end_utc": "2026-12-08T13:20:11.236000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 2.0630696637143235,
+        "MFE_ATR_upper": 2.0630696637143235,
+        "MAE_ATR_lower": 0.7641338505442776,
+        "MAE_ATR_upper": 0.7641338505442776,
+        "MFE_time_us": [
+          1796715038061900,
+          1796715038061900
+        ],
+        "MAE_time_us": [
+          1796714718946200,
+          1796714718946200
+        ],
+        "retained_prints": 10384,
+        "minute_bars": 0,
+        "actual_start_ms": 1796714411236,
+        "actual_end_ms": 1796715039154
+      },
+      "original_bps": {
+        "MFE_bps_lower": 47.46778670099969,
+        "MFE_bps_upper": 47.46778670099969,
+        "MAE_bps_lower": 17.581443451282286,
+        "MAE_bps_upper": 17.581443451282286
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 7.108371197920062,
+        "MFE_ATR_upper": 7.108371197920062,
+        "MAE_ATR_lower": 1.3163650366518607,
+        "MAE_ATR_upper": 1.3163650366518607,
+        "MFE_time_us": [
+          1796732323103800,
+          1796732323103800
+        ],
+        "MAE_time_us": [
+          1796726735739700,
+          1796726735739700
+        ],
+        "retained_prints": 382185,
+        "minute_bars": 0,
+        "actual_start_ms": 1796714411236,
+        "actual_end_ms": 1796736011236
+      },
+      "initial5min_MAE_ATR_lower": 0.7256060933739392,
+      "initial5min_MAE_ATR_upper": 0.7256060933739392,
+      "subsequent5min_to6h_MFE_ATR_lower": 7.108371197920062,
+      "subsequent5min_to6h_MFE_ATR_upper": 7.108371197920062,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 1204,
+      "largest_confirmed_local_favourable_ATR": 7.108371197920062,
+      "largest_confirmed_local_adverse_ATR": 1.3163650366518607
+    },
+    {
+      "id": 73359,
+      "symbol": "BTCUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08 07:32:08.785804+00:00",
+      "closed_at": "2026-12-08 08:17:42.198440+00:00",
+      "actual_net": -3.05472864,
+      "ATR_price": 123.13918752742899,
+      "scale": 1.0259686656124472,
+      "observation_end_utc": "2026-12-08T13:32:08.785000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.7073296628711084,
+        "MFE_ATR_upper": 0.7073296628711084,
+        "MAE_ATR_lower": 1.5608353754745397,
+        "MAE_ATR_upper": 1.5608353754745397,
+        "MFE_time_us": [
+          1796717488308600,
+          1796717488308600
+        ],
+        "MAE_time_us": [
+          1796717859731400,
+          1796717859731400
+        ],
+        "retained_prints": 42884,
+        "minute_bars": 0,
+        "actual_start_ms": 1796715128785,
+        "actual_end_ms": 1796717862198
+      },
+      "original_bps": {
+        "MFE_bps_lower": 18.326347859751586,
+        "MFE_bps_upper": 18.326347859751586,
+        "MAE_bps_lower": 40.440000673299586,
+        "MAE_bps_upper": 40.440000673299586
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 2.3648036490019306,
+        "MFE_ATR_upper": 2.3648036490019306,
+        "MAE_ATR_lower": 5.093423244004245,
+        "MAE_ATR_upper": 5.093423244004245,
+        "MFE_time_us": [
+          1796726735739700,
+          1796726735739700
+        ],
+        "MAE_time_us": [
+          1796732323103800,
+          1796732323103800
+        ],
+        "retained_prints": 377354,
+        "minute_bars": 0,
+        "actual_start_ms": 1796715128785,
+        "actual_end_ms": 1796736728785
+      },
+      "initial5min_MAE_ATR_lower": 0.1957134888082447,
+      "initial5min_MAE_ATR_upper": 0.1957134888082447,
+      "subsequent5min_to6h_MFE_ATR_lower": 2.3648036490019306,
+      "subsequent5min_to6h_MFE_ATR_upper": 2.3648036490019306,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 1000,
+      "largest_confirmed_local_favourable_ATR": 2.3648036490019306,
+      "largest_confirmed_local_adverse_ATR": 5.093423244004245
+    },
+    {
+      "id": 73362,
+      "symbol": "BTCUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08 08:19:13.974325+00:00",
+      "closed_at": "2026-12-08 08:29:24.142679+00:00",
+      "actual_net": 3.32328603,
+      "ATR_price": 123.4409415848263,
+      "scale": 1.0233337854529465,
+      "observation_end_utc": "2026-12-08T14:19:13.974000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 2.0187791570655795,
+        "MFE_ATR_upper": 2.0187791570655795,
+        "MAE_ATR_lower": 0.07776998357875944,
+        "MAE_ATR_upper": 0.07776998357875944,
+        "MFE_time_us": [
+          1796718563033300,
+          1796718563033300
+        ],
+        "MAE_time_us": [
+          1796717954679900,
+          1796717954679900
+        ],
+        "retained_prints": 13997,
+        "minute_bars": 0,
+        "actual_start_ms": 1796717953974,
+        "actual_end_ms": 1796718564142
+      },
+      "original_bps": {
+        "MFE_bps_lower": 52.33194243486271,
+        "MFE_bps_upper": 52.33194243486271,
+        "MAE_bps_lower": 2.015997782402134,
+        "MAE_bps_upper": 2.015997782402134
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 3.1035084071903274,
+        "MFE_ATR_upper": 3.1035084071903274,
+        "MAE_ATR_lower": 4.336486688512132,
+        "MAE_ATR_upper": 4.336486688512132,
+        "MFE_time_us": [
+          1796726735739700,
+          1796726735739700
+        ],
+        "MAE_time_us": [
+          1796732323103800,
+          1796732323103800
+        ],
+        "retained_prints": 384716,
+        "minute_bars": 0,
+        "actual_start_ms": 1796717953974,
+        "actual_end_ms": 1796739553974
+      },
+      "initial5min_MAE_ATR_lower": 0.07776998357875944,
+      "initial5min_MAE_ATR_upper": 0.07776998357875944,
+      "subsequent5min_to6h_MFE_ATR_lower": 3.1035084071903274,
+      "subsequent5min_to6h_MFE_ATR_upper": 3.1035084071903274,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 952,
+      "largest_confirmed_local_favourable_ATR": 3.1035084071903274,
+      "largest_confirmed_local_adverse_ATR": 4.336486688512132
+    },
+    {
+      "id": 73363,
+      "symbol": "OPUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08 08:47:06.067156+00:00",
+      "closed_at": "2026-12-08 08:48:26.726641+00:00",
+      "actual_net": -3.09549466,
+      "ATR_price": 0.00018920203615110508,
+      "scale": 0.7711175046004649,
+      "observation_end_utc": "2026-12-08T14:47:06.067000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.0,
+        "MFE_ATR_upper": 0.0,
+        "MAE_ATR_lower": 1.1627781839742473,
+        "MAE_ATR_upper": 1.1627781839742473,
+        "MFE_time_us": null,
+        "MAE_time_us": [
+          1796719687796200,
+          1796719687796200
+        ],
+        "retained_prints": 36,
+        "minute_bars": 0,
+        "actual_start_ms": 1796719626067,
+        "actual_end_ms": 1796719706726
+      },
+      "original_bps": {
+        "MFE_bps_lower": 0.0,
+        "MFE_bps_upper": 0.0,
+        "MAE_bps_lower": 34.06100015482456,
+        "MAE_bps_upper": 34.06100015482456
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 0.0,
+        "MFE_ATR_upper": 0.0,
+        "MAE_ATR_lower": 11.733488947375863,
+        "MAE_ATR_upper": 11.733488947375863,
+        "MFE_time_us": null,
+        "MAE_time_us": [
+          1796733430255100,
+          1796733430255100
+        ],
+        "retained_prints": 10157,
+        "minute_bars": 0,
+        "actual_start_ms": 1796719626067,
+        "actual_end_ms": 1796741226067
+      },
+      "initial5min_MAE_ATR_lower": 2.4841170293994583,
+      "initial5min_MAE_ATR_upper": 2.4841170293994583,
+      "subsequent5min_to6h_MFE_ATR_lower": 0.0,
+      "subsequent5min_to6h_MFE_ATR_upper": 0.0,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 705,
+      "largest_confirmed_local_favourable_ATR": 0,
+      "largest_confirmed_local_adverse_ATR": 11.733488947375863
+    },
+    {
+      "id": 73442,
+      "symbol": "BTCUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08 08:54:04.050036+00:00",
+      "closed_at": "2026-12-08 09:24:20.783781+00:00",
+      "actual_net": -3.16727826,
+      "ATR_price": 136.4193698269574,
+      "scale": 1.1340482423852383,
+      "observation_end_utc": "2026-12-08T14:54:04.050000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.8635137381841566,
+        "MFE_ATR_upper": 0.8635137381841566,
+        "MAE_ATR_lower": 1.3612436433004362,
+        "MAE_ATR_upper": 1.3612436433004362,
+        "MFE_time_us": [
+          1796720864345500,
+          1796720864345500
+        ],
+        "MAE_time_us": [
+          1796721860299300,
+          1796721860299300
+        ],
+        "retained_prints": 38739,
+        "minute_bars": 0,
+        "actual_start_ms": 1796720044050,
+        "actual_end_ms": 1796721860783
+      },
+      "original_bps": {
+        "MFE_bps_lower": 24.64213470336411,
+        "MFE_bps_upper": 24.64213470336411,
+        "MAE_bps_lower": 38.84587788127785,
+        "MAE_bps_upper": 38.84587788127785
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 8.238566131962232,
+        "MFE_ATR_upper": 8.238566131962232,
+        "MAE_ATR_lower": 2.5663511013435016,
+        "MAE_ATR_upper": 2.5663511013435016,
+        "MFE_time_us": [
+          1796741346539400,
+          1796741346539400
+        ],
+        "MAE_time_us": [
+          1796732323103800,
+          1796732323103800
+        ],
+        "retained_prints": 473366,
+        "minute_bars": 0,
+        "actual_start_ms": 1796720044050,
+        "actual_end_ms": 1796741644050
+      },
+      "initial5min_MAE_ATR_lower": 1.1406004894859947,
+      "initial5min_MAE_ATR_upper": 1.1406004894859947,
+      "subsequent5min_to6h_MFE_ATR_lower": 8.238566131962232,
+      "subsequent5min_to6h_MFE_ATR_upper": 8.238566131962232,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 895,
+      "largest_confirmed_local_favourable_ATR": 8.238566131962232,
+      "largest_confirmed_local_adverse_ATR": 2.5663511013435016
+    },
+    {
+      "id": 73451,
+      "symbol": "1000PEPEUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08 08:58:47.424784+00:00",
+      "closed_at": "2026-12-08 09:04:58.691588+00:00",
+      "actual_net": -5.3961165,
+      "ATR_price": 1.589129298678845e-05,
+      "scale": 1.0400541341790006,
+      "observation_end_utc": "2026-12-08T14:58:47.424000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.18878262470486673,
+        "MFE_ATR_upper": 0.18878262470486673,
+        "MAE_ATR_lower": 1.5102609976389612,
+        "MAE_ATR_upper": 1.5102609976389612,
+        "MFE_time_us": [
+          1796720352171900,
+          1796720352171900
+        ],
+        "MAE_time_us": [
+          1796720698100700,
+          1796720698100700
+        ],
+        "retained_prints": 170,
+        "minute_bars": 0,
+        "actual_start_ms": 1796720327424,
+        "actual_end_ms": 1796720698691
+      },
+      "original_bps": {
+        "MFE_bps_lower": 8.090614886731295,
+        "MFE_bps_upper": 8.090614886731295,
+        "MAE_bps_lower": 64.72491909385154,
+        "MAE_bps_upper": 64.72491909385154
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 2.894666912141326,
+        "MFE_ATR_upper": 2.894666912141326,
+        "MAE_ATR_lower": 2.20246395489013,
+        "MAE_ATR_upper": 2.20246395489013,
+        "MFE_time_us": [
+          1796727994691000,
+          1796727994691000
+        ],
+        "MAE_time_us": [
+          1796732340387800,
+          1796732340387800
+        ],
+        "retained_prints": 7850,
+        "minute_bars": 0,
+        "actual_start_ms": 1796720327424,
+        "actual_end_ms": 1796741927424
+      },
+      "initial5min_MAE_ATR_lower": 1.2585508313657963,
+      "initial5min_MAE_ATR_upper": 1.2585508313657963,
+      "subsequent5min_to6h_MFE_ATR_lower": 2.894666912141326,
+      "subsequent5min_to6h_MFE_ATR_upper": 2.894666912141326,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 688,
+      "largest_confirmed_local_favourable_ATR": 2.894666912141326,
+      "largest_confirmed_local_adverse_ATR": 2.20246395489013
+    },
+    {
+      "id": 73564,
+      "symbol": "BTCUSDT",
+      "side": "long",
+      "opened_at": "2026-12-08 10:48:19.111951+00:00",
+      "closed_at": "2026-12-08 11:00:29.911084+00:00",
+      "actual_net": 3.55544978,
+      "ATR_price": 127.18077645413454,
+      "scale": 1.0561041474533446,
+      "observation_end_utc": "2026-12-08T16:48:19.111000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 2.2181025141148814,
+        "MFE_ATR_upper": 2.2181025141148814,
+        "MAE_ATR_lower": 0.10064414101622504,
+        "MAE_ATR_upper": 0.10064414101622504,
+        "MFE_time_us": [
+          1796727629642400,
+          1796727629642400
+        ],
+        "MAE_time_us": [
+          1796726992090200,
+          1796726992090200
+        ],
+        "retained_prints": 8206,
+        "minute_bars": 0,
+        "actual_start_ms": 1796726899111,
+        "actual_end_ms": 1796727629911
+      },
+      "original_bps": {
+        "MFE_bps_lower": 59.54366042594477,
+        "MFE_bps_upper": 59.54366042594477,
+        "MAE_bps_lower": 2.7017329083738755,
+        "MAE_bps_upper": 2.7017329083738755
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 6.112559002030914,
+        "MFE_ATR_upper": 6.112559002030914,
+        "MAE_ATR_lower": 9.525024408361519,
+        "MAE_ATR_upper": 9.525024408361519,
+        "MFE_time_us": [
+          1796732323103800,
+          1796732323103800
+        ],
+        "MAE_time_us": [
+          1796745881159800,
+          1796745881159800
+        ],
+        "retained_prints": 660994,
+        "minute_bars": 0,
+        "actual_start_ms": 1796726899111,
+        "actual_end_ms": 1796748499111
+      },
+      "initial5min_MAE_ATR_lower": 0.10064414101622504,
+      "initial5min_MAE_ATR_upper": 0.10064414101622504,
+      "subsequent5min_to6h_MFE_ATR_lower": 6.112559002030914,
+      "subsequent5min_to6h_MFE_ATR_upper": 6.112559002030914,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 1370,
+      "largest_confirmed_local_favourable_ATR": 6.112559002030914,
+      "largest_confirmed_local_adverse_ATR": 9.525024408361519
+    },
+    {
+      "id": 73568,
+      "symbol": "BTCUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08 11:20:14.136249+00:00",
+      "closed_at": "2026-12-08 12:15:16.316470+00:00",
+      "actual_net": -3.19822263,
+      "ATR_price": 139.52322300950635,
+      "scale": 1.1528866311362507,
+      "observation_end_utc": "2026-12-08T17:20:14.136000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 1.2514045779182548,
+        "MFE_ATR_upper": 1.2514045779182548,
+        "MAE_ATR_lower": 1.3288110466553804,
+        "MAE_ATR_upper": 1.3288110466553804,
+        "MFE_time_us": [
+          1796731451529400,
+          1796731451529400
+        ],
+        "MAE_time_us": [
+          1796732114461200,
+          1796732114461200
+        ],
+        "retained_prints": 40837,
+        "minute_bars": 0,
+        "actual_start_ms": 1796728814136,
+        "actual_end_ms": 1796732116316
+      },
+      "original_bps": {
+        "MFE_bps_lower": 36.51779981302004,
+        "MFE_bps_upper": 36.51779981302004,
+        "MAE_bps_lower": 38.77663279114248,
+        "MAE_bps_upper": 38.77663279114248
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 11.802336302737267,
+        "MFE_ATR_upper": 11.802336302737267,
+        "MAE_ATR_lower": 2.4519215699073245,
+        "MAE_ATR_upper": 2.4519215699073245,
+        "MFE_time_us": [
+          1796745881159800,
+          1796745881159800
+        ],
+        "MAE_time_us": [
+          1796732323103800,
+          1796732323103800
+        ],
+        "retained_prints": 670208,
+        "minute_bars": 0,
+        "actual_start_ms": 1796728814136,
+        "actual_end_ms": 1796750414136
+      },
+      "initial5min_MAE_ATR_lower": 0.8392868045488026,
+      "initial5min_MAE_ATR_upper": 0.8392868045488026,
+      "subsequent5min_to6h_MFE_ATR_lower": 11.802336302737267,
+      "subsequent5min_to6h_MFE_ATR_upper": 11.802336302737267,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 1156,
+      "largest_confirmed_local_favourable_ATR": 11.802336302737267,
+      "largest_confirmed_local_adverse_ATR": 2.4519215699073245
+    },
+    {
+      "id": 73572,
+      "symbol": "ARBUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08 12:13:40.033642+00:00",
+      "closed_at": "2026-12-08 12:18:42.825875+00:00",
+      "actual_net": -3.56698536,
+      "ATR_price": 0.0003738131898906655,
+      "scale": 0.9293292954825519,
+      "observation_end_utc": "2026-12-08T18:13:40.033000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.21401063997606795,
+        "MFE_ATR_upper": 0.21401063997606795,
+        "MAE_ATR_lower": 1.1503071898714117,
+        "MAE_ATR_upper": 1.1503071898714117,
+        "MFE_time_us": [
+          1796732077580400,
+          1796732077580400
+        ],
+        "MAE_time_us": [
+          1796732304052700,
+          1796732304052700
+        ],
+        "retained_prints": 230,
+        "minute_bars": 0,
+        "actual_start_ms": 1796732020033,
+        "actual_end_ms": 1796732322825
+      },
+      "original_bps": {
+        "MFE_bps_lower": 7.506098705197668,
+        "MFE_bps_upper": 7.506098705197668,
+        "MAE_bps_lower": 40.34528054043909,
+        "MAE_bps_upper": 40.34528054043909
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 11.048299288764944,
+        "MFE_ATR_upper": 11.048299288764944,
+        "MAE_ATR_lower": 1.926095759784723,
+        "MAE_ATR_upper": 1.926095759784723,
+        "MFE_time_us": [
+          1796749708322400,
+          1796749708322400
+        ],
+        "MAE_time_us": [
+          1796732353120600,
+          1796732353120600
+        ],
+        "retained_prints": 19147,
+        "minute_bars": 0,
+        "actual_start_ms": 1796732020033,
+        "actual_end_ms": 1796753620033
+      },
+      "initial5min_MAE_ATR_lower": 1.1503071898714117,
+      "initial5min_MAE_ATR_upper": 1.1503071898714117,
+      "subsequent5min_to6h_MFE_ATR_lower": 11.048299288764944,
+      "subsequent5min_to6h_MFE_ATR_upper": 11.048299288764944,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 648,
+      "largest_confirmed_local_favourable_ATR": 11.048299288764944,
+      "largest_confirmed_local_adverse_ATR": 1.926095759784723
+    },
+    {
+      "id": 73597,
+      "symbol": "BTCUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08 12:16:31.186638+00:00",
+      "closed_at": "2026-12-08 12:18:08.786551+00:00",
+      "actual_net": -2.90160005,
+      "ATR_price": 126.6974685816262,
+      "scale": 1.0482574015922792,
+      "observation_end_utc": "2026-12-08T18:16:31.186000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.2975592205751803,
+        "MFE_ATR_upper": 0.2975592205751803,
+        "MAE_ATR_lower": 1.2431187596974673,
+        "MAE_ATR_upper": 1.2431187596974673,
+        "MFE_time_us": [
+          1796732200925200,
+          1796732200925200
+        ],
+        "MAE_time_us": [
+          1796732287129600,
+          1796732287129600
+        ],
+        "retained_prints": 3491,
+        "minute_bars": 0,
+        "actual_start_ms": 1796732191186,
+        "actual_end_ms": 1796732288786
+      },
+      "original_bps": {
+        "MFE_bps_lower": 7.869167266768337,
+        "MFE_bps_upper": 7.869167266768337,
+        "MAE_bps_lower": 32.87516828955196,
+        "MAE_bps_upper": 32.87516828955196
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 13.756391658899796,
+        "MFE_ATR_upper": 13.756391658899796,
+        "MAE_ATR_lower": 1.9408438286324383,
+        "MAE_ATR_upper": 1.9408438286324383,
+        "MFE_time_us": [
+          1796745881159800,
+          1796745881159800
+        ],
+        "MAE_time_us": [
+          1796732323103800,
+          1796732323103800
+        ],
+        "retained_prints": 774918,
+        "minute_bars": 0,
+        "actual_start_ms": 1796732191186,
+        "actual_end_ms": 1796753791186
+      },
+      "initial5min_MAE_ATR_lower": 1.9408438286324383,
+      "initial5min_MAE_ATR_upper": 1.9408438286324383,
+      "subsequent5min_to6h_MFE_ATR_lower": 13.756391658899796,
+      "subsequent5min_to6h_MFE_ATR_upper": 13.756391658899796,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 1658,
+      "largest_confirmed_local_favourable_ATR": 13.756391658899796,
+      "largest_confirmed_local_adverse_ATR": 1.9408438286324383
+    },
+    {
+      "id": 73642,
+      "symbol": "1000PEPEUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08 12:20:49.017502+00:00",
+      "closed_at": "2026-12-08 13:15:19.925483+00:00",
+      "actual_net": 8.3293928,
+      "ATR_price": 1.5045156901722953e-05,
+      "scale": 0.9804192689479233,
+      "observation_end_utc": "2026-12-08T18:20:49.017000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 2.9245291549575914,
+        "MFE_ATR_upper": 2.9245291549575914,
+        "MAE_ATR_lower": 0.13293314340715146,
+        "MAE_ATR_upper": 0.13293314340715146,
+        "MFE_time_us": [
+          1796735718468400,
+          1796735718468400
+        ],
+        "MAE_time_us": [
+          1796732967850500,
+          1796732967850500
+        ],
+        "retained_prints": 1017,
+        "minute_bars": 0,
+        "actual_start_ms": 1796732449017,
+        "actual_end_ms": 1796735719925
+      },
+      "original_bps": {
+        "MFE_bps_lower": 118.21601289629285,
+        "MFE_bps_upper": 118.21601289629285,
+        "MAE_bps_lower": 5.373455131649199,
+        "MAE_bps_upper": 5.373455131649199
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 5.051459449472188,
+        "MFE_ATR_upper": 5.051459449472188,
+        "MAE_ATR_lower": 2.990995726661153,
+        "MAE_ATR_upper": 2.990995726661153,
+        "MFE_time_us": [
+          1796743354297800,
+          1796743354297800
+        ],
+        "MAE_time_us": [
+          1796753762602500,
+          1796753762602500
+        ],
+        "retained_prints": 10119,
+        "minute_bars": 0,
+        "actual_start_ms": 1796732449017,
+        "actual_end_ms": 1796754049017
+      },
+      "initial5min_MAE_ATR_lower": 0.06646657170359013,
+      "initial5min_MAE_ATR_upper": 0.06646657170359013,
+      "subsequent5min_to6h_MFE_ATR_lower": 5.051459449472188,
+      "subsequent5min_to6h_MFE_ATR_upper": 5.051459449472188,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 870,
+      "largest_confirmed_local_favourable_ATR": 5.051459449472188,
+      "largest_confirmed_local_adverse_ATR": 2.990995726661153
+    },
+    {
+      "id": 73633,
+      "symbol": "BTCUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08 12:21:28.488852+00:00",
+      "closed_at": "2026-12-08 12:40:48.961525+00:00",
+      "actual_net": 3.46726268,
+      "ATR_price": 126.53336368293871,
+      "scale": 1.0451195215070335,
+      "observation_end_utc": "2026-12-08T18:21:28.488000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 2.2428867117697764,
+        "MFE_ATR_upper": 2.2428867117697764,
+        "MAE_ATR_lower": 0.1406743603576785,
+        "MAE_ATR_upper": 0.1406743603576785,
+        "MFE_time_us": [
+          1796733554679600,
+          1796733554679600
+        ],
+        "MAE_time_us": [
+          1796732491874800,
+          1796732491874800
+        ],
+        "retained_prints": 25040,
+        "minute_bars": 0,
+        "actual_start_ms": 1796732488488,
+        "actual_end_ms": 1796733648961
+      },
+      "original_bps": {
+        "MFE_bps_lower": 59.164812988739435,
+        "MFE_bps_upper": 59.164812988739435,
+        "MAE_bps_lower": 3.7108304129659984,
+        "MAE_bps_upper": 3.7108304129659984
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 14.242093528119707,
+        "MFE_ATR_upper": 14.242093528119707,
+        "MAE_ATR_lower": 0.1406743603576785,
+        "MAE_ATR_upper": 0.1406743603576785,
+        "MFE_time_us": [
+          1796745881159800,
+          1796745881159800
+        ],
+        "MAE_time_us": [
+          1796732491874800,
+          1796732491874800
+        ],
+        "retained_prints": 774481,
+        "minute_bars": 0,
+        "actual_start_ms": 1796732488488,
+        "actual_end_ms": 1796754088488
+      },
+      "initial5min_MAE_ATR_lower": 0.1406743603576785,
+      "initial5min_MAE_ATR_upper": 0.1406743603576785,
+      "subsequent5min_to6h_MFE_ATR_lower": 14.242093528119707,
+      "subsequent5min_to6h_MFE_ATR_upper": 14.242093528119707,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 1657,
+      "largest_confirmed_local_favourable_ATR": 14.242093528119707,
+      "largest_confirmed_local_adverse_ATR": 0
+    },
+    {
+      "id": 73625,
+      "symbol": "LINKUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08 12:21:46.621709+00:00",
+      "closed_at": "2026-12-08 12:52:08.743602+00:00",
+      "actual_net": 3.83243444,
+      "ATR_price": 0.017944432641965682,
+      "scale": 0.8296541869566226,
+      "observation_end_utc": "2026-12-08T18:21:46.621000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 2.452013996647582,
+        "MFE_ATR_upper": 2.452013996647582,
+        "MAE_ATR_lower": 0.3343655449974133,
+        "MAE_ATR_upper": 0.3343655449974133,
+        "MFE_time_us": [
+          1796734327040700,
+          1796734327040700
+        ],
+        "MAE_time_us": [
+          1796732510569700,
+          1796732510569700
+        ],
+        "retained_prints": 389,
+        "minute_bars": 0,
+        "actual_start_ms": 1796732506621,
+        "actual_end_ms": 1796734328743
+      },
+      "original_bps": {
+        "MFE_bps_lower": 58.2781456953637,
+        "MFE_bps_upper": 58.2781456953637,
+        "MAE_bps_lower": 7.947019867549971,
+        "MAE_bps_upper": 7.947019867549971
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 16.16100134154103,
+        "MFE_ATR_upper": 16.16100134154103,
+        "MAE_ATR_lower": 0.3343655449974133,
+        "MAE_ATR_upper": 0.3343655449974133,
+        "MFE_time_us": [
+          1796749839272500,
+          1796749839272500
+        ],
+        "MAE_time_us": [
+          1796732510569700,
+          1796732510569700
+        ],
+        "retained_prints": 10045,
+        "minute_bars": 0,
+        "actual_start_ms": 1796732506621,
+        "actual_end_ms": 1796754106621
+      },
+      "initial5min_MAE_ATR_lower": 0.3343655449974133,
+      "initial5min_MAE_ATR_upper": 0.3343655449974133,
+      "subsequent5min_to6h_MFE_ATR_lower": 16.16100134154103,
+      "subsequent5min_to6h_MFE_ATR_upper": 16.16100134154103,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 697,
+      "largest_confirmed_local_favourable_ATR": 16.16100134154103,
+      "largest_confirmed_local_adverse_ATR": 0.3343655449974133
+    },
+    {
+      "id": 73636,
+      "symbol": "LTCUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08 12:23:25.960160+00:00",
+      "closed_at": "2026-12-08 12:56:14.766782+00:00",
+      "actual_net": 5.30680212,
+      "ATR_price": 0.10492054321535164,
+      "scale": 1.0421531510918889,
+      "observation_end_utc": "2026-12-08T18:23:25.960000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 2.6686861449553803,
+        "MFE_ATR_upper": 2.6686861449553803,
+        "MAE_ATR_lower": 0.1906204389254133,
+        "MAE_ATR_upper": 0.1906204389254133,
+        "MFE_time_us": [
+          1796734573438300,
+          1796734573438300
+        ],
+        "MAE_time_us": [
+          1796732782260000,
+          1796732782260000
+        ],
+        "retained_prints": 181,
+        "minute_bars": 0,
+        "actual_start_ms": 1796732605960,
+        "actual_end_ms": 1796734574766
+      },
+      "original_bps": {
+        "MFE_bps_lower": 77.92930698580605,
+        "MFE_bps_upper": 77.92930698580605,
+        "MAE_bps_lower": 5.566379070415565,
+        "MAE_bps_upper": 5.566379070415565
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 9.531021946269176,
+        "MFE_ATR_upper": 9.531021946269176,
+        "MAE_ATR_lower": 0.1906204389254133,
+        "MAE_ATR_upper": 0.1906204389254133,
+        "MFE_time_us": [
+          1796747459738300,
+          1796747459738300
+        ],
+        "MAE_time_us": [
+          1796732782260000,
+          1796732782260000
+        ],
+        "retained_prints": 3659,
+        "minute_bars": 0,
+        "actual_start_ms": 1796732605960,
+        "actual_end_ms": 1796754205960
+      },
+      "initial5min_MAE_ATR_lower": 0.1906204389254133,
+      "initial5min_MAE_ATR_upper": 0.1906204389254133,
+      "subsequent5min_to6h_MFE_ATR_lower": 9.531021946269176,
+      "subsequent5min_to6h_MFE_ATR_upper": 9.531021946269176,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 447,
+      "largest_confirmed_local_favourable_ATR": 9.531021946269176,
+      "largest_confirmed_local_adverse_ATR": 0.1906204389254133
+    },
+    {
+      "id": 73656,
+      "symbol": "OPUSDT",
+      "side": "long",
+      "opened_at": "2026-12-08 13:40:55.415106+00:00",
+      "closed_at": "2026-12-08 14:25:24.313412+00:00",
+      "actual_net": -4.52731956,
+      "ATR_price": 0.0003034019864991802,
+      "scale": 1.2010908115105297,
+      "observation_end_utc": "2026-12-08T19:40:55.415000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.8569489046529783,
+        "MFE_ATR_upper": 0.8569489046529783,
+        "MAE_ATR_lower": 1.2524637837235064,
+        "MAE_ATR_upper": 1.2524637837235064,
+        "MFE_time_us": [
+          1796738732292000,
+          1796738732292000
+        ],
+        "MAE_time_us": [
+          1796739915537900,
+          1796739915537900
+        ],
+        "retained_prints": 1040,
+        "minute_bars": 0,
+        "actual_start_ms": 1796737255415,
+        "actual_end_ms": 1796739924313
+      },
+      "original_bps": {
+        "MFE_bps_lower": 39.507673605836544,
+        "MFE_bps_upper": 39.507673605836544,
+        "MAE_bps_lower": 57.74198450083445,
+        "MAE_bps_upper": 57.74198450083445
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 0.8569489046529783,
+        "MFE_ATR_upper": 0.8569489046529783,
+        "MAE_ATR_lower": 7.218146543038257,
+        "MAE_ATR_upper": 7.218146543038257,
+        "MFE_time_us": [
+          1796738732292000,
+          1796738732292000
+        ],
+        "MAE_time_us": [
+          1796749693447700,
+          1796749693447700
+        ],
+        "retained_prints": 10694,
+        "minute_bars": 0,
+        "actual_start_ms": 1796737255415,
+        "actual_end_ms": 1796758855415
+      },
+      "initial5min_MAE_ATR_lower": 0.1318382930235246,
+      "initial5min_MAE_ATR_upper": 0.1318382930235246,
+      "subsequent5min_to6h_MFE_ATR_lower": 0.8569489046529783,
+      "subsequent5min_to6h_MFE_ATR_upper": 0.8569489046529783,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 399,
+      "largest_confirmed_local_favourable_ATR": 0.8569489046529783,
+      "largest_confirmed_local_adverse_ATR": 7.218146543038257
+    },
+    {
+      "id": 73683,
+      "symbol": "BTCUSDT",
+      "side": "long",
+      "opened_at": "2026-12-08 14:34:43.980404+00:00",
+      "closed_at": "2026-12-08 14:40:08.977202+00:00",
+      "actual_net": -4.17006013,
+      "ATR_price": 150.77232893322108,
+      "scale": 1.2515410964179903,
+      "observation_end_utc": "2026-12-08T20:34:43.980000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.5936102508547219,
+        "MFE_ATR_upper": 0.5936102508547219,
+        "MAE_ATR_lower": 1.522162598560432,
+        "MAE_ATR_upper": 1.522162598560432,
+        "MFE_time_us": [
+          1796740488191000,
+          1796740488191000
+        ],
+        "MAE_time_us": [
+          1796740804669600,
+          1796740804669600
+        ],
+        "retained_prints": 26955,
+        "minute_bars": 0,
+        "actual_start_ms": 1796740483980,
+        "actual_end_ms": 1796740808977
+      },
+      "original_bps": {
+        "MFE_bps_lower": 18.88205571788732,
+        "MFE_bps_upper": 18.88205571788732,
+        "MAE_bps_lower": 48.41823225983396,
+        "MAE_bps_upper": 48.41823225983396
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 3.319574643047914,
+        "MFE_ATR_upper": 3.319574643047914,
+        "MAE_ATR_lower": 8.183862441671979,
+        "MAE_ATR_upper": 8.183862441671979,
+        "MFE_time_us": [
+          1796758724281900,
+          1796758724281900
+        ],
+        "MAE_time_us": [
+          1796745881159800,
+          1796745881159800
+        ],
+        "retained_prints": 758238,
+        "minute_bars": 0,
+        "actual_start_ms": 1796740483980,
+        "actual_end_ms": 1796762083980
+      },
+      "initial5min_MAE_ATR_lower": 1.2290053573562199,
+      "initial5min_MAE_ATR_upper": 1.2290053573562199,
+      "subsequent5min_to6h_MFE_ATR_lower": 3.319574643047914,
+      "subsequent5min_to6h_MFE_ATR_upper": 3.319574643047914,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 1144,
+      "largest_confirmed_local_favourable_ATR": 3.319574643047914,
+      "largest_confirmed_local_adverse_ATR": 8.183862441671979
+    },
+    {
+      "id": 73737,
+      "symbol": "ARBUSDT",
+      "side": "long",
+      "opened_at": "2026-12-08 14:43:18.443953+00:00",
+      "closed_at": "2026-12-08 14:45:35.667858+00:00",
+      "actual_net": -3.40320412,
+      "ATR_price": 0.0003434218409273863,
+      "scale": 0.8595252158268005,
+      "observation_end_utc": "2026-12-08T20:43:18.443000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.05823741421336961,
+        "MFE_ATR_upper": 0.05823741421336961,
+        "MAE_ATR_lower": 1.193866991373693,
+        "MAE_ATR_upper": 1.193866991373693,
+        "MFE_time_us": [
+          1796741009293000,
+          1796741009293000
+        ],
+        "MAE_time_us": [
+          1796741134589500,
+          1796741134589500
+        ],
+        "retained_prints": 213,
+        "minute_bars": 0,
+        "actual_start_ms": 1796740998443,
+        "actual_end_ms": 1796741135667
+      },
+      "original_bps": {
+        "MFE_bps_lower": 1.9094901661262291,
+        "MFE_bps_upper": 1.9094901661262291,
+        "MAE_bps_lower": 39.14454840557511,
+        "MAE_bps_upper": 39.14454840557511
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 2.6789210538141934,
+        "MFE_ATR_upper": 2.6789210538141934,
+        "MAE_ATR_lower": 6.668183927428779,
+        "MAE_ATR_upper": 6.668183927428779,
+        "MFE_time_us": [
+          1796753504444600,
+          1796753504444600
+        ],
+        "MAE_time_us": [
+          1796749708322400,
+          1796749708322400
+        ],
+        "retained_prints": 18808,
+        "minute_bars": 0,
+        "actual_start_ms": 1796740998443,
+        "actual_end_ms": 1796762598443
+      },
+      "initial5min_MAE_ATR_lower": 3.436007438587756,
+      "initial5min_MAE_ATR_upper": 3.436007438587756,
+      "subsequent5min_to6h_MFE_ATR_lower": 2.6789210538141934,
+      "subsequent5min_to6h_MFE_ATR_upper": 2.6789210538141934,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 701,
+      "largest_confirmed_local_favourable_ATR": 2.6789210538141934,
+      "largest_confirmed_local_adverse_ATR": 6.668183927428779
+    },
+    {
+      "id": 73780,
+      "symbol": "SOLUSDT",
+      "side": "long",
+      "opened_at": "2026-12-08 14:50:56.192007+00:00",
+      "closed_at": "2026-12-08 14:58:43.009359+00:00",
+      "actual_net": -4.33098264,
+      "ATR_price": 0.20878946185425687,
+      "scale": 1.2276638204916426,
+      "observation_end_utc": "2026-12-08T20:50:56.192000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.33526596303439393,
+        "MFE_ATR_upper": 0.33526596303439393,
+        "MAE_ATR_lower": 1.8679103654773328,
+        "MAE_ATR_upper": 1.8679103654773328,
+        "MFE_time_us": [
+          1796741740599000,
+          1796741740599000
+        ],
+        "MAE_time_us": [
+          1796741917820900,
+          1796741917820900
+        ],
+        "retained_prints": 764,
+        "minute_bars": 0,
+        "actual_start_ms": 1796741456192,
+        "actual_end_ms": 1796741923009
+      },
+      "original_bps": {
+        "MFE_bps_lower": 11.798415641328212,
+        "MFE_bps_upper": 11.798415641328212,
+        "MAE_bps_lower": 65.7340300016856,
+        "MAE_bps_upper": 65.7340300016856
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 8.573229626165178,
+        "MFE_ATR_upper": 8.573229626165178,
+        "MAE_ATR_lower": 3.8795061436836624,
+        "MAE_ATR_upper": 3.8795061436836624,
+        "MFE_time_us": [
+          1796755508629700,
+          1796755508629700
+        ],
+        "MAE_time_us": [
+          1796743543569600,
+          1796743543569600
+        ],
+        "retained_prints": 18574,
+        "minute_bars": 0,
+        "actual_start_ms": 1796741456192,
+        "actual_end_ms": 1796763056192
+      },
+      "initial5min_MAE_ATR_lower": 1.197378439408545,
+      "initial5min_MAE_ATR_upper": 1.197378439408545,
+      "subsequent5min_to6h_MFE_ATR_lower": 8.573229626165178,
+      "subsequent5min_to6h_MFE_ATR_upper": 8.573229626165178,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 889,
+      "largest_confirmed_local_favourable_ATR": 8.573229626165178,
+      "largest_confirmed_local_adverse_ATR": 3.8795061436836624
+    },
+    {
+      "id": 73792,
+      "symbol": "BTCUSDT",
+      "side": "long",
+      "opened_at": "2026-12-08 16:08:19.471921+00:00",
+      "closed_at": "2026-12-08 17:29:32.036739+00:00",
+      "actual_net": 6.73563783,
+      "ATR_price": 220.73398640338053,
+      "scale": 1.8657370604804495,
+      "observation_end_utc": "2026-12-08T22:08:19.471000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 2.7453860181393397,
+        "MFE_ATR_upper": 2.7453860181393397,
+        "MAE_ATR_lower": 0.7601910459468468,
+        "MAE_ATR_upper": 0.7601910459468468,
+        "MFE_time_us": [
+          1796750963630200,
+          1796750963630200
+        ],
+        "MAE_time_us": [
+          1796747690142200,
+          1796747690142200
+        ],
+        "retained_prints": 120495,
+        "minute_bars": 0,
+        "actual_start_ms": 1796746099471,
+        "actual_end_ms": 1796750972036
+      },
+      "original_bps": {
+        "MFE_bps_lower": 130.59810050881538,
+        "MFE_bps_upper": 130.59810050881538,
+        "MAE_bps_lower": 36.162312319108246,
+        "MAE_bps_upper": 36.162312319108246
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 6.786902299957988,
+        "MFE_ATR_upper": 6.786902299957988,
+        "MAE_ATR_lower": 0.7601910459468468,
+        "MAE_ATR_upper": 0.7601910459468468,
+        "MFE_time_us": [
+          1796758724281900,
+          1796758724281900
+        ],
+        "MAE_time_us": [
+          1796747690142200,
+          1796747690142200
+        ],
+        "retained_prints": 468365,
+        "minute_bars": 0,
+        "actual_start_ms": 1796746099471,
+        "actual_end_ms": 1796767699471
+      },
+      "initial5min_MAE_ATR_lower": 0.40455935877863203,
+      "initial5min_MAE_ATR_upper": 0.40455935877863203,
+      "subsequent5min_to6h_MFE_ATR_lower": 6.786902299957988,
+      "subsequent5min_to6h_MFE_ATR_upper": 6.786902299957988,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 399,
+      "largest_confirmed_local_favourable_ATR": 6.786902299957988,
+      "largest_confirmed_local_adverse_ATR": 0.7601910459468468
+    },
+    {
+      "id": 73808,
+      "symbol": "1000PEPEUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08 17:35:13.360848+00:00",
+      "closed_at": "2026-12-08 18:11:32.867567+00:00",
+      "actual_net": -6.98354267,
+      "ATR_price": 1.9681344300451265e-05,
+      "scale": 1.2808065677975884,
+      "observation_end_utc": "2026-12-08T23:35:13.360000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 1.2194288984340294,
+        "MFE_ATR_upper": 1.2194288984340294,
+        "MAE_ATR_lower": 1.7275242727815179,
+        "MAE_ATR_upper": 1.7275242727815179,
+        "MFE_time_us": [
+          1796752509243400,
+          1796752509243400
+        ],
+        "MAE_time_us": [
+          1796753490905800,
+          1796753490905800
+        ],
+        "retained_prints": 1171,
+        "minute_bars": 0,
+        "actual_start_ms": 1796751313360,
+        "actual_end_ms": 1796753492867
+      },
+      "original_bps": {
+        "MFE_bps_lower": 64.41223832528219,
+        "MFE_bps_upper": 64.41223832528219,
+        "MAE_bps_lower": 91.2506709608152,
+        "MAE_bps_upper": 91.2506709608152
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 1.7783338102162976,
+        "MFE_ATR_upper": 1.7783338102162976,
+        "MAE_ATR_lower": 3.2010008583892917,
+        "MAE_ATR_upper": 3.2010008583892917,
+        "MFE_time_us": [
+          1796767902184700,
+          1796767902184700
+        ],
+        "MAE_time_us": [
+          1796763727550700,
+          1796763727550700
+        ],
+        "retained_prints": 6840,
+        "minute_bars": 0,
+        "actual_start_ms": 1796751313360,
+        "actual_end_ms": 1796772913360
+      },
+      "initial5min_MAE_ATR_lower": 0.8129525989560124,
+      "initial5min_MAE_ATR_upper": 0.8129525989560124,
+      "subsequent5min_to6h_MFE_ATR_lower": 1.7783338102162976,
+      "subsequent5min_to6h_MFE_ATR_upper": 1.7783338102162976,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 390,
+      "largest_confirmed_local_favourable_ATR": 1.7783338102162976,
+      "largest_confirmed_local_adverse_ATR": 3.2010008583892917
+    },
+    {
+      "id": 74037,
+      "symbol": "BTCUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08 22:38:04.230593+00:00",
+      "closed_at": "2026-12-08 23:26:01.552975+00:00",
+      "actual_net": 2.73279974,
+      "ATR_price": 103.26381798492754,
+      "scale": 0.8582593700449236,
+      "observation_end_utc": "2026-12-09T04:38:04.230000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 2.0965717152894783,
+        "MFE_ATR_upper": 2.0965717152894783,
+        "MAE_ATR_lower": 1.0206866456882162,
+        "MAE_ATR_upper": 1.0206866456882162,
+        "MFE_time_us": [
+          1796772360648100,
+          1796772360648100
+        ],
+        "MAE_time_us": [
+          1796770099099700,
+          1796770099099700
+        ],
+        "retained_prints": 23194,
+        "minute_bars": 0,
+        "actual_start_ms": 1796769484230,
+        "actual_end_ms": 1796772361552
+      },
+      "original_bps": {
+        "MFE_bps_lower": 45.55755929321602,
+        "MFE_bps_upper": 45.55755929321602,
+        "MAE_bps_lower": 22.179061198636045,
+        "MAE_bps_upper": 22.179061198636045
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 6.8504149256156115,
+        "MFE_ATR_upper": 6.8504149256156115,
+        "MAE_ATR_lower": 2.8238351601774077,
+        "MAE_ATR_upper": 2.8238351601774077,
+        "MFE_time_us": [
+          1796786857201400,
+          1796786857201400
+        ],
+        "MAE_time_us": [
+          1796781694784600,
+          1796781694784600
+        ],
+        "retained_prints": 296072,
+        "minute_bars": 0,
+        "actual_start_ms": 1796769484230,
+        "actual_end_ms": 1796791084230
+      },
+      "initial5min_MAE_ATR_lower": 0.6759385945828934,
+      "initial5min_MAE_ATR_upper": 0.6759385945828934,
+      "subsequent5min_to6h_MFE_ATR_lower": 6.8504149256156115,
+      "subsequent5min_to6h_MFE_ATR_upper": 6.8504149256156115,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 685,
+      "largest_confirmed_local_favourable_ATR": 6.8504149256156115,
+      "largest_confirmed_local_adverse_ATR": 2.8238351601774077
+    },
+    {
+      "id": 74050,
+      "symbol": "LINKUSDT",
+      "side": "long",
+      "opened_at": "2026-12-08 23:12:28.559379+00:00",
+      "closed_at": "2026-12-08 23:26:01.423760+00:00",
+      "actual_net": -3.00351588,
+      "ATR_price": 0.01771653286804947,
+      "scale": 0.8413887215060285,
+      "observation_end_utc": "2026-12-09T05:12:28.559000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.6208889787819519,
+        "MFE_ATR_upper": 0.6208889787819519,
+        "MAE_ATR_lower": 1.3546668627969722,
+        "MAE_ATR_upper": 1.3546668627969722,
+        "MFE_time_us": [
+          1796771942962500,
+          1796771942962500
+        ],
+        "MAE_time_us": [
+          1796772359980800,
+          1796772359980800
+        ],
+        "retained_prints": 140,
+        "minute_bars": 0,
+        "actual_start_ms": 1796771548559,
+        "actual_end_ms": 1796772361423
+      },
+      "original_bps": {
+        "MFE_bps_lower": 15.060240963855588,
+        "MFE_bps_upper": 15.060240963855588,
+        "MAE_bps_lower": 32.85870755750276,
+        "MAE_bps_upper": 32.85870755750276
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 0.6208889787819519,
+        "MFE_ATR_upper": 0.6208889787819519,
+        "MAE_ATR_lower": 11.176001618075034,
+        "MAE_ATR_upper": 11.176001618075034,
+        "MFE_time_us": [
+          1796771942962500,
+          1796771942962500
+        ],
+        "MAE_time_us": [
+          1796786967432300,
+          1796786967432300
+        ],
+        "retained_prints": 4792,
+        "minute_bars": 0,
+        "actual_start_ms": 1796771548559,
+        "actual_end_ms": 1796793148559
+      },
+      "initial5min_MAE_ATR_lower": 0.05644445261655932,
+      "initial5min_MAE_ATR_upper": 0.05644445261655932,
+      "subsequent5min_to6h_MFE_ATR_lower": 0.6208889787819519,
+      "subsequent5min_to6h_MFE_ATR_upper": 0.6208889787819519,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 303,
+      "largest_confirmed_local_favourable_ATR": 0.6208889787819519,
+      "largest_confirmed_local_adverse_ATR": 11.176001618075034
+    },
+    {
+      "id": 74122,
+      "symbol": "BTCUSDT",
+      "side": "long",
+      "opened_at": "2026-12-08 23:59:41.597255+00:00",
+      "closed_at": "2026-12-09 00:41:57.023497+00:00",
+      "actual_net": 2.79195025,
+      "ATR_price": 106.19505227224124,
+      "scale": 0.8827222593453652,
+      "observation_end_utc": "2026-12-09T05:59:41.597000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 2.089551210268624,
+        "MFE_ATR_upper": 2.089551210268624,
+        "MAE_ATR_lower": 0.3437071616710422,
+        "MAE_ATR_upper": 0.3437071616710422,
+        "MFE_time_us": [
+          1796776868429500,
+          1796776868429500
+        ],
+        "MAE_time_us": [
+          1796774419252200,
+          1796774419252200
+        ],
+        "retained_prints": 29355,
+        "minute_bars": 0,
+        "actual_start_ms": 1796774381597,
+        "actual_end_ms": 1796776917023
+      },
+      "original_bps": {
+        "MFE_bps_lower": 46.89339202579907,
+        "MFE_bps_upper": 46.89339202579907,
+        "MAE_bps_lower": 7.713424105189972,
+        "MAE_bps_upper": 7.713424105189972
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 4.649934148853744,
+        "MFE_ATR_upper": 4.649934148853744,
+        "MAE_ATR_lower": 4.75728378290985,
+        "MAE_ATR_upper": 4.75728378290985,
+        "MFE_time_us": [
+          1796781694784600,
+          1796781694784600
+        ],
+        "MAE_time_us": [
+          1796786857201400,
+          1796786857201400
+        ],
+        "retained_prints": 287111,
+        "minute_bars": 0,
+        "actual_start_ms": 1796774381597,
+        "actual_end_ms": 1796795981597
+      },
+      "initial5min_MAE_ATR_lower": 0.3437071616710422,
+      "initial5min_MAE_ATR_upper": 0.3437071616710422,
+      "subsequent5min_to6h_MFE_ATR_lower": 4.649934148853744,
+      "subsequent5min_to6h_MFE_ATR_upper": 4.649934148853744,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 643,
+      "largest_confirmed_local_favourable_ATR": 4.649934148853744,
+      "largest_confirmed_local_adverse_ATR": 4.75728378290985
+    },
+    {
+      "id": 74131,
+      "symbol": "OPUSDT",
+      "side": "long",
+      "opened_at": "2026-12-09 01:10:36.000867+00:00",
+      "closed_at": "2026-12-09 01:22:17.085915+00:00",
+      "actual_net": -2.77519065,
+      "ATR_price": 0.00016880047388348804,
+      "scale": 0.6921632128599807,
+      "observation_end_utc": "2026-12-09T07:10:36+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.23696615939365054,
+        "MFE_ATR_upper": 0.23696615939365054,
+        "MAE_ATR_lower": 1.362555416513511,
+        "MAE_ATR_upper": 1.362555416513511,
+        "MFE_time_us": [
+          1796779002390200,
+          1796779002390200
+        ],
+        "MAE_time_us": [
+          1796779233572700,
+          1796779233572700
+        ],
+        "retained_prints": 164,
+        "minute_bars": 0,
+        "actual_start_ms": 1796778636000,
+        "actual_end_ms": 1796779337085
+      },
+      "original_bps": {
+        "MFE_bps_lower": 6.2764788953394595,
+        "MFE_bps_upper": 6.2764788953394595,
+        "MAE_bps_lower": 36.08975364820243,
+        "MAE_bps_upper": 36.08975364820243
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 0.23696615939365054,
+        "MFE_ATR_upper": 0.23696615939365054,
+        "MAE_ATR_lower": 12.855414147106055,
+        "MAE_ATR_upper": 12.855414147106055,
+        "MFE_time_us": [
+          1796779002390200,
+          1796779002390200
+        ],
+        "MAE_time_us": [
+          1796798969626400,
+          1796798969626400
+        ],
+        "retained_prints": 5139,
+        "minute_bars": 0,
+        "actual_start_ms": 1796778636000,
+        "actual_end_ms": 1796800236000
+      },
+      "initial5min_MAE_ATR_lower": 0.8886230977262101,
+      "initial5min_MAE_ATR_upper": 0.8886230977262101,
+      "subsequent5min_to6h_MFE_ATR_lower": 0.23696615939365054,
+      "subsequent5min_to6h_MFE_ATR_upper": 0.23696615939365054,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 339,
+      "largest_confirmed_local_favourable_ATR": 0.23696615939365054,
+      "largest_confirmed_local_adverse_ATR": 12.855414147106055
+    },
+    {
+      "id": 74220,
+      "symbol": "BTCUSDT",
+      "side": "short",
+      "opened_at": "2026-12-09 01:56:13.928403+00:00",
+      "closed_at": "2026-12-09 02:01:13.995420+00:00",
+      "actual_net": -2.85170161,
+      "ATR_price": 118.7558591387333,
+      "scale": 0.9867713560316639,
+      "observation_end_utc": "2026-12-09T07:56:13.928000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.22146275721249806,
+        "MFE_ATR_upper": 0.22146275721249806,
+        "MAE_ATR_lower": 1.4239297431417852,
+        "MAE_ATR_upper": 1.4239297431417852,
+        "MFE_time_us": [
+          1796781391429100,
+          1796781391429100
+        ],
+        "MAE_time_us": [
+          1796781673299500,
+          1796781673299500
+        ],
+        "retained_prints": 5446,
+        "minute_bars": 0,
+        "actual_start_ms": 1796781373928,
+        "actual_end_ms": 1796781673995
+      },
+      "original_bps": {
+        "MFE_bps_lower": 5.52006111946061,
+        "MFE_bps_upper": 5.52006111946061,
+        "MAE_bps_lower": 35.492104003828054,
+        "MAE_bps_upper": 35.492104003828054
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 6.984918521207103,
+        "MFE_ATR_upper": 6.984918521207103,
+        "MAE_ATR_lower": 7.938134647307915,
+        "MAE_ATR_upper": 7.938134647307915,
+        "MFE_time_us": [
+          1796786857201400,
+          1796786857201400
+        ],
+        "MAE_time_us": [
+          1796800129154900,
+          1796800129154900
+        ],
+        "retained_prints": 367727,
+        "minute_bars": 0,
+        "actual_start_ms": 1796781373928,
+        "actual_end_ms": 1796802973928
+      },
+      "initial5min_MAE_ATR_lower": 1.4239297431417852,
+      "initial5min_MAE_ATR_upper": 1.4239297431417852,
+      "subsequent5min_to6h_MFE_ATR_lower": 6.984918521207103,
+      "subsequent5min_to6h_MFE_ATR_upper": 6.984918521207103,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 975,
+      "largest_confirmed_local_favourable_ATR": 6.984918521207103,
+      "largest_confirmed_local_adverse_ATR": 7.938134647307915
+    },
+    {
+      "id": 74325,
+      "symbol": "BTCUSDT",
+      "side": "long",
+      "opened_at": "2026-12-09 02:40:57.090689+00:00",
+      "closed_at": "2026-12-09 03:06:04.046585+00:00",
+      "actual_net": -3.10220347,
+      "ATR_price": 132.75429598527631,
+      "scale": 1.1052951540828408,
+      "observation_end_utc": "2026-12-09T08:40:57.090000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.944602199644895,
+        "MFE_ATR_upper": 0.944602199644895,
+        "MAE_ATR_lower": 1.21653313590629,
+        "MAE_ATR_upper": 1.21653313590629,
+        "MFE_time_us": [
+          1796784492359000,
+          1796784492359000
+        ],
+        "MAE_time_us": [
+          1796785561390100,
+          1796785561390100
+        ],
+        "retained_prints": 24877,
+        "minute_bars": 0,
+        "actual_start_ms": 1796784057090,
+        "actual_end_ms": 1796785564046
+      },
+      "original_bps": {
+        "MFE_bps_lower": 26.601781513247104,
+        "MFE_bps_upper": 26.601781513247104,
+        "MAE_bps_lower": 34.25987013069663,
+        "MAE_bps_upper": 34.25987013069663
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 10.902848674370068,
+        "MFE_ATR_upper": 10.902848674370068,
+        "MAE_ATR_lower": 2.4466251550610383,
+        "MAE_ATR_upper": 2.4466251550610383,
+        "MFE_time_us": [
+          1796800129154900,
+          1796800129154900
+        ],
+        "MAE_time_us": [
+          1796786857201400,
+          1796786857201400
+        ],
+        "retained_prints": 362701,
+        "minute_bars": 0,
+        "actual_start_ms": 1796784057090,
+        "actual_end_ms": 1796805657090
+      },
+      "initial5min_MAE_ATR_lower": 0.8602358149875837,
+      "initial5min_MAE_ATR_upper": 0.8602358149875837,
+      "subsequent5min_to6h_MFE_ATR_lower": 10.902848674370068,
+      "subsequent5min_to6h_MFE_ATR_upper": 10.902848674370068,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 837,
+      "largest_confirmed_local_favourable_ATR": 10.902848674370068,
+      "largest_confirmed_local_adverse_ATR": 2.4466251550610383
+    },
+    {
+      "id": 74342,
+      "symbol": "BTCUSDT",
+      "side": "long",
+      "opened_at": "2026-12-09 03:34:02.554666+00:00",
+      "closed_at": "2026-12-09 03:49:36.011729+00:00",
+      "actual_net": 3.68222958,
+      "ATR_price": 133.1644096316935,
+      "scale": 1.1164560993471857,
+      "observation_end_utc": "2026-12-09T09:34:02.554000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 1.9952778729306944,
+        "MFE_ATR_upper": 1.9952778729306944,
+        "MAE_ATR_lower": 0.037547570058914494,
+        "MAE_ATR_upper": 0.037547570058914494,
+        "MFE_time_us": [
+          1796788173109000,
+          1796788173109000
+        ],
+        "MAE_time_us": [
+          1796787267646100,
+          1796787267646100
+        ],
+        "retained_prints": 14613,
+        "minute_bars": 0,
+        "actual_start_ms": 1796787242554,
+        "actual_end_ms": 1796788176011
+      },
+      "original_bps": {
+        "MFE_bps_lower": 56.593565756738634,
+        "MFE_bps_upper": 56.593565756738634,
+        "MAE_bps_lower": 1.064989946494905,
+        "MAE_bps_upper": 1.064989946494905
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 12.791706167670947,
+        "MFE_ATR_upper": 12.791706167670947,
+        "MAE_ATR_lower": 0.037547570058914494,
+        "MAE_ATR_upper": 0.037547570058914494,
+        "MFE_time_us": [
+          1796807813813800,
+          1796807813813800
+        ],
+        "MAE_time_us": [
+          1796787267646100,
+          1796787267646100
+        ],
+        "retained_prints": 373725,
+        "minute_bars": 0,
+        "actual_start_ms": 1796787242554,
+        "actual_end_ms": 1796808842554
+      },
+      "initial5min_MAE_ATR_lower": 0.037547570058914494,
+      "initial5min_MAE_ATR_upper": 0.037547570058914494,
+      "subsequent5min_to6h_MFE_ATR_lower": 12.791706167670947,
+      "subsequent5min_to6h_MFE_ATR_upper": 12.791706167670947,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 843,
+      "largest_confirmed_local_favourable_ATR": 12.791706167670947,
+      "largest_confirmed_local_adverse_ATR": 0.037547570058914494
+    },
+    {
+      "id": 74389,
+      "symbol": "LINKUSDT",
+      "side": "long",
+      "opened_at": "2026-12-09 06:51:16.885987+00:00",
+      "closed_at": "2026-12-09 07:09:24.633259+00:00",
+      "actual_net": 11.08615675,
+      "ATR_price": 0.01395779343788493,
+      "scale": 0.675148415993955,
+      "observation_end_utc": "2026-12-09T12:51:16.885000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 9.958594144452569,
+        "MFE_ATR_upper": 9.958594144452569,
+        "MAE_ATR_lower": 0.5015119353321863,
+        "MAE_ATR_upper": 0.5015119353321863,
+        "MFE_time_us": [
+          1796800129121700,
+          1796800129121700
+        ],
+        "MAE_time_us": [
+          1796799166139800,
+          1796799166139800
+        ],
+        "retained_prints": 858,
+        "minute_bars": 0,
+        "actual_start_ms": 1796799076885,
+        "actual_end_ms": 1796800164633
+      },
+      "original_bps": {
+        "MFE_bps_lower": 194.1883207599879,
+        "MFE_bps_upper": 194.1883207599879,
+        "MAE_bps_lower": 9.779267951942666,
+        "MAE_bps_upper": 9.779267951942666
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 21.421724094901634,
+        "MFE_ATR_upper": 21.421724094901634,
+        "MAE_ATR_lower": 0.5015119353321863,
+        "MAE_ATR_upper": 0.5015119353321863,
+        "MFE_time_us": [
+          1796820555081100,
+          1796820555081100
+        ],
+        "MAE_time_us": [
+          1796799166139800,
+          1796799166139800
+        ],
+        "retained_prints": 7737,
+        "minute_bars": 0,
+        "actual_start_ms": 1796799076885,
+        "actual_end_ms": 1796820676885
+      },
+      "initial5min_MAE_ATR_lower": 0.5015119353321863,
+      "initial5min_MAE_ATR_upper": 0.5015119353321863,
+      "subsequent5min_to6h_MFE_ATR_lower": 21.421724094901634,
+      "subsequent5min_to6h_MFE_ATR_upper": 21.421724094901634,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 660,
+      "largest_confirmed_local_favourable_ATR": 21.421724094901634,
+      "largest_confirmed_local_adverse_ATR": 0.5015119353321863
+    },
+    {
+      "id": 74434,
+      "symbol": "BTCUSDT",
+      "side": "short",
+      "opened_at": "2026-12-09 06:57:15.421020+00:00",
+      "closed_at": "2026-12-09 07:02:15.199930+00:00",
+      "actual_net": -2.24146042,
+      "ATR_price": 90.87842185930943,
+      "scale": 0.7540333038747271,
+      "observation_end_utc": "2026-12-09T12:57:15.421000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.4753603673585253,
+        "MFE_ATR_upper": 0.4753603673585253,
+        "MAE_ATR_lower": 1.2500217067574613,
+        "MAE_ATR_upper": 1.2500217067574613,
+        "MFE_time_us": [
+          1796799602742900,
+          1796799602742900
+        ],
+        "MAE_time_us": [
+          1796799731869800,
+          1796799731869800
+        ],
+        "retained_prints": 3756,
+        "minute_bars": 0,
+        "actual_start_ms": 1796799435421,
+        "actual_end_ms": 1796799735199
+      },
+      "original_bps": {
+        "MFE_bps_lower": 9.07118994273903,
+        "MFE_bps_upper": 9.07118994273903,
+        "MAE_bps_lower": 23.85386984942214,
+        "MAE_bps_upper": 23.85386984942214
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 0.4753603673585253,
+        "MFE_ATR_upper": 0.4753603673585253,
+        "MAE_ATR_lower": 23.390591039210967,
+        "MAE_ATR_upper": 23.390591039210967,
+        "MFE_time_us": [
+          1796799602742900,
+          1796799602742900
+        ],
+        "MAE_time_us": [
+          1796820949000400,
+          1796820949000400
+        ],
+        "retained_prints": 597466,
+        "minute_bars": 0,
+        "actual_start_ms": 1796799435421,
+        "actual_end_ms": 1796821035421
+      },
+      "initial5min_MAE_ATR_lower": 1.2500217067574613,
+      "initial5min_MAE_ATR_upper": 1.2500217067574613,
+      "subsequent5min_to6h_MFE_ATR_lower": 0.05611893225766206,
+      "subsequent5min_to6h_MFE_ATR_upper": 0.05611893225766206,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 3470,
+      "largest_confirmed_local_favourable_ATR": 0.4753603673585253,
+      "largest_confirmed_local_adverse_ATR": 23.390591039210967
+    },
+    {
+      "id": 74550,
+      "symbol": "ARBUSDT",
+      "side": "short",
+      "opened_at": "2026-12-09 12:46:05.733062+00:00",
+      "closed_at": "2026-12-09 12:49:09.078417+00:00",
+      "actual_net": -3.74979107,
+      "ATR_price": 0.0003509375788238998,
+      "scale": 0.9268781894578363,
+      "observation_end_utc": "2026-12-09T18:46:05.733000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.14247548002004748,
+        "MFE_ATR_upper": 0.14247548002004748,
+        "MAE_ATR_lower": 1.28227932018019,
+        "MAE_ATR_upper": 1.28227932018019,
+        "MFE_time_us": [
+          1796820369844500,
+          1796820369844500
+        ],
+        "MAE_time_us": [
+          1796820547819600,
+          1796820547819600
+        ],
+        "retained_prints": 205,
+        "minute_bars": 0,
+        "actual_start_ms": 1796820365733,
+        "actual_end_ms": 1796820549078
+      },
+      "original_bps": {
+        "MFE_bps_lower": 4.97462939011127,
+        "MFE_bps_upper": 4.97462939011127,
+        "MAE_bps_lower": 44.77166451099315,
+        "MAE_bps_upper": 44.77166451099315
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 1.36776460819225,
+        "MFE_ATR_upper": 1.36776460819225,
+        "MAE_ATR_lower": 11.654494265637922,
+        "MAE_ATR_upper": 11.654494265637922,
+        "MFE_time_us": [
+          1796840421068100,
+          1796840421068100
+        ],
+        "MAE_time_us": [
+          1796829783960600,
+          1796829783960600
+        ],
+        "retained_prints": 29145,
+        "minute_bars": 0,
+        "actual_start_ms": 1796820365733,
+        "actual_end_ms": 1796841965733
+      },
+      "initial5min_MAE_ATR_lower": 2.0801420082923294,
+      "initial5min_MAE_ATR_upper": 2.0801420082923294,
+      "subsequent5min_to6h_MFE_ATR_lower": 1.36776460819225,
+      "subsequent5min_to6h_MFE_ATR_upper": 1.36776460819225,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 1000,
+      "largest_confirmed_local_favourable_ATR": 1.36776460819225,
+      "largest_confirmed_local_adverse_ATR": 11.654494265637922
+    },
+    {
+      "id": 74570,
+      "symbol": "NEARUSDT",
+      "side": "short",
+      "opened_at": "2026-12-09 13:46:25.073134+00:00",
+      "closed_at": "2026-12-09 14:01:39.654047+00:00",
+      "actual_net": -4.66236264,
+      "ATR_price": 0.017077262625069523,
+      "scale": 1.325026359257279,
+      "observation_end_utc": "2026-12-09T19:46:25.073000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.8198035192975077,
+        "MFE_ATR_upper": 0.8198035192975077,
+        "MAE_ATR_lower": 0.9369183077685951,
+        "MAE_ATR_upper": 0.9369183077685951,
+        "MFE_time_us": [
+          1796824510312200,
+          1796824510312200
+        ],
+        "MAE_time_us": [
+          1796824895431100,
+          1796824895431100
+        ],
+        "retained_prints": 438,
+        "minute_bars": 0,
+        "actual_start_ms": 1796823985073,
+        "actual_end_ms": 1796824899654
+      },
+      "original_bps": {
+        "MFE_bps_lower": 48.07692307692236,
+        "MFE_bps_upper": 48.07692307692236,
+        "MAE_bps_lower": 54.94505494505499,
+        "MAE_bps_upper": 54.94505494505499
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 12.297052789462798,
+        "MFE_ATR_upper": 12.297052789462798,
+        "MAE_ATR_lower": 5.0359359042562115,
+        "MAE_ATR_upper": 5.0359359042562115,
+        "MFE_time_us": [
+          1796844997702500,
+          1796844997702500
+        ],
+        "MAE_time_us": [
+          1796828099134600,
+          1796828099134600
+        ],
+        "retained_prints": 14000,
+        "minute_bars": 0,
+        "actual_start_ms": 1796823985073,
+        "actual_end_ms": 1796845585073
+      },
+      "initial5min_MAE_ATR_lower": 0.2927869711776795,
+      "initial5min_MAE_ATR_upper": 0.2927869711776795,
+      "subsequent5min_to6h_MFE_ATR_lower": 12.297052789462798,
+      "subsequent5min_to6h_MFE_ATR_upper": 12.297052789462798,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 878,
+      "largest_confirmed_local_favourable_ATR": 12.297052789462798,
+      "largest_confirmed_local_adverse_ATR": 5.0359359042562115
+    },
+    {
+      "id": 74614,
+      "symbol": "NEARUSDT",
+      "side": "short",
+      "opened_at": "2026-12-09 14:47:42.920058+00:00",
+      "closed_at": "2026-12-09 14:53:33.157283+00:00",
+      "actual_net": -5.58892328,
+      "ATR_price": 0.02076976800719584,
+      "scale": 1.582565490310016,
+      "observation_end_utc": "2026-12-09T20:47:42.920000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.3370283191210858,
+        "MFE_ATR_upper": 0.3370283191210858,
+        "MAE_ATR_lower": 0.9629380546316584,
+        "MAE_ATR_upper": 0.9629380546316584,
+        "MFE_time_us": [
+          1796827740359200,
+          1796827740359200
+        ],
+        "MAE_time_us": [
+          1796828011218600,
+          1796828011218600
+        ],
+        "retained_prints": 349,
+        "minute_bars": 0,
+        "actual_start_ms": 1796827662920,
+        "actual_end_ms": 1796828013157
+      },
+      "original_bps": {
+        "MFE_bps_lower": 23.553162853297838,
+        "MFE_bps_upper": 23.553162853297838,
+        "MAE_bps_lower": 67.29475100942133,
+        "MAE_bps_upper": 67.29475100942133
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 12.999663737527378,
+        "MFE_ATR_upper": 12.999663737527378,
+        "MAE_ATR_lower": 1.2518194710211668,
+        "MAE_ATR_upper": 1.2518194710211668,
+        "MFE_time_us": [
+          1796844997702500,
+          1796844997702500
+        ],
+        "MAE_time_us": [
+          1796828099134600,
+          1796828099134600
+        ],
+        "retained_prints": 13732,
+        "minute_bars": 0,
+        "actual_start_ms": 1796827662920,
+        "actual_end_ms": 1796849262920
+      },
+      "initial5min_MAE_ATR_lower": 0.7703504437053268,
+      "initial5min_MAE_ATR_upper": 0.7703504437053268,
+      "subsequent5min_to6h_MFE_ATR_lower": 12.999663737527378,
+      "subsequent5min_to6h_MFE_ATR_upper": 12.999663737527378,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 655,
+      "largest_confirmed_local_favourable_ATR": 12.999663737527378,
+      "largest_confirmed_local_adverse_ATR": 1.2518194710211668
+    },
+    {
+      "id": 74627,
+      "symbol": "NEARUSDT",
+      "side": "long",
+      "opened_at": "2026-12-09 17:03:14.421894+00:00",
+      "closed_at": "2026-12-09 17:20:29.316889+00:00",
+      "actual_net": -5.26188244,
+      "ATR_price": 0.017284437363962325,
+      "scale": 1.3490200372917798,
+      "observation_end_utc": "2026-12-09T23:03:14.421000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.7521216760636141,
+        "MFE_ATR_upper": 0.7521216760636141,
+        "MAE_ATR_lower": 1.0413992437804105,
+        "MAE_ATR_upper": 1.0413992437804105,
+        "MFE_time_us": [
+          1796836315101100,
+          1796836315101100
+        ],
+        "MAE_time_us": [
+          1796836809878300,
+          1796836809878300
+        ],
+        "retained_prints": 446,
+        "minute_bars": 0,
+        "actual_start_ms": 1796835794421,
+        "actual_end_ms": 1796836829316
+      },
+      "original_bps": {
+        "MFE_bps_lower": 45.48635409377152,
+        "MFE_bps_upper": 45.48635409377152,
+        "MAE_bps_lower": 62.981105668300344,
+        "MAE_bps_upper": 62.981105668300344
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 0.7521216760636141,
+        "MFE_ATR_upper": 0.7521216760636141,
+        "MAE_ATR_lower": 9.025460112763447,
+        "MAE_ATR_upper": 9.025460112763447,
+        "MFE_time_us": [
+          1796836315101100,
+          1796836315101100
+        ],
+        "MAE_time_us": [
+          1796844997702500,
+          1796844997702500
+        ],
+        "retained_prints": 12557,
+        "minute_bars": 0,
+        "actual_start_ms": 1796835794421,
+        "actual_end_ms": 1796857394421
+      },
+      "initial5min_MAE_ATR_lower": 0.5206996218901924,
+      "initial5min_MAE_ATR_upper": 0.5206996218901924,
+      "subsequent5min_to6h_MFE_ATR_lower": 0.7521216760636141,
+      "subsequent5min_to6h_MFE_ATR_upper": 0.7521216760636141,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 824,
+      "largest_confirmed_local_favourable_ATR": 0.7521216760636141,
+      "largest_confirmed_local_adverse_ATR": 9.025460112763447
+    },
+    {
+      "id": 74797,
+      "symbol": "BTCUSDT",
+      "side": "short",
+      "opened_at": "2026-12-09 20:10:25.307625+00:00",
+      "closed_at": "2026-12-09 20:20:52.893981+00:00",
+      "actual_net": 8.8017268,
+      "ATR_price": 313.7725744843211,
+      "scale": 2.4805290794635737,
+      "observation_end_utc": "2026-12-10T02:10:25.307000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 2.163987726192841,
+        "MFE_ATR_upper": 2.163987726192841,
+        "MAE_ATR_lower": 0.026452280010885326,
+        "MAE_ATR_upper": 0.026452280010885326,
+        "MFE_time_us": [
+          1796847652772600,
+          1796847652772600
+        ],
+        "MAE_time_us": [
+          1796847026350800,
+          1796847026350800
+        ],
+        "retained_prints": 38011,
+        "minute_bars": 0,
+        "actual_start_ms": 1796847025307,
+        "actual_end_ms": 1796847652893
+      },
+      "original_bps": {
+        "MFE_bps_lower": 135.79076622789646,
+        "MFE_bps_upper": 135.79076622789646,
+        "MAE_bps_lower": 1.6598871276744451,
+        "MAE_bps_upper": 1.6598871276744451
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 4.126874383869092,
+        "MFE_ATR_upper": 4.126874383869092,
+        "MAE_ATR_lower": 2.0336385391511764,
+        "MAE_ATR_upper": 2.0336385391511764,
+        "MFE_time_us": [
+          1796867457948800,
+          1796867457948800
+        ],
+        "MAE_time_us": [
+          1796859548010700,
+          1796859548010700
+        ],
+        "retained_prints": 582791,
+        "minute_bars": 0,
+        "actual_start_ms": 1796847025307,
+        "actual_end_ms": 1796868625307
+      },
+      "initial5min_MAE_ATR_lower": 0.026452280010885326,
+      "initial5min_MAE_ATR_upper": 0.026452280010885326,
+      "subsequent5min_to6h_MFE_ATR_lower": 4.126874383869092,
+      "subsequent5min_to6h_MFE_ATR_upper": 4.126874383869092,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 201,
+      "largest_confirmed_local_favourable_ATR": 4.126874383869092,
+      "largest_confirmed_local_adverse_ATR": 2.0336385391511764
+    },
+    {
+      "id": 74930,
+      "symbol": "SOLUSDT",
+      "side": "long",
+      "opened_at": "2026-12-10 01:37:10.767853+00:00",
+      "closed_at": "2026-12-10 01:46:06.154804+00:00",
+      "actual_net": -4.97262933,
+      "ATR_price": 0.1693749460220301,
+      "scale": 0.9723524938674314,
+      "observation_end_utc": "2026-12-10T07:37:10.767000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.47232487377202137,
+        "MFE_ATR_upper": 0.47232487377202137,
+        "MAE_ATR_lower": 2.1845025411956303,
+        "MAE_ATR_upper": 2.1845025411956303,
+        "MFE_time_us": [
+          1796866653688900,
+          1796866653688900
+        ],
+        "MAE_time_us": [
+          1796867161699700,
+          1796867161699700
+        ],
+        "retained_prints": 403,
+        "minute_bars": 0,
+        "actual_start_ms": 1796866630767,
+        "actual_end_ms": 1796867166154
+      },
+      "original_bps": {
+        "MFE_bps_lower": 13.138446378715438,
+        "MFE_bps_upper": 13.138446378715438,
+        "MAE_bps_lower": 60.76531450155977,
+        "MAE_bps_upper": 60.76531450155977
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 2.3025837596386567,
+        "MFE_ATR_upper": 2.3025837596386567,
+        "MAE_ATR_lower": 4.014761427062266,
+        "MAE_ATR_upper": 4.014761427062266,
+        "MFE_time_us": [
+          1796876756181500,
+          1796876756181500
+        ],
+        "MAE_time_us": [
+          1796867463524100,
+          1796867463524100
+        ],
+        "retained_prints": 9183,
+        "minute_bars": 0,
+        "actual_start_ms": 1796866630767,
+        "actual_end_ms": 1796888230767
+      },
+      "initial5min_MAE_ATR_lower": 0.8265685291010584,
+      "initial5min_MAE_ATR_upper": 0.8265685291010584,
+      "subsequent5min_to6h_MFE_ATR_lower": 2.3025837596386567,
+      "subsequent5min_to6h_MFE_ATR_upper": 2.3025837596386567,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 554,
+      "largest_confirmed_local_favourable_ATR": 2.3025837596386567,
+      "largest_confirmed_local_adverse_ATR": 4.014761427062266
+    },
+    {
+      "id": 75044,
+      "symbol": "XRPUSDT",
+      "side": "long",
+      "opened_at": "2026-12-10 01:55:14.144442+00:00",
+      "closed_at": "2026-12-10 02:18:34.642345+00:00",
+      "actual_net": 3.94548423,
+      "ATR_price": 0.001987134129643299,
+      "scale": 0.8921825679426466,
+      "observation_end_utc": "2026-12-10T07:55:14.144000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 2.516186464422274,
+        "MFE_ATR_upper": 2.516186464422274,
+        "MAE_ATR_lower": 0.7045322100382702,
+        "MAE_ATR_upper": 0.7045322100382702,
+        "MFE_time_us": [
+          1796869107590500,
+          1796869107590500
+        ],
+        "MAE_time_us": [
+          1796867940641800,
+          1796867940641800
+        ],
+        "retained_prints": 783,
+        "minute_bars": 0,
+        "actual_start_ms": 1796867714144,
+        "actual_end_ms": 1796869114642
+      },
+      "original_bps": {
+        "MFE_bps_lower": 62.32082762059086,
+        "MFE_bps_upper": 62.32082762059086,
+        "MAE_bps_lower": 17.44983173376627,
+        "MAE_bps_upper": 17.44983173376627
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 8.051796686151276,
+        "MFE_ATR_upper": 8.051796686151276,
+        "MAE_ATR_lower": 0.7045322100382702,
+        "MAE_ATR_upper": 0.7045322100382702,
+        "MFE_time_us": [
+          1796886461298900,
+          1796886461298900
+        ],
+        "MAE_time_us": [
+          1796867940641800,
+          1796867940641800
+        ],
+        "retained_prints": 9256,
+        "minute_bars": 0,
+        "actual_start_ms": 1796867714144,
+        "actual_end_ms": 1796889314144
+      },
+      "initial5min_MAE_ATR_lower": 0.7045322100382702,
+      "initial5min_MAE_ATR_upper": 0.7045322100382702,
+      "subsequent5min_to6h_MFE_ATR_lower": 8.051796686151276,
+      "subsequent5min_to6h_MFE_ATR_upper": 8.051796686151276,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 545,
+      "largest_confirmed_local_favourable_ATR": 8.051796686151276,
+      "largest_confirmed_local_adverse_ATR": 0.7045322100382702
+    },
+    {
+      "id": 75051,
+      "symbol": "SOLUSDT",
+      "side": "long",
+      "opened_at": "2026-12-10 01:56:55.891436+00:00",
+      "closed_at": "2026-12-10 02:18:23.497244+00:00",
+      "actual_net": 5.53118989,
+      "ATR_price": 0.1861569297010668,
+      "scale": 1.0765982313954328,
+      "observation_end_utc": "2026-12-10T07:56:55.891000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 2.685905922507996,
+        "MFE_ATR_upper": 2.685905922507996,
+        "MAE_ATR_lower": 0.6446174214019054,
+        "MAE_ATR_upper": 0.6446174214019054,
+        "MFE_time_us": [
+          1796869096329500,
+          1796869096329500
+        ],
+        "MAE_time_us": [
+          1796867917764400,
+          1796867917764400
+        ],
+        "retained_prints": 838,
+        "minute_bars": 0,
+        "actual_start_ms": 1796867815891,
+        "actual_end_ms": 1796869103497
+      },
+      "original_bps": {
+        "MFE_bps_lower": 82.63097008758884,
+        "MFE_bps_upper": 82.63097008758884,
+        "MAE_bps_lower": 19.831432821020897,
+        "MAE_bps_upper": 19.831432821020897
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 4.136295120662331,
+        "MFE_ATR_upper": 4.136295120662331,
+        "MAE_ATR_lower": 0.6446174214019054,
+        "MAE_ATR_upper": 0.6446174214019054,
+        "MFE_time_us": [
+          1796876756181500,
+          1796876756181500
+        ],
+        "MAE_time_us": [
+          1796867917764400,
+          1796867917764400
+        ],
+        "retained_prints": 8269,
+        "minute_bars": 0,
+        "actual_start_ms": 1796867815891,
+        "actual_end_ms": 1796889415891
+      },
+      "initial5min_MAE_ATR_lower": 0.6446174214019054,
+      "initial5min_MAE_ATR_upper": 0.6446174214019054,
+      "subsequent5min_to6h_MFE_ATR_lower": 4.136295120662331,
+      "subsequent5min_to6h_MFE_ATR_upper": 4.136295120662331,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 505,
+      "largest_confirmed_local_favourable_ATR": 4.136295120662331,
+      "largest_confirmed_local_adverse_ATR": 0.6446174214019054
+    },
+    {
+      "id": 75060,
+      "symbol": "NEARUSDT",
+      "side": "short",
+      "opened_at": "2026-12-10 03:30:52.099097+00:00",
+      "closed_at": "2026-12-10 04:21:06.833925+00:00",
+      "actual_net": -4.30209885,
+      "ATR_price": 0.013854605352256986,
+      "scale": 1.1222575113315745,
+      "observation_end_utc": "2026-12-10T09:30:52.099000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 1.6600978097331995,
+        "MFE_ATR_upper": 1.6600978097331995,
+        "MAE_ATR_lower": 1.0104943189680653,
+        "MAE_ATR_upper": 1.0104943189680653,
+        "MFE_time_us": [
+          1796874470683900,
+          1796874470683900
+        ],
+        "MAE_time_us": [
+          1796876465481400,
+          1796876465481400
+        ],
+        "retained_prints": 577,
+        "minute_bars": 0,
+        "actual_start_ms": 1796873452099,
+        "actual_end_ms": 1796876466833
+      },
+      "original_bps": {
+        "MFE_bps_lower": 82.3782234957009,
+        "MFE_bps_upper": 82.3782234957009,
+        "MAE_bps_lower": 50.14326647564555,
+        "MAE_bps_upper": 50.14326647564555
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 3.0314829569041315,
+        "MFE_ATR_upper": 3.0314829569041315,
+        "MAE_ATR_lower": 3.1758392881852973,
+        "MAE_ATR_upper": 3.1758392881852973,
+        "MFE_time_us": [
+          1796895048798200,
+          1796895048798200
+        ],
+        "MAE_time_us": [
+          1796889283502800,
+          1796889283502800
+        ],
+        "retained_prints": 4713,
+        "minute_bars": 0,
+        "actual_start_ms": 1796873452099,
+        "actual_end_ms": 1796895052099
+      },
+      "initial5min_MAE_ATR_lower": 0.6496034907651985,
+      "initial5min_MAE_ATR_upper": 0.6496034907651985,
+      "subsequent5min_to6h_MFE_ATR_lower": 3.0314829569041315,
+      "subsequent5min_to6h_MFE_ATR_upper": 3.0314829569041315,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 370,
+      "largest_confirmed_local_favourable_ATR": 2.8871266256229977,
+      "largest_confirmed_local_adverse_ATR": 3.1758392881852973
+    },
+    {
+      "id": 75061,
+      "symbol": "XRPUSDT",
+      "side": "short",
+      "opened_at": "2026-12-10 03:31:01.887235+00:00",
+      "closed_at": "2026-12-10 04:21:00.900716+00:00",
+      "actual_net": -3.32083766,
+      "ATR_price": 0.002366104226207082,
+      "scale": 1.0603614555928194,
+      "observation_end_utc": "2026-12-10T09:31:01.887000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.8452713020195423,
+        "MFE_ATR_upper": 0.8452713020195423,
+        "MAE_ATR_lower": 1.3101705181302858,
+        "MAE_ATR_upper": 1.3101705181302858,
+        "MFE_time_us": [
+          1796875989677600,
+          1796875989677600
+        ],
+        "MAE_time_us": [
+          1796876459511300,
+          1796876459511300
+        ],
+        "retained_prints": 1110,
+        "minute_bars": 0,
+        "actual_start_ms": 1796873461887,
+        "actual_end_ms": 1796876460900
+      },
+      "original_bps": {
+        "MFE_bps_lower": 24.70966147763778,
+        "MFE_bps_upper": 24.70966147763778,
+        "MAE_bps_lower": 38.299975290338416,
+        "MAE_bps_upper": 38.299975290338416
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 5.6633177235309144,
+        "MFE_ATR_upper": 5.6633177235309144,
+        "MAE_ATR_lower": 3.7614572939869677,
+        "MAE_ATR_upper": 3.7614572939869677,
+        "MFE_time_us": [
+          1796893774892000,
+          1796893774892000
+        ],
+        "MAE_time_us": [
+          1796886461298900,
+          1796886461298900
+        ],
+        "retained_prints": 10178,
+        "minute_bars": 0,
+        "actual_start_ms": 1796873461887,
+        "actual_end_ms": 1796895061887
+      },
+      "initial5min_MAE_ATR_lower": 0.7607441718175973,
+      "initial5min_MAE_ATR_upper": 0.7607441718175973,
+      "subsequent5min_to6h_MFE_ATR_lower": 5.6633177235309144,
+      "subsequent5min_to6h_MFE_ATR_upper": 5.6633177235309144,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 470,
+      "largest_confirmed_local_favourable_ATR": 5.6633177235309144,
+      "largest_confirmed_local_adverse_ATR": 3.7614572939869677
+    },
+    {
+      "id": 75082,
+      "symbol": "BTCUSDT",
+      "side": "long",
+      "opened_at": "2026-12-10 05:07:02.314693+00:00",
+      "closed_at": "2026-12-10 05:26:53.209484+00:00",
+      "actual_net": -3.23352853,
+      "ATR_price": 131.13629751070215,
+      "scale": 1.0570905064413472,
+      "observation_end_utc": "2026-12-10T11:07:02.314000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.16090129430628336,
+        "MFE_ATR_upper": 0.16090129430628336,
+        "MAE_ATR_lower": 1.4069331184597673,
+        "MAE_ATR_upper": 1.4069331184597673,
+        "MFE_time_us": [
+          1796879229974900,
+          1796879229974900
+        ],
+        "MAE_time_us": [
+          1796880413170400,
+          1796880413170400
+        ],
+        "retained_prints": 16682,
+        "minute_bars": 0,
+        "actual_start_ms": 1796879222314,
+        "actual_end_ms": 1796880413209
+      },
+      "original_bps": {
+        "MFE_bps_lower": 4.3218486861387095,
+        "MFE_bps_upper": 4.3218486861387095,
+        "MAE_bps_lower": 37.79057263470957,
+        "MAE_bps_upper": 37.79057263470957
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 0.3446795498882798,
+        "MFE_ATR_upper": 0.3446795498882798,
+        "MAE_ATR_lower": 10.351062411909377,
+        "MAE_ATR_upper": 10.351062411909377,
+        "MFE_time_us": [
+          1796882543982800,
+          1796882543982800
+        ],
+        "MAE_time_us": [
+          1796893389830400,
+          1796893389830400
+        ],
+        "retained_prints": 338816,
+        "minute_bars": 0,
+        "actual_start_ms": 1796879222314,
+        "actual_end_ms": 1796900822314
+      },
+      "initial5min_MAE_ATR_lower": 0.9623575043339758,
+      "initial5min_MAE_ATR_upper": 0.9623575043339758,
+      "subsequent5min_to6h_MFE_ATR_lower": 0.3446795498882798,
+      "subsequent5min_to6h_MFE_ATR_upper": 0.3446795498882798,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 821,
+      "largest_confirmed_local_favourable_ATR": 0.3446795498882798,
+      "largest_confirmed_local_adverse_ATR": 10.351062411909377
+    },
+    {
+      "id": 75193,
+      "symbol": "BTCUSDT",
+      "side": "long",
+      "opened_at": "2026-12-10 07:25:25.220389+00:00",
+      "closed_at": "2026-12-10 07:55:47.170811+00:00",
+      "actual_net": -2.81174073,
+      "ATR_price": 123.44841629350987,
+      "scale": 0.9982807410997087,
+      "observation_end_utc": "2026-12-10T13:25:25.220000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.3272621975477334,
+        "MFE_ATR_upper": 0.3272621975477334,
+        "MAE_ATR_lower": 1.5107524713527247,
+        "MAE_ATR_upper": 1.5107524713527247,
+        "MFE_time_us": [
+          1796887536950000,
+          1796887536950000
+        ],
+        "MAE_time_us": [
+          1796889346136900,
+          1796889346136900
+        ],
+        "retained_prints": 20619,
+        "minute_bars": 0,
+        "actual_start_ms": 1796887525220,
+        "actual_end_ms": 1796889347170
+      },
+      "original_bps": {
+        "MFE_bps_lower": 8.316247972400237,
+        "MFE_bps_upper": 8.316247972400237,
+        "MAE_bps_lower": 38.39060016961852,
+        "MAE_bps_upper": 38.39060016961852
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 0.49332346115486936,
+        "MFE_ATR_upper": 0.49332346115486936,
+        "MAE_ATR_lower": 9.034542795172586,
+        "MAE_ATR_upper": 9.034542795172586,
+        "MFE_time_us": [
+          1796907847329700,
+          1796907847329700
+        ],
+        "MAE_time_us": [
+          1796893389830400,
+          1796893389830400
+        ],
+        "retained_prints": 356153,
+        "minute_bars": 0,
+        "actual_start_ms": 1796887525220,
+        "actual_end_ms": 1796909125220
+      },
+      "initial5min_MAE_ATR_lower": 0.6310328017071285,
+      "initial5min_MAE_ATR_upper": 0.6310328017071285,
+      "subsequent5min_to6h_MFE_ATR_lower": 0.49332346115486936,
+      "subsequent5min_to6h_MFE_ATR_upper": 0.49332346115486936,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 1058,
+      "largest_confirmed_local_favourable_ATR": 0.49332346115486936,
+      "largest_confirmed_local_adverse_ATR": 9.034542795172586
+    },
+    {
+      "id": 75200,
+      "symbol": "OPUSDT",
+      "side": "short",
+      "opened_at": "2026-12-10 07:38:46.133128+00:00",
+      "closed_at": "2026-12-10 07:45:00.655554+00:00",
+      "actual_net": -4.06349718,
+      "ATR_price": 0.0002580694776749399,
+      "scale": 1.0672194026129724,
+      "observation_end_utc": "2026-12-10T13:38:46.133000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.4262418050792007,
+        "MFE_ATR_upper": 0.4262418050792007,
+        "MAE_ATR_lower": 1.201226905223026,
+        "MAE_ATR_upper": 1.201226905223026,
+        "MFE_time_us": [
+          1796888363112800,
+          1796888363112800
+        ],
+        "MAE_time_us": [
+          1796888699686900,
+          1796888699686900
+        ],
+        "retained_prints": 147,
+        "minute_bars": 0,
+        "actual_start_ms": 1796888326133,
+        "actual_end_ms": 1796888700655
+      },
+      "original_bps": {
+        "MFE_bps_lower": 17.21978710081604,
+        "MFE_bps_upper": 17.21978710081604,
+        "MAE_bps_lower": 48.528490920474454,
+        "MAE_bps_upper": 48.528490920474454
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 9.416068966748547,
+        "MFE_ATR_upper": 9.416068966748547,
+        "MAE_ATR_lower": 1.6274687103021728,
+        "MAE_ATR_upper": 1.6274687103021728,
+        "MFE_time_us": [
+          1796909465818000,
+          1796909465818000
+        ],
+        "MAE_time_us": [
+          1796889187396400,
+          1796889187396400
+        ],
+        "retained_prints": 8740,
+        "minute_bars": 0,
+        "actual_start_ms": 1796888326133,
+        "actual_end_ms": 1796909926133
+      },
+      "initial5min_MAE_ATR_lower": 0.774985100143879,
+      "initial5min_MAE_ATR_upper": 0.774985100143879,
+      "subsequent5min_to6h_MFE_ATR_lower": 9.416068966748547,
+      "subsequent5min_to6h_MFE_ATR_upper": 9.416068966748547,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 389,
+      "largest_confirmed_local_favourable_ATR": 9.416068966748547,
+      "largest_confirmed_local_adverse_ATR": 1.6274687103021728
+    },
+    {
+      "id": 75242,
+      "symbol": "BTCUSDT",
+      "side": "long",
+      "opened_at": "2026-12-10 08:18:37.247387+00:00",
+      "closed_at": "2026-12-10 08:37:22.544772+00:00",
+      "actual_net": -2.86575516,
+      "ATR_price": 127.0474437876428,
+      "scale": 1.0338814779559726,
+      "observation_end_utc": "2026-12-10T14:18:37.247000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.14167935586399227,
+        "MFE_ATR_upper": 0.14167935586399227,
+        "MAE_ATR_lower": 1.2263135357561339,
+        "MAE_ATR_upper": 1.2263135357561339,
+        "MFE_time_us": [
+          1796891155462700,
+          1796891155462700
+        ],
+        "MAE_time_us": [
+          1796891488399400,
+          1796891488399400
+        ],
+        "retained_prints": 18185,
+        "minute_bars": 0,
+        "actual_start_ms": 1796890717247,
+        "actual_end_ms": 1796891842544
+      },
+      "original_bps": {
+        "MFE_bps_lower": 3.727518404622123,
+        "MFE_bps_upper": 3.727518404622123,
+        "MAE_bps_lower": 32.2637426355632,
+        "MAE_bps_upper": 32.2637426355632
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 4.270058364234211,
+        "MFE_ATR_upper": 4.270058364234211,
+        "MAE_ATR_lower": 6.495211358831446,
+        "MAE_ATR_upper": 6.495211358831446,
+        "MFE_time_us": [
+          1796909406339800,
+          1796909406339800
+        ],
+        "MAE_time_us": [
+          1796893389830400,
+          1796893389830400
+        ],
+        "retained_prints": 482367,
+        "minute_bars": 0,
+        "actual_start_ms": 1796890717247,
+        "actual_end_ms": 1796912317247
+      },
+      "initial5min_MAE_ATR_lower": 0.8107207585550669,
+      "initial5min_MAE_ATR_upper": 0.8107207585550669,
+      "subsequent5min_to6h_MFE_ATR_lower": 4.270058364234211,
+      "subsequent5min_to6h_MFE_ATR_upper": 4.270058364234211,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 1320,
+      "largest_confirmed_local_favourable_ATR": 4.270058364234211,
+      "largest_confirmed_local_adverse_ATR": 6.495211358831446
+    },
+    {
+      "id": 75568,
+      "symbol": "SUIUSDT",
+      "side": "long",
+      "opened_at": "2026-12-10 15:12:03.181865+00:00",
+      "closed_at": "2026-12-10 15:27:06.616195+00:00",
+      "actual_net": -5.07541926,
+      "ATR_price": 0.0022791809341938226,
+      "scale": 1.248358804525095,
+      "observation_end_utc": "2026-12-10T21:12:03.181000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 1.2723869160592918,
+        "MFE_ATR_upper": 1.2723869160592918,
+        "MAE_ATR_lower": 1.8427672577410266,
+        "MAE_ATR_upper": 1.8427672577410266,
+        "MFE_time_us": [
+          1796915616641900,
+          1796915616641900
+        ],
+        "MAE_time_us": [
+          1796916313028100,
+          1796916313028100
+        ],
+        "retained_prints": 596,
+        "minute_bars": 0,
+        "actual_start_ms": 1796915523181,
+        "actual_end_ms": 1796916426616
+      },
+      "original_bps": {
+        "MFE_bps_lower": 48.731305662914025,
+        "MFE_bps_upper": 48.731305662914025,
+        "MAE_bps_lower": 70.57637371870243,
+        "MAE_bps_upper": 70.57637371870243
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 1.2723869160592918,
+        "MFE_ATR_upper": 1.2723869160592918,
+        "MAE_ATR_lower": 7.107816565572559,
+        "MAE_ATR_upper": 7.107816565572559,
+        "MFE_time_us": [
+          1796915616641900,
+          1796915616641900
+        ],
+        "MAE_time_us": [
+          1796936461127500,
+          1796936461127500
+        ],
+        "retained_prints": 6431,
+        "minute_bars": 0,
+        "actual_start_ms": 1796915523181,
+        "actual_end_ms": 1796937123181
+      },
+      "initial5min_MAE_ATR_lower": 0.3071278762901386,
+      "initial5min_MAE_ATR_upper": 0.3071278762901386,
+      "subsequent5min_to6h_MFE_ATR_lower": 0.438754108985961,
+      "subsequent5min_to6h_MFE_ATR_upper": 0.438754108985961,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 288,
+      "largest_confirmed_local_favourable_ATR": 1.2723869160592918,
+      "largest_confirmed_local_adverse_ATR": 7.107816565572559
+    },
+    {
+      "id": 75627,
+      "symbol": "1000PEPEUSDT",
+      "side": "short",
+      "opened_at": "2026-12-10 23:31:34.819727+00:00",
+      "closed_at": "2026-12-10 23:43:15.563607+00:00",
+      "actual_net": -4.44979978,
+      "ATR_price": 1.1919830696833683e-05,
+      "scale": 0.7921680472655694,
+      "observation_end_utc": "2026-12-11T05:31:34.819000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.7550442811566613,
+        "MFE_ATR_upper": 0.7550442811566613,
+        "MAE_ATR_lower": 1.5939823713307415,
+        "MAE_ATR_upper": 1.5939823713307415,
+        "MFE_time_us": [
+          1796945560834300,
+          1796945560834300
+        ],
+        "MAE_time_us": [
+          1796946193835100,
+          1796946193835100
+        ],
+        "retained_prints": 203,
+        "minute_bars": 0,
+        "actual_start_ms": 1796945494819,
+        "actual_end_ms": 1796946195563
+      },
+      "original_bps": {
+        "MFE_bps_lower": 24.684585847503826,
+        "MFE_bps_upper": 24.684585847503826,
+        "MAE_bps_lower": 52.111903455841805,
+        "MAE_bps_upper": 52.111903455841805
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 2.0973452254351823,
+        "MFE_ATR_upper": 2.0973452254351823,
+        "MAE_ATR_lower": 7.130973766479664,
+        "MAE_ATR_upper": 7.130973766479664,
+        "MFE_time_us": [
+          1796958180000000,
+          1796958240000000
+        ],
+        "MAE_time_us": [
+          1796950980000000,
+          1796951040000000
+        ],
+        "retained_prints": 415,
+        "minute_bars": 331,
+        "actual_start_ms": 1796945494819,
+        "actual_end_ms": 1796967094819
+      },
+      "initial5min_MAE_ATR_lower": 0.7550442811566613,
+      "initial5min_MAE_ATR_upper": 0.7550442811566613,
+      "subsequent5min_to6h_MFE_ATR_lower": 2.0973452254351823,
+      "subsequent5min_to6h_MFE_ATR_upper": 2.0973452254351823,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 158,
+      "largest_confirmed_local_favourable_ATR": 1.42619475329594,
+      "largest_confirmed_local_adverse_ATR": 6.963186148444862
+    },
+    {
+      "id": 75711,
+      "symbol": "AVAXUSDT",
+      "side": "long",
+      "opened_at": "2026-12-11 03:07:27.975470+00:00",
+      "closed_at": "2026-12-11 04:10:49.367285+00:00",
+      "actual_net": 4.68786876,
+      "ATR_price": 0.014480368865069315,
+      "scale": 0.8646719854679435,
+      "observation_end_utc": "2026-12-11T09:07:27.975000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 2.2789474707101944,
+        "MFE_ATR_upper": 2.831419584821751,
+        "MAE_ATR_lower": 1.3121212710149548,
+        "MAE_ATR_upper": 1.5883573280707024,
+        "MFE_time_us": [
+          1796959800000000,
+          1796959860000000
+        ],
+        "MAE_time_us": [
+          1796958900000000,
+          1796958960000000
+        ],
+        "retained_prints": 0,
+        "minute_bars": 64,
+        "actual_start_ms": 1796958447975,
+        "actual_end_ms": 1796962249367
+      },
+      "original_bps": {
+        "MFE_bps_lower": 59.00232433398956,
+        "MFE_bps_upper": 73.30591811192627,
+        "MAE_bps_lower": 33.97103522259991,
+        "MAE_bps_upper": 41.12283211156747
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 4.696012969948201,
+        "MFE_ATR_upper": 4.696012969948201,
+        "MAE_ATR_lower": 5.110367055531884,
+        "MAE_ATR_upper": 5.110367055531884,
+        "MFE_time_us": [
+          1796962500000000,
+          1796962560000000
+        ],
+        "MAE_time_us": [
+          1796975280000000,
+          1796975340000000
+        ],
+        "retained_prints": 0,
+        "minute_bars": 360,
+        "actual_start_ms": 1796958447975,
+        "actual_end_ms": 1796980047975
+      },
+      "initial5min_MAE_ATR_lower": 0.20717704279184143,
+      "initial5min_MAE_ATR_upper": 1.5883573280707024,
+      "subsequent5min_to6h_MFE_ATR_lower": 4.696012969948201,
+      "subsequent5min_to6h_MFE_ATR_upper": 4.696012969948201,
+      "first_025": {
+        "reasons": [
+          "SL",
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": true
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 95,
+      "largest_confirmed_local_favourable_ATR": 4.626953955684295,
+      "largest_confirmed_local_adverse_ATR": 4.557894941420328
+    },
+    {
+      "id": 76033,
+      "symbol": "BTCUSDT",
+      "side": "short",
+      "opened_at": "2026-12-11 10:04:24.911291+00:00",
+      "closed_at": "2026-12-11 10:39:14.727564+00:00",
+      "actual_net": 3.27053801,
+      "ATR_price": 120.12555921187965,
+      "scale": 1.0141849783388166,
+      "observation_end_utc": "2026-12-11T16:04:24.911000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 1.904673755536416,
+        "MFE_ATR_upper": 2.114454256583232,
+        "MAE_ATR_lower": 0.29718904314966627,
+        "MAE_ATR_upper": 0.29885396776118545,
+        "MFE_time_us": [
+          1796985480000000,
+          1796985540000000
+        ],
+        "MAE_time_us": [
+          1796983920000000,
+          1796983980000000
+        ],
+        "retained_prints": 0,
+        "minute_bars": 36,
+        "actual_start_ms": 1796983464911,
+        "actual_end_ms": 1796985554727
+      },
+      "original_bps": {
+        "MFE_bps_lower": 48.74369932295745,
+        "MFE_bps_upper": 54.11232354908669,
+        "MAE_bps_lower": 7.605550987016683,
+        "MAE_bps_upper": 7.648159115796421
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 11.005151681901705,
+        "MFE_ATR_upper": 11.005151681901705,
+        "MAE_ATR_lower": 1.520076170283839,
+        "MAE_ATR_upper": 1.520076170283839,
+        "MFE_time_us": [
+          1797001560000000,
+          1797001620000000
+        ],
+        "MAE_time_us": [
+          1796987940000000,
+          1796988000000000
+        ],
+        "retained_prints": 0,
+        "minute_bars": 360,
+        "actual_start_ms": 1796983464911,
+        "actual_end_ms": 1797005064911
+      },
+      "initial5min_MAE_ATR_lower": 0.0,
+      "initial5min_MAE_ATR_upper": 0.29885396776118545,
+      "subsequent5min_to6h_MFE_ATR_lower": 11.005151681901705,
+      "subsequent5min_to6h_MFE_ATR_upper": 11.005151681901705,
+      "first_025": {
+        "reasons": [
+          "SL",
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": true
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 98,
+      "largest_confirmed_local_favourable_ATR": 10.618056709731938,
+      "largest_confirmed_local_adverse_ATR": 1.324447528434603
+    },
+    {
+      "id": 76166,
+      "symbol": "BTCUSDT",
+      "side": "long",
+      "opened_at": "2026-12-11 14:11:25.948958+00:00",
+      "closed_at": "2026-12-11 14:35:15.259259+00:00",
+      "actual_net": -3.80437518,
+      "ATR_price": 113.06329877455444,
+      "scale": 0.9552780849648196,
+      "observation_end_utc": "2026-12-11T20:11:25.948000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 1.9705775650881512,
+        "MFE_ATR_upper": 1.9705775650881512,
+        "MAE_ATR_lower": 1.1179578286676395,
+        "MAE_ATR_upper": 1.9581951207833397,
+        "MFE_time_us": [
+          1796998800000000,
+          1796998860000000
+        ],
+        "MAE_time_us": [
+          1796999640000000,
+          1796999700000000
+        ],
+        "retained_prints": 0,
+        "minute_bars": 25,
+        "actual_start_ms": 1796998285948,
+        "actual_end_ms": 1796999715259
+      },
+      "original_bps": {
+        "MFE_bps_lower": 47.952856401856046,
+        "MFE_bps_upper": 47.952856401856046,
+        "MAE_bps_lower": 27.204852105901228,
+        "MAE_bps_upper": 47.65153683739321
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 5.300570622788795,
+        "MFE_ATR_upper": 5.300570622788795,
+        "MAE_ATR_lower": 7.472805137984804,
+        "MAE_ATR_upper": 7.472805137984804,
+        "MFE_time_us": [
+          1797008880000000,
+          1797008940000000
+        ],
+        "MAE_time_us": [
+          1797001560000000,
+          1797001620000000
+        ],
+        "retained_prints": 0,
+        "minute_bars": 360,
+        "actual_start_ms": 1796998285948,
+        "actual_end_ms": 1797019885948
+      },
+      "initial5min_MAE_ATR_lower": 0.462572740817406,
+      "initial5min_MAE_ATR_upper": 0.650078326005305,
+      "subsequent5min_to6h_MFE_ATR_lower": 5.300570622788795,
+      "subsequent5min_to6h_MFE_ATR_upper": 5.300570622788795,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 113,
+      "largest_confirmed_local_favourable_ATR": 4.911408087493102,
+      "largest_confirmed_local_adverse_ATR": 7.061531095001857
+    },
+    {
+      "id": 76253,
+      "symbol": "ARBUSDT",
+      "side": "long",
+      "opened_at": "2026-12-11 15:04:06.455965+00:00",
+      "closed_at": "2026-12-11 15:22:09.678132+00:00",
+      "actual_net": 7.20955595,
+      "ATR_price": 0.0004257645319738798,
+      "scale": 1.1748513188132281,
+      "observation_end_utc": "2026-12-11T21:04:06.455000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 2.207793109590595,
+        "MFE_ATR_upper": 2.4191775562535085,
+        "MAE_ATR_lower": 0.6576405007291217,
+        "MAE_ATR_upper": 0.6576405007291217,
+        "MFE_time_us": [
+          1797002460000000,
+          1797002520000000
+        ],
+        "MAE_time_us": [
+          1797001500000000,
+          1797001560000000
+        ],
+        "retained_prints": 0,
+        "minute_bars": 19,
+        "actual_start_ms": 1797001446455,
+        "actual_end_ms": 1797002529678
+      },
+      "original_bps": {
+        "MFE_bps_lower": 99.14565974053332,
+        "MFE_bps_upper": 108.63832929015813,
+        "MAE_bps_lower": 29.53274970994647,
+        "MAE_bps_upper": 29.53274970994647
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 8.056096133931643,
+        "MFE_ATR_upper": 8.056096133931643,
+        "MAE_ATR_lower": 0.6576405007291217,
+        "MAE_ATR_upper": 0.6576405007291217,
+        "MFE_time_us": [
+          1797011400000000,
+          1797011460000000
+        ],
+        "MAE_time_us": [
+          1797001500000000,
+          1797001560000000
+        ],
+        "retained_prints": 0,
+        "minute_bars": 360,
+        "actual_start_ms": 1797001446455,
+        "actual_end_ms": 1797023046455
+      },
+      "initial5min_MAE_ATR_lower": 0.6576405007291217,
+      "initial5min_MAE_ATR_upper": 0.6576405007291217,
+      "subsequent5min_to6h_MFE_ATR_lower": 8.056096133931643,
+      "subsequent5min_to6h_MFE_ATR_upper": 8.056096133931643,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 79,
+      "largest_confirmed_local_favourable_ATR": 7.727275883567115,
+      "largest_confirmed_local_adverse_ATR": 0
+    },
+    {
+      "id": 76255,
+      "symbol": "BTCUSDT",
+      "side": "short",
+      "opened_at": "2026-12-11 15:27:50.649382+00:00",
+      "closed_at": "2026-12-11 15:34:55.783737+00:00",
+      "actual_net": -4.45960005,
+      "ATR_price": 200.10112244258892,
+      "scale": 1.7188019470369702,
+      "observation_end_utc": "2026-12-11T21:27:50.649000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 0.12643607237766366,
+        "MFE_ATR_upper": 0.12643607237766366,
+        "MAE_ATR_lower": 1.0944466344152235,
+        "MAE_ATR_upper": 1.4092874470552195,
+        "MFE_time_us": [
+          1797002880000000,
+          1797002940000000
+        ],
+        "MAE_time_us": [
+          1797003120000000,
+          1797003180000000
+        ],
+        "retained_prints": 0,
+        "minute_bars": 8,
+        "actual_start_ms": 1797002870649,
+        "actual_end_ms": 1797003295783
+      },
+      "original_bps": {
+        "MFE_bps_lower": 5.484381435477859,
+        "MFE_bps_upper": 5.484381435477859,
+        "MAE_bps_lower": 47.473499382194184,
+        "MAE_bps_upper": 61.13025947844183
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 0.12643607237766366,
+        "MFE_ATR_upper": 0.12643607237766366,
+        "MAE_ATR_lower": 4.650648575282217,
+        "MAE_ATR_upper": 4.650648575282217,
+        "MFE_time_us": [
+          1797002880000000,
+          1797002940000000
+        ],
+        "MAE_time_us": [
+          1797008880000000,
+          1797008940000000
+        ],
+        "retained_prints": 0,
+        "minute_bars": 360,
+        "actual_start_ms": 1797002870649,
+        "actual_end_ms": 1797024470649
+      },
+      "initial5min_MAE_ATR_lower": 0.7851030423133791,
+      "initial5min_MAE_ATR_upper": 1.0944466344152235,
+      "subsequent5min_to6h_MFE_ATR_lower": 0.0,
+      "subsequent5min_to6h_MFE_ATR_upper": 0.0,
+      "first_025": {
+        "reasons": [
+          "SL"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": false,
+        "possible": false
+      },
+      "small_SL_then_large_TP": {
+        "definite": false,
+        "possible": false
+      },
+      "local_extrema_count": 57,
+      "largest_confirmed_local_favourable_ATR": 0,
+      "largest_confirmed_local_adverse_ATR": 4.43075975375587
+    },
+    {
+      "id": 76281,
+      "symbol": "BTCUSDT",
+      "side": "short",
+      "opened_at": "2026-12-11 15:57:59.345480+00:00",
+      "closed_at": "2026-12-11 17:08:11.692184+00:00",
+      "actual_net": -4.91193323,
+      "ATR_price": 218.43652712676996,
+      "scale": 1.8559467133958127,
+      "observation_end_utc": "2026-12-11T21:57:59.345000+00:00",
+      "observation_complete_6h": true,
+      "original": {
+        "MFE_ATR_lower": 1.4466444974040855,
+        "MFE_ATR_upper": 1.4466444974040855,
+        "MAE_ATR_lower": 1.2053844815395234,
+        "MAE_ATR_upper": 1.5986337294098178,
+        "MFE_time_us": [
+          1797007680000000,
+          1797007740000000
+        ],
+        "MAE_time_us": [
+          1797006240000000,
+          1797006300000000
+        ],
+        "retained_prints": 0,
+        "minute_bars": 72,
+        "actual_start_ms": 1797004679345,
+        "actual_end_ms": 1797008891692
+      },
+      "original_bps": {
+        "MFE_bps_lower": 67.64799068341597,
+        "MFE_bps_upper": 67.64799068341597,
+        "MAE_bps_lower": 56.36618970551623,
+        "MAE_bps_upper": 74.7553112235717
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 1.5409510690702946,
+        "MFE_ATR_upper": 1.5409510690702946,
+        "MAE_ATR_lower": 1.5986337294098178,
+        "MAE_ATR_upper": 1.5986337294098178,
+        "MFE_time_us": [
+          1797022860000000,
+          1797022920000000
+        ],
+        "MAE_time_us": [
+          1797008880000000,
+          1797008940000000
+        ],
+        "retained_prints": 0,
+        "minute_bars": 360,
+        "actual_start_ms": 1797004679345,
+        "actual_end_ms": 1797026279345
+      },
+      "initial5min_MAE_ATR_lower": 0.10712494063056235,
+      "initial5min_MAE_ATR_upper": 0.5186861441641664,
+      "subsequent5min_to6h_MFE_ATR_lower": 1.5409510690702946,
+      "subsequent5min_to6h_MFE_ATR_upper": 1.5409510690702946,
+      "first_025": {
+        "reasons": [
+          "SL",
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": true
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 44,
+      "largest_confirmed_local_favourable_ATR": 1.3871306414982212,
+      "largest_confirmed_local_adverse_ATR": 1.3972022171130465
+    },
+    {
+      "id": 76358,
+      "symbol": "BTCUSDT",
+      "side": "long",
+      "opened_at": "2026-12-11 19:29:01.196861+00:00",
+      "closed_at": "2026-12-11 19:55:54.872220+00:00",
+      "actual_net": -2.86330288,
+      "ATR_price": 117.96835885995097,
+      "scale": 0.99356494086375,
+      "observation_end_utc": "2026-12-11T23:09:00+00:00",
+      "observation_complete_6h": false,
+      "original": {
+        "MFE_ATR_lower": 0.468769766184962,
+        "MFE_ATR_upper": 0.468769766184962,
+        "MAE_ATR_lower": 0.9231288885630552,
+        "MAE_ATR_upper": 1.2266000934350647,
+        "MFE_time_us": [
+          1797018360000000,
+          1797018420000000
+        ],
+        "MAE_time_us": [
+          1797018840000000,
+          1797018900000000
+        ],
+        "retained_prints": 0,
+        "minute_bars": 27,
+        "actual_start_ms": 1797017341196,
+        "actual_end_ms": 1797018954872
+      },
+      "original_bps": {
+        "MFE_bps_lower": 11.842885809310888,
+        "MFE_bps_upper": 11.842885809310888,
+        "MAE_bps_lower": 23.321704604589854,
+        "MAE_bps_upper": 30.98852760591611
+      },
+      "observation_6h": {
+        "MFE_ATR_lower": 1.972562831667938,
+        "MFE_ATR_upper": 1.972562831667938,
+        "MAE_ATR_lower": 2.7032672411640832,
+        "MAE_ATR_upper": 2.7032672411640832,
+        "MFE_time_us": [
+          1797029400000000,
+          1797029460000000
+        ],
+        "MAE_time_us": [
+          1797022860000000,
+          1797022920000000
+        ],
+        "retained_prints": 0,
+        "minute_bars": 220,
+        "actual_start_ms": 1797017341196,
+        "actual_end_ms": 1797030540000
+      },
+      "initial5min_MAE_ATR_lower": 0.47894198534265753,
+      "initial5min_MAE_ATR_upper": 0.47894198534265753,
+      "subsequent5min_to6h_MFE_ATR_lower": 1.972562831667938,
+      "subsequent5min_to6h_MFE_ATR_upper": 1.972562831667938,
+      "first_025": {
+        "reasons": [
+          "TP"
+        ],
+        "unknown": false,
+        "ambiguous": false
+      },
+      "small_TP_then_large_SL": {
+        "definite": true,
+        "possible": true
+      },
+      "small_SL_then_large_TP": {
+        "definite": true,
+        "possible": true
+      },
+      "local_extrema_count": 35,
+      "largest_confirmed_local_favourable_ATR": 1.3291699699421256,
+      "largest_confirmed_local_adverse_ATR": 2.418445104747931
+    }
+  ],
+  "pairs": [
+    {
+      "symbol": "1000PEPEUSDT",
+      "n": 4,
+      "distributions_original": {
+        "MFE_ATR_lower": {
+          "n": 4,
+          "q25": 0.6134788670437127,
+          "median": 0.9872365897953453,
+          "q75": 1.64570396256492
+        },
+        "MFE_ATR_upper": {
+          "n": 4,
+          "q25": 0.6134788670437127,
+          "median": 0.9872365897953453,
+          "q75": 1.64570396256492
+        },
+        "MAE_ATR_lower": {
+          "n": 4,
+          "q25": 1.1659290340810087,
+          "median": 1.5521216844848513,
+          "q75": 1.6273678466934356
+        },
+        "MAE_ATR_upper": {
+          "n": 4,
+          "q25": 1.1659290340810087,
+          "median": 1.5521216844848513,
+          "q75": 1.6273678466934356
+        }
+      },
+      "complete_6h_n": 4,
+      "median_MFE_6h_lower": 2.496006068788254,
+      "median_MAE_6h_lower": 3.0959982925252225,
+      "first_025_favourable_definite": 3,
+      "first_025_adverse_definite": 1,
+      "first_025_ambiguous_or_unknown": 0,
+      "small_TP_then_large_SL_definite": 3,
+      "small_TP_then_large_SL_possible": 3,
+      "small_SL_then_large_TP_definite": 3,
+      "small_SL_then_large_TP_possible": 3
+    },
+    {
+      "symbol": "ADAUSDT",
+      "n": 0,
+      "distributions_original": {
+        "MFE_ATR_lower": {
+          "n": 0,
+          "q25": null,
+          "median": null,
+          "q75": null
+        },
+        "MFE_ATR_upper": {
+          "n": 0,
+          "q25": null,
+          "median": null,
+          "q75": null
+        },
+        "MAE_ATR_lower": {
+          "n": 0,
+          "q25": null,
+          "median": null,
+          "q75": null
+        },
+        "MAE_ATR_upper": {
+          "n": 0,
+          "q25": null,
+          "median": null,
+          "q75": null
+        }
+      },
+      "complete_6h_n": 0,
+      "median_MFE_6h_lower": null,
+      "median_MAE_6h_lower": null,
+      "first_025_favourable_definite": 0,
+      "first_025_adverse_definite": 0,
+      "first_025_ambiguous_or_unknown": 0,
+      "small_TP_then_large_SL_definite": 0,
+      "small_TP_then_large_SL_possible": 0,
+      "small_SL_then_large_TP_definite": 0,
+      "small_SL_then_large_TP_possible": 0
+    },
+    {
+      "symbol": "APTUSDT",
+      "n": 0,
+      "distributions_original": {
+        "MFE_ATR_lower": {
+          "n": 0,
+          "q25": null,
+          "median": null,
+          "q75": null
+        },
+        "MFE_ATR_upper": {
+          "n": 0,
+          "q25": null,
+          "median": null,
+          "q75": null
+        },
+        "MAE_ATR_lower": {
+          "n": 0,
+          "q25": null,
+          "median": null,
+          "q75": null
+        },
+        "MAE_ATR_upper": {
+          "n": 0,
+          "q25": null,
+          "median": null,
+          "q75": null
+        }
+      },
+      "complete_6h_n": 0,
+      "median_MFE_6h_lower": null,
+      "median_MAE_6h_lower": null,
+      "first_025_favourable_definite": 0,
+      "first_025_adverse_definite": 0,
+      "first_025_ambiguous_or_unknown": 0,
+      "small_TP_then_large_SL_definite": 0,
+      "small_TP_then_large_SL_possible": 0,
+      "small_SL_then_large_TP_definite": 0,
+      "small_SL_then_large_TP_possible": 0
+    },
+    {
+      "symbol": "ARBUSDT",
+      "n": 6,
+      "distributions_original": {
+        "MFE_ATR_lower": {
+          "n": 6,
+          "q25": 0.07929693066503907,
+          "median": 0.17824305999805773,
+          "q75": 1.7093474921869631
+        },
+        "MFE_ATR_upper": {
+          "n": 6,
+          "q25": 0.07929693066503907,
+          "median": 0.17824305999805773,
+          "q75": 1.835061145730231
+        },
+        "MAE_ATR_lower": {
+          "n": 6,
+          "q25": 0.7755723080344794,
+          "median": 1.1398374599109822,
+          "q75": 1.1829770409981226
+        },
+        "MAE_ATR_upper": {
+          "n": 6,
+          "q25": 0.7755723080344794,
+          "median": 1.1398374599109822,
+          "q75": 1.1829770409981226
+        }
+      },
+      "complete_6h_n": 6,
+      "median_MFE_6h_lower": 3.1666999994570597,
+      "median_MAE_6h_lower": 3.2500175330422394,
+      "first_025_favourable_definite": 1,
+      "first_025_adverse_definite": 5,
+      "first_025_ambiguous_or_unknown": 0,
+      "small_TP_then_large_SL_definite": 1,
+      "small_TP_then_large_SL_possible": 1,
+      "small_SL_then_large_TP_definite": 5,
+      "small_SL_then_large_TP_possible": 5
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "n": 1,
+      "distributions_original": {
+        "MFE_ATR_lower": {
+          "n": 1,
+          "q25": 2.2789474707101944,
+          "median": 2.2789474707101944,
+          "q75": 2.2789474707101944
+        },
+        "MFE_ATR_upper": {
+          "n": 1,
+          "q25": 2.831419584821751,
+          "median": 2.831419584821751,
+          "q75": 2.831419584821751
+        },
+        "MAE_ATR_lower": {
+          "n": 1,
+          "q25": 1.3121212710149548,
+          "median": 1.3121212710149548,
+          "q75": 1.3121212710149548
+        },
+        "MAE_ATR_upper": {
+          "n": 1,
+          "q25": 1.5883573280707024,
+          "median": 1.5883573280707024,
+          "q75": 1.5883573280707024
+        }
+      },
+      "complete_6h_n": 1,
+      "median_MFE_6h_lower": 4.696012969948201,
+      "median_MAE_6h_lower": 5.110367055531884,
+      "first_025_favourable_definite": 0,
+      "first_025_adverse_definite": 0,
+      "first_025_ambiguous_or_unknown": 1,
+      "small_TP_then_large_SL_definite": 0,
+      "small_TP_then_large_SL_possible": 1,
+      "small_SL_then_large_TP_definite": 1,
+      "small_SL_then_large_TP_possible": 1
+    },
+    {
+      "symbol": "BTCUSDT",
+      "n": 28,
+      "distributions_original": {
+        "MFE_ATR_lower": {
+          "n": 28,
+          "q25": 0.43339287402565485,
+          "median": 1.233459788150689,
+          "q75": 2.067360334855907
+        },
+        "MFE_ATR_upper": {
+          "n": 28,
+          "q25": 0.43339287402565485,
+          "median": 1.233459788150689,
+          "q75": 2.0825620637776487
+        },
+        "MAE_ATR_lower": {
+          "n": 28,
+          "q25": 0.6269034150683922,
+          "median": 1.1485017990753703,
+          "q75": 1.3369191958166444
+        },
+        "MAE_ATR_upper": {
+          "n": 28,
+          "q25": 0.6269034150683922,
+          "median": 1.2264568145955992,
+          "q75": 1.4129480210768608
+        }
+      },
+      "complete_6h_n": 27,
+      "median_MFE_6h_lower": 4.4599962565439775,
+      "median_MAE_6h_lower": 3.567351882169432,
+      "first_025_favourable_definite": 14,
+      "first_025_adverse_definite": 12,
+      "first_025_ambiguous_or_unknown": 2,
+      "small_TP_then_large_SL_definite": 19,
+      "small_TP_then_large_SL_possible": 19,
+      "small_SL_then_large_TP_definite": 18,
+      "small_SL_then_large_TP_possible": 18
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "n": 0,
+      "distributions_original": {
+        "MFE_ATR_lower": {
+          "n": 0,
+          "q25": null,
+          "median": null,
+          "q75": null
+        },
+        "MFE_ATR_upper": {
+          "n": 0,
+          "q25": null,
+          "median": null,
+          "q75": null
+        },
+        "MAE_ATR_lower": {
+          "n": 0,
+          "q25": null,
+          "median": null,
+          "q75": null
+        },
+        "MAE_ATR_upper": {
+          "n": 0,
+          "q25": null,
+          "median": null,
+          "q75": null
+        }
+      },
+      "complete_6h_n": 0,
+      "median_MFE_6h_lower": null,
+      "median_MAE_6h_lower": null,
+      "first_025_favourable_definite": 0,
+      "first_025_adverse_definite": 0,
+      "first_025_ambiguous_or_unknown": 0,
+      "small_TP_then_large_SL_definite": 0,
+      "small_TP_then_large_SL_possible": 0,
+      "small_SL_then_large_TP_definite": 0,
+      "small_SL_then_large_TP_possible": 0
+    },
+    {
+      "symbol": "DOTUSDT",
+      "n": 0,
+      "distributions_original": {
+        "MFE_ATR_lower": {
+          "n": 0,
+          "q25": null,
+          "median": null,
+          "q75": null
+        },
+        "MFE_ATR_upper": {
+          "n": 0,
+          "q25": null,
+          "median": null,
+          "q75": null
+        },
+        "MAE_ATR_lower": {
+          "n": 0,
+          "q25": null,
+          "median": null,
+          "q75": null
+        },
+        "MAE_ATR_upper": {
+          "n": 0,
+          "q25": null,
+          "median": null,
+          "q75": null
+        }
+      },
+      "complete_6h_n": 0,
+      "median_MFE_6h_lower": null,
+      "median_MAE_6h_lower": null,
+      "first_025_favourable_definite": 0,
+      "first_025_adverse_definite": 0,
+      "first_025_ambiguous_or_unknown": 0,
+      "small_TP_then_large_SL_definite": 0,
+      "small_TP_then_large_SL_possible": 0,
+      "small_SL_then_large_TP_definite": 0,
+      "small_SL_then_large_TP_possible": 0
+    },
+    {
+      "symbol": "LINKUSDT",
+      "n": 6,
+      "distributions_original": {
+        "MFE_ATR_lower": {
+          "n": 6,
+          "q25": 1.4363262580091547,
+          "median": 2.0249379217215884,
+          "q75": 2.448829281724291
+        },
+        "MFE_ATR_upper": {
+          "n": 6,
+          "q25": 1.4363262580091547,
+          "median": 2.0249379217215884,
+          "q75": 2.448829281724291
+        },
+        "MAE_ATR_lower": {
+          "n": 6,
+          "q25": 0.3761521425811065,
+          "median": 0.8923480181821457,
+          "q75": 1.3367961723557555
+        },
+        "MAE_ATR_upper": {
+          "n": 6,
+          "q25": 0.3761521425811065,
+          "median": 0.8923480181821457,
+          "q75": 1.3367961723557555
+        }
+      },
+      "complete_6h_n": 6,
+      "median_MFE_6h_lower": 4.391715669418089,
+      "median_MAE_6h_lower": 2.7859789825971992,
+      "first_025_favourable_definite": 3,
+      "first_025_adverse_definite": 3,
+      "first_025_ambiguous_or_unknown": 0,
+      "small_TP_then_large_SL_definite": 4,
+      "small_TP_then_large_SL_possible": 4,
+      "small_SL_then_large_TP_definite": 3,
+      "small_SL_then_large_TP_possible": 3
+    },
+    {
+      "symbol": "LTCUSDT",
+      "n": 1,
+      "distributions_original": {
+        "MFE_ATR_lower": {
+          "n": 1,
+          "q25": 2.6686861449553803,
+          "median": 2.6686861449553803,
+          "q75": 2.6686861449553803
+        },
+        "MFE_ATR_upper": {
+          "n": 1,
+          "q25": 2.6686861449553803,
+          "median": 2.6686861449553803,
+          "q75": 2.6686861449553803
+        },
+        "MAE_ATR_lower": {
+          "n": 1,
+          "q25": 0.1906204389254133,
+          "median": 0.1906204389254133,
+          "q75": 0.1906204389254133
+        },
+        "MAE_ATR_upper": {
+          "n": 1,
+          "q25": 0.1906204389254133,
+          "median": 0.1906204389254133,
+          "q75": 0.1906204389254133
+        }
+      },
+      "complete_6h_n": 1,
+      "median_MFE_6h_lower": 9.531021946269176,
+      "median_MAE_6h_lower": 0.1906204389254133,
+      "first_025_favourable_definite": 1,
+      "first_025_adverse_definite": 0,
+      "first_025_ambiguous_or_unknown": 0,
+      "small_TP_then_large_SL_definite": 0,
+      "small_TP_then_large_SL_possible": 0,
+      "small_SL_then_large_TP_definite": 0,
+      "small_SL_then_large_TP_possible": 0
+    },
+    {
+      "symbol": "NEARUSDT",
+      "n": 6,
+      "distributions_original": {
+        "MFE_ATR_lower": {
+          "n": 6,
+          "q25": 0.7690421368720876,
+          "median": 1.1332292747849668,
+          "q75": 1.606737114868006
+        },
+        "MFE_ATR_upper": {
+          "n": 6,
+          "q25": 0.7690421368720876,
+          "median": 1.1332292747849668,
+          "q75": 1.606737114868006
+        },
+        "MAE_ATR_lower": {
+          "n": 6,
+          "q25": 0.9246785686630974,
+          "median": 0.9499281812001268,
+          "q75": 0.9986052528839635
+        },
+        "MAE_ATR_upper": {
+          "n": 6,
+          "q25": 0.9246785686630974,
+          "median": 0.9499281812001268,
+          "q75": 0.9986052528839635
+        }
+      },
+      "complete_6h_n": 6,
+      "median_MFE_6h_lower": 5.284526369797796,
+      "median_MAE_6h_lower": 3.922294806577727,
+      "first_025_favourable_definite": 2,
+      "first_025_adverse_definite": 4,
+      "first_025_ambiguous_or_unknown": 0,
+      "small_TP_then_large_SL_definite": 6,
+      "small_TP_then_large_SL_possible": 6,
+      "small_SL_then_large_TP_definite": 4,
+      "small_SL_then_large_TP_possible": 4
+    },
+    {
+      "symbol": "OPUSDT",
+      "n": 6,
+      "distributions_original": {
+        "MFE_ATR_lower": {
+          "n": 6,
+          "q25": 0.2715896176655269,
+          "median": 0.40085089878017843,
+          "q75": 0.5883153520359651
+        },
+        "MFE_ATR_upper": {
+          "n": 6,
+          "q25": 0.2715896176655269,
+          "median": 0.40085089878017843,
+          "q75": 0.5883153520359651
+        },
+        "MAE_ATR_lower": {
+          "n": 6,
+          "q25": 1.170922281199617,
+          "median": 1.1906220122247477,
+          "q75": 1.2396545640983863
+        },
+        "MAE_ATR_upper": {
+          "n": 6,
+          "q25": 1.170922281199617,
+          "median": 1.1906220122247477,
+          "q75": 1.2396545640983863
+        }
+      },
+      "complete_6h_n": 6,
+      "median_MFE_6h_lower": 1.340305862637879,
+      "median_MAE_6h_lower": 12.294451547240959,
+      "first_025_favourable_definite": 4,
+      "first_025_adverse_definite": 2,
+      "first_025_ambiguous_or_unknown": 0,
+      "small_TP_then_large_SL_definite": 4,
+      "small_TP_then_large_SL_possible": 4,
+      "small_SL_then_large_TP_definite": 3,
+      "small_SL_then_large_TP_possible": 3
+    },
+    {
+      "symbol": "SOLUSDT",
+      "n": 4,
+      "distributions_original": {
+        "MFE_ATR_lower": {
+          "n": 4,
+          "q25": 0.4380601460876145,
+          "median": 1.5791153981400088,
+          "q75": 2.71714032679164
+        },
+        "MFE_ATR_upper": {
+          "n": 4,
+          "q25": 0.4380601460876145,
+          "median": 1.5791153981400088,
+          "q75": 2.71714032679164
+        },
+        "MAE_ATR_lower": {
+          "n": 4,
+          "q25": 0.5375177495060931,
+          "median": 1.256263893439619,
+          "q75": 1.9470584094069072
+        },
+        "MAE_ATR_upper": {
+          "n": 4,
+          "q25": 0.5375177495060931,
+          "median": 1.256263893439619,
+          "q75": 1.9470584094069072
+        }
+      },
+      "complete_6h_n": 4,
+      "median_MFE_6h_lower": 4.284389581972442,
+      "median_MAE_6h_lower": 3.264092816481135,
+      "first_025_favourable_definite": 2,
+      "first_025_adverse_definite": 2,
+      "first_025_ambiguous_or_unknown": 0,
+      "small_TP_then_large_SL_definite": 2,
+      "small_TP_then_large_SL_possible": 2,
+      "small_SL_then_large_TP_definite": 3,
+      "small_SL_then_large_TP_possible": 3
+    },
+    {
+      "symbol": "SUIUSDT",
+      "n": 1,
+      "distributions_original": {
+        "MFE_ATR_lower": {
+          "n": 1,
+          "q25": 1.2723869160592918,
+          "median": 1.2723869160592918,
+          "q75": 1.2723869160592918
+        },
+        "MFE_ATR_upper": {
+          "n": 1,
+          "q25": 1.2723869160592918,
+          "median": 1.2723869160592918,
+          "q75": 1.2723869160592918
+        },
+        "MAE_ATR_lower": {
+          "n": 1,
+          "q25": 1.8427672577410266,
+          "median": 1.8427672577410266,
+          "q75": 1.8427672577410266
+        },
+        "MAE_ATR_upper": {
+          "n": 1,
+          "q25": 1.8427672577410266,
+          "median": 1.8427672577410266,
+          "q75": 1.8427672577410266
+        }
+      },
+      "complete_6h_n": 1,
+      "median_MFE_6h_lower": 1.2723869160592918,
+      "median_MAE_6h_lower": 7.107816565572559,
+      "first_025_favourable_definite": 1,
+      "first_025_adverse_definite": 0,
+      "first_025_ambiguous_or_unknown": 0,
+      "small_TP_then_large_SL_definite": 1,
+      "small_TP_then_large_SL_possible": 1,
+      "small_SL_then_large_TP_definite": 0,
+      "small_SL_then_large_TP_possible": 0
+    },
+    {
+      "symbol": "XRPUSDT",
+      "n": 2,
+      "distributions_original": {
+        "MFE_ATR_lower": {
+          "n": 2,
+          "q25": 1.2630000926202252,
+          "median": 1.680728883220908,
+          "q75": 2.0984576738215908
+        },
+        "MFE_ATR_upper": {
+          "n": 2,
+          "q25": 1.2630000926202252,
+          "median": 1.680728883220908,
+          "q75": 2.0984576738215908
+        },
+        "MAE_ATR_lower": {
+          "n": 2,
+          "q25": 0.8559417870612741,
+          "median": 1.007351364084278,
+          "q75": 1.158760941107282
+        },
+        "MAE_ATR_upper": {
+          "n": 2,
+          "q25": 0.8559417870612741,
+          "median": 1.007351364084278,
+          "q75": 1.158760941107282
+        }
+      },
+      "complete_6h_n": 2,
+      "median_MFE_6h_lower": 6.857557204841095,
+      "median_MAE_6h_lower": 2.232994752012619,
+      "first_025_favourable_definite": 0,
+      "first_025_adverse_definite": 2,
+      "first_025_ambiguous_or_unknown": 0,
+      "small_TP_then_large_SL_definite": 1,
+      "small_TP_then_large_SL_possible": 1,
+      "small_SL_then_large_TP_definite": 2,
+      "small_SL_then_large_TP_possible": 2
+    }
+  ],
+  "initial_MAE_vs_subsequent_MFE": {
+    "ALL": {
+      "n": 65,
+      "rho": -0.11463353386808339,
+      "exploratory_unadjusted_p": 0.3632050668352044
+    },
+    "1000PEPEUSDT": {
+      "n": 4,
+      "rho": -0.39999999999999997,
+      "exploratory_unadjusted_p": 0.6000000000000001
+    },
+    "ADAUSDT": {
+      "n": 0,
+      "rho": null,
+      "exploratory_unadjusted_p": null
+    },
+    "APTUSDT": {
+      "n": 0,
+      "rho": null,
+      "exploratory_unadjusted_p": null
+    },
+    "ARBUSDT": {
+      "n": 6,
+      "rho": -0.2571428571428572,
+      "exploratory_unadjusted_p": 0.6227871720116619
+    },
+    "AVAXUSDT": {
+      "n": 1,
+      "rho": null,
+      "exploratory_unadjusted_p": null
+    },
+    "BTCUSDT": {
+      "n": 28,
+      "rho": -0.025177887246852767,
+      "exploratory_unadjusted_p": 0.8988022621869272
+    },
+    "DOGEUSDT": {
+      "n": 0,
+      "rho": null,
+      "exploratory_unadjusted_p": null
+    },
+    "DOTUSDT": {
+      "n": 0,
+      "rho": null,
+      "exploratory_unadjusted_p": null
+    },
+    "LINKUSDT": {
+      "n": 6,
+      "rho": 0.753702346348183,
+      "exploratory_unadjusted_p": 0.08352328137325983
+    },
+    "LTCUSDT": {
+      "n": 1,
+      "rho": null,
+      "exploratory_unadjusted_p": null
+    },
+    "NEARUSDT": {
+      "n": 6,
+      "rho": 0.08571428571428573,
+      "exploratory_unadjusted_p": 0.8717434402332361
+    },
+    "OPUSDT": {
+      "n": 6,
+      "rho": -0.6,
+      "exploratory_unadjusted_p": 0.208
+    },
+    "SOLUSDT": {
+      "n": 4,
+      "rho": 0.19999999999999998,
+      "exploratory_unadjusted_p": 0.8
+    },
+    "SUIUSDT": {
+      "n": 1,
+      "rho": null,
+      "exploratory_unadjusted_p": null
+    },
+    "XRPUSDT": {
+      "n": 2,
+      "rho": null,
+      "exploratory_unadjusted_p": null
+    }
+  },
+  "tick_only_original_window_n": 58,
+  "partial_6h_n": 1,
+  "local_extrema_definition": "Per continuous source segment scipy prominence >=0.25 frozen ATR, retrospective descriptive pivots. Missing daily archives use minute close pivots only; no invented intraminute local-extremum order."
+}

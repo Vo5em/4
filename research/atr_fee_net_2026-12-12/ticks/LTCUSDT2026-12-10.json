@@ -1,0 +1,22 @@
+{
+  "symbol": "LTCUSDT",
+  "day": "2026-12-10",
+  "url": "https://public.bybit.com/trading/LTCUSDT/LTCUSDT2026-12-10.csv.gz",
+  "available": true,
+  "filter_version": 3,
+  "raw_path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\market_archive_cache\\LTCUSDT2026-12-10.csv.gz",
+  "bytes": 3136107,
+  "sha256_raw": "31699eaca1ab641ef33229f26cf5334979aa531c1a36789ef49f19256e6a708e",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 89284,
+  "first_us": 1796860802178000,
+  "last_us": 1796947198915700,
+  "kept_rows": 4129,
+  "window_ms": [
+    [
+      1796860800000,
+      1796905405960
+    ]
+  ],
+  "npz_sha256": "454d2fdc513a2a768cf723d68d668300eaaa1a63ef5729aabf883878b092d760"
+}
