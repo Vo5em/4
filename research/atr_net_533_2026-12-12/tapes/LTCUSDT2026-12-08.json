@@ -1,0 +1,16 @@
+{
+  "symbol": "LTCUSDT",
+  "day": "2026-12-08",
+  "url": "https://public.bybit.com/trading/LTCUSDT/LTCUSDT2026-12-08.csv.gz",
+  "available": true,
+  "raw_path": "research/market_archive_cache/LTCUSDT2026-12-08.csv.gz",
+  "raw_bytes": 3334678,
+  "raw_sha256": "f0e2018be44956de7641414accb3bb36fcfd940cda4ddd10337773b9399fee92",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 92596,
+  "first_us": 1796688000101600,
+  "last_us": 1796774389582600,
+  "trade_windows": 1,
+  "record_events": 108,
+  "records_sha256": "d5690bce8fe7c505ed66ee72ac333df33679f0795bcdab96cce5174e83d7366a"
+}

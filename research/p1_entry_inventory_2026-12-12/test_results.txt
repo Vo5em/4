@@ -1,0 +1,10 @@
+test_exact_600_boundary (__main__.SelectionTests.test_exact_600_boundary) ... ok
+test_missing_and_invalid_time_are_not_passed (__main__.SelectionTests.test_missing_and_invalid_time_are_not_passed) ... ok
+test_only_saved_levels_points_and_CLOSED (__main__.SelectionTests.test_only_saved_levels_points_and_CLOSED) ... ok
+test_other_factors_are_intentionally_ignored (__main__.SelectionTests.test_other_factors_are_intentionally_ignored) ... ok
+test_totals_and_exact_membership (__main__.SelectionTests.test_totals_and_exact_membership) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.039s
+
+OK

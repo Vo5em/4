@@ -1,0 +1,33 @@
+{
+  "symbol": "LTCUSDT",
+  "start_ms": 1795976340000,
+  "end_ms": 1797084480000,
+  "rows": 18469,
+  "missing": 0,
+  "API_batches": 4,
+  "existing_cache_sources": [
+    {
+      "path": "research/audit7d_2026-12-03/candles/LTCUSDT_1m.json.gz",
+      "sha256": "26fb0bc0d21844a985405a61274de95fff812ae5e90bd22edaaa8beb6f9c3849"
+    },
+    {
+      "path": "research/signal_quality_2026-12-06/candles/LTCUSDT_1m.json.gz",
+      "sha256": "570cc86c0efff022f2fe82a66c749620f5e25356ebc9e07d2c038707c6a2922b"
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/LTCUSDT_1m.json.gz",
+      "sha256": "7c434ddd048f36b2c0b65d0b2cdc60a420b7542679a1b485cd511f68910d8742"
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/LTCUSDT_1m.json.gz",
+      "sha256": "140e833add9c1c5ba4322d9591a3bcf1e728573f1f309eca3430d92db76972df"
+    },
+    {
+      "path": "research/atr_fee_net_2026-12-12/candles/LTCUSDT_1m.json.gz",
+      "sha256": "c2062ead8ea2c319121236d35ab284d45e6526e00844249e6c0d2b3e7b4bee11"
+    }
+  ],
+  "overlap_conflicts": 0,
+  "sha256": "fd0950360a6ea18a285df8b9c9f97af27634ba787bae6e52ca5449509b4e99e4",
+  "source": "https://api.bybit.com/v5/market/kline"
+}

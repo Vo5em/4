@@ -1,0 +1,351 @@
+{
+  "label": "Predeclared0.05..8 grid + local refinement; chronological train-only, 48h purge. Domain fixed before the initial fit.",
+  "pairs": [
+    {
+      "symbol": "1000PEPEUSDT",
+      "training_n": 12,
+      "purged_n": 7,
+      "holdout_n": 9,
+      "known_n": 8,
+      "unknown_n": 1,
+      "individual_fit": true,
+      "training_config": [
+        6,
+        0.75
+      ],
+      "current_same_known_net_lower": 19.82291918093739,
+      "current_same_known_net_upper": 19.82291918093739,
+      "trained_known_net": -27.00194257824849
+    },
+    {
+      "symbol": "ADAUSDT",
+      "training_n": 6,
+      "purged_n": 1,
+      "holdout_n": 3,
+      "known_n": 3,
+      "unknown_n": 0,
+      "individual_fit": true,
+      "training_config": [
+        9.6,
+        4
+      ],
+      "current_same_known_net_lower": -13.614968804291362,
+      "current_same_known_net_upper": -13.614968804291362,
+      "trained_known_net": -54.718146306117575
+    },
+    {
+      "symbol": "APTUSDT",
+      "training_n": 6,
+      "purged_n": 19,
+      "holdout_n": 11,
+      "known_n": 10,
+      "unknown_n": 1,
+      "individual_fit": true,
+      "training_config": [
+        4.8,
+        6.4
+      ],
+      "current_same_known_net_lower": -19.14407499001415,
+      "current_same_known_net_upper": -19.14407499001415,
+      "trained_known_net": -134.76663676179118
+    },
+    {
+      "symbol": "ARBUSDT",
+      "training_n": 25,
+      "purged_n": 17,
+      "holdout_n": 19,
+      "known_n": 19,
+      "unknown_n": 0,
+      "individual_fit": true,
+      "training_config": [
+        9.6,
+        9.6
+      ],
+      "current_same_known_net_lower": -110.77536469436039,
+      "current_same_known_net_upper": -110.77536469436039,
+      "trained_known_net": -277.26335681096236
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "training_n": 6,
+      "purged_n": 3,
+      "holdout_n": 5,
+      "known_n": 5,
+      "unknown_n": 0,
+      "individual_fit": true,
+      "training_config": [
+        9.6,
+        2.5
+      ],
+      "current_same_known_net_lower": -12.787779159083664,
+      "current_same_known_net_upper": -12.787779159083664,
+      "trained_known_net": 4.316349799532924
+    },
+    {
+      "symbol": "BTCUSDT",
+      "training_n": 72,
+      "purged_n": 83,
+      "holdout_n": 67,
+      "known_n": 63,
+      "unknown_n": 4,
+      "individual_fit": true,
+      "training_config": [
+        4,
+        5.4
+      ],
+      "current_same_known_net_lower": -5.0749216598765425,
+      "current_same_known_net_upper": 0.8307084786611666,
+      "trained_known_net": -169.611533175071
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "training_n": 2,
+      "purged_n": 2,
+      "holdout_n": 2,
+      "known_n": 2,
+      "unknown_n": 0,
+      "individual_fit": false,
+      "training_config": null,
+      "current_same_known_net_lower": -30.772570826846373,
+      "current_same_known_net_upper": -30.772570826846373,
+      "trained_known_net": null
+    },
+    {
+      "symbol": "DOTUSDT",
+      "training_n": 7,
+      "purged_n": 3,
+      "holdout_n": 5,
+      "known_n": 5,
+      "unknown_n": 0,
+      "individual_fit": true,
+      "training_config": [
+        4.8,
+        2.5
+      ],
+      "current_same_known_net_lower": -95.16282686085022,
+      "current_same_known_net_upper": -95.16282686085022,
+      "trained_known_net": -57.179652265298934
+    },
+    {
+      "symbol": "LINKUSDT",
+      "training_n": 20,
+      "purged_n": 3,
+      "holdout_n": 11,
+      "known_n": 11,
+      "unknown_n": 0,
+      "individual_fit": true,
+      "training_config": [
+        4.8,
+        3.6
+      ],
+      "current_same_known_net_lower": 10.14626818862516,
+      "current_same_known_net_upper": 10.14626818862516,
+      "trained_known_net": 9.574444260338584
+    },
+    {
+      "symbol": "LTCUSDT",
+      "training_n": 4,
+      "purged_n": 0,
+      "holdout_n": 2,
+      "known_n": 2,
+      "unknown_n": 0,
+      "individual_fit": false,
+      "training_config": null,
+      "current_same_known_net_lower": -1.372989269578552,
+      "current_same_known_net_upper": -1.372989269578552,
+      "trained_known_net": null
+    },
+    {
+      "symbol": "NEARUSDT",
+      "training_n": 6,
+      "purged_n": 2,
+      "holdout_n": 4,
+      "known_n": 4,
+      "unknown_n": 0,
+      "individual_fit": true,
+      "training_config": [
+        9.6,
+        0.27
+      ],
+      "current_same_known_net_lower": 8.596126779661697,
+      "current_same_known_net_upper": 8.596126779661697,
+      "trained_known_net": -7.34943470598755
+    },
+    {
+      "symbol": "OPUSDT",
+      "training_n": 11,
+      "purged_n": 19,
+      "holdout_n": 13,
+      "known_n": 13,
+      "unknown_n": 0,
+      "individual_fit": true,
+      "training_config": [
+        3.6,
+        1.5
+      ],
+      "current_same_known_net_lower": -5.889372361761328,
+      "current_same_known_net_upper": -5.889372361761328,
+      "trained_known_net": -1.4642779880837216
+    },
+    {
+      "symbol": "SOLUSDT",
+      "training_n": 5,
+      "purged_n": 2,
+      "holdout_n": 4,
+      "known_n": 4,
+      "unknown_n": 0,
+      "individual_fit": true,
+      "training_config": [
+        4,
+        6
+      ],
+      "current_same_known_net_lower": 18.75736410986596,
+      "current_same_known_net_upper": 18.75736410986596,
+      "trained_known_net": 14.570991963372254
+    },
+    {
+      "symbol": "SUIUSDT",
+      "training_n": 3,
+      "purged_n": 5,
+      "holdout_n": 4,
+      "known_n": 4,
+      "unknown_n": 0,
+      "individual_fit": true,
+      "training_config": [
+        9.6,
+        6.4
+      ],
+      "current_same_known_net_lower": 3.183045764476393,
+      "current_same_known_net_upper": 3.183045764476393,
+      "trained_known_net": 26.55383355161382
+    },
+    {
+      "symbol": "XRPUSDT",
+      "training_n": 6,
+      "purged_n": 10,
+      "holdout_n": 7,
+      "known_n": 7,
+      "unknown_n": 0,
+      "individual_fit": true,
+      "training_config": [
+        8.8,
+        0.9
+      ],
+      "current_same_known_net_lower": 32.694012574716965,
+      "current_same_known_net_upper": 32.694012574716965,
+      "trained_known_net": -21.918421023916732
+    }
+  ],
+  "holdout": {
+    "n": 162,
+    "known": 156,
+    "unknown": 6,
+    "ambiguous": 0,
+    "print_resolved": 139,
+    "lower": {
+      "net": -696.25778204062,
+      "wins": 61,
+      "losses": 95,
+      "flat": 0,
+      "WR": 0.391025641025641,
+      "mean_net": -4.463190910516794,
+      "PF": 0.5621811637998958,
+      "drawdown_entry_order": 730.6834409748881,
+      "drawdown_exit_order_case": 768.7051469203082,
+      "TP": 61,
+      "SL": 95,
+      "first_print_known_net": -722.3791702451945,
+      "first_print_known_n": 139
+    },
+    "upper": {
+      "net": -696.25778204062,
+      "wins": 61,
+      "losses": 95,
+      "flat": 0,
+      "WR": 0.391025641025641,
+      "mean_net": -4.463190910516794,
+      "PF": 0.5621811637998958,
+      "drawdown_entry_order": 730.6834409748881,
+      "drawdown_exit_order_case": 768.7051469203082,
+      "TP": 61,
+      "SL": 95,
+      "first_print_known_net": -722.3791702451945,
+      "first_print_known_n": 139
+    }
+  },
+  "same_known_current": {
+    "n": 156,
+    "known": 156,
+    "unknown": 0,
+    "ambiguous": 2,
+    "print_resolved": 143,
+    "lower": {
+      "net": -169.24957193195408,
+      "wins": 47,
+      "losses": 109,
+      "flat": 0,
+      "WR": 0.30128205128205127,
+      "mean_net": -1.084933153409962,
+      "PF": 0.7466889392567958,
+      "drawdown_entry_order": 292.4081372161302,
+      "drawdown_exit_order_case": 280.5587414928999,
+      "TP": 47,
+      "SL": 109,
+      "first_print_known_net": -162.6512938092819,
+      "first_print_known_n": 143
+    },
+    "upper": {
+      "net": -163.34394179341638,
+      "wins": 49,
+      "losses": 107,
+      "flat": 0,
+      "WR": 0.3141025641025641,
+      "mean_net": -1.0470765499577972,
+      "PF": 0.7550082151874142,
+      "drawdown_entry_order": 286.50250707759255,
+      "drawdown_exit_order_case": 280.5587414928999,
+      "TP": 49,
+      "SL": 107,
+      "first_print_known_net": -162.6512938092819,
+      "first_print_known_n": 143
+    }
+  },
+  "same_known_forward": {
+    "n": 156,
+    "known": 156,
+    "unknown": 0,
+    "ambiguous": 0,
+    "print_resolved": 139,
+    "lower": {
+      "net": -696.25778204062,
+      "wins": 61,
+      "losses": 95,
+      "flat": 0,
+      "WR": 0.391025641025641,
+      "mean_net": -4.463190910516794,
+      "PF": 0.5621811637998958,
+      "drawdown_entry_order": 730.6834409748881,
+      "drawdown_exit_order_case": 768.7051469203082,
+      "TP": 61,
+      "SL": 95,
+      "first_print_known_net": -722.3791702451945,
+      "first_print_known_n": 139
+    },
+    "upper": {
+      "net": -696.25778204062,
+      "wins": 61,
+      "losses": 95,
+      "flat": 0,
+      "WR": 0.391025641025641,
+      "mean_net": -4.463190910516794,
+      "PF": 0.5621811637998958,
+      "drawdown_entry_order": 730.6834409748881,
+      "drawdown_exit_order_case": 768.7051469203082,
+      "TP": 61,
+      "SL": 95,
+      "first_print_known_net": -722.3791702451945,
+      "first_print_known_n": 139
+    }
+  },
+  "warning": "Historical heldout portion, not fresh prospective data. Existing current coefficients had earlier been fitted on65 late-period trades."
+}

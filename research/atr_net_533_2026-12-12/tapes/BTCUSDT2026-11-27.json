@@ -1,0 +1,16 @@
+{
+  "symbol": "BTCUSDT",
+  "day": "2026-11-27",
+  "url": "https://public.bybit.com/trading/BTCUSDT/BTCUSDT2026-11-27.csv.gz",
+  "available": true,
+  "raw_path": "research/market_archive_cache/BTCUSDT2026-11-27.csv.gz",
+  "raw_bytes": 101922960,
+  "raw_sha256": "6b8a676da45c2c716c3bda83139e21c97801a3e8dcf405125a8453dcb7e9bfd6",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 2910812,
+  "first_us": 1795737600821500,
+  "last_us": 1795823999840100,
+  "trade_windows": 8,
+  "record_events": 85320,
+  "records_sha256": "0f624c28b7ddab591de6c9a71ba73eb46ad2b626e7e0459702a75253a0175478"
+}

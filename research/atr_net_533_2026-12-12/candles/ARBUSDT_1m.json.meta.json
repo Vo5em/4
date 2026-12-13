@@ -1,0 +1,33 @@
+{
+  "symbol": "ARBUSDT",
+  "start_ms": 1795745460000,
+  "end_ms": 1797084480000,
+  "rows": 22317,
+  "missing": 0,
+  "API_batches": 4,
+  "existing_cache_sources": [
+    {
+      "path": "research/audit7d_2026-12-03/candles/ARBUSDT_1m.json.gz",
+      "sha256": "763a4e9f9dcf684a3591faf74b9fd80c21267ebd891bcde7f2f51f4666c91510"
+    },
+    {
+      "path": "research/signal_quality_2026-12-06/candles/ARBUSDT_1m.json.gz",
+      "sha256": "b7322588ca90585e33eab0d866a05b638d1d90731e12aabf39ab9615a9faed30"
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/ARBUSDT_1m.json.gz",
+      "sha256": "cac754dafe9bd867545ea9ed6e6953a2dd9b5a098ab2b3d14289e6ec6e5debc8"
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/ARBUSDT_1m.json.gz",
+      "sha256": "a191289e39fc9cb53c8beb3aef82f3bf1c46f920ae69038298ab8c1f9f520494"
+    },
+    {
+      "path": "research/atr_fee_net_2026-12-12/candles/ARBUSDT_1m.json.gz",
+      "sha256": "ef8d6c3b81a82810135ad6c83788be150f0aea33888552e21c61b9584db6bd70"
+    }
+  ],
+  "overlap_conflicts": 0,
+  "sha256": "0900270550fac785c69da887c823b71a957911bd376b3fbe635a3eb355cd22a1",
+  "source": "https://api.bybit.com/v5/market/kline"
+}

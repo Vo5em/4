@@ -1,0 +1,12 @@
+test_ATR_gap_and_conflicting_bar_are_rejected (__main__.InventoryTests.test_ATR_gap_and_conflicting_bar_are_rejected) ... ok
+test_ATR_is_causal_and_uses_closed_bars_only (__main__.InventoryTests.test_ATR_is_causal_and_uses_closed_bars_only) ... ok
+test_identity_and_category_partition (__main__.InventoryTests.test_identity_and_category_partition) ... ok
+test_missing_data_never_means_A_and_failure_beats_unknown (__main__.InventoryTests.test_missing_data_never_means_A_and_failure_beats_unknown) ... ok
+test_numeric_rejections_have_actual_violations (__main__.InventoryTests.test_numeric_rejections_have_actual_violations) ... ok
+test_snapshot_and_source_links_are_real (__main__.InventoryTests.test_snapshot_and_source_links_are_real) ... ok
+test_tape_integrity_and_separate_horizon (__main__.InventoryTests.test_tape_integrity_and_separate_horizon) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.210s
+
+OK

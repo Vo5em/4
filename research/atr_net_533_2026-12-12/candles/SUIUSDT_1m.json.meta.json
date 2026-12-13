@@ -1,0 +1,33 @@
+{
+  "symbol": "SUIUSDT",
+  "start_ms": 1796002920000,
+  "end_ms": 1797084480000,
+  "rows": 18026,
+  "missing": 0,
+  "API_batches": 4,
+  "existing_cache_sources": [
+    {
+      "path": "research/audit7d_2026-12-03/candles/SUIUSDT_1m.json.gz",
+      "sha256": "c8db92c4107358844eab85f4eb9bae3579194691c1e50496705f115fdb6a02b3"
+    },
+    {
+      "path": "research/signal_quality_2026-12-06/candles/SUIUSDT_1m.json.gz",
+      "sha256": "92403439114fc58deced610fc048de0849b87363e97602b568ac9b0ac63cd3a4"
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/SUIUSDT_1m.json.gz",
+      "sha256": "c3f1ac478c6cf19f320f0927c45e3f81c1a1817cc1be5224e340f1ccc9283a44"
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/SUIUSDT_1m.json.gz",
+      "sha256": "e62271967a1652256166b8642525236d62491a2406c2814dd159b0a3473d4697"
+    },
+    {
+      "path": "research/atr_fee_net_2026-12-12/candles/SUIUSDT_1m.json.gz",
+      "sha256": "c6c014cd58940272330bd2b2bda0a10e7de1f5fe5badc1e8957d95c8284165bd"
+    }
+  ],
+  "overlap_conflicts": 0,
+  "sha256": "0c459fda647b7623e2683a3ac9378c18bbe9a5a32dfdf618bdbde7e861f51810",
+  "source": "https://api.bybit.com/v5/market/kline"
+}

@@ -1,0 +1,33 @@
+{
+  "symbol": "OPUSDT",
+  "start_ms": 1795845120000,
+  "end_ms": 1797061080000,
+  "rows": 20266,
+  "missing": 0,
+  "API_batches": 4,
+  "existing_cache_sources": [
+    {
+      "path": "research/audit7d_2026-12-03/candles/OPUSDT_1m.json.gz",
+      "sha256": "118cb111b015038894b6dea14b7fb4e2b6f66e593e21a37d888c17240965bfe2"
+    },
+    {
+      "path": "research/signal_quality_2026-12-06/candles/OPUSDT_1m.json.gz",
+      "sha256": "809a6b1e37cff0d5aea270a03334e0dde884a9cbd62ef976ea3fe6b9dec91005"
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/OPUSDT_1m.json.gz",
+      "sha256": "59196574f353f618ca53bf0eb67cdf6d1f3cf5ca185b8d72b8703a63149ad72a"
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/OPUSDT_1m.json.gz",
+      "sha256": "729de19294b4552ee343a7131801fdbb46ac27eb610b4e6805636a831a5a9e7d"
+    },
+    {
+      "path": "research/atr_fee_net_2026-12-12/candles/OPUSDT_1m.json.gz",
+      "sha256": "92e3c0c7b5a7a4ed838e0c41da345b45ddecf58eca8e4774fb85839c75f0bec9"
+    }
+  ],
+  "overlap_conflicts": 0,
+  "sha256": "96e5d7a971ae024725a0b77b11dc045766a368ead363009a8008979c2679e66b",
+  "source": "https://api.bybit.com/v5/market/kline"
+}

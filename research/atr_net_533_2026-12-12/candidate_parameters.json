@@ -1,0 +1,67 @@
+{
+  "research_only": true,
+  "roundtrip_fee_bps": 7.2,
+  "ATR_semantics": "Recorded scenario ATR for85; causal Entry reconstruction for448. Deployment requires separate review.",
+  "pairs": {
+    "ARBUSDT": {
+      "k_tp": "3",
+      "k_sl": "19.2"
+    },
+    "APTUSDT": {
+      "k_tp": "26.4",
+      "k_sl": "1"
+    },
+    "BTCUSDT": {
+      "k_tp": "4.8",
+      "k_sl": "2.25"
+    },
+    "XRPUSDT": {
+      "k_tp": "13.2",
+      "k_sl": "4"
+    },
+    "SUIUSDT": {
+      "k_tp": "14.4",
+      "k_sl": "6.6"
+    },
+    "OPUSDT": {
+      "k_tp": "3",
+      "k_sl": "1.65"
+    },
+    "NEARUSDT": {
+      "k_tp": "7.2",
+      "k_sl": "14.4"
+    },
+    "LINKUSDT": {
+      "k_tp": "6.6",
+      "k_sl": "4"
+    },
+    "SOLUSDT": {
+      "k_tp": "16",
+      "k_sl": "6"
+    },
+    "AVAXUSDT": {
+      "k_tp": "13.2",
+      "k_sl": "2.5"
+    },
+    "1000PEPEUSDT": {
+      "k_tp": "1.5",
+      "k_sl": "7.2"
+    },
+    "DOGEUSDT": {
+      "k_tp": "12",
+      "k_sl": "2"
+    },
+    "LTCUSDT": {
+      "k_tp": "14.4",
+      "k_sl": "0.2"
+    },
+    "ADAUSDT": {
+      "k_tp": "4.8",
+      "k_sl": "0.008"
+    },
+    "DOTUSDT": {
+      "k_tp": "4.8",
+      "k_sl": "0.008"
+    }
+  }
+}

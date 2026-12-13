@@ -1,0 +1,33 @@
+{
+  "symbol": "DOGEUSDT",
+  "start_ms": 1796052960000,
+  "end_ms": 1796699520000,
+  "rows": 10776,
+  "missing": 0,
+  "API_batches": 3,
+  "existing_cache_sources": [
+    {
+      "path": "research/audit7d_2026-12-03/candles/DOGEUSDT_1m.json.gz",
+      "sha256": "8a4844158d32418be25a9dc4304329bc6a03f02d0a9d1b8e56729686e74590c4"
+    },
+    {
+      "path": "research/signal_quality_2026-12-06/candles/DOGEUSDT_1m.json.gz",
+      "sha256": "3461de3855348fc640ca8a17e6d3c20e66b5dfdf286abf37de3927114f565cfe"
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/DOGEUSDT_1m.json.gz",
+      "sha256": "1d587c7f33752a620c57ee733d6f9958a4cac1f845d35301f35a4cdae4a60382"
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/DOGEUSDT_1m.json.gz",
+      "sha256": "f025c4619c8795b3051017a5ce5a45a4758b4b47a0fbd7511d01625d50efa9f3"
+    },
+    {
+      "path": "research/atr_fee_net_2026-12-12/candles/DOGEUSDT_1m.json.gz",
+      "sha256": "a1243fbcbfa9e4521312cf772e22eea251db829325ebd9fd8c6c88d121ada82e"
+    }
+  ],
+  "overlap_conflicts": 0,
+  "sha256": "c6e3cd64183aa1727771ce58a8a4fb1e3f5b464c74a770c4b243126aeb986c20",
+  "source": "https://api.bybit.com/v5/market/kline"
+}

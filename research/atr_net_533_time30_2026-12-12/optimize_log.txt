@@ -1,0 +1,16 @@
+1000PEPEUSDT 28 best (2.75, 2.5) 26.543225029446514 unknown 2
+ADAUSDT 10 best (5.28, 0.0064) 15.652732433242385 unknown 0
+APTUSDT 36 best (6, 0.825) 49.846504914326296 unknown 1
+ARBUSDT 61 best (3.3, 0.15) 55.69769396053663 unknown 0
+AVAXUSDT 14 best (3.6, 0.4) 13.399696624479986 unknown 0
+BTCUSDT 222 best (10.8, 1.2) 45.83415940884449 unknown 10
+DOGEUSDT 6 best (3.6, 2) 1.525233264389253 unknown 0
+DOTUSDT 15 best (0.06, 0.36) -5.113361161482481 unknown 0
+LINKUSDT 34 best (1, 0.75) 16.66972075234707 unknown 0
+LTCUSDT 6 best (1, 1.8) 10.848064399298407 unknown 0
+NEARUSDT 12 best (0.75, 2.25) 11.300082639154724 unknown 0
+OPUSDT 43 best (2, 1.65) 90.5149597498698 unknown 0
+SOLUSDT 11 best (3, 0.675) 19.10059130566996 unknown 0
+SUIUSDT 12 best (2.25, 0.5) 13.892701055692815 unknown 0
+XRPUSDT 23 best (0.6, 1) 8.294364723200424 unknown 0
+{"current": {"n": 533, "lower": -386.46395427335955, "upper": -260.1398230768709, "unknown": 8, "TIME30": 223}, "old48_coefficients": {"n": 533, "lower": -164.42549801954965, "upper": 202.09966766671786, "unknown": 19, "TIME30": 391}, "optimized": {"n": 533, "lower": 374.0063690990163, "upper": 553.6395073993324, "unknown": 13, "TIME30": 204}, "robust": {"n": 533, "lower": 226.38860141248855, "upper": 233.68051440003723, "unknown": 1, "TIME30": 49}, "risk30": {"n": 533, "lower": 374.0063690990163, "upper": 553.6395073993324, "unknown": 13, "TIME30": 204}, "forward": {"n": 533, "lower": 287.68689403398133, "upper": 440.08799965088275, "unknown": 15, "TIME30": 204}, "complete_only": {"n": 533, "lower": 278.27125874754796, "upper": 280.38641100258394, "unknown": 0, "TIME30": 71}, "point_only": {"n": 533, "lower": 260.46970791209935, "upper": 260.46970791209935, "unknown": 0, "TIME30": 82}, "forward_late": {"n": 162, "lower": -124.62099405252191, "upper": 6.593730735363977, "unknown": 14, "TIME30": 48}, "current_same_late": {"n": 162, "lower": -191.52268953127202, "upper": -86.38493916379885, "unknown": 7, "TIME30": 66}}

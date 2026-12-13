@@ -1,0 +1,33 @@
+{
+  "symbol": "APTUSDT",
+  "start_ms": 1795745400000,
+  "end_ms": 1797084480000,
+  "rows": 22318,
+  "missing": 0,
+  "API_batches": 4,
+  "existing_cache_sources": [
+    {
+      "path": "research/audit7d_2026-12-03/candles/APTUSDT_1m.json.gz",
+      "sha256": "c847ffe7d3c68914fdf0e60b2fa62a36ea2abb21040cf162fba9d4a0d6691c88"
+    },
+    {
+      "path": "research/signal_quality_2026-12-06/candles/APTUSDT_1m.json.gz",
+      "sha256": "8e192e6ebc4df75a70db28f4e063daf4178c7b37da4d452f4587867fa5801134"
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/APTUSDT_1m.json.gz",
+      "sha256": "a848bf9152b1ed0afdfed0edbe723ba6e71a3a2ab771be25aebc787a5b9a240f"
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/APTUSDT_1m.json.gz",
+      "sha256": "4492bce3e88bf7c60aa6383541b4beeff8368ac3ab3282e6a1aa89346c5f9c71"
+    },
+    {
+      "path": "research/atr_fee_net_2026-12-12/candles/APTUSDT_1m.json.gz",
+      "sha256": "6a134b512217978242594332f0b68fb1c2d6ea8f0aa72f06fb4e58f6810bedb8"
+    }
+  ],
+  "overlap_conflicts": 0,
+  "sha256": "d3ed709f8ef1fae0227db90764ff86278b1cab12ae4c51029533d10c49b7fde8",
+  "source": "https://api.bybit.com/v5/market/kline"
+}

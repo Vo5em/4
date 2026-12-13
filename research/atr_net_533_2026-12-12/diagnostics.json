@@ -1,0 +1,263 @@
+{
+  "same_resolved_holdout_current": {
+    "n": 156,
+    "known": 156,
+    "unknown": 0,
+    "ambiguous": 2,
+    "print_resolved": 143,
+    "lower": {
+      "net": -169.24957193195408,
+      "wins": 47,
+      "losses": 109,
+      "flat": 0,
+      "WR": 0.30128205128205127,
+      "mean_net": -1.084933153409962,
+      "PF": 0.7466889392567958,
+      "drawdown_entry_order": 280.55874149289986,
+      "drawdown_exit_order_case": 280.5587414928999,
+      "TP": 47,
+      "SL": 109,
+      "first_print_known_net": -162.6512938092819,
+      "first_print_known_n": 143
+    },
+    "upper": {
+      "net": -163.34394179341638,
+      "wins": 49,
+      "losses": 107,
+      "flat": 0,
+      "WR": 0.3141025641025641,
+      "mean_net": -1.0470765499577972,
+      "PF": 0.7550082151874142,
+      "drawdown_entry_order": 280.55874149289986,
+      "drawdown_exit_order_case": 280.5587414928999,
+      "TP": 49,
+      "SL": 107,
+      "first_print_known_net": -162.6512938092819,
+      "first_print_known_n": 143
+    }
+  },
+  "same_resolved_holdout_train_fit": {
+    "n": 156,
+    "known": 156,
+    "unknown": 0,
+    "ambiguous": 0,
+    "print_resolved": 139,
+    "lower": {
+      "net": -585.4401140057836,
+      "wins": 75,
+      "losses": 81,
+      "flat": 0,
+      "WR": 0.4807692307692308,
+      "mean_net": -3.752821243626818,
+      "PF": 0.6835702664535975,
+      "drawdown_entry_order": 891.475394703978,
+      "drawdown_exit_order_case": 924.2392249547321,
+      "TP": 75,
+      "SL": 81,
+      "first_print_known_net": -607.1438130564818,
+      "first_print_known_n": 139
+    },
+    "upper": {
+      "net": -585.4401140057836,
+      "wins": 75,
+      "losses": 81,
+      "flat": 0,
+      "WR": 0.4807692307692308,
+      "mean_net": -3.752821243626818,
+      "PF": 0.6835702664535975,
+      "drawdown_entry_order": 891.475394703978,
+      "drawdown_exit_order_case": 924.2392249547321,
+      "TP": 75,
+      "SL": 81,
+      "first_print_known_net": -607.1438130564818,
+      "first_print_known_n": 139
+    }
+  },
+  "print_fill_controls": {
+    "current": {
+      "matched_n": 513,
+      "ideal_matched_net": -216.77131732845967,
+      "first_public_print_matched_net": -219.0737421063103,
+      "unavailable_print_n": 20
+    },
+    "optimized": {
+      "matched_n": 512,
+      "ideal_matched_net": 3682.7641916984467,
+      "first_public_print_matched_net": 3681.885956723173,
+      "unavailable_print_n": 21
+    },
+    "forward": {
+      "matched_n": 509,
+      "ideal_matched_net": 2177.6835183993394,
+      "first_public_print_matched_net": 2177.5702218331185,
+      "unavailable_print_n": 24
+    },
+    "scenario_ATR_sensitivity": {
+      "matched_n": 510,
+      "ideal_matched_net": 3050.352827039058,
+      "first_public_print_matched_net": 3049.5624174944383,
+      "unavailable_print_n": 23
+    }
+  },
+  "overlap_diagnostics": {
+    "current": {
+      "max_simultaneous_virtual_positions": 20,
+      "max_simultaneous_same_pair": 7,
+      "entries_removed": 0,
+      "note": "Diagnostic only: no additional entry filters/gates were applied."
+    },
+    "optimized": {
+      "max_simultaneous_virtual_positions": 36,
+      "max_simultaneous_same_pair": 17,
+      "entries_removed": 0,
+      "note": "Diagnostic only: no additional entry filters/gates were applied."
+    },
+    "forward": {
+      "max_simultaneous_virtual_positions": 57,
+      "max_simultaneous_same_pair": 24,
+      "entries_removed": 0,
+      "note": "Diagnostic only: no additional entry filters/gates were applied."
+    },
+    "scenario_ATR_sensitivity": {
+      "max_simultaneous_virtual_positions": 38,
+      "max_simultaneous_same_pair": 18,
+      "entries_removed": 0,
+      "note": "Diagnostic only: no additional entry filters/gates were applied."
+    }
+  },
+  "unknown_outcomes": [
+    {
+      "model": "forward",
+      "id": 76436,
+      "symbol": "BTCUSDT",
+      "opened_at": "2026-12-12T02:09:43.127567+00:00",
+      "reason": "RIGHT_CENSORED_AT_PRICE_CUTOFF"
+    },
+    {
+      "model": "forward",
+      "id": 76491,
+      "symbol": "BTCUSDT",
+      "opened_at": "2026-12-12T04:46:09.32795+00:00",
+      "reason": "RIGHT_CENSORED_AT_PRICE_CUTOFF"
+    },
+    {
+      "model": "forward",
+      "id": 76490,
+      "symbol": "BTCUSDT",
+      "opened_at": "2026-12-12T04:46:21.719279+00:00",
+      "reason": "RIGHT_CENSORED_AT_PRICE_CUTOFF"
+    },
+    {
+      "model": "forward",
+      "id": 76509,
+      "symbol": "APTUSDT",
+      "opened_at": "2026-12-12T06:03:08.21666+00:00",
+      "reason": "RIGHT_CENSORED_AT_PRICE_CUTOFF"
+    },
+    {
+      "model": "forward",
+      "id": 76623,
+      "symbol": "BTCUSDT",
+      "opened_at": "2026-12-12T09:17:44.245186+00:00",
+      "reason": "RIGHT_CENSORED_AT_PRICE_CUTOFF"
+    },
+    {
+      "model": "forward",
+      "id": 76632,
+      "symbol": "1000PEPEUSDT",
+      "opened_at": "2026-12-12T11:17:53.549231+00:00",
+      "reason": "RIGHT_CENSORED_AT_PRICE_CUTOFF"
+    },
+    {
+      "model": "scenario_ATR_sensitivity",
+      "id": 71557,
+      "symbol": "XRPUSDT",
+      "opened_at": "2026-12-05 18:19:26.404664+00",
+      "reason": "NO_CONFIRMED_EXIT_WITHIN_48H"
+    },
+    {
+      "model": "scenario_ATR_sensitivity",
+      "id": 71732,
+      "symbol": "NEARUSDT",
+      "opened_at": "2026-12-05 22:25:34.149366+00",
+      "reason": "NO_CONFIRMED_EXIT_WITHIN_48H"
+    }
+  ],
+  "scenario_ATR_same_known": {
+    "n": 531,
+    "main_optimized": {
+      "n": 531,
+      "known": 531,
+      "unknown": 0,
+      "ambiguous": 0,
+      "print_resolved": 510,
+      "lower": {
+        "net": 3560.744261974926,
+        "wins": 263,
+        "losses": 268,
+        "flat": 0,
+        "WR": 0.4952919020715631,
+        "mean_net": 6.705733073399107,
+        "PF": 2.392546500883575,
+        "drawdown_entry_order": 213.30057671310806,
+        "drawdown_exit_order_case": 133.94380295980818,
+        "TP": 263,
+        "SL": 268,
+        "first_print_known_net": 3558.476290002557,
+        "first_print_known_n": 510
+      },
+      "upper": {
+        "net": 3560.744261974926,
+        "wins": 263,
+        "losses": 268,
+        "flat": 0,
+        "WR": 0.4952919020715631,
+        "mean_net": 6.705733073399107,
+        "PF": 2.392546500883575,
+        "drawdown_entry_order": 213.30057671310806,
+        "drawdown_exit_order_case": 133.94380295980818,
+        "TP": 263,
+        "SL": 268,
+        "first_print_known_net": 3558.476290002557,
+        "first_print_known_n": 510
+      }
+    },
+    "scenario_time_ATR_no_refit": {
+      "n": 531,
+      "known": 531,
+      "unknown": 0,
+      "ambiguous": 0,
+      "print_resolved": 510,
+      "lower": {
+        "net": 3051.7425640361525,
+        "wins": 257,
+        "losses": 274,
+        "flat": 0,
+        "WR": 0.4839924670433145,
+        "mean_net": 5.747161137544543,
+        "PF": 2.1547528585588447,
+        "drawdown_entry_order": 312.5986366007696,
+        "drawdown_exit_order_case": 219.5787078280232,
+        "TP": 257,
+        "SL": 274,
+        "first_print_known_net": 3049.5624174944383,
+        "first_print_known_n": 510
+      },
+      "upper": {
+        "net": 3051.7425640361525,
+        "wins": 257,
+        "losses": 274,
+        "flat": 0,
+        "WR": 0.4839924670433145,
+        "mean_net": 5.747161137544543,
+        "PF": 2.1547528585588447,
+        "drawdown_entry_order": 312.5986366007696,
+        "drawdown_exit_order_case": 219.5787078280232,
+        "TP": 257,
+        "SL": 274,
+        "first_print_known_net": 3049.5624174944383,
+        "first_print_known_n": 510
+      }
+    }
+  }
+}

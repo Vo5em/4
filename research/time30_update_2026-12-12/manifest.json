@@ -1,0 +1,22 @@
+{
+  "runtime_files": {
+    "script/false_breakout_atr_exits.json": "f8a83f4211d4bfd27141ea1702bd258b38375f9e919f4db229ea931fc25e2e74",
+    "script/atr_exits.py": "f91fd67a141c802fcd5d396f8783e77f0f109ad950935cb9353ac37165e67807",
+    "script/trade_manager.py": "f188f067a4b8221d3c273b3627e432a2c62865cf034ce5285d1bc52991b414c6",
+    "script/engine.py": "41d89e3c484e5ceb4d3710a59d16c1cf388a62c303351b96f5b0d4444985a65f"
+  },
+  "test_files": {
+    "tests/test_atr_exits.py": "4160485d302c4129ed886bd0ee5d9209432e5b4df2517e7addd7611a5e7ee2f8",
+    "tests/test_false_breakout_time30.py": "490d77c9b78ceea504e68987005404102c73408adb2c36149b922b9d6939fb96"
+  },
+  "source_sha256": "145a2eddfb5c60b8bf667d9e46d31fbb112966779e836959d5e1fbd70ceb2402",
+  "fee_roundtrip_bps": "7.2",
+  "max_holding_seconds": 1800,
+  "production_modified": false,
+  "tests": {
+    "full": 455,
+    "skipped": 6,
+    "targeted_postgres": 20,
+    "targeted_postgres_skipped": 0
+  }
+}

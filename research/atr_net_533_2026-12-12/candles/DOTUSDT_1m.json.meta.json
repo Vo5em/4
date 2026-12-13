@@ -1,0 +1,33 @@
+{
+  "symbol": "DOTUSDT",
+  "start_ms": 1795764660000,
+  "end_ms": 1797084480000,
+  "rows": 21997,
+  "missing": 0,
+  "API_batches": 4,
+  "existing_cache_sources": [
+    {
+      "path": "research/audit7d_2026-12-03/candles/DOTUSDT_1m.json.gz",
+      "sha256": "2db141fd9d139c5a848ef96e79e8846e352229e578a313bb8d442b562b65bf5d"
+    },
+    {
+      "path": "research/signal_quality_2026-12-06/candles/DOTUSDT_1m.json.gz",
+      "sha256": "5228b179bfdd26d194f0475a6354c1cc81090b47faadea05a97de533031bda3b"
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/DOTUSDT_1m.json.gz",
+      "sha256": "0f7a776d5372ac671b1ac6644e53d09c78ac003bcd94d3d177e5dff17c8908e4"
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/DOTUSDT_1m.json.gz",
+      "sha256": "c230e567135e57235e9da1ea0d1bac615d78d9e13e8a6542d6e6b9dd7cf423ca"
+    },
+    {
+      "path": "research/atr_fee_net_2026-12-12/candles/DOTUSDT_1m.json.gz",
+      "sha256": "e55a78664996ad387476c412479ad73e8cc9a68b82b10b1d5adbd7ed6b6e4742"
+    }
+  ],
+  "overlap_conflicts": 0,
+  "sha256": "d6f62209bfd9806686bf2f16b7f60aadd5e6ccd75185a5386ef8a6abd9bdd67b",
+  "source": "https://api.bybit.com/v5/market/kline"
+}

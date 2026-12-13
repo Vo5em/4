@@ -1,0 +1,33 @@
+{
+  "symbol": "BTCUSDT",
+  "start_ms": 1795709040000,
+  "end_ms": 1797084480000,
+  "rows": 22924,
+  "missing": 0,
+  "API_batches": 4,
+  "existing_cache_sources": [
+    {
+      "path": "research/audit7d_2026-12-03/candles/BTCUSDT_1m.json.gz",
+      "sha256": "5b187b3edd068962a87d5ea58ee3eb592ab9067d1c7061cbb326d2fb22523cba"
+    },
+    {
+      "path": "research/signal_quality_2026-12-06/candles/BTCUSDT_1m.json.gz",
+      "sha256": "c2cd944fd94b0767ae7e915473111f2e810687f84bab7a47e58412556d23c1a8"
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/BTCUSDT_1m.json.gz",
+      "sha256": "19e1b2be41d7f4dc1a3834aed87233869107bc4ef0c6eaf70aaf23291ec0e8cd"
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/BTCUSDT_1m.json.gz",
+      "sha256": "98721416e350a113019c8b44da80a42f47a6a46eebb9614a8e7053a63767341a"
+    },
+    {
+      "path": "research/atr_fee_net_2026-12-12/candles/BTCUSDT_1m.json.gz",
+      "sha256": "7194f0bea9ce20696ca787ab6569832580bebcc6d020459b55048e6104fa3d40"
+    }
+  ],
+  "overlap_conflicts": 0,
+  "sha256": "95d1a537020d74a1d2a00ac6a2c9f22893aa5fb49ed98cf96ad5cc28c2be8181",
+  "source": "https://api.bybit.com/v5/market/kline"
+}

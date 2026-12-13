@@ -1,0 +1,16 @@
+{
+  "sources": 97,
+  "source_rows": 11876,
+  "unique": 2752,
+  "statuses": {
+    "closed": 1303,
+    "cancelled": 923,
+    "open": 5,
+    "pending": 521
+  },
+  "strategies": {
+    "false_breakout": 2752
+  },
+  "conflicts": 0,
+  "missing_created": 0
+}

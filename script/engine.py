@@ -1980,7 +1980,8 @@ class TradingEngine:
                         health.get("price_source"),
                     )
             events.extend(self.trade_manager.on_price(
-                symbol, last_price, process_entries=False
+                symbol, last_price, process_entries=False,
+                price_at=health.get("price_received_at"),
             ))
         elif price_updated and any(
             trade["symbol"] == symbol and trade["status"] == "open"

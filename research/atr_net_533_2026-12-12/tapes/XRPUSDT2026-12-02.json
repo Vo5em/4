@@ -1,0 +1,16 @@
+{
+  "symbol": "XRPUSDT",
+  "day": "2026-12-02",
+  "url": "https://public.bybit.com/trading/XRPUSDT/XRPUSDT2026-12-02.csv.gz",
+  "available": true,
+  "raw_path": "research/market_archive_cache/XRPUSDT2026-12-02.csv.gz",
+  "raw_bytes": 11031032,
+  "raw_sha256": "1fcf5cd10956f9fc376a27f874cec7dcc84dae3c31bb830cfa23fff6dab5c55e",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 284806,
+  "first_us": 1796169600125400,
+  "last_us": 1796255998543000,
+  "trade_windows": 4,
+  "record_events": 998,
+  "records_sha256": "fcbabf92ace99c6d175778bd4c2ab2a508f7d12172b14b6bfee0901e6c55b6a3"
+}

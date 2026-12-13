@@ -1,0 +1,33 @@
+{
+  "symbol": "NEARUSDT",
+  "start_ms": 1796349540000,
+  "end_ms": 1797046200000,
+  "rows": 11611,
+  "missing": 0,
+  "API_batches": 4,
+  "existing_cache_sources": [
+    {
+      "path": "research/audit7d_2026-12-03/candles/NEARUSDT_1m.json.gz",
+      "sha256": "123add4ebc9ff5ed7e46b22cb2f752750cc7d9d6e62e8a05869feeccacc712df"
+    },
+    {
+      "path": "research/signal_quality_2026-12-06/candles/NEARUSDT_1m.json.gz",
+      "sha256": "c98a80bcd1bd4d02ecaeae556f8af5684e1b56a3d0693c38ced70fe6952f8c8a"
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/NEARUSDT_1m.json.gz",
+      "sha256": "10e7d9b45042f9b2d7817027025efd008f0b8ba296a8496ee5b4d757cd9234f1"
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/NEARUSDT_1m.json.gz",
+      "sha256": "23515d673005081a448ba4329f4c906119b9dc1b65b896d2b2f77b976e79b627"
+    },
+    {
+      "path": "research/atr_fee_net_2026-12-12/candles/NEARUSDT_1m.json.gz",
+      "sha256": "3d7f556cb704ac83d10b689d0162a6c3d2d001a7c12fd213d02330a262780649"
+    }
+  ],
+  "overlap_conflicts": 0,
+  "sha256": "03dc4c151dc7497f8331a926d53c043edb9ba74c404f30f2bd3878c49ee8b026",
+  "source": "https://api.bybit.com/v5/market/kline"
+}

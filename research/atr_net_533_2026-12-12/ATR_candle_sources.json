@@ -1,0 +1,332 @@
+{
+  "1000PEPEUSDT": [
+    {
+      "path": "research/atr_geometry_2026-12-07/candles/1000PEPEUSDT_5m.json.gz",
+      "sha256": "2dd76e3ce0c262c750417d906b7685b32858fea7b6665f675459918a6949baf8",
+      "rows": 36456
+    },
+    {
+      "path": "research/audit7d_2026-12-03/candles/1000PEPEUSDT_5m.json.gz",
+      "sha256": "6604bb2c6e0353fc4e4856fbd5c3bbd3d84bed3872f7a534d9b67bd67249c9d5",
+      "rows": 35421
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/1000PEPEUSDT_5m.json.gz",
+      "sha256": "10f30ee9cd1247cfc340afbe58d5fe859d8cbc3c33c0ba2d8a318cb13c2fd365",
+      "rows": 37031
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/1000PEPEUSDT_5m.json.gz",
+      "sha256": "643cceb9f698d5d7d0c42ad3c5893268f2e08221d9eb2093a25e61b22f35d671",
+      "rows": 37852
+    }
+  ],
+  "ADAUSDT": [
+    {
+      "path": "research/atr_geometry_2026-12-07/candles/ADAUSDT_5m.json.gz",
+      "sha256": "7535eb0ccdd58f32b3b29e188d92d9866d64573d00a48e35d0ae97e0b2b456cd",
+      "rows": 36456
+    },
+    {
+      "path": "research/audit7d_2026-12-03/candles/ADAUSDT_5m.json.gz",
+      "sha256": "d0e8f1441333c199f4393bb7d54ba00982a1d4c932b8f966f85d23aa6000e9a1",
+      "rows": 35421
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/ADAUSDT_5m.json.gz",
+      "sha256": "2c2b2f25ad096e4f333bd58a3316168d153c3a05f8cf955c7a77496920a305e0",
+      "rows": 37031
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/ADAUSDT_5m.json.gz",
+      "sha256": "55ff34c0e5cf218ceeb37d974089fb0793d3f997a4d0ace9a1372dff0146f300",
+      "rows": 37852
+    }
+  ],
+  "APTUSDT": [
+    {
+      "path": "research/atr_geometry_2026-12-07/candles/APTUSDT_5m.json.gz",
+      "sha256": "6a55caa96c44b27877e91dffb5182f2fd39b6113c8aef439ce1c07f3fc5f2f68",
+      "rows": 36456
+    },
+    {
+      "path": "research/audit7d_2026-12-03/candles/APTUSDT_5m.json.gz",
+      "sha256": "88f5378529a4c8720fac2fb29dd88cf3d133d6745a57b9ae2f0b26c7cb2da3c6",
+      "rows": 35421
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/APTUSDT_5m.json.gz",
+      "sha256": "d6400ab65266476756a8fcb446b31d30f73b6d0c3ffa2bbbe6bc1d0a90829c14",
+      "rows": 37031
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/APTUSDT_5m.json.gz",
+      "sha256": "38a443306877a18486db5c663dac0bd3769534442007af2a6b82c39260ce0efa",
+      "rows": 37852
+    }
+  ],
+  "ARBUSDT": [
+    {
+      "path": "research/atr_geometry_2026-12-07/candles/ARBUSDT_5m.json.gz",
+      "sha256": "0e7626102bc749665541779bb6da40fb1ffccec3eaebd815da7ee0d6538a6d1d",
+      "rows": 36456
+    },
+    {
+      "path": "research/audit7d_2026-12-03/candles/ARBUSDT_5m.json.gz",
+      "sha256": "47e6007001f5086fc5f0c0da49927eedc8f8b64a1b5ba0fa8e0f9b57142299aa",
+      "rows": 35421
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/ARBUSDT_5m.json.gz",
+      "sha256": "c3a18817b43e1dcdf094d17573c776cb30348ad5be6def0c68bd7a7886855ad4",
+      "rows": 37031
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/ARBUSDT_5m.json.gz",
+      "sha256": "d5f3a7042e95ce2c882c279951eb28dac91e418c22b2af085e1675ac5d881643",
+      "rows": 37852
+    }
+  ],
+  "AVAXUSDT": [
+    {
+      "path": "research/atr_geometry_2026-12-07/candles/AVAXUSDT_5m.json.gz",
+      "sha256": "6b86a44617f849017d82815cd9ccafbd444de30576f31e88cc233821b299b5ab",
+      "rows": 36456
+    },
+    {
+      "path": "research/audit7d_2026-12-03/candles/AVAXUSDT_5m.json.gz",
+      "sha256": "48ff06725aee166154a19ca915195493a8cc0819dbc6249133e47f5ae1d47a97",
+      "rows": 35421
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/AVAXUSDT_5m.json.gz",
+      "sha256": "82b07886b62931aba8c9cecc1705e76f09e850baf83fad1805bf411a09bf0fde",
+      "rows": 37031
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/AVAXUSDT_5m.json.gz",
+      "sha256": "d61c72883264c535d704c5900a8e40a89acd358953178049c386df4922a68a73",
+      "rows": 37852
+    }
+  ],
+  "BTCUSDT": [
+    {
+      "path": "research/atr_geometry_2026-12-07/candles/BTCUSDT_5m.json.gz",
+      "sha256": "39217eb123b0d9519f3a04ac8c9417a876229e3d2f78440cafff8fa4a695d006",
+      "rows": 36456
+    },
+    {
+      "path": "research/audit7d_2026-12-03/candles/BTCUSDT_5m.json.gz",
+      "sha256": "fd17e54b83d6350aa44ba7abb4d75db0dd0c4727d4e806565942c749f4d273a7",
+      "rows": 35421
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/BTCUSDT_5m.json.gz",
+      "sha256": "d5653fa35fe9185957be0356eb8a399d237a84e795fa98b9460ece8534908cbe",
+      "rows": 37031
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/BTCUSDT_5m.json.gz",
+      "sha256": "5408624099b4c06f97980377418137890bca5467f5821aef5d1e568da0c349eb",
+      "rows": 37852
+    }
+  ],
+  "DOGEUSDT": [
+    {
+      "path": "research/atr_geometry_2026-12-07/candles/DOGEUSDT_5m.json.gz",
+      "sha256": "df449d3b39c85fa97ea0b4b1ed8c63ae0afc939a8550c98b3af69b7a32e3c81f",
+      "rows": 36456
+    },
+    {
+      "path": "research/audit7d_2026-12-03/candles/DOGEUSDT_5m.json.gz",
+      "sha256": "297484d7ab87ae9d7ded04387e48923b1e7c945580f692b44b14343af3eacd97",
+      "rows": 35421
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/DOGEUSDT_5m.json.gz",
+      "sha256": "cd1d5ebdfecad53367f262f8a274c239ac1279087c6af6cbf5f858defc9707fe",
+      "rows": 37031
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/DOGEUSDT_5m.json.gz",
+      "sha256": "86e9a2cdae7738ad45655db965559c392c2f8acd3ee32b279a07765952c04a0d",
+      "rows": 37852
+    }
+  ],
+  "DOTUSDT": [
+    {
+      "path": "research/atr_geometry_2026-12-07/candles/DOTUSDT_5m.json.gz",
+      "sha256": "33c92ded5af2a70ca00ec702827484aa1c603a7edfd36c9cccb4f71bb09fb5aa",
+      "rows": 36456
+    },
+    {
+      "path": "research/audit7d_2026-12-03/candles/DOTUSDT_5m.json.gz",
+      "sha256": "8c27b95f78dad7f7daa68b916197d4feb5e44ed867ce3c133e5f81e521b6a5e0",
+      "rows": 35421
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/DOTUSDT_5m.json.gz",
+      "sha256": "ba7d608db9883cf28c3042dee6f036f6703c01b16ba3c3d9a6a961724d25e540",
+      "rows": 37031
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/DOTUSDT_5m.json.gz",
+      "sha256": "37753e486f9fd9b9ff3aee4254391cb461bba7a8471819e395c9ea15825cb973",
+      "rows": 37852
+    }
+  ],
+  "LINKUSDT": [
+    {
+      "path": "research/atr_geometry_2026-12-07/candles/LINKUSDT_5m.json.gz",
+      "sha256": "a496994b0cdbf485a029023107671a45055193c318aa47173d2f8d4c6166a7e9",
+      "rows": 36456
+    },
+    {
+      "path": "research/audit7d_2026-12-03/candles/LINKUSDT_5m.json.gz",
+      "sha256": "ba099d2a3a266271cdebba08bf04c3669c3e02f1be6d12397e5546f72ec39fc1",
+      "rows": 35421
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/LINKUSDT_5m.json.gz",
+      "sha256": "0a47bc93d4d01c424a1edfcdc7944abb21f86f15e8216246c766f48e2fe88576",
+      "rows": 37031
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/LINKUSDT_5m.json.gz",
+      "sha256": "433f054dd1831100d024bb6d7b103ad6502f40c3f76cee172e1736e2199ea506",
+      "rows": 37852
+    }
+  ],
+  "LTCUSDT": [
+    {
+      "path": "research/atr_geometry_2026-12-07/candles/LTCUSDT_5m.json.gz",
+      "sha256": "7c13d1ca991ab75c0f4eff26d99788a3ef3ac4d62cc20ea0aba047c908ea7731",
+      "rows": 36456
+    },
+    {
+      "path": "research/audit7d_2026-12-03/candles/LTCUSDT_5m.json.gz",
+      "sha256": "0241b20e7c0b6db2e6ee26f23a666f09f90188c7e97ccab33de08c8a023767ef",
+      "rows": 35421
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/LTCUSDT_5m.json.gz",
+      "sha256": "1f5fadf857c42417d576df65faa2e1c2f0f366de13a535cb20c1474a18155a88",
+      "rows": 37031
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/LTCUSDT_5m.json.gz",
+      "sha256": "84597032204e0f10fa8a35ed09a2f555eb505a8a7ffa250f5d0136034d2e1efb",
+      "rows": 37852
+    }
+  ],
+  "NEARUSDT": [
+    {
+      "path": "research/atr_geometry_2026-12-07/candles/NEARUSDT_5m.json.gz",
+      "sha256": "68d15dd3b4d7ac7e250bba3b60e1ed1e602ba4c91ebfee084cad4103df45f695",
+      "rows": 36456
+    },
+    {
+      "path": "research/audit7d_2026-12-03/candles/NEARUSDT_5m.json.gz",
+      "sha256": "d2c0c8ea03891d8fedaef12f30020a6385a551fa394f6e0066152c73f96640b4",
+      "rows": 35421
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/NEARUSDT_5m.json.gz",
+      "sha256": "e9310f402dfc5b19765e86657bd0b1883841e25e6c22d8445044afc00a8b18ce",
+      "rows": 37031
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/NEARUSDT_5m.json.gz",
+      "sha256": "49da4dc62208da881de5fcf93e6726d1cb8ea6e98fa320c7cb18db91da571918",
+      "rows": 37852
+    }
+  ],
+  "OPUSDT": [
+    {
+      "path": "research/atr_geometry_2026-12-07/candles/OPUSDT_5m.json.gz",
+      "sha256": "41dea0693ce614c0de16629542d2e253389a4bfffb318a6fc6d1943812700ac9",
+      "rows": 36456
+    },
+    {
+      "path": "research/audit7d_2026-12-03/candles/OPUSDT_5m.json.gz",
+      "sha256": "2821cdfe971561d7d4bf346c2af628bf2639dcccdd0c8fa5839e4370a4d62101",
+      "rows": 35421
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/OPUSDT_5m.json.gz",
+      "sha256": "d6ae56a2b1d8bea3fbf7bdc7f2b1e65e3adb0358774f8a7b6ec3a3c1289adbb8",
+      "rows": 37031
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/OPUSDT_5m.json.gz",
+      "sha256": "4e18518c24242416473c515ebf7d7a22ec4a41dbf5bda03eb7f5f9a9c9dfdf3b",
+      "rows": 37852
+    }
+  ],
+  "SOLUSDT": [
+    {
+      "path": "research/atr_geometry_2026-12-07/candles/SOLUSDT_5m.json.gz",
+      "sha256": "8318392e01ec264f9d5f62890be0a92d37662710af610c65733d8c007f3496d2",
+      "rows": 36456
+    },
+    {
+      "path": "research/audit7d_2026-12-03/candles/SOLUSDT_5m.json.gz",
+      "sha256": "7abfcce0ee5262286fb1fd8974ef959f7e0128ef9c2a926e66b0ed2ecc5bf30d",
+      "rows": 35421
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/SOLUSDT_5m.json.gz",
+      "sha256": "2451c513b72686fa765c0a0371127ce3855c9036c78c23ee86014d4181ef7ea1",
+      "rows": 37031
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/SOLUSDT_5m.json.gz",
+      "sha256": "18519928411ab0b04ca4b2c0c2a78e1c1513279b1319b17412816647101f6e35",
+      "rows": 37852
+    }
+  ],
+  "SUIUSDT": [
+    {
+      "path": "research/atr_geometry_2026-12-07/candles/SUIUSDT_5m.json.gz",
+      "sha256": "d7931ec827e0252b26af81b0830a234efb1b42989556e8f1c964e9fca806adcc",
+      "rows": 36456
+    },
+    {
+      "path": "research/audit7d_2026-12-03/candles/SUIUSDT_5m.json.gz",
+      "sha256": "a59ff4055b2d4ff9768fe89bd77aa8bfc020fe6e3033178a1e0618404af49edf",
+      "rows": 35421
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/SUIUSDT_5m.json.gz",
+      "sha256": "48253799c44c6bdc3a106c22b59868c18b70bc619ed2492ffe959b1825072f0c",
+      "rows": 37031
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/SUIUSDT_5m.json.gz",
+      "sha256": "b286f41524f395e2d3a2ab657e72bd99f5b98a9aadbfa608a551a58e05e7b35d",
+      "rows": 37852
+    }
+  ],
+  "XRPUSDT": [
+    {
+      "path": "research/atr_geometry_2026-12-07/candles/XRPUSDT_5m.json.gz",
+      "sha256": "a6c99302dc52000042e430ce6d3df7ca7f841d9ce131383b78a38d69985ad65c",
+      "rows": 36456
+    },
+    {
+      "path": "research/audit7d_2026-12-03/candles/XRPUSDT_5m.json.gz",
+      "sha256": "f799765bd67c1b10b8fdf538086aa496f75ec7cf517e9e74315dfad1691e081f",
+      "rows": 35421
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/XRPUSDT_5m.json.gz",
+      "sha256": "0e0235c14155b8bc71d61ae3752f817bbbef6803b0c197a8f65bf237e0b4b966",
+      "rows": 37031
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/XRPUSDT_5m.json.gz",
+      "sha256": "d1941f13761028d61f0840e95af0f6f15319eeb1e92210f48277308ab42ea572",
+      "rows": 37852
+    }
+  ]
+}

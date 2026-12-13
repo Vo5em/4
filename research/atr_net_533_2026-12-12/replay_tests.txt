@@ -1,0 +1,22 @@
+test_OHLC_both_orders_conservative (__main__.ReplayTests.test_OHLC_both_orders_conservative) ... ok
+test_OHLC_open_precedes_extrema (__main__.ReplayTests.test_OHLC_open_precedes_extrema) ... ok
+test_chronological_embargo_is_independent_of_holdout_results (__main__.ReplayTests.test_chronological_embargo_is_independent_of_holdout_results) ... ok
+test_completed_search_maximizes_sum_net_on_same_complete_sample (__main__.ReplayTests.test_completed_search_maximizes_sum_net_on_same_complete_sample) ... ok
+test_current_configuration_was_not_replaced_by_candidates (__main__.ReplayTests.test_current_configuration_was_not_replaced_by_candidates) ... ok
+test_equal_timestamp_keeps_uncertainty (__main__.ReplayTests.test_equal_timestamp_keeps_uncertainty) ... ok
+test_exact_fee_model (__main__.ReplayTests.test_exact_fee_model) ... ok
+test_fixed_cohort_and_no_ATR_exclusion (__main__.ReplayTests.test_fixed_cohort_and_no_ATR_exclusion) ... ok
+test_no_dropped_rows_and_no_unknown_as_zero_in_selected_full_fit (__main__.ReplayTests.test_no_dropped_rows_and_no_unknown_as_zero_in_selected_full_fit) ... ok
+test_no_forced_horizon_exit_or_future_price (__main__.ReplayTests.test_no_forced_horizon_exit_or_future_price) ... ok
+test_original_raw_public_prints_agree (__main__.ReplayTests.test_original_raw_public_prints_agree) ... ok
+test_partial_first_candle_is_not_fully_post_entry (__main__.ReplayTests.test_partial_first_candle_is_not_fully_post_entry) ... ok
+test_partial_optional_hit_then_later_definite_opposite (__main__.ReplayTests.test_partial_optional_hit_then_later_definite_opposite) ... ok
+test_print_TP_SL_order (__main__.ReplayTests.test_print_TP_SL_order) ... ok
+test_reconstructed_ATR_has_no_future_candle (__main__.ReplayTests.test_reconstructed_ATR_has_no_future_candle) ... ok
+test_tick_rounding_independent_axes (__main__.ReplayTests.test_tick_rounding_independent_axes) ... ok
+test_unknown_is_not_zero_return (__main__.ReplayTests.test_unknown_is_not_zero_return) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.086s
+
+OK

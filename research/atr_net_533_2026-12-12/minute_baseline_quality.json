@@ -1,0 +1,40 @@
+{
+  "metrics": {
+    "n": 533,
+    "known": 533,
+    "unknown": 0,
+    "ambiguous": 43,
+    "print_resolved": 0,
+    "lower": {
+      "net": -459.557670563363,
+      "wins": 126,
+      "losses": 407,
+      "flat": 0,
+      "WR": 0.23639774859287055,
+      "mean_net": -0.8622095132520882,
+      "PF": 0.7939052422565439,
+      "drawdown_entry_order": 731.8053078617095,
+      "drawdown_exit_order_case": 734.4550970960095,
+      "TP": 126,
+      "SL": 407,
+      "first_print_known_net": 0,
+      "first_print_known_n": 0
+    },
+    "upper": {
+      "net": -193.90454647172467,
+      "wins": 169,
+      "losses": 364,
+      "flat": 0,
+      "WR": 0.3170731707317073,
+      "mean_net": -0.3637983986336298,
+      "PF": 0.911005436596051,
+      "drawdown_entry_order": 571.3203344558708,
+      "drawdown_exit_order_case": 573.9701236901707,
+      "TP": 169,
+      "SL": 364,
+      "first_print_known_net": 0,
+      "first_print_known_n": 0
+    }
+  },
+  "unknown_ids": []
+}

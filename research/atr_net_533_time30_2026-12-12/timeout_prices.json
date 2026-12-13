@@ -1,0 +1,4266 @@
+{
+  "49738": {
+    "price": 61694.7,
+    "us": 1795746845897500,
+    "delay_seconds": 0.315441,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-27.csv.gz",
+    "deadline_us": 1795746845582059
+  },
+  "50263": {
+    "price": 61768.2,
+    "us": 1795768954315900,
+    "delay_seconds": 0.077436,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-27.csv.gz",
+    "deadline_us": 1795768954238464
+  },
+  "50504": {
+    "price": 59286.2,
+    "us": 1795791482950600,
+    "delay_seconds": 0.219845,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-27.csv.gz",
+    "deadline_us": 1795791482730755
+  },
+  "50956": {
+    "price": 59962.1,
+    "us": 1795795444944200,
+    "delay_seconds": 0.018158,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-27.csv.gz",
+    "deadline_us": 1795795444926042
+  },
+  "50993": {
+    "price": 59994.3,
+    "us": 1795795821731300,
+    "delay_seconds": 0.158424,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-27.csv.gz",
+    "deadline_us": 1795795821572876
+  },
+  "51085": {
+    "price": 59896.9,
+    "us": 1795799346338700,
+    "delay_seconds": 0.267806,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-27.csv.gz",
+    "deadline_us": 1795799346070894
+  },
+  "51771": {
+    "price": 59787.0,
+    "us": 1795802284992300,
+    "delay_seconds": 0.527379,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-27.csv.gz",
+    "deadline_us": 1795802284464921
+  },
+  "52564": {
+    "price": 59707.5,
+    "us": 1795851598956500,
+    "delay_seconds": 0.010157,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-28.csv.gz",
+    "deadline_us": 1795851598946343
+  },
+  "49810": {
+    "price": 0.3932,
+    "us": 1795747251493000,
+    "delay_seconds": 0.61821,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-11-27.csv.gz",
+    "deadline_us": 1795747250874790
+  },
+  "49805": {
+    "price": 0.11695,
+    "us": 1795747261838800,
+    "delay_seconds": 0.136008,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-11-27.csv.gz",
+    "deadline_us": 1795747261702792
+  },
+  "49812": {
+    "price": 0.003581,
+    "us": 1795748353388100,
+    "delay_seconds": 0.509446,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-11-27.csv.gz",
+    "deadline_us": 1795748352878654
+  },
+  "50955": {
+    "price": 0.003519,
+    "us": 1795793945544000,
+    "delay_seconds": 0.403554,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-11-27.csv.gz",
+    "deadline_us": 1795793945140446
+  },
+  "52156": {
+    "price": 0.003462,
+    "us": 1795846635752800,
+    "delay_seconds": 0.488633,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-11-28.csv.gz",
+    "deadline_us": 1795846635264167
+  },
+  "50067": {
+    "price": 0.6852,
+    "us": 1795766495925500,
+    "delay_seconds": 4.992817,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-11-27.csv.gz",
+    "deadline_us": 1795766490932683
+  },
+  "50503": {
+    "price": 0.6576,
+    "us": 1795791483112100,
+    "delay_seconds": 0.035044,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-11-27.csv.gz",
+    "deadline_us": 1795791483077056
+  },
+  "49406": {
+    "price": 60377.0,
+    "us": 1795710888619200,
+    "delay_seconds": 0.052777,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-26.csv.gz",
+    "deadline_us": 1795710888566423
+  },
+  "52003": {
+    "price": 0.6502,
+    "us": 1795844761114900,
+    "delay_seconds": 0.137245,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-11-28.csv.gz",
+    "deadline_us": 1795844760977655
+  },
+  "50502": {
+    "price": 9.182,
+    "us": 1795791463466400,
+    "delay_seconds": 0.224108,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-11-27.csv.gz",
+    "deadline_us": 1795791463242292
+  },
+  "51853": {
+    "price": 9.305,
+    "us": 1795819571558900,
+    "delay_seconds": 0.376551,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-11-27.csv.gz",
+    "deadline_us": 1795819571182349
+  },
+  "51977": {
+    "price": 9.227,
+    "us": 1795837478003600,
+    "delay_seconds": 0.55121,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-11-28.csv.gz",
+    "deadline_us": 1795837477452390
+  },
+  "52582": {
+    "price": 9.161,
+    "us": 1795851619471500,
+    "delay_seconds": 26.194048,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-11-28.csv.gz",
+    "deadline_us": 1795851593277452
+  },
+  "50482": {
+    "price": 0.1468,
+    "us": 1795791484246300,
+    "delay_seconds": 1.591751,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ADAUSDT2026-11-27.csv.gz",
+    "deadline_us": 1795791482654549
+  },
+  "52572": {
+    "price": 0.1464,
+    "us": 1795851619497600,
+    "delay_seconds": 41.45081,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ADAUSDT2026-11-28.csv.gz",
+    "deadline_us": 1795851578046790
+  },
+  "52908": {
+    "price": 9.289,
+    "us": 1795932010133600,
+    "delay_seconds": 0.135934,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795932009997666
+  },
+  "52974": {
+    "price": 9.045,
+    "us": 1795947550037000,
+    "delay_seconds": 0.078526,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795947549958474
+  },
+  "52982": {
+    "price": 9.056,
+    "us": 1795949768747100,
+    "delay_seconds": 0.43607,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795949768311030
+  },
+  "53003": {
+    "price": 9.141,
+    "us": 1795952178743700,
+    "delay_seconds": 2.056752,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795952176686948
+  },
+  "54861": {
+    "price": 9.282,
+    "us": 1795978102579500,
+    "delay_seconds": 3.103782,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795978099475718
+  },
+  "54879": {
+    "price": 9.3,
+    "us": 1795978872271100,
+    "delay_seconds": 0.342655,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795978871928445
+  },
+  "55965": {
+    "price": 9.025,
+    "us": 1795994480143500,
+    "delay_seconds": 1.875433,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795994478268067
+  },
+  "52927": {
+    "price": 0.003353,
+    "us": 1795933812701300,
+    "delay_seconds": 4.349477,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795933808351823
+  },
+  "54864": {
+    "price": 0.003524,
+    "us": 1795978072758100,
+    "delay_seconds": 4.590893,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795978068167207
+  },
+  "52155": {
+    "price": 0.06905,
+    "us": 1795846946818800,
+    "delay_seconds": 23.052099,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-11-28.csv.gz",
+    "deadline_us": 1795846923766701
+  },
+  "52878": {
+    "price": 0.06744,
+    "us": 1795904724532300,
+    "delay_seconds": 0.216145,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-11-28.csv.gz",
+    "deadline_us": 1795904724316155
+  },
+  "52879": {
+    "price": 0.06821,
+    "us": 1795906055204200,
+    "delay_seconds": 9.111775,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-11-28.csv.gz",
+    "deadline_us": 1795906046092425
+  },
+  "52896": {
+    "price": 0.06887,
+    "us": 1795909582528600,
+    "delay_seconds": 1.549388,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-11-28.csv.gz",
+    "deadline_us": 1795909580979212
+  },
+  "52898": {
+    "price": 0.06637,
+    "us": 1795913417271600,
+    "delay_seconds": 1.7311,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795913415540500
+  },
+  "52909": {
+    "price": 0.06875,
+    "us": 1795931796406300,
+    "delay_seconds": 1.957975,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795931794448325
+  },
+  "52910": {
+    "price": 0.0681,
+    "us": 1795932736491800,
+    "delay_seconds": 13.038986,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795932723452814
+  },
+  "52955": {
+    "price": 0.06727,
+    "us": 1795942440653200,
+    "delay_seconds": 6.368858,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795942434284342
+  },
+  "56312": {
+    "price": 0.06971,
+    "us": 1795995641143200,
+    "delay_seconds": 8.107524,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795995633035676
+  },
+  "52984": {
+    "price": 0.1412,
+    "us": 1795951963998500,
+    "delay_seconds": 4.63714,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ADAUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795951959361360
+  },
+  "53389": {
+    "price": 0.1423,
+    "us": 1795954269539600,
+    "delay_seconds": 4.853885,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ADAUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795954264685715
+  },
+  "54859": {
+    "price": 0.1465,
+    "us": 1795978280962900,
+    "delay_seconds": 0.115779,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ADAUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795978280847121
+  },
+  "59063": {
+    "price": 0.0684,
+    "us": 1796054720079600,
+    "delay_seconds": 0.856452,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796054719223148
+  },
+  "56691": {
+    "price": 9.113,
+    "us": 1796003287361500,
+    "delay_seconds": 1.419878,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796003285941622
+  },
+  "56772": {
+    "price": 9.074,
+    "us": 1796004712595000,
+    "delay_seconds": 0.144873,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796004712450127
+  },
+  "57425": {
+    "price": 9.122,
+    "us": 1796021519237700,
+    "delay_seconds": 8.254538,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796021510983162
+  },
+  "58249": {
+    "price": 9.086,
+    "us": 1796045194825700,
+    "delay_seconds": 0.127856,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796045194697844
+  },
+  "59062": {
+    "price": 8.99,
+    "us": 1796054801359900,
+    "delay_seconds": 3.879601,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796054797480299
+  },
+  "56603": {
+    "price": 0.003528,
+    "us": 1796001790576500,
+    "delay_seconds": 0.010178,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796001790566322
+  },
+  "56629": {
+    "price": 0.003528,
+    "us": 1796003390432600,
+    "delay_seconds": 2.480987,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796003387951613
+  },
+  "52961": {
+    "price": 0.11006,
+    "us": 1795942609921500,
+    "delay_seconds": 6.478633,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795942603442867
+  },
+  "57277": {
+    "price": 0.11031,
+    "us": 1796015463057500,
+    "delay_seconds": 2.113583,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796015460943917
+  },
+  "58684": {
+    "price": 0.10736,
+    "us": 1796051016511700,
+    "delay_seconds": 0.663149,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796051015848551
+  },
+  "54538": {
+    "price": 0.3813,
+    "us": 1795967972052300,
+    "delay_seconds": 3.755226,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795967968297074
+  },
+  "54862": {
+    "price": 0.3839,
+    "us": 1795978110858500,
+    "delay_seconds": 14.309364,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795978096549136
+  },
+  "54863": {
+    "price": 0.9494,
+    "us": 1795978156612500,
+    "delay_seconds": 4.110665,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795978152501835
+  },
+  "56313": {
+    "price": 0.9341,
+    "us": 1795995498237000,
+    "delay_seconds": 0.697401,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795995497539599
+  },
+  "57842": {
+    "price": 0.9434,
+    "us": 1796026445394700,
+    "delay_seconds": 0.771944,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796026444622756
+  },
+  "58251": {
+    "price": 0.9409,
+    "us": 1796045162935400,
+    "delay_seconds": 0.453498,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796045162481902
+  },
+  "54869": {
+    "price": 44.31,
+    "us": 1795978203902100,
+    "delay_seconds": 9.667484,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LTCUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795978194234616
+  },
+  "54880": {
+    "price": 6.518,
+    "us": 1795979171023200,
+    "delay_seconds": 4.033908,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/AVAXUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795979166989292
+  },
+  "56352": {
+    "price": 6.364,
+    "us": 1795995955508200,
+    "delay_seconds": 1.178618,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/AVAXUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795995954329582
+  },
+  "56672": {
+    "price": 6.38,
+    "us": 1796003506612800,
+    "delay_seconds": 0.732308,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/AVAXUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796003505880492
+  },
+  "56799": {
+    "price": 6.355,
+    "us": 1796004718309400,
+    "delay_seconds": 4.090554,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/AVAXUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796004714218846
+  },
+  "59085": {
+    "price": 6.334,
+    "us": 1796054773807300,
+    "delay_seconds": 1.207784,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/AVAXUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796054772599516
+  },
+  "54505": {
+    "price": 59882.7,
+    "us": 1795965509049500,
+    "delay_seconds": 2.119528,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795965506929972
+  },
+  "55860": {
+    "price": 59478.5,
+    "us": 1795989851563300,
+    "delay_seconds": 0.540783,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795989851022517
+  },
+  "56319": {
+    "price": 59808.4,
+    "us": 1795995498595200,
+    "delay_seconds": 0.13637,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795995498458830
+  },
+  "56348": {
+    "price": 71.27,
+    "us": 1795995948870900,
+    "delay_seconds": 0.068351,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-11-29.csv.gz",
+    "deadline_us": 1795995948802549
+  },
+  "58682": {
+    "price": 70.69,
+    "us": 1796051091931600,
+    "delay_seconds": 0.342178,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796051091589422
+  },
+  "61646": {
+    "price": 0.00379,
+    "us": 1796103937105800,
+    "delay_seconds": 1.46665,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796103935639150
+  },
+  "62709": {
+    "price": 0.003541,
+    "us": 1796140277703300,
+    "delay_seconds": 6.239344,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796140271463956
+  },
+  "61300": {
+    "price": 9.334,
+    "us": 1796093009922900,
+    "delay_seconds": 0.509865,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796093009413035
+  },
+  "61641": {
+    "price": 9.371,
+    "us": 1796101049755300,
+    "delay_seconds": 10.791106,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796101038964194
+  },
+  "61675": {
+    "price": 9.371,
+    "us": 1796117949678100,
+    "delay_seconds": 3.97274,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796117945705360
+  },
+  "62378": {
+    "price": 9.172,
+    "us": 1796137314779600,
+    "delay_seconds": 1.153229,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796137313626371
+  },
+  "61840": {
+    "price": 6.583,
+    "us": 1796133317453300,
+    "delay_seconds": 0.707337,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/AVAXUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796133316745963
+  },
+  "56689": {
+    "price": 59970.6,
+    "us": 1796003283535900,
+    "delay_seconds": 0.000523,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796003283535377
+  },
+  "56811": {
+    "price": 59800.0,
+    "us": 1796004660745100,
+    "delay_seconds": 2.477106,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796004658267994
+  },
+  "58200": {
+    "price": 59368.7,
+    "us": 1796042352078600,
+    "delay_seconds": 1.133381,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796042350945219
+  },
+  "58655": {
+    "price": 59242.5,
+    "us": 1796050163773600,
+    "delay_seconds": 0.678411,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796050163095189
+  },
+  "58704": {
+    "price": 58925.5,
+    "us": 1796051909903400,
+    "delay_seconds": 0.508057,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796051909395343
+  },
+  "58715": {
+    "price": 58956.6,
+    "us": 1796052209402100,
+    "delay_seconds": 0.908545,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796052208493555
+  },
+  "58723": {
+    "price": 58884.0,
+    "us": 1796052259371700,
+    "delay_seconds": 0.018341,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796052259353359
+  },
+  "58827": {
+    "price": 58867.0,
+    "us": 1796053589171100,
+    "delay_seconds": 0.016103,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796053589154997
+  },
+  "59083": {
+    "price": 58921.5,
+    "us": 1796054674481100,
+    "delay_seconds": 0.293439,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796054674187661
+  },
+  "59401": {
+    "price": 58829.2,
+    "us": 1796061169684500,
+    "delay_seconds": 0.274524,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796061169409976
+  },
+  "61250": {
+    "price": 59611.0,
+    "us": 1796082806383600,
+    "delay_seconds": 0.119026,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796082806264574
+  },
+  "56798": {
+    "price": 0.6521,
+    "us": 1796004739974800,
+    "delay_seconds": 0.704896,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SUIUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796004739269904
+  },
+  "59073": {
+    "price": 0.6429,
+    "us": 1796054769003000,
+    "delay_seconds": 8.802701,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SUIUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796054760200299
+  },
+  "61838": {
+    "price": 0.677,
+    "us": 1796133369628100,
+    "delay_seconds": 0.952935,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SUIUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796133368675165
+  },
+  "61658": {
+    "price": 0.11651,
+    "us": 1796115682961600,
+    "delay_seconds": 7.636465,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796115675325135
+  },
+  "61672": {
+    "price": 0.11736,
+    "us": 1796118037139400,
+    "delay_seconds": 7.997214,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796118029142186
+  },
+  "62677": {
+    "price": 0.11666,
+    "us": 1796137858298500,
+    "delay_seconds": 1.081934,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796137857216566
+  },
+  "63113": {
+    "price": 0.11752,
+    "us": 1796149504325900,
+    "delay_seconds": 10.787747,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796149493538153
+  },
+  "58037": {
+    "price": 0.6424,
+    "us": 1796038267017900,
+    "delay_seconds": 5.890176,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796038261127724
+  },
+  "58245": {
+    "price": 0.6412,
+    "us": 1796045409842300,
+    "delay_seconds": 1.519028,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796045408323272
+  },
+  "61298": {
+    "price": 0.9517,
+    "us": 1796093008436800,
+    "delay_seconds": 0.102688,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796093008334112
+  },
+  "61842": {
+    "price": 0.9512,
+    "us": 1796133470191000,
+    "delay_seconds": 4.343284,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796133465847716
+  },
+  "61634": {
+    "price": 0.6729,
+    "us": 1796098826927500,
+    "delay_seconds": 0.889835,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796098826037665
+  },
+  "61679": {
+    "price": 0.6722,
+    "us": 1796119724532900,
+    "delay_seconds": 5.793544,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796119718739356
+  },
+  "62564": {
+    "price": 0.07269,
+    "us": 1796137844048700,
+    "delay_seconds": 1.111083,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796137842937617
+  },
+  "59072": {
+    "price": 0.05746,
+    "us": 1796054772406300,
+    "delay_seconds": 2.676273,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/DOGEUSDT2026-11-30.csv.gz",
+    "deadline_us": 1796054769730027
+  },
+  "66116": {
+    "price": 8.915,
+    "us": 1796225312226200,
+    "delay_seconds": 0.589629,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-02.csv.gz",
+    "deadline_us": 1796225311636571
+  },
+  "65214": {
+    "price": 0.67,
+    "us": 1796200678620000,
+    "delay_seconds": 15.727551,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-12-02.csv.gz",
+    "deadline_us": 1796200662892449
+  },
+  "67198": {
+    "price": 0.6688,
+    "us": 1796249825259100,
+    "delay_seconds": 0.446828,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-12-02.csv.gz",
+    "deadline_us": 1796249824812272
+  },
+  "61535": {
+    "price": 60318.6,
+    "us": 1796094534053700,
+    "delay_seconds": 0.831458,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796094533222242
+  },
+  "62115": {
+    "price": 60458.7,
+    "us": 1796135527126400,
+    "delay_seconds": 0.069154,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796135527057246
+  },
+  "62331": {
+    "price": 60828.1,
+    "us": 1796137308759200,
+    "delay_seconds": 0.195456,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796137308563744
+  },
+  "62681": {
+    "price": 60700.0,
+    "us": 1796137792748300,
+    "delay_seconds": 0.400127,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796137792348173
+  },
+  "62379": {
+    "price": 60673.3,
+    "us": 1796138015621500,
+    "delay_seconds": 0.085694,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796138015535806
+  },
+  "62869": {
+    "price": 60700.0,
+    "us": 1796142601538600,
+    "delay_seconds": 0.041171,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796142601497429
+  },
+  "65226": {
+    "price": 0.003468,
+    "us": 1796200443154900,
+    "delay_seconds": 14.157082,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-02.csv.gz",
+    "deadline_us": 1796200428997818
+  },
+  "66115": {
+    "price": 0.003443,
+    "us": 1796225386772200,
+    "delay_seconds": 1.597559,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-02.csv.gz",
+    "deadline_us": 1796225385174641
+  },
+  "65625": {
+    "price": 0.11799,
+    "us": 1796214387496300,
+    "delay_seconds": 5.534399,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-02.csv.gz",
+    "deadline_us": 1796214381961901
+  },
+  "67010": {
+    "price": 0.11811,
+    "us": 1796245359868300,
+    "delay_seconds": 10.567328,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-02.csv.gz",
+    "deadline_us": 1796245349300972
+  },
+  "61667": {
+    "price": 0.1514,
+    "us": 1796117975114500,
+    "delay_seconds": 11.958981,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ADAUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796117963155519
+  },
+  "66114": {
+    "price": 0.6665,
+    "us": 1796225377208900,
+    "delay_seconds": 0.444458,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SUIUSDT2026-12-02.csv.gz",
+    "deadline_us": 1796225376764442
+  },
+  "62003": {
+    "price": 0.3842,
+    "us": 1796135585448100,
+    "delay_seconds": 1.47221,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-01.csv.gz",
+    "deadline_us": 1796135583975890
+  },
+  "67196": {
+    "price": 0.3812,
+    "us": 1796249925035200,
+    "delay_seconds": 0.871973,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-02.csv.gz",
+    "deadline_us": 1796249924163227
+  },
+  "67197": {
+    "price": 0.07287,
+    "us": 1796249865969700,
+    "delay_seconds": 2.640802,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-02.csv.gz",
+    "deadline_us": 1796249863328898
+  },
+  "67249": {
+    "price": 0.07181,
+    "us": 1796255970267900,
+    "delay_seconds": 5.208307,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-02.csv.gz",
+    "deadline_us": 1796255965059593
+  },
+  "65222": {
+    "price": 0.05986,
+    "us": 1796200474442400,
+    "delay_seconds": 0.353342,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/DOGEUSDT2026-12-02.csv.gz",
+    "deadline_us": 1796200474089058
+  },
+  "64694": {
+    "price": 59656.7,
+    "us": 1796181336973600,
+    "delay_seconds": 0.286675,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-02.csv.gz",
+    "deadline_us": 1796181336686925
+  },
+  "65184": {
+    "price": 60286.0,
+    "us": 1796200668111900,
+    "delay_seconds": 1.47386,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-02.csv.gz",
+    "deadline_us": 1796200666638040
+  },
+  "65382": {
+    "price": 59817.5,
+    "us": 1796203618669800,
+    "delay_seconds": 0.038968,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-02.csv.gz",
+    "deadline_us": 1796203618630832
+  },
+  "66554": {
+    "price": 59387.6,
+    "us": 1796232340453500,
+    "delay_seconds": 0.829575,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-02.csv.gz",
+    "deadline_us": 1796232339623925
+  },
+  "68066": {
+    "price": 0.6094,
+    "us": 1796291985024200,
+    "delay_seconds": 0.044684,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796291984979516
+  },
+  "68173": {
+    "price": 0.6012,
+    "us": 1796305505380900,
+    "delay_seconds": 0.054135,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796305505326765
+  },
+  "68229": {
+    "price": 0.6205,
+    "us": 1796307577575700,
+    "delay_seconds": 0.369782,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796307577205918
+  },
+  "68996": {
+    "price": 0.6439,
+    "us": 1796341026668400,
+    "delay_seconds": 0.772686,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796341025895714
+  },
+  "65630": {
+    "price": 42.57,
+    "us": 1796216321363900,
+    "delay_seconds": 0.102479,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LTCUSDT2026-12-02.csv.gz",
+    "deadline_us": 1796216321261421
+  },
+  "67884": {
+    "price": 0.11498,
+    "us": 1796278894393100,
+    "delay_seconds": 0.098775,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796278894294325
+  },
+  "68042": {
+    "price": 0.11535,
+    "us": 1796284795060900,
+    "delay_seconds": 0.474466,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796284794586434
+  },
+  "68059": {
+    "price": 0.11602,
+    "us": 1796288192294600,
+    "delay_seconds": 1.47265,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796288190821950
+  },
+  "68076": {
+    "price": 0.11227,
+    "us": 1796291982785500,
+    "delay_seconds": 0.005753,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796291982779747
+  },
+  "68085": {
+    "price": 0.11254,
+    "us": 1796292737809200,
+    "delay_seconds": 0.110153,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796292737699047
+  },
+  "68144": {
+    "price": 0.11047,
+    "us": 1796300781306200,
+    "delay_seconds": 0.903833,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796300780402367
+  },
+  "68168": {
+    "price": 0.11129,
+    "us": 1796304453196400,
+    "delay_seconds": 1.829008,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796304451367392
+  },
+  "68172": {
+    "price": 0.11137,
+    "us": 1796304973014600,
+    "delay_seconds": 0.521076,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796304972493524
+  },
+  "68230": {
+    "price": 0.11776,
+    "us": 1796307763228700,
+    "delay_seconds": 0.424625,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796307762804075
+  },
+  "68261": {
+    "price": 0.11792,
+    "us": 1796310129652000,
+    "delay_seconds": 0.032597,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796310129619403
+  },
+  "68292": {
+    "price": 0.12253,
+    "us": 1796313819584900,
+    "delay_seconds": 0.467969,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796313819116931
+  },
+  "68290": {
+    "price": 0.12184,
+    "us": 1796314066182400,
+    "delay_seconds": 0.866502,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796314065315898
+  },
+  "68590": {
+    "price": 0.1151,
+    "us": 1796326144200800,
+    "delay_seconds": 2.742404,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796326141458396
+  },
+  "68754": {
+    "price": 0.11733,
+    "us": 1796330282882800,
+    "delay_seconds": 1.20755,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796330281675250
+  },
+  "68823": {
+    "price": 0.12086,
+    "us": 1796333681119600,
+    "delay_seconds": 0.45122,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796333680668380
+  },
+  "67829": {
+    "price": 8.802,
+    "us": 1796275190124200,
+    "delay_seconds": 0.894126,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796275189230074
+  },
+  "68169": {
+    "price": 8.372,
+    "us": 1796304376679700,
+    "delay_seconds": 0.21179,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796304376467910
+  },
+  "68769": {
+    "price": 0.6403,
+    "us": 1796332406296000,
+    "delay_seconds": 1.501756,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SUIUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796332404794244
+  },
+  "67864": {
+    "price": 0.07129,
+    "us": 1796277030646400,
+    "delay_seconds": 0.04256,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796277030603840
+  },
+  "68047": {
+    "price": 0.07171,
+    "us": 1796287309783900,
+    "delay_seconds": 4.690034,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796287305093866
+  },
+  "68174": {
+    "price": 0.07194,
+    "us": 1796306450391200,
+    "delay_seconds": 0.332158,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796306450059042
+  },
+  "68291": {
+    "price": 0.07471,
+    "us": 1796314063318700,
+    "delay_seconds": 0.72412,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796314062594580
+  },
+  "68319": {
+    "price": 0.07272,
+    "us": 1796317024661900,
+    "delay_seconds": 0.148981,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796317024512919
+  },
+  "68852": {
+    "price": 0.07385,
+    "us": 1796336315086600,
+    "delay_seconds": 3.521009,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796336311565591
+  },
+  "68929": {
+    "price": 0.07362,
+    "us": 1796339371060700,
+    "delay_seconds": 5.24001,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796339365820690
+  },
+  "68142": {
+    "price": 0.355,
+    "us": 1796300807451800,
+    "delay_seconds": 0.346454,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796300807105346
+  },
+  "68227": {
+    "price": 0.373,
+    "us": 1796307403325200,
+    "delay_seconds": 1.229686,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796307402095514
+  },
+  "68281": {
+    "price": 0.3845,
+    "us": 1796312094979700,
+    "delay_seconds": 0.287532,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796312094692168
+  },
+  "68316": {
+    "price": 0.3825,
+    "us": 1796315911327100,
+    "delay_seconds": 3.670663,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796315907656437
+  },
+  "68631": {
+    "price": 0.3717,
+    "us": 1796327669546200,
+    "delay_seconds": 0.334554,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796327669211646
+  },
+  "68821": {
+    "price": 0.3821,
+    "us": 1796333596900900,
+    "delay_seconds": 1.098547,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796333595802353
+  },
+  "69314": {
+    "price": 8.686,
+    "us": 1796346074478400,
+    "delay_seconds": 0.340602,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796346074137798
+  },
+  "69459": {
+    "price": 8.645,
+    "us": 1796349939241400,
+    "delay_seconds": 0.832062,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796349938409338
+  },
+  "69964": {
+    "price": 8.499,
+    "us": 1796365767036000,
+    "delay_seconds": 0.120786,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796365766915214
+  },
+  "69323": {
+    "price": 0.0735,
+    "us": 1796346158021900,
+    "delay_seconds": 2.567446,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796346155454454
+  },
+  "69945": {
+    "price": 0.0722,
+    "us": 1796366101389000,
+    "delay_seconds": 4.85686,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796366096532140
+  },
+  "70203": {
+    "price": 0.07196,
+    "us": 1796374889811900,
+    "delay_seconds": 0.650879,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796374889161021
+  },
+  "70827": {
+    "price": 0.07166,
+    "us": 1796394910346800,
+    "delay_seconds": 1.422974,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796394908923826
+  },
+  "70894": {
+    "price": 0.07018,
+    "us": 1796397112234600,
+    "delay_seconds": 1.128692,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796397111105908
+  },
+  "70919": {
+    "price": 0.07046,
+    "us": 1796398986856600,
+    "delay_seconds": 0.119039,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796398986737561
+  },
+  "70971": {
+    "price": 0.07033,
+    "us": 1796404039306100,
+    "delay_seconds": 0.877981,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796404038428119
+  },
+  "71040": {
+    "price": 0.06945,
+    "us": 1796411063096300,
+    "delay_seconds": 0.377105,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796411062719195
+  },
+  "71047": {
+    "price": 0.06987,
+    "us": 1796413683350700,
+    "delay_seconds": 1.68518,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796413681665520
+  },
+  "71088": {
+    "price": 0.0703,
+    "us": 1796420130006500,
+    "delay_seconds": 0.711162,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796420129295338
+  },
+  "71089": {
+    "price": 0.06985,
+    "us": 1796421105512400,
+    "delay_seconds": 1.138819,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796421104373581
+  },
+  "69260": {
+    "price": 0.12007,
+    "us": 1796342591157000,
+    "delay_seconds": 0.529792,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796342590627208
+  },
+  "69455": {
+    "price": 0.12034,
+    "us": 1796349942079200,
+    "delay_seconds": 0.711428,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796349941367772
+  },
+  "69615": {
+    "price": 0.11922,
+    "us": 1796352625503400,
+    "delay_seconds": 1.360846,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796352624142554
+  },
+  "69651": {
+    "price": 0.11886,
+    "us": 1796353864236300,
+    "delay_seconds": 0.324118,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796353863912182
+  },
+  "69947": {
+    "price": 0.11753,
+    "us": 1796365864664700,
+    "delay_seconds": 0.90013,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796365863764570
+  },
+  "70930": {
+    "price": 0.12024,
+    "us": 1796399510263700,
+    "delay_seconds": 0.013071,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796399510250629
+  },
+  "71033": {
+    "price": 0.1225,
+    "us": 1796409459461100,
+    "delay_seconds": 2.229762,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796409457231338
+  },
+  "68062": {
+    "price": 0.1374,
+    "us": 1796290724368700,
+    "delay_seconds": 0.259131,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ADAUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796290724109569
+  },
+  "68069": {
+    "price": 0.1362,
+    "us": 1796291983974700,
+    "delay_seconds": 0.789631,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ADAUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796291983185069
+  },
+  "68139": {
+    "price": 0.1355,
+    "us": 1796300743335000,
+    "delay_seconds": 1.030852,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ADAUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796300742304148
+  },
+  "71059": {
+    "price": 0.1337,
+    "us": 1796415538954400,
+    "delay_seconds": 0.59711,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ADAUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796415538357290
+  },
+  "70899": {
+    "price": 0.5878,
+    "us": 1796397109991200,
+    "delay_seconds": 1.148702,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796397108842498
+  },
+  "69255": {
+    "price": 0.3779,
+    "us": 1796342589057300,
+    "delay_seconds": 1.626647,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796342587430653
+  },
+  "69373": {
+    "price": 0.381,
+    "us": 1796348891574100,
+    "delay_seconds": 2.416457,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796348889157643
+  },
+  "69467": {
+    "price": 0.3805,
+    "us": 1796349917694900,
+    "delay_seconds": 1.219836,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796349916475064
+  },
+  "69605": {
+    "price": 0.3757,
+    "us": 1796352642992200,
+    "delay_seconds": 1.828016,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796352641164184
+  },
+  "69956": {
+    "price": 0.373,
+    "us": 1796366050486500,
+    "delay_seconds": 3.613137,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796366046873363
+  },
+  "70186": {
+    "price": 0.3659,
+    "us": 1796372819258000,
+    "delay_seconds": 1.11129,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796372818146710
+  },
+  "70204": {
+    "price": 0.3704,
+    "us": 1796374925475900,
+    "delay_seconds": 0.461063,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796374925014837
+  },
+  "70828": {
+    "price": 0.3743,
+    "us": 1796394694498500,
+    "delay_seconds": 3.002853,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796394691495647
+  },
+  "70939": {
+    "price": 0.3673,
+    "us": 1796399873381500,
+    "delay_seconds": 0.989018,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796399872392482
+  },
+  "70986": {
+    "price": 0.3683,
+    "us": 1796405387638200,
+    "delay_seconds": 0.104063,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796405387534137
+  },
+  "71034": {
+    "price": 0.3664,
+    "us": 1796409956654000,
+    "delay_seconds": 1.857716,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796409954796284
+  },
+  "71043": {
+    "price": 0.3678,
+    "us": 1796412797896000,
+    "delay_seconds": 0.530257,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796412797365743
+  },
+  "71081": {
+    "price": 0.3605,
+    "us": 1796416916818800,
+    "delay_seconds": 0.786625,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796416916032175
+  },
+  "68277": {
+    "price": 67.7,
+    "us": 1796312094679500,
+    "delay_seconds": 0.080859,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796312094598641
+  },
+  "68301": {
+    "price": 68.82,
+    "us": 1796313993801600,
+    "delay_seconds": 0.092529,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796313993709071
+  },
+  "70187": {
+    "price": 66.25,
+    "us": 1796372787549000,
+    "delay_seconds": 0.111736,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796372787437264
+  },
+  "69374": {
+    "price": 0.6599,
+    "us": 1796348498228200,
+    "delay_seconds": 4.851994,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SUIUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796348493376206
+  },
+  "69948": {
+    "price": 0.64,
+    "us": 1796366006167500,
+    "delay_seconds": 3.540732,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SUIUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796366002626768
+  },
+  "70802": {
+    "price": 0.6382,
+    "us": 1796393112727800,
+    "delay_seconds": 2.242917,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SUIUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796393110484883
+  },
+  "70901": {
+    "price": 0.6244,
+    "us": 1796397031574800,
+    "delay_seconds": 0.121143,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SUIUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796397031453657
+  },
+  "71397": {
+    "price": 0.3223,
+    "us": 1796464582184400,
+    "delay_seconds": 4.890368,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796464577294032
+  },
+  "71513": {
+    "price": 0.3038,
+    "us": 1796474809703800,
+    "delay_seconds": 0.754787,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796474808949013
+  },
+  "71531": {
+    "price": 0.3053,
+    "us": 1796488856896200,
+    "delay_seconds": 0.137763,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796488856758437
+  },
+  "71559": {
+    "price": 0.3134,
+    "us": 1796496646152700,
+    "delay_seconds": 0.159585,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796496645993115
+  },
+  "71662": {
+    "price": 0.3149,
+    "us": 1796503592266700,
+    "delay_seconds": 5.81076,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796503586455940
+  },
+  "71820": {
+    "price": 0.319,
+    "us": 1796513644437400,
+    "delay_seconds": 2.858178,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796513641579222
+  },
+  "71204": {
+    "price": 0.10165,
+    "us": 1796456165191400,
+    "delay_seconds": 0.934603,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796456164256797
+  },
+  "71221": {
+    "price": 0.10095,
+    "us": 1796457803597000,
+    "delay_seconds": 0.775812,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796457802821188
+  },
+  "71267": {
+    "price": 0.1005,
+    "us": 1796460682583100,
+    "delay_seconds": 0.780897,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796460681802203
+  },
+  "71396": {
+    "price": 0.10028,
+    "us": 1796464410084500,
+    "delay_seconds": 0.019252,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796464410065248
+  },
+  "71491": {
+    "price": 0.09902,
+    "us": 1796470997420300,
+    "delay_seconds": 0.565114,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796470996855186
+  },
+  "71507": {
+    "price": 0.09592,
+    "us": 1796474338372200,
+    "delay_seconds": 0.067463,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796474338304737
+  },
+  "71519": {
+    "price": 0.09523,
+    "us": 1796474809663000,
+    "delay_seconds": 0.403168,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796474809259832
+  },
+  "71563": {
+    "price": 0.09829,
+    "us": 1796497130181300,
+    "delay_seconds": 4.188635,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796497125992665
+  },
+  "71583": {
+    "price": 0.09775,
+    "us": 1796499227148400,
+    "delay_seconds": 0.829377,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796499226319023
+  },
+  "71633": {
+    "price": 0.09989,
+    "us": 1796502095292600,
+    "delay_seconds": 0.606414,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796502094686186
+  },
+  "71701": {
+    "price": 0.10208,
+    "us": 1796508334753400,
+    "delay_seconds": 0.307177,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796508334446223
+  },
+  "71714": {
+    "price": 0.10199,
+    "us": 1796508612951200,
+    "delay_seconds": 0.919731,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796508612031469
+  },
+  "71731": {
+    "price": 0.10147,
+    "us": 1796510263021500,
+    "delay_seconds": 1.45858,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796510261562920
+  },
+  "71764": {
+    "price": 0.10005,
+    "us": 1796512020729700,
+    "delay_seconds": 0.6157,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796512020114000
+  },
+  "67780": {
+    "price": 58661.1,
+    "us": 1796273809456500,
+    "delay_seconds": 0.493075,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796273808963425
+  },
+  "68021": {
+    "price": 56398.9,
+    "us": 1796283479532600,
+    "delay_seconds": 0.041487,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796283479491113
+  },
+  "68055": {
+    "price": 56032.2,
+    "us": 1796287833095600,
+    "delay_seconds": 0.552651,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796287832542949
+  },
+  "68122": {
+    "price": 53070.0,
+    "us": 1796296073516300,
+    "delay_seconds": 0.141563,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796296073374737
+  },
+  "68160": {
+    "price": 51694.6,
+    "us": 1796303208209000,
+    "delay_seconds": 0.17976,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796303208029240
+  },
+  "68164": {
+    "price": 51495.4,
+    "us": 1796303282781500,
+    "delay_seconds": 0.022998,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796303282758502
+  },
+  "68195": {
+    "price": 53117.4,
+    "us": 1796306818035700,
+    "delay_seconds": 0.119839,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796306817915861
+  },
+  "68217": {
+    "price": 53380.8,
+    "us": 1796307130566900,
+    "delay_seconds": 0.006905,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796307130559995
+  },
+  "68251": {
+    "price": 53626.3,
+    "us": 1796308717470600,
+    "delay_seconds": 0.021092,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796308717449508
+  },
+  "68252": {
+    "price": 53625.0,
+    "us": 1796308785516700,
+    "delay_seconds": 0.011026,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796308785505674
+  },
+  "68253": {
+    "price": 53029.7,
+    "us": 1796308990515900,
+    "delay_seconds": 0.029222,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796308990486678
+  },
+  "68273": {
+    "price": 52755.0,
+    "us": 1796310343772700,
+    "delay_seconds": 0.102723,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796310343669977
+  },
+  "68275": {
+    "price": 53364.8,
+    "us": 1796311052303900,
+    "delay_seconds": 0.030236,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796311052273664
+  },
+  "68280": {
+    "price": 53855.8,
+    "us": 1796311900402900,
+    "delay_seconds": 0.001457,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796311900401443
+  },
+  "68289": {
+    "price": 54678.0,
+    "us": 1796313598581600,
+    "delay_seconds": 0.044406,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796313598537194
+  },
+  "68298": {
+    "price": 54577.3,
+    "us": 1796314063168300,
+    "delay_seconds": 0.0006,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796314063167700
+  },
+  "68305": {
+    "price": 54286.9,
+    "us": 1796315082251700,
+    "delay_seconds": 0.013208,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796315082238492
+  },
+  "68312": {
+    "price": 54346.5,
+    "us": 1796315353769600,
+    "delay_seconds": 0.045408,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796315353724192
+  },
+  "68351": {
+    "price": 53427.8,
+    "us": 1796319079910000,
+    "delay_seconds": 0.018108,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796319079891892
+  },
+  "68442": {
+    "price": 53249.6,
+    "us": 1796319761300400,
+    "delay_seconds": 0.225144,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796319761075256
+  },
+  "68455": {
+    "price": 53233.6,
+    "us": 1796319919834400,
+    "delay_seconds": 0.31917,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796319919515230
+  },
+  "68584": {
+    "price": 51985.7,
+    "us": 1796324004389400,
+    "delay_seconds": 0.210667,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796324004178733
+  },
+  "68586": {
+    "price": 51919.7,
+    "us": 1796324740021200,
+    "delay_seconds": 0.123921,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796324739897279
+  },
+  "68615": {
+    "price": 51720.1,
+    "us": 1796326989970100,
+    "delay_seconds": 0.374943,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796326989595157
+  },
+  "68634": {
+    "price": 51506.0,
+    "us": 1796327614497900,
+    "delay_seconds": 0.001203,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796327614496697
+  },
+  "68675": {
+    "price": 51432.2,
+    "us": 1796328195325400,
+    "delay_seconds": 0.437728,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796328194887672
+  },
+  "68700": {
+    "price": 52528.4,
+    "us": 1796329855020900,
+    "delay_seconds": 0.01655,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796329855004350
+  },
+  "68718": {
+    "price": 52299.9,
+    "us": 1796330158149400,
+    "delay_seconds": 0.064207,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796330158085193
+  },
+  "68750": {
+    "price": 52198.4,
+    "us": 1796330257533600,
+    "delay_seconds": 0.099805,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796330257433795
+  },
+  "68756": {
+    "price": 52371.6,
+    "us": 1796331283361300,
+    "delay_seconds": 0.386771,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796331282974529
+  },
+  "68807": {
+    "price": 52079.8,
+    "us": 1796332480288100,
+    "delay_seconds": 0.430847,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796332479857253
+  },
+  "68810": {
+    "price": 53953.0,
+    "us": 1796333046894400,
+    "delay_seconds": 0.043017,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796333046851383
+  },
+  "68812": {
+    "price": 53958.9,
+    "us": 1796333237698800,
+    "delay_seconds": 0.024352,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796333237674448
+  },
+  "68827": {
+    "price": 54290.0,
+    "us": 1796333457502000,
+    "delay_seconds": 0.01407,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796333457487930
+  },
+  "68830": {
+    "price": 53626.4,
+    "us": 1796334046259600,
+    "delay_seconds": 0.018726,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796334046240874
+  },
+  "68848": {
+    "price": 53709.1,
+    "us": 1796334515135600,
+    "delay_seconds": 0.005734,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796334515129866
+  },
+  "68919": {
+    "price": 53680.0,
+    "us": 1796338882630400,
+    "delay_seconds": 0.070536,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796338882559864
+  },
+  "68954": {
+    "price": 52750.6,
+    "us": 1796340667862400,
+    "delay_seconds": 0.107623,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796340667754777
+  },
+  "68995": {
+    "price": 52965.7,
+    "us": 1796340847961800,
+    "delay_seconds": 0.466623,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "deadline_us": 1796340847495177
+  },
+  "71550": {
+    "price": 7.243,
+    "us": 1796496703888700,
+    "delay_seconds": 2.898624,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796496700990076
+  },
+  "71806": {
+    "price": 7.206,
+    "us": 1796513677111700,
+    "delay_seconds": 0.63732,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796513676474380
+  },
+  "69291": {
+    "price": 53114.0,
+    "us": 1796345220946800,
+    "delay_seconds": 0.119749,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796345220827051
+  },
+  "69327": {
+    "price": 52836.9,
+    "us": 1796346016394700,
+    "delay_seconds": 0.061858,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796346016332842
+  },
+  "69361": {
+    "price": 52843.9,
+    "us": 1796348471437900,
+    "delay_seconds": 0.125005,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796348471312895
+  },
+  "69453": {
+    "price": 52459.2,
+    "us": 1796349917492500,
+    "delay_seconds": 0.284636,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796349917207864
+  },
+  "69440": {
+    "price": 52598.3,
+    "us": 1796350196322400,
+    "delay_seconds": 1.172094,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796350195150306
+  },
+  "69507": {
+    "price": 52212.7,
+    "us": 1796351003470600,
+    "delay_seconds": 0.083959,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796351003386641
+  },
+  "69612": {
+    "price": 52061.7,
+    "us": 1796352617499200,
+    "delay_seconds": 0.338945,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796352617160255
+  },
+  "69714": {
+    "price": 52400.0,
+    "us": 1796355655914000,
+    "delay_seconds": 0.013878,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796355655900122
+  },
+  "69729": {
+    "price": 52169.9,
+    "us": 1796356601229000,
+    "delay_seconds": 0.344145,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796356600884855
+  },
+  "69758": {
+    "price": 52062.0,
+    "us": 1796356905936600,
+    "delay_seconds": 0.963339,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796356904973261
+  },
+  "69769": {
+    "price": 52028.0,
+    "us": 1796358679792500,
+    "delay_seconds": 0.100787,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796358679691713
+  },
+  "69882": {
+    "price": 51884.2,
+    "us": 1796363177421400,
+    "delay_seconds": 0.013872,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796363177407528
+  },
+  "69934": {
+    "price": 51901.3,
+    "us": 1796365766581100,
+    "delay_seconds": 0.360147,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796365766220953
+  },
+  "69972": {
+    "price": 52443.7,
+    "us": 1796366765321100,
+    "delay_seconds": 0.024132,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796366765296968
+  },
+  "69993": {
+    "price": 51666.2,
+    "us": 1796367191567000,
+    "delay_seconds": 0.061124,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796367191505876
+  },
+  "70160": {
+    "price": 51233.5,
+    "us": 1796369181270000,
+    "delay_seconds": 0.17215,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796369181097850
+  },
+  "70176": {
+    "price": 51490.3,
+    "us": 1796369655867100,
+    "delay_seconds": 0.254292,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796369655612808
+  },
+  "70180": {
+    "price": 51293.0,
+    "us": 1796369834733700,
+    "delay_seconds": 0.009752,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796369834723948
+  },
+  "70260": {
+    "price": 50663.7,
+    "us": 1796379532445600,
+    "delay_seconds": 0.03952,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796379532406080
+  },
+  "70273": {
+    "price": 51415.7,
+    "us": 1796379939649400,
+    "delay_seconds": 0.004023,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796379939645377
+  },
+  "70276": {
+    "price": 51503.3,
+    "us": 1796380317520700,
+    "delay_seconds": 0.148203,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796380317372497
+  },
+  "70287": {
+    "price": 51430.0,
+    "us": 1796380731592300,
+    "delay_seconds": 7.8e-05,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796380731592222
+  },
+  "70357": {
+    "price": 51250.0,
+    "us": 1796383538975200,
+    "delay_seconds": 0.387174,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796383538588026
+  },
+  "70408": {
+    "price": 51106.3,
+    "us": 1796385529083800,
+    "delay_seconds": 0.019874,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796385529063926
+  },
+  "70733": {
+    "price": 51862.7,
+    "us": 1796390116221000,
+    "delay_seconds": 0.119869,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796390116101131
+  },
+  "70795": {
+    "price": 52231.5,
+    "us": 1796393146201600,
+    "delay_seconds": 0.185652,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796393146015948
+  },
+  "70824": {
+    "price": 51851.8,
+    "us": 1796394876218100,
+    "delay_seconds": 0.113141,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796394876104959
+  },
+  "70842": {
+    "price": 51158.0,
+    "us": 1796395770642400,
+    "delay_seconds": 0.062432,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796395770579968
+  },
+  "70879": {
+    "price": 51386.2,
+    "us": 1796396883278000,
+    "delay_seconds": 0.195431,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796396883082569
+  },
+  "70867": {
+    "price": 51133.9,
+    "us": 1796397025847900,
+    "delay_seconds": 0.041323,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796397025806577
+  },
+  "70913": {
+    "price": 51053.4,
+    "us": 1796398550562700,
+    "delay_seconds": 0.004378,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796398550558322
+  },
+  "70920": {
+    "price": 51140.7,
+    "us": 1796398947875100,
+    "delay_seconds": 0.168439,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796398947706661
+  },
+  "70928": {
+    "price": 51042.9,
+    "us": 1796399185160400,
+    "delay_seconds": 0.023258,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796399185137142
+  },
+  "70937": {
+    "price": 51263.1,
+    "us": 1796399820083700,
+    "delay_seconds": 0.106838,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796399819976862
+  },
+  "70949": {
+    "price": 50930.0,
+    "us": 1796401589354700,
+    "delay_seconds": 0.125139,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796401589229561
+  },
+  "70960": {
+    "price": 50725.9,
+    "us": 1796402934849900,
+    "delay_seconds": 0.056963,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796402934792937
+  },
+  "70973": {
+    "price": 50555.1,
+    "us": 1796403894798900,
+    "delay_seconds": 0.207108,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796403894591792
+  },
+  "70989": {
+    "price": 50365.7,
+    "us": 1796405943861200,
+    "delay_seconds": 0.02261,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796405943838590
+  },
+  "71020": {
+    "price": 49964.5,
+    "us": 1796407867564500,
+    "delay_seconds": 0.007368,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796407867557132
+  },
+  "71053": {
+    "price": 48286.8,
+    "us": 1796415007107700,
+    "delay_seconds": 0.033261,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796415007074439
+  },
+  "71099": {
+    "price": 47802.3,
+    "us": 1796423979219400,
+    "delay_seconds": 0.217037,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796423979002363
+  },
+  "71626": {
+    "price": 0.05984,
+    "us": 1796501803985300,
+    "delay_seconds": 4.446436,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796501799538864
+  },
+  "71727": {
+    "price": 0.06178,
+    "us": 1796510303859800,
+    "delay_seconds": 9.697588,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796510294162212
+  },
+  "71734": {
+    "price": 0.06078,
+    "us": 1796511707296200,
+    "delay_seconds": 1.327721,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796511705968479
+  },
+  "71261": {
+    "price": 0.569,
+    "us": 1796460856370700,
+    "delay_seconds": 1.071209,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SUIUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796460855299491
+  },
+  "71823": {
+    "price": 0.5536,
+    "us": 1796513645551400,
+    "delay_seconds": 0.830895,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SUIUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796513644720505
+  },
+  "69371": {
+    "price": 0.003337,
+    "us": 1796348498229200,
+    "delay_seconds": 1.456537,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796348496772663
+  },
+  "69458": {
+    "price": 0.003325,
+    "us": 1796349919758300,
+    "delay_seconds": 2.078355,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796349917679945
+  },
+  "71080": {
+    "price": 0.003125,
+    "us": 1796416913256200,
+    "delay_seconds": 0.197266,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796416913058934
+  },
+  "71117": {
+    "price": 0.002766,
+    "us": 1796446099364400,
+    "delay_seconds": 0.645683,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796446098718717
+  },
+  "71147": {
+    "price": 0.00283,
+    "us": 1796449265779100,
+    "delay_seconds": 0.235479,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796449265543621
+  },
+  "71248": {
+    "price": 0.002802,
+    "us": 1796457802270400,
+    "delay_seconds": 2.939442,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796457799330958
+  },
+  "71696": {
+    "price": 0.003007,
+    "us": 1796508034637100,
+    "delay_seconds": 1.326971,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796508033310129
+  },
+  "69370": {
+    "price": 6.247,
+    "us": 1796348545615700,
+    "delay_seconds": 5.61813,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/AVAXUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796348539997570
+  },
+  "69468": {
+    "price": 6.22,
+    "us": 1796349919760000,
+    "delay_seconds": 2.011493,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/AVAXUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796349917748507
+  },
+  "69607": {
+    "price": 6.161,
+    "us": 1796352657798500,
+    "delay_seconds": 1.560335,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/AVAXUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796352656238165
+  },
+  "70801": {
+    "price": 6.136,
+    "us": 1796393116895600,
+    "delay_seconds": 0.17553,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/AVAXUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796393116720070
+  },
+  "69469": {
+    "price": 40.15,
+    "us": 1796349920470300,
+    "delay_seconds": 5.679074,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LTCUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796349914791226
+  },
+  "71666": {
+    "price": 5.372,
+    "us": 1796506580055600,
+    "delay_seconds": 1.935606,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/AVAXUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796506578119994
+  },
+  "69510": {
+    "price": 3.442,
+    "us": 1796351391006100,
+    "delay_seconds": 3.092153,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796351387913947
+  },
+  "71599": {
+    "price": 32.34,
+    "us": 1796501063857200,
+    "delay_seconds": 0.164826,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796501063692374
+  },
+  "69717": {
+    "price": 0.8575,
+    "us": 1796355527991200,
+    "delay_seconds": 0.980293,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796355527010907
+  },
+  "71732": {
+    "price": 2.807,
+    "us": 1796511336979200,
+    "delay_seconds": 2.829834,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796511334149366
+  },
+  "69941": {
+    "price": 0.056,
+    "us": 1796366078890300,
+    "delay_seconds": 1.583162,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/DOGEUSDT2026-12-04.csv.gz",
+    "deadline_us": 1796366077307138
+  },
+  "71402": {
+    "price": 0.04553,
+    "us": 1796464507824900,
+    "delay_seconds": 0.594389,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/DOGEUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796464507230511
+  },
+  "71129": {
+    "price": 0.7416,
+    "us": 1796447723950200,
+    "delay_seconds": 0.031761,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796447723918439
+  },
+  "71148": {
+    "price": 0.7422,
+    "us": 1796448763064700,
+    "delay_seconds": 1.934488,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796448761130212
+  },
+  "71210": {
+    "price": 0.7438,
+    "us": 1796457255138400,
+    "delay_seconds": 1.934904,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796457253203496
+  },
+  "71263": {
+    "price": 0.7555,
+    "us": 1796460717477900,
+    "delay_seconds": 1.937879,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796460715540021
+  },
+  "71557": {
+    "price": 0.7311,
+    "us": 1796496567225300,
+    "delay_seconds": 0.820636,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796496566404664
+  },
+  "71584": {
+    "price": 0.7293,
+    "us": 1796499628376500,
+    "delay_seconds": 0.804907,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796499627571593
+  },
+  "71628": {
+    "price": 0.7322,
+    "us": 1796501621550200,
+    "delay_seconds": 0.061722,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796501621488478
+  },
+  "71644": {
+    "price": 0.73,
+    "us": 1796502593119600,
+    "delay_seconds": 0.337406,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796502592782194
+  },
+  "71760": {
+    "price": 0.7306,
+    "us": 1796512089202400,
+    "delay_seconds": 2.139738,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796512087062662
+  },
+  "71821": {
+    "price": 0.729,
+    "us": 1796513473188400,
+    "delay_seconds": 0.457315,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796513472731085
+  },
+  "71815": {
+    "price": 0.7279,
+    "us": 1796513808727400,
+    "delay_seconds": 2.851175,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796513805876225
+  },
+  "71809": {
+    "price": 56.11,
+    "us": 1796513857739800,
+    "delay_seconds": 0.974996,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796513856764804
+  },
+  "71931": {
+    "price": 0.003019,
+    "us": 1796517247985900,
+    "delay_seconds": 2.635902,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796517245349998
+  },
+  "71972": {
+    "price": 0.003047,
+    "us": 1796521773699100,
+    "delay_seconds": 3.216643,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796521770482457
+  },
+  "72066": {
+    "price": 0.003027,
+    "us": 1796525660586900,
+    "delay_seconds": 0.839508,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796525659747392
+  },
+  "72876": {
+    "price": 0.003184,
+    "us": 1796554426933100,
+    "delay_seconds": 1.732268,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796554425200832
+  },
+  "72056": {
+    "price": 0.7423,
+    "us": 1796524504338700,
+    "delay_seconds": 2.082592,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796524502256108
+  },
+  "72067": {
+    "price": 0.7467,
+    "us": 1796528246774600,
+    "delay_seconds": 0.310136,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796528246464464
+  },
+  "72928": {
+    "price": 0.7469,
+    "us": 1796557193630500,
+    "delay_seconds": 1.178566,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796557192451934
+  },
+  "71934": {
+    "price": 0.10204,
+    "us": 1796518284716700,
+    "delay_seconds": 0.320974,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796518284395726
+  },
+  "72059": {
+    "price": 0.10076,
+    "us": 1796524657856800,
+    "delay_seconds": 3.402367,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796524654454433
+  },
+  "72188": {
+    "price": 0.10201,
+    "us": 1796528623407600,
+    "delay_seconds": 1.189873,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796528622217727
+  },
+  "72454": {
+    "price": 0.1016,
+    "us": 1796543396120800,
+    "delay_seconds": 0.12864,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796543395992160
+  },
+  "72459": {
+    "price": 0.10102,
+    "us": 1796544536763300,
+    "delay_seconds": 7.130544,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796544529632756
+  },
+  "72565": {
+    "price": 0.10378,
+    "us": 1796549259675900,
+    "delay_seconds": 1.709846,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796549257966054
+  },
+  "72848": {
+    "price": 0.10796,
+    "us": 1796553239988400,
+    "delay_seconds": 0.593749,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796553239394651
+  },
+  "71976": {
+    "price": 0.04508,
+    "us": 1796521780173700,
+    "delay_seconds": 3.887287,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/DOGEUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796521776286413
+  },
+  "72192": {
+    "price": 0.04551,
+    "us": 1796528569638100,
+    "delay_seconds": 1.190831,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/DOGEUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796528568447269
+  },
+  "71929": {
+    "price": 0.3272,
+    "us": 1796517244445100,
+    "delay_seconds": 0.468406,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796517243976694
+  },
+  "71937": {
+    "price": 0.3241,
+    "us": 1796519240605800,
+    "delay_seconds": 11.522528,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796519229083272
+  },
+  "71974": {
+    "price": 0.3293,
+    "us": 1796521775989100,
+    "delay_seconds": 3.252371,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796521772736729
+  },
+  "72049": {
+    "price": 0.3284,
+    "us": 1796524480297000,
+    "delay_seconds": 4.700094,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796524475596906
+  },
+  "72195": {
+    "price": 0.3324,
+    "us": 1796529780661100,
+    "delay_seconds": 0.403793,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796529780257307
+  },
+  "71845": {
+    "price": 0.06174,
+    "us": 1796516700860400,
+    "delay_seconds": 0.206838,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796516700653562
+  },
+  "72451": {
+    "price": 0.06157,
+    "us": 1796543418822400,
+    "delay_seconds": 0.124953,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796543418697447
+  },
+  "72537": {
+    "price": 0.0614,
+    "us": 1796546140261200,
+    "delay_seconds": 9.92325,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796546130337950
+  },
+  "72189": {
+    "price": 5.487,
+    "us": 1796528573668500,
+    "delay_seconds": 2.87403,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/AVAXUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796528570794470
+  },
+  "71106": {
+    "price": 44491.8,
+    "us": 1796433371330700,
+    "delay_seconds": 0.049179,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796433371281521
+  },
+  "71110": {
+    "price": 44344.9,
+    "us": 1796433939142400,
+    "delay_seconds": 0.075546,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796433939066854
+  },
+  "71113": {
+    "price": 44282.6,
+    "us": 1796434552432600,
+    "delay_seconds": 0.223086,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796434552209514
+  },
+  "71116": {
+    "price": 44360.4,
+    "us": 1796446144759700,
+    "delay_seconds": 0.086794,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796446144672906
+  },
+  "71128": {
+    "price": 44790.1,
+    "us": 1796446944197500,
+    "delay_seconds": 0.005388,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796446944192112
+  },
+  "71130": {
+    "price": 44811.5,
+    "us": 1796448044113800,
+    "delay_seconds": 0.020488,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796448044093312
+  },
+  "71162": {
+    "price": 44269.5,
+    "us": 1796450388380200,
+    "delay_seconds": 0.07235,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796450388307850
+  },
+  "71174": {
+    "price": 44831.2,
+    "us": 1796451959735000,
+    "delay_seconds": 0.126937,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796451959608063
+  },
+  "71182": {
+    "price": 45039.0,
+    "us": 1796453737369200,
+    "delay_seconds": 0.039193,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796453737330007
+  },
+  "71198": {
+    "price": 44924.9,
+    "us": 1796455084623100,
+    "delay_seconds": 0.048804,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796455084574296
+  },
+  "71201": {
+    "price": 44866.8,
+    "us": 1796455510783800,
+    "delay_seconds": 0.234709,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796455510549091
+  },
+  "71249": {
+    "price": 44655.7,
+    "us": 1796457772139300,
+    "delay_seconds": 0.001118,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796457772138182
+  },
+  "71307": {
+    "price": 44895.3,
+    "us": 1796462185282500,
+    "delay_seconds": 0.105494,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796462185177006
+  },
+  "71366": {
+    "price": 44450.1,
+    "us": 1796464181272400,
+    "delay_seconds": 0.061305,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796464181211095
+  },
+  "71403": {
+    "price": 44460.2,
+    "us": 1796464408482400,
+    "delay_seconds": 0.324449,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796464408157951
+  },
+  "71416": {
+    "price": 43920.8,
+    "us": 1796466576699500,
+    "delay_seconds": 0.042882,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796466576656618
+  },
+  "71443": {
+    "price": 44608.9,
+    "us": 1796467019110300,
+    "delay_seconds": 0.006531,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796467019103769
+  },
+  "71450": {
+    "price": 44687.1,
+    "us": 1796467214300900,
+    "delay_seconds": 0.003792,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796467214297108
+  },
+  "71460": {
+    "price": 44342.3,
+    "us": 1796467411228400,
+    "delay_seconds": 0.006222,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796467411222178
+  },
+  "71525": {
+    "price": 42553.5,
+    "us": 1796485600315900,
+    "delay_seconds": 0.038896,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796485600277004
+  },
+  "71527": {
+    "price": 42194.9,
+    "us": 1796487065870700,
+    "delay_seconds": 0.242626,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796487065628074
+  },
+  "71528": {
+    "price": 42275.0,
+    "us": 1796488065050600,
+    "delay_seconds": 0.080455,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796488064970145
+  },
+  "71535": {
+    "price": 44291.3,
+    "us": 1796491384219800,
+    "delay_seconds": 0.001538,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796491384218262
+  },
+  "71537": {
+    "price": 44218.8,
+    "us": 1796492122567200,
+    "delay_seconds": 0.008331,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796492122558869
+  },
+  "71542": {
+    "price": 44910.9,
+    "us": 1796492855566500,
+    "delay_seconds": 0.058911,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796492855507589
+  },
+  "71543": {
+    "price": 44566.4,
+    "us": 1796493044931900,
+    "delay_seconds": 0.128705,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796493044803195
+  },
+  "71545": {
+    "price": 44574.0,
+    "us": 1796493046121100,
+    "delay_seconds": 0.145164,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796493045975936
+  },
+  "71548": {
+    "price": 44488.4,
+    "us": 1796494150451800,
+    "delay_seconds": 0.072174,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796494150379626
+  },
+  "71554": {
+    "price": 43568.2,
+    "us": 1796496639362600,
+    "delay_seconds": 0.174668,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796496639187932
+  },
+  "71594": {
+    "price": 42829.5,
+    "us": 1796500240547300,
+    "delay_seconds": 0.522915,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796500240024385
+  },
+  "71598": {
+    "price": 42915.0,
+    "us": 1796500520188000,
+    "delay_seconds": 0.01643,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796500520171570
+  },
+  "71627": {
+    "price": 43202.2,
+    "us": 1796501626224900,
+    "delay_seconds": 0.027309,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796501626197591
+  },
+  "71656": {
+    "price": 43296.3,
+    "us": 1796503296483200,
+    "delay_seconds": 0.022251,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796503296460949
+  },
+  "71671": {
+    "price": 43798.0,
+    "us": 1796506436007600,
+    "delay_seconds": 0.006668,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796506436000932
+  },
+  "71687": {
+    "price": 43704.2,
+    "us": 1796507522708700,
+    "delay_seconds": 0.212524,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796507522496176
+  },
+  "71703": {
+    "price": 43896.3,
+    "us": 1796508211695000,
+    "delay_seconds": 0.009352,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796508211685648
+  },
+  "71711": {
+    "price": 43820.5,
+    "us": 1796508483451900,
+    "delay_seconds": 0.152795,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796508483299105
+  },
+  "71721": {
+    "price": 43428.1,
+    "us": 1796510267090000,
+    "delay_seconds": 0.398846,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796510266691154
+  },
+  "71753": {
+    "price": 42918.0,
+    "us": 1796512024812800,
+    "delay_seconds": 0.126932,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796512024685868
+  },
+  "71803": {
+    "price": 42793.2,
+    "us": 1796513848562500,
+    "delay_seconds": 0.165946,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796513848396554
+  },
+  "71834": {
+    "price": 43037.0,
+    "us": 1796514966866300,
+    "delay_seconds": 0.029227,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "deadline_us": 1796514966837073
+  },
+  "71839": {
+    "price": 43025.7,
+    "us": 1796515217965500,
+    "delay_seconds": 0.319121,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796515217646379
+  },
+  "71846": {
+    "price": 43322.2,
+    "us": 1796516339388300,
+    "delay_seconds": 0.13192,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796516339256380
+  },
+  "71930": {
+    "price": 43299.4,
+    "us": 1796517340653300,
+    "delay_seconds": 0.006969,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796517340646331
+  },
+  "71939": {
+    "price": 43413.4,
+    "us": 1796521280614200,
+    "delay_seconds": 0.030055,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796521280584145
+  },
+  "71977": {
+    "price": 43312.0,
+    "us": 1796521766652200,
+    "delay_seconds": 0.052005,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796521766600195
+  },
+  "71983": {
+    "price": 43691.9,
+    "us": 1796522577402100,
+    "delay_seconds": 0.201493,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796522577200607
+  },
+  "72055": {
+    "price": 43712.7,
+    "us": 1796524505374100,
+    "delay_seconds": 0.043627,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796524505330473
+  },
+  "72180": {
+    "price": 44259.2,
+    "us": 1796528515141800,
+    "delay_seconds": 0.164478,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796528514977322
+  },
+  "72194": {
+    "price": 44149.2,
+    "us": 1796529502657900,
+    "delay_seconds": 0.284907,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796529502372993
+  },
+  "72202": {
+    "price": 44345.0,
+    "us": 1796531164241800,
+    "delay_seconds": 1.176648,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796531163065152
+  },
+  "72221": {
+    "price": 44220.4,
+    "us": 1796532757837500,
+    "delay_seconds": 0.049494,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796532757788006
+  },
+  "72288": {
+    "price": 43835.3,
+    "us": 1796533991846700,
+    "delay_seconds": 0.281621,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796533991565079
+  },
+  "72346": {
+    "price": 43911.2,
+    "us": 1796535670912300,
+    "delay_seconds": 0.165134,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796535670747166
+  },
+  "72373": {
+    "price": 43688.9,
+    "us": 1796541401499700,
+    "delay_seconds": 0.087266,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796541401412434
+  },
+  "72432": {
+    "price": 43839.9,
+    "us": 1796542887781200,
+    "delay_seconds": 0.018418,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796542887762782
+  },
+  "72514": {
+    "price": 43873.6,
+    "us": 1796545273891400,
+    "delay_seconds": 0.151093,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796545273740307
+  },
+  "72548": {
+    "price": 44008.7,
+    "us": 1796546097277500,
+    "delay_seconds": 0.103135,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796546097174365
+  },
+  "72659": {
+    "price": 44112.0,
+    "us": 1796549716066200,
+    "delay_seconds": 0.28455,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796549715781650
+  },
+  "72769": {
+    "price": 44752.0,
+    "us": 1796551746031300,
+    "delay_seconds": 0.285165,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796551745746135
+  },
+  "72818": {
+    "price": 44980.2,
+    "us": 1796552775475800,
+    "delay_seconds": 0.013942,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796552775461858
+  },
+  "72852": {
+    "price": 44919.9,
+    "us": 1796553332883500,
+    "delay_seconds": 0.14561,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796553332737890
+  },
+  "72855": {
+    "price": 44725.1,
+    "us": 1796553604191900,
+    "delay_seconds": 0.854959,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796553603336941
+  },
+  "72868": {
+    "price": 44817.8,
+    "us": 1796554188612900,
+    "delay_seconds": 0.174568,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796554188438332
+  },
+  "72887": {
+    "price": 44925.1,
+    "us": 1796554371335100,
+    "delay_seconds": 0.095714,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796554371239386
+  },
+  "72925": {
+    "price": 44968.2,
+    "us": 1796556841591100,
+    "delay_seconds": 0.060706,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796556841530394
+  },
+  "72926": {
+    "price": 44954.3,
+    "us": 1796557191241100,
+    "delay_seconds": 0.627865,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796557190613235
+  },
+  "72935": {
+    "price": 45357.1,
+    "us": 1796559735758500,
+    "delay_seconds": 0.302055,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796559735456445
+  },
+  "72938": {
+    "price": 46343.0,
+    "us": 1796560516164700,
+    "delay_seconds": 0.010259,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796560516154441
+  },
+  "72397": {
+    "price": 2.834,
+    "us": 1796541771183700,
+    "delay_seconds": 4.006873,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796541767176827
+  },
+  "72480": {
+    "price": 2.859,
+    "us": 1796544433323600,
+    "delay_seconds": 0.062376,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796544433261224
+  },
+  "72771": {
+    "price": 2.867,
+    "us": 1796552172422100,
+    "delay_seconds": 1.671799,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796552170750301
+  },
+  "72819": {
+    "price": 2.886,
+    "us": 1796552787821600,
+    "delay_seconds": 1.676498,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796552786145102
+  },
+  "72531": {
+    "price": 59.15,
+    "us": 1796546149481500,
+    "delay_seconds": 0.263626,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-06.csv.gz",
+    "deadline_us": 1796546149217874
+  },
+  "72957": {
+    "price": 59.5,
+    "us": 1796686355103800,
+    "delay_seconds": 0.002102,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-07.csv.gz",
+    "deadline_us": 1796686355101698
+  },
+  "73780": {
+    "price": 59.15,
+    "us": 1796743256287400,
+    "delay_seconds": 0.095393,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796743256192007
+  },
+  "72955": {
+    "price": 7.468,
+    "us": 1796686451123600,
+    "delay_seconds": 0.684248,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-07.csv.gz",
+    "deadline_us": 1796686450439352
+  },
+  "73060": {
+    "price": 7.349,
+    "us": 1796693885067700,
+    "delay_seconds": 4.549473,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796693880518227
+  },
+  "73145": {
+    "price": 7.416,
+    "us": 1796708125855000,
+    "delay_seconds": 13.610142,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796708112244858
+  },
+  "73625": {
+    "price": 7.51,
+    "us": 1796734318178100,
+    "delay_seconds": 11.556391,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796734306621709
+  },
+  "74050": {
+    "price": 7.292,
+    "us": 1796773351759100,
+    "delay_seconds": 3.199721,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796773348559379
+  },
+  "73062": {
+    "price": 2.894,
+    "us": 1796693698221600,
+    "delay_seconds": 1.251218,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796693696970382
+  },
+  "73245": {
+    "price": 2.987,
+    "us": 1796711127362600,
+    "delay_seconds": 2.512762,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796711124849838
+  },
+  "74570": {
+    "price": 2.93,
+    "us": 1796825785355200,
+    "delay_seconds": 0.282066,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-09.csv.gz",
+    "deadline_us": 1796825785073134
+  },
+  "74614": {
+    "price": 2.951,
+    "us": 1796829463031300,
+    "delay_seconds": 0.111242,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-09.csv.gz",
+    "deadline_us": 1796829462920058
+  },
+  "74627": {
+    "price": 2.82,
+    "us": 1796837595627300,
+    "delay_seconds": 1.205406,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-09.csv.gz",
+    "deadline_us": 1796837594421894
+  },
+  "74389": {
+    "price": 7.257,
+    "us": 1796800876894700,
+    "delay_seconds": 0.008713,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-09.csv.gz",
+    "deadline_us": 1796800876885987
+  },
+  "73113": {
+    "price": 0.10572,
+    "us": 1796698211813500,
+    "delay_seconds": 3.679041,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796698208134459
+  },
+  "73264": {
+    "price": 0.10682,
+    "us": 1796711259057800,
+    "delay_seconds": 2.391142,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796711256666658
+  },
+  "73572": {
+    "price": 0.10595,
+    "us": 1796733820610900,
+    "delay_seconds": 0.577258,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796733820033642
+  },
+  "73737": {
+    "price": 0.10355,
+    "us": 1796742801118900,
+    "delay_seconds": 2.674947,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796742798443953
+  },
+  "74550": {
+    "price": 0.10053,
+    "us": 1796822165911600,
+    "delay_seconds": 0.178538,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-09.csv.gz",
+    "deadline_us": 1796822165733062
+  },
+  "73144": {
+    "price": 0.06378,
+    "us": 1796708114929900,
+    "delay_seconds": 3.099593,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796708111830307
+  },
+  "73263": {
+    "price": 0.06482,
+    "us": 1796711256531100,
+    "delay_seconds": 8.650626,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796711247880474
+  },
+  "73363": {
+    "price": 0.06503,
+    "us": 1796721428991800,
+    "delay_seconds": 2.924644,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796721426067156
+  },
+  "73656": {
+    "price": 0.06581,
+    "us": 1796739057153700,
+    "delay_seconds": 1.738594,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796739055415106
+  },
+  "74131": {
+    "price": 0.06324,
+    "us": 1796780438236000,
+    "delay_seconds": 2.235133,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-09.csv.gz",
+    "deadline_us": 1796780436000867
+  },
+  "73451": {
+    "price": 0.003711,
+    "us": 1796722127613300,
+    "delay_seconds": 0.188516,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796722127424784
+  },
+  "73642": {
+    "price": 0.003706,
+    "us": 1796734255354000,
+    "delay_seconds": 6.336498,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796734249017502
+  },
+  "73808": {
+    "price": 0.003726,
+    "us": 1796753113915300,
+    "delay_seconds": 0.554452,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796753113360848
+  },
+  "73636": {
+    "price": 35.82,
+    "us": 1796734421212800,
+    "delay_seconds": 15.25264,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/LTCUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796734405960160
+  },
+  "73023": {
+    "price": 47220.2,
+    "us": 1796689438720500,
+    "delay_seconds": 0.625986,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796689438094514
+  },
+  "73110": {
+    "price": 47214.9,
+    "us": 1796697702377600,
+    "delay_seconds": 0.000135,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796697702377465
+  },
+  "73253": {
+    "price": 47521.5,
+    "us": 1796711125676000,
+    "delay_seconds": 0.795793,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796711124880207
+  },
+  "73349": {
+    "price": 47569.6,
+    "us": 1796716211308900,
+    "delay_seconds": 0.072232,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796716211236668
+  },
+  "73359": {
+    "price": 47534.9,
+    "us": 1796716928798500,
+    "delay_seconds": 0.012696,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796716928785804
+  },
+  "73362": {
+    "price": 47691.8,
+    "us": 1796719754081200,
+    "delay_seconds": 0.106875,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796719753974325
+  },
+  "73442": {
+    "price": 47907.0,
+    "us": 1796721844414400,
+    "delay_seconds": 0.364364,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796721844050036
+  },
+  "73564": {
+    "price": 47914.0,
+    "us": 1796728699119900,
+    "delay_seconds": 0.007949,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796728699111951
+  },
+  "73568": {
+    "price": 47848.9,
+    "us": 1796730614301900,
+    "delay_seconds": 0.165651,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796730614136249
+  },
+  "73597": {
+    "price": 47722.4,
+    "us": 1796733991364700,
+    "delay_seconds": 0.178062,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796733991186638
+  },
+  "73633": {
+    "price": 47720.8,
+    "us": 1796734288511300,
+    "delay_seconds": 0.022448,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796734288488852
+  },
+  "73683": {
+    "price": 46756.2,
+    "us": 1796742284211800,
+    "delay_seconds": 0.231396,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796742283980404
+  },
+  "73792": {
+    "price": 46385.0,
+    "us": 1796747899476800,
+    "delay_seconds": 0.004879,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796747899471921
+  },
+  "74037": {
+    "price": 47391.6,
+    "us": 1796771284357600,
+    "delay_seconds": 0.127007,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-08.csv.gz",
+    "deadline_us": 1796771284230593
+  },
+  "75200": {
+    "price": 0.0639,
+    "us": 1796890126630600,
+    "delay_seconds": 0.497472,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-10.csv.gz",
+    "deadline_us": 1796890126133128
+  },
+  "74122": {
+    "price": 47434.6,
+    "us": 1796776182736700,
+    "delay_seconds": 1.139445,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-09.csv.gz",
+    "deadline_us": 1796776181597255
+  },
+  "74220": {
+    "price": 47368.2,
+    "us": 1796783173950400,
+    "delay_seconds": 0.021997,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-09.csv.gz",
+    "deadline_us": 1796783173928403
+  },
+  "74325": {
+    "price": 47031.7,
+    "us": 1796785858065600,
+    "delay_seconds": 0.974911,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-09.csv.gz",
+    "deadline_us": 1796785857090689
+  },
+  "74342": {
+    "price": 47350.1,
+    "us": 1796789042855200,
+    "delay_seconds": 0.300534,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-09.csv.gz",
+    "deadline_us": 1796789042554666
+  },
+  "74434": {
+    "price": 48131.6,
+    "us": 1796801235560800,
+    "delay_seconds": 0.13978,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-09.csv.gz",
+    "deadline_us": 1796801235421020
+  },
+  "74797": {
+    "price": 49731.8,
+    "us": 1796848825329500,
+    "delay_seconds": 0.021875,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-09.csv.gz",
+    "deadline_us": 1796848825307625
+  },
+  "75082": {
+    "price": 48597.6,
+    "us": 1796881022505700,
+    "delay_seconds": 0.191007,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-10.csv.gz",
+    "deadline_us": 1796881022314693
+  },
+  "75193": {
+    "price": 48482.9,
+    "us": 1796889325563300,
+    "delay_seconds": 0.342911,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-10.csv.gz",
+    "deadline_us": 1796889325220389
+  },
+  "75242": {
+    "price": 47835.1,
+    "us": 1796892517351300,
+    "delay_seconds": 0.103913,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-10.csv.gz",
+    "deadline_us": 1796892517247387
+  },
+  "75060": {
+    "price": 2.784,
+    "us": 1796875252298300,
+    "delay_seconds": 0.199203,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-10.csv.gz",
+    "deadline_us": 1796875252099097
+  },
+  "74930": {
+    "price": 60.75,
+    "us": 1796868431110100,
+    "delay_seconds": 0.342247,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-10.csv.gz",
+    "deadline_us": 1796868430767853
+  },
+  "75051": {
+    "price": 60.75,
+    "us": 1796869617071200,
+    "delay_seconds": 1.179764,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-10.csv.gz",
+    "deadline_us": 1796869615891436
+  },
+  "75044": {
+    "price": 0.8074,
+    "us": 1796869514571400,
+    "delay_seconds": 0.426958,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-10.csv.gz",
+    "deadline_us": 1796869514144442
+  },
+  "75061": {
+    "price": 0.8093,
+    "us": 1796875263624600,
+    "delay_seconds": 1.737365,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-10.csv.gz",
+    "deadline_us": 1796875261887235
+  },
+  "75568": {
+    "price": 0.5934,
+    "us": 1796917323843700,
+    "delay_seconds": 0.661835,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/SUIUSDT2026-12-10.csv.gz",
+    "deadline_us": 1796917323181865
+  },
+  "75711": {
+    "price": 5.618,
+    "us": 1796960251228900,
+    "delay_seconds": 3.25343,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/AVAXUSDT2026-12-11.csv.gz",
+    "deadline_us": 1796960247975470
+  },
+  "75627": {
+    "price": 0.00365,
+    "us": 1796947295910800,
+    "delay_seconds": 1.091073,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-11.csv.gz",
+    "deadline_us": 1796947294819727
+  },
+  "76253": {
+    "price": 0.09552,
+    "us": 1797003247495200,
+    "delay_seconds": 1.039235,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-11.csv.gz",
+    "deadline_us": 1797003246455965
+  },
+  "76033": {
+    "price": 46731.1,
+    "us": 1796985265093900,
+    "delay_seconds": 0.182609,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-11.csv.gz",
+    "deadline_us": 1796985264911291
+  },
+  "76166": {
+    "price": 45996.6,
+    "us": 1797000086083000,
+    "delay_seconds": 0.134042,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-11.csv.gz",
+    "deadline_us": 1797000085948958
+  },
+  "76255": {
+    "price": 46710.6,
+    "us": 1797004670649700,
+    "delay_seconds": 0.000318,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-11.csv.gz",
+    "deadline_us": 1797004670649382
+  },
+  "76281": {
+    "price": 46755.9,
+    "us": 1797006479422200,
+    "delay_seconds": 0.07672,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-11.csv.gz",
+    "deadline_us": 1797006479345480
+  },
+  "76358": {
+    "price": 46625.4,
+    "us": 1797019141520400,
+    "delay_seconds": 0.323539,
+    "source": "public_print",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-11.csv.gz",
+    "deadline_us": 1797019141196861
+  },
+  "76413": {
+    "price": 47233.6,
+    "us": 1797036120000000,
+    "delay_seconds": 59.48056,
+    "source": "minute_open",
+    "raw_path": null,
+    "deadline_us": 1797036060519440
+  },
+  "76416": {
+    "price": 5.703,
+    "us": 1797036300000000,
+    "delay_seconds": 51.475248,
+    "source": "minute_open",
+    "raw_path": null,
+    "deadline_us": 1797036248524752
+  },
+  "76436": {
+    "price": 47374.2,
+    "us": 1797043200000000,
+    "delay_seconds": 16.872433,
+    "source": "minute_open",
+    "raw_path": null,
+    "deadline_us": 1797043183127567
+  },
+  "76441": {
+    "price": 0.09928,
+    "us": 1797044940000000,
+    "delay_seconds": 21.805282,
+    "source": "minute_open",
+    "raw_path": null,
+    "deadline_us": 1797044918194718
+  },
+  "76464": {
+    "price": 0.5466,
+    "us": 1797050580000000,
+    "delay_seconds": 58.825539,
+    "source": "minute_open",
+    "raw_path": null,
+    "deadline_us": 1797050521174461
+  },
+  "76462": {
+    "price": 0.10169,
+    "us": 1797050820000000,
+    "delay_seconds": 55.812743,
+    "source": "minute_open",
+    "raw_path": null,
+    "deadline_us": 1797050764187257
+  },
+  "76491": {
+    "price": 47452.5,
+    "us": 1797052620000000,
+    "delay_seconds": 50.67205,
+    "source": "minute_open",
+    "raw_path": null,
+    "deadline_us": 1797052569327950
+  },
+  "76490": {
+    "price": 47452.5,
+    "us": 1797052620000000,
+    "delay_seconds": 38.280721,
+    "source": "minute_open",
+    "raw_path": null,
+    "deadline_us": 1797052581719279
+  },
+  "76505": {
+    "price": 38.41,
+    "us": 1797054360000000,
+    "delay_seconds": 9.970821,
+    "source": "minute_open",
+    "raw_path": null,
+    "deadline_us": 1797054350029179
+  },
+  "76506": {
+    "price": 0.0037,
+    "us": 1797055380000000,
+    "delay_seconds": 46.766358,
+    "source": "minute_open",
+    "raw_path": null,
+    "deadline_us": 1797055333233642
+  },
+  "76509": {
+    "price": 0.3331,
+    "us": 1797057240000000,
+    "delay_seconds": 51.78334,
+    "source": "minute_open",
+    "raw_path": null,
+    "deadline_us": 1797057188216660
+  },
+  "76546": {
+    "price": 47502.3,
+    "us": 1797061860000000,
+    "delay_seconds": 23.557422,
+    "source": "minute_open",
+    "raw_path": null,
+    "deadline_us": 1797061836442578
+  },
+  "76531": {
+    "price": 47455.9,
+    "us": 1797061920000000,
+    "delay_seconds": 49.494151,
+    "source": "minute_open",
+    "raw_path": null,
+    "deadline_us": 1797061870505849
+  },
+  "76556": {
+    "price": 47492.8,
+    "us": 1797065280000000,
+    "delay_seconds": 3.159681,
+    "source": "minute_open",
+    "raw_path": null,
+    "deadline_us": 1797065276840319
+  },
+  "76555": {
+    "price": 47478.9,
+    "us": 1797065460000000,
+    "delay_seconds": 48.735656,
+    "source": "minute_open",
+    "raw_path": null,
+    "deadline_us": 1797065411264344
+  },
+  "76623": {
+    "price": 47590.1,
+    "us": 1797068880000000,
+    "delay_seconds": 15.754814,
+    "source": "minute_open",
+    "raw_path": null,
+    "deadline_us": 1797068864245186
+  },
+  "76632": {
+    "price": 0.003622,
+    "us": 1797076080000000,
+    "delay_seconds": 6.450769,
+    "source": "minute_open",
+    "raw_path": null,
+    "deadline_us": 1797076073549231
+  },
+  "76674": {
+    "price": 47724.3,
+    "us": 1797081060000000,
+    "delay_seconds": 7.803235,
+    "source": "minute_open",
+    "raw_path": null,
+    "deadline_us": 1797081052196765
+  },
+  "76667": {
+    "price": 47748.7,
+    "us": 1797081120000000,
+    "delay_seconds": 7.296542,
+    "source": "minute_open",
+    "raw_path": null,
+    "deadline_us": 1797081112703458
+  },
+  "76652": {
+    "price": 47705.4,
+    "us": 1797081300000000,
+    "delay_seconds": 56.569054,
+    "source": "minute_open",
+    "raw_path": null,
+    "deadline_us": 1797081243430946
+  }
+}

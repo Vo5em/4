@@ -1,0 +1,33 @@
+{
+  "symbol": "ADAUSDT",
+  "start_ms": 1795789680000,
+  "end_ms": 1796586480000,
+  "rows": 13280,
+  "missing": 0,
+  "API_batches": 2,
+  "existing_cache_sources": [
+    {
+      "path": "research/audit7d_2026-12-03/candles/ADAUSDT_1m.json.gz",
+      "sha256": "ff961d88bd8e13b08730fed207549362796888ec6b46a672b3bbe18d2ae9240e"
+    },
+    {
+      "path": "research/signal_quality_2026-12-06/candles/ADAUSDT_1m.json.gz",
+      "sha256": "efa1d398397d3636f4fc8af970ef3bc3f7c9483a56a46a00f2baaf7bbf31979b"
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/ADAUSDT_1m.json.gz",
+      "sha256": "bb98c2a2402346f8c1f6d706715a03cc26ab4507e2cb73632ae0aea3829d7e23"
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/ADAUSDT_1m.json.gz",
+      "sha256": "79918f310ac84b952db683a0db0ff462e19ae4564416e41a4fbfbc279c84d40e"
+    },
+    {
+      "path": "research/atr_fee_net_2026-12-12/candles/ADAUSDT_1m.json.gz",
+      "sha256": "c6b4007f3c8f35d24977b82780b821ae6fe5e7deda79052640b3ef346180fbb2"
+    }
+  ],
+  "overlap_conflicts": 0,
+  "sha256": "4c2e11f18f1d0f53d53aaef8075aaf756fe70e84e384b1c12c9db235d3fb2c4e",
+  "source": "https://api.bybit.com/v5/market/kline"
+}

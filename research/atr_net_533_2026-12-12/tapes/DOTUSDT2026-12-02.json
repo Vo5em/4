@@ -1,0 +1,16 @@
+{
+  "symbol": "DOTUSDT",
+  "day": "2026-12-02",
+  "url": "https://public.bybit.com/trading/DOTUSDT/DOTUSDT2026-12-02.csv.gz",
+  "available": true,
+  "raw_path": "research/market_archive_cache/DOTUSDT2026-12-02.csv.gz",
+  "raw_bytes": 3383533,
+  "raw_sha256": "4cba1ed85772332fa8deaf485f1277fd45f81ee170228d2d27f2181ed74280d7",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 84334,
+  "first_us": 1796169601601000,
+  "last_us": 1796255999676100,
+  "trade_windows": 6,
+  "record_events": 1089,
+  "records_sha256": "bb6ca9818fa862d3a805f0e0ca75863432909104b60d9658c3d7697edbc175e9"
+}

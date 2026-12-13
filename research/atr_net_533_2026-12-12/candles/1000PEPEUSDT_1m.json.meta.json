@@ -1,0 +1,33 @@
+{
+  "symbol": "1000PEPEUSDT",
+  "start_ms": 1795746540000,
+  "end_ms": 1797084480000,
+  "rows": 22299,
+  "missing": 0,
+  "API_batches": 4,
+  "existing_cache_sources": [
+    {
+      "path": "research/audit7d_2026-12-03/candles/1000PEPEUSDT_1m.json.gz",
+      "sha256": "58984e32e0c90a727ef44d668416878cda0c62125c4111e94b4e318c3e7a36cc"
+    },
+    {
+      "path": "research/signal_quality_2026-12-06/candles/1000PEPEUSDT_1m.json.gz",
+      "sha256": "f9b35f8bc4402c74b805edbf773af6daf3b3bf7d10142fb2d32c719aab4321b9"
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/1000PEPEUSDT_1m.json.gz",
+      "sha256": "aaafd1d6544f93d63c313e9a239b749d2a5a4b7392690fcff53a97b1ea3e1150"
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/1000PEPEUSDT_1m.json.gz",
+      "sha256": "eb84ba7e13c2462def2544cf6295d36011a8335e0465179410919821b0aabf94"
+    },
+    {
+      "path": "research/atr_fee_net_2026-12-12/candles/1000PEPEUSDT_1m.json.gz",
+      "sha256": "25f804f3b40fd9c24bb9a5e3126cb5e3abf95b8768cb1e502f50dfd99eefc71f"
+    }
+  ],
+  "overlap_conflicts": 0,
+  "sha256": "c71de54208e6564ce9a006228fb20b2ef5c6e35e8765ce2c90af9219219f8101",
+  "source": "https://api.bybit.com/v5/market/kline"
+}

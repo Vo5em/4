@@ -1,0 +1,23 @@
+Raw check 1000PEPEUSDT2026-11-27.csv.gz
+Raw check ADAUSDT2026-11-27.csv.gz
+Raw check APTUSDT2026-11-27.csv.gz
+Raw check APTUSDT2026-12-02.csv.gz
+Raw check ARBUSDT2026-11-27.csv.gz
+Raw check ARBUSDT2026-12-01.csv.gz
+Raw check AVAXUSDT2026-11-29.csv.gz
+Raw check BTCUSDT2026-11-26.csv.gz
+Raw check DOGEUSDT2026-11-30.csv.gz
+Raw check DOTUSDT2026-11-27.csv.gz
+Raw check LINKUSDT2026-11-27.csv.gz
+Raw check LINKUSDT2026-11-29.csv.gz
+Raw check LTCUSDT2026-11-29.csv.gz
+Raw check LTCUSDT2026-12-02.csv.gz
+Raw check NEARUSDT2026-12-04.csv.gz
+Raw check NEARUSDT2026-12-05.csv.gz
+Raw check OPUSDT2026-11-28.csv.gz
+Raw check SOLUSDT2026-11-29.csv.gz
+Raw check SOLUSDT2026-12-03.csv.gz
+Raw check SUIUSDT2026-11-30.csv.gz
+Raw check XRPUSDT2026-11-29.csv.gz
+Raw check XRPUSDT2026-12-05.csv.gz
+PASS 39 TIME30 22

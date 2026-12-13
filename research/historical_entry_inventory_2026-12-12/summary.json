@@ -1,0 +1,44 @@
+{
+  "closed": 1303,
+  "categories": {
+    "B": 715,
+    "C": 588
+  },
+  "archived_closed": 1285,
+  "post_reset_closed": 18,
+  "reconstructed_phases": 65,
+  "reconstructed_phase_consistent": 65,
+  "reasons": {
+    "ATR_REFERENCE_NOT_YET_KNOWN": 696,
+    "WALL_NOTIONAL_BELOW_CURRENT_MIN": 1,
+    "ATR_REFERENCE_NOT_YET_KNOWN_AT_SCENARIO": 1,
+    "SAVED_WALL_LEVEL_DISTANCE_EXCEEDS_CURRENT_ATR_LIMIT": 18
+  },
+  "frozen_ATR": 85,
+  "reconstructed_entry_ATR": 1283,
+  "conditional_frozen_tape_exit": 58,
+  "conditional_frozen_tape_48h": 36,
+  "eligible_ATR_replay": 0,
+  "BTC_share_A": null,
+  "current_snapshot": {
+    "database": "cryptobase",
+    "at_utc": "2026-12-12 13:24:41.550544+00:00",
+    "server_address": "127.0.0.1/32",
+    "server_port": 5432,
+    "read_only": "on",
+    "version": "16.16 (Ubuntu 16.16-0ubuntu0.24.04.1)"
+  },
+  "current_code_head": "4f929910e47f8e7aad0fe469a74c6d0b09150831",
+  "source_records": 2752,
+  "versions": {
+    "NOT_SAVED": 524,
+    "V1": 779
+  },
+  "ohlc_conflicts": 0,
+  "matched_journals": 55,
+  "limitations": [
+    "No full historical depth/sequence/receive-time stream; journal events alone do not prove all current entry gates.",
+    "Fixed-bps vs current ATR changes the grid and signal set; geometry drift alone is not treated as a proved rejection.",
+    "TP/SL changes also alter position duration, available margin and future one-OPEN/global-OPEN eligibility."
+  ]
+}

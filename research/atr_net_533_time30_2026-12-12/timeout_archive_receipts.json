@@ -1,0 +1,1004 @@
+[
+  {
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-28.csv.gz",
+    "sha256": "40adaf4d522414ad6ad040c1298a94e4f11511897d1b2787d12b926141ce3d10",
+    "rows_scanned": 500000,
+    "found": 8
+  },
+  {
+    "raw_path": "research/market_archive_cache/APTUSDT2026-11-27.csv.gz",
+    "sha256": "41372251c914f6e6cf9bb4780ab4106834c3fd327c8b390d73a43233ace85546",
+    "rows_scanned": 88384,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/APTUSDT2026-11-28.csv.gz",
+    "sha256": "7b1cfee2042e5b3c2729f5b05114c2758085c40c8c55ae43188c387d756070e5",
+    "rows_scanned": 56079,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-11-27.csv.gz",
+    "sha256": "1ab012dce3b17d7dcb01359f2df04ca8eb1b709e3b0dbe3bd370e9e82a7e6d21",
+    "rows_scanned": 172709,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-11-28.csv.gz",
+    "sha256": "f895945b994ece8ba6e9aa3fcab831cdb36c2a14671123b57fa1cd3570811547",
+    "rows_scanned": 93110,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-11-27.csv.gz",
+    "sha256": "f257653bf62ba5a3715c7aa5a39bddd28c1cca9ded1585eb454c7b54fc313021",
+    "rows_scanned": 195542,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-11-28.csv.gz",
+    "sha256": "16886109e51d7fbbe72fe31e45c1611162c988d335e21e82a8e44397e17650f0",
+    "rows_scanned": 121432,
+    "found": 3
+  },
+  {
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-11-27.csv.gz",
+    "sha256": "cf3637f526a7fac84544fcdf601547f2ecc1539ed51a3a8a4b33fff72406f935",
+    "rows_scanned": 109372,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-26.csv.gz",
+    "sha256": "21df799a9d6301f0f71f9d9efc98b63abf6ee89f069bfea5a9b4a0db35c8fe48",
+    "rows_scanned": 1750000,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-11-28.csv.gz",
+    "sha256": "08d1086f5df0f5d4657028cecad1c985b6feaf82233b0d85dc4ba29de8ae94dc",
+    "rows_scanned": 68224,
+    "found": 3
+  },
+  {
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-11-28.csv.gz",
+    "sha256": "89a3f7caddb1063f852e60a4750ef04afb827c26982b789a277343c4a55f0578",
+    "rows_scanned": 103761,
+    "found": 4
+  },
+  {
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-11-27.csv.gz",
+    "sha256": "5c346eabe647ca288ae600ccfaf27a47ec267b336e80696c6e6d74c77e2a8e52",
+    "rows_scanned": 207816,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/ADAUSDT2026-11-27.csv.gz",
+    "sha256": "6d8e206ec119924e1205f4c1945f1ebcacab59a4e5680819d8e09f83573ac443",
+    "rows_scanned": 89710,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/ADAUSDT2026-11-28.csv.gz",
+    "sha256": "98c457ecd2193a5afd0e2f7ce7c0f1a14941646ed0570d6058540c3f44023443",
+    "rows_scanned": 49187,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-11-29.csv.gz",
+    "sha256": "3c98868b34befabd48ba03ba11fc9b79fb1d6b3fbc3397e6a10e5fa54a65d2d8",
+    "rows_scanned": 99898,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-11-29.csv.gz",
+    "sha256": "38aa79c8ff8b63d925789aee0b3c3f2c2d2287de674ab659618a31c77f02b29b",
+    "rows_scanned": 211456,
+    "found": 9
+  },
+  {
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-11-29.csv.gz",
+    "sha256": "6b0bade50469e5d3f2875364dd92eca7e9f7e190b661defabc94bc2fb6c62b32",
+    "rows_scanned": 198228,
+    "found": 3
+  },
+  {
+    "raw_path": "research/market_archive_cache/OPUSDT2026-11-28.csv.gz",
+    "sha256": "64255b536ef7cee554d144849dcf2688c272ce0c60051785e262aae32608565e",
+    "rows_scanned": 343909,
+    "found": 4
+  },
+  {
+    "raw_path": "research/market_archive_cache/OPUSDT2026-11-29.csv.gz",
+    "sha256": "79f8f3a5d8a685ea0e1b0f7e2f8e7c681cb42732097acdafd53cc1d8a8f2cfc7",
+    "rows_scanned": 262063,
+    "found": 9
+  },
+  {
+    "raw_path": "research/market_archive_cache/ADAUSDT2026-11-29.csv.gz",
+    "sha256": "05f4b5538fda28a5589b2fbc85ced979a5b2cd3ca572206664dd9d99b96bb069",
+    "rows_scanned": 87296,
+    "found": 4
+  },
+  {
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-27.csv.gz",
+    "sha256": "6b8a676da45c2c716c3bda83139e21c97801a3e8dcf405125a8453dcb7e9bfd6",
+    "rows_scanned": 2750000,
+    "found": 8
+  },
+  {
+    "raw_path": "research/market_archive_cache/OPUSDT2026-11-30.csv.gz",
+    "sha256": "4d2edddb2b947129e3ece39774119a64a08216b10eee1fe40d5e5d447810e53e",
+    "rows_scanned": 112753,
+    "found": 6
+  },
+  {
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-11-30.csv.gz",
+    "sha256": "b8a156f9892414347b10946165f0a6e0e62814e399d7cb0192a00ce8d7c4c091",
+    "rows_scanned": 169955,
+    "found": 12
+  },
+  {
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-11-30.csv.gz",
+    "sha256": "cc88ebe409bfb674f92cd7f59e07476d4fe813049403d506521c65df2c1a94fe",
+    "rows_scanned": 188530,
+    "found": 4
+  },
+  {
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-11-29.csv.gz",
+    "sha256": "2db19de70181edf38bb659774cd154834bb86f191121a5f4603b74d423c4c611",
+    "rows_scanned": 144198,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/ADAUSDT2026-11-30.csv.gz",
+    "sha256": "e3e6be7afff246515a8a0663a9103bc135eed4866fb5637c46705ad5694e38f8",
+    "rows_scanned": 79894,
+    "found": 3
+  },
+  {
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-11-30.csv.gz",
+    "sha256": "d1c7f30911b35aa93f2526550b15af481ece1d0435dbe23b4486804bf9581707",
+    "rows_scanned": 173376,
+    "found": 3
+  },
+  {
+    "raw_path": "research/market_archive_cache/APTUSDT2026-11-29.csv.gz",
+    "sha256": "39f0baf551483a045ae805f4db0505cae4deacc4b90721723839675b2c4d0bd4",
+    "rows_scanned": 90321,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/APTUSDT2026-11-30.csv.gz",
+    "sha256": "3e834d3f3ac9f6f41132a10ef003d2bd0d722b237187c206aa98ecfc2da3e6a0",
+    "rows_scanned": 72897,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-11-29.csv.gz",
+    "sha256": "fc4fca4e829179bc7ae2653ef0db31532a4ba423cb14dfdb733d23ed79d9ce8d",
+    "rows_scanned": 338828,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-11-30.csv.gz",
+    "sha256": "2fb0b212e575a6060271a599cd01df239bd0ed4f46eaf3937ee49959bb7c3934",
+    "rows_scanned": 250000,
+    "found": 4
+  },
+  {
+    "raw_path": "research/market_archive_cache/LTCUSDT2026-11-29.csv.gz",
+    "sha256": "109cdf478600847131b5178dfe17c5afc9af29f9d5c3a63080a246a8a3159366",
+    "rows_scanned": 72732,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/LTCUSDT2026-11-30.csv.gz",
+    "sha256": "6a85f4479cef94824159fa612b72b1d237a71815024cc912237076e6fde46ce8",
+    "rows_scanned": 78187,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/AVAXUSDT2026-11-29.csv.gz",
+    "sha256": "eb5a5a4dcc79045f83decb88481c43b694d83478fb6d02a1cbac22b84f1d2720",
+    "rows_scanned": 114813,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/AVAXUSDT2026-11-30.csv.gz",
+    "sha256": "4fcd811b693a8ca5a2eedf7d077f6d78a15752e9be392efd0655fa128b30e6ed",
+    "rows_scanned": 107105,
+    "found": 5
+  },
+  {
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-29.csv.gz",
+    "sha256": "679eda9b713df265eed07afc4368bad5df4a46d8a95b1a878a20885a7601324f",
+    "rows_scanned": 1968215,
+    "found": 4
+  },
+  {
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-11-30.csv.gz",
+    "sha256": "69c1af27908a5290680a9316522dd4d91b59d4ecde9c8666a91b0f8128e034ef",
+    "rows_scanned": 250000,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-11-29.csv.gz",
+    "sha256": "f759c519eed0d928a9a8cdab9a7cb1319c3d207707e98fcc92a08a061ffcf4c7",
+    "rows_scanned": 403368,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-01.csv.gz",
+    "sha256": "cba1b3d6b15c0a6eb5fe457d0da3c5be35b27ea2a4835bb37f1d5842f9b6ac51",
+    "rows_scanned": 250000,
+    "found": 4
+  },
+  {
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-01.csv.gz",
+    "sha256": "981a6c613d5b1e133af30a930ef216599ec5f1fbc825bc30a8a011ba14e3763f",
+    "rows_scanned": 166023,
+    "found": 9
+  },
+  {
+    "raw_path": "research/market_archive_cache/AVAXUSDT2026-12-01.csv.gz",
+    "sha256": "51322dddb00551ff92a410fbd9e3b629535e47dc1a042bc46efa78d489bcc285",
+    "rows_scanned": 101983,
+    "found": 4
+  },
+  {
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-11-30.csv.gz",
+    "sha256": "a56aa94bbf95b971749a5b231ef4f52e925660433259e84ff8f753d180340bca",
+    "rows_scanned": 2449115,
+    "found": 14
+  },
+  {
+    "raw_path": "research/market_archive_cache/SUIUSDT2026-11-30.csv.gz",
+    "sha256": "21a9b0a1642a033c148f3b78b0db72fbb0fa702d4beb632d0f59672cff770b86",
+    "rows_scanned": 123234,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/SUIUSDT2026-12-01.csv.gz",
+    "sha256": "b36e85defe086f92bea1e1ccbe1263ee19c027cf21fbf86716460a5079b85d64",
+    "rows_scanned": 136023,
+    "found": 3
+  },
+  {
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-01.csv.gz",
+    "sha256": "cf109afc255af774b92e98585ffc04f4d92208db7ffac1c62afba657a25f1d54",
+    "rows_scanned": 203802,
+    "found": 6
+  },
+  {
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-11-30.csv.gz",
+    "sha256": "e1bc55267f29bcdd7529a7436df253d1500b9f2ed761bc00831437328184e9ea",
+    "rows_scanned": 101485,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-01.csv.gz",
+    "sha256": "a093ad3584db3e8dd636bb2fd321c91eff32ec290da078db4db6dc1dc9b1379c",
+    "rows_scanned": 250000,
+    "found": 4
+  },
+  {
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-12-01.csv.gz",
+    "sha256": "5c4b23b3866586347c93c018efbc9ee2f14b21a013133313fd91c9188d7f2721",
+    "rows_scanned": 94939,
+    "found": 4
+  },
+  {
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-01.csv.gz",
+    "sha256": "413b92137ad77a657a2f2e7872087721e0cee6fef3ce584d668328c46240edb1",
+    "rows_scanned": 250000,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-01.csv.gz",
+    "sha256": "adcdc0ce892ad0f4015ef4b440a44ef3bf6f7b92ff606b9cf3072c8b62c611a9",
+    "rows_scanned": 127315,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/DOGEUSDT2026-12-01.csv.gz",
+    "sha256": "eb4a1d998c7b3599386cd79492c7fc2b992545eadcc06d1abd1a4046f811d654",
+    "rows_scanned": 205666,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/DOGEUSDT2026-11-30.csv.gz",
+    "sha256": "dd4c2ddf18937c3597fd23df234c3de877c48db3d000bb53a16b842e099508e1",
+    "rows_scanned": 225625,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-02.csv.gz",
+    "sha256": "69549bae14c978bc3ac8777620d876257ee42b31ef6432a8c035fe152c9ba4d5",
+    "rows_scanned": 132962,
+    "found": 5
+  },
+  {
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-02.csv.gz",
+    "sha256": "1fcf5cd10956f9fc376a27f874cec7dcc84dae3c31bb830cfa23fff6dab5c55e",
+    "rows_scanned": 250000,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-12-02.csv.gz",
+    "sha256": "4cba1ed85772332fa8deaf485f1277fd45f81ee170228d2d27f2181ed74280d7",
+    "rows_scanned": 84334,
+    "found": 4
+  },
+  {
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-01.csv.gz",
+    "sha256": "6c9c91f4d136bf1523dbe14d877d0ebcd4382455f125d9f2bedac3f42afdfda6",
+    "rows_scanned": 2000000,
+    "found": 17
+  },
+  {
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-02.csv.gz",
+    "sha256": "e43dc2807314814c4b20141795eb8bc47dfcfcf0632447ccd69cec672d9f7fee",
+    "rows_scanned": 147072,
+    "found": 4
+  },
+  {
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-02.csv.gz",
+    "sha256": "b8f66c76f8655c19d9161133e6f027909f022d717aafaabd548f826a4fb855eb",
+    "rows_scanned": 158699,
+    "found": 6
+  },
+  {
+    "raw_path": "research/market_archive_cache/ADAUSDT2026-12-01.csv.gz",
+    "sha256": "937c920663937d2bb7cafc4979807e395cab572abcf1354a872b34323c1f3654",
+    "rows_scanned": 88370,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/ADAUSDT2026-12-02.csv.gz",
+    "sha256": "4f95838e357ce72e26e15880d3d06d785865a1cf3fffde03a9a227bfd0994707",
+    "rows_scanned": 78055,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/AVAXUSDT2026-12-02.csv.gz",
+    "sha256": "aab5e0493e66164762b2101587b65a6677e33ed51641d0277a7ce31f7c44d0a6",
+    "rows_scanned": 79902,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/SUIUSDT2026-12-02.csv.gz",
+    "sha256": "308826b5052328a164b42417efc2a0d80ddddeef3f02527af5cbbb6d36505579",
+    "rows_scanned": 109278,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-01.csv.gz",
+    "sha256": "8daffdcf7a3538b9529814159b7c6f5c9f59a409814b126a913d327371eed8e1",
+    "rows_scanned": 70748,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-02.csv.gz",
+    "sha256": "13c27c8f55b8908861b686fdc59c91f6ab65ef6de34ff139e84e115dd331387a",
+    "rows_scanned": 63810,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-02.csv.gz",
+    "sha256": "c2f1844f23429af054d3a38c3716c6d7323caf13156dd92beddf96564188b6e4",
+    "rows_scanned": 91972,
+    "found": 3
+  },
+  {
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-03.csv.gz",
+    "sha256": "53aa3e241fc4362a0b4440fddb969e20def6e69cdeb0f770a2b1ec37aa563581",
+    "rows_scanned": 250000,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/DOGEUSDT2026-12-02.csv.gz",
+    "sha256": "5361b84393dd861f6b86f8be947b6ff0b4d9d2c989dd4ea7355148fb5faac9b5",
+    "rows_scanned": 164905,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/DOGEUSDT2026-12-03.csv.gz",
+    "sha256": "f58dbd16faad3ed3257904c97b04cf377f71d4971a936235fdaa6e1e112bd271",
+    "rows_scanned": 250000,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-02.csv.gz",
+    "sha256": "950e3f2d1585ddc2b327d6eeb5afaaa6deb6d4c2cd6aee6204f07345aa74b115",
+    "rows_scanned": 1750000,
+    "found": 10
+  },
+  {
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-12-03.csv.gz",
+    "sha256": "ce1e1a6eac3ed0173fe16b45e64300b8e609c4b0a6064a2282ae953a29df9648",
+    "rows_scanned": 375959,
+    "found": 6
+  },
+  {
+    "raw_path": "research/market_archive_cache/LTCUSDT2026-12-02.csv.gz",
+    "sha256": "c0a8b592903fdfed7ab94d695b130d924138f7967e8401a3387b6cdcdc3e49dc",
+    "rows_scanned": 65972,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/LTCUSDT2026-12-03.csv.gz",
+    "sha256": "b8a80a7df1529e8dd19240506d06b83d92e171d267248ad2cf21bbbc4874b663",
+    "rows_scanned": 238127,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-03.csv.gz",
+    "sha256": "ebe5ba27461266995a95dbbeaa95ce36ffbcb73eed1c73f31f33ff36238c6a01",
+    "rows_scanned": 539365,
+    "found": 17
+  },
+  {
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-03.csv.gz",
+    "sha256": "0b607eb840e2986d5fd5d43874bdf46942e4cf9d8403a3ad4bcb197440c89e2c",
+    "rows_scanned": 250000,
+    "found": 3
+  },
+  {
+    "raw_path": "research/market_archive_cache/SUIUSDT2026-12-03.csv.gz",
+    "sha256": "4e6188feb5fdf484838edcb352f909e59dda295322031e64411858a4c785e360",
+    "rows_scanned": 432826,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-03.csv.gz",
+    "sha256": "ad4e714d2d93f29eb3b84fede55c280c3fe4814630e21eeaa392d0aa6c492a8b",
+    "rows_scanned": 312767,
+    "found": 9
+  },
+  {
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-03.csv.gz",
+    "sha256": "6aa137c185d17da781c7a6fc7edba7a568679b9799172938090a1d30e29ec80a",
+    "rows_scanned": 228880,
+    "found": 7
+  },
+  {
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-04.csv.gz",
+    "sha256": "2246b6ca7da973a8ca29aed42a98303679137634268dcee75e135e84f131cfd3",
+    "rows_scanned": 250000,
+    "found": 5
+  },
+  {
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-04.csv.gz",
+    "sha256": "a2a8df7a5e2f7ee48e0aa828098e462280cdb5cc9eec88a286254ab3d3c68266",
+    "rows_scanned": 250000,
+    "found": 18
+  },
+  {
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-04.csv.gz",
+    "sha256": "1936368923eb8a2010d7a8aa932488e0c9ab2b85764dfe0648f9954c840ce8f3",
+    "rows_scanned": 500000,
+    "found": 22
+  },
+  {
+    "raw_path": "research/market_archive_cache/ADAUSDT2026-12-03.csv.gz",
+    "sha256": "4996fe8ffe9d008daae654ee63f74df96dcaba38d72dc96e5031a1a0131d41cc",
+    "rows_scanned": 250000,
+    "found": 3
+  },
+  {
+    "raw_path": "research/market_archive_cache/ADAUSDT2026-12-04.csv.gz",
+    "sha256": "016bb38c4b8d79394405a51d8d9379cc9ca9f99ffae83e0be438eec29f538947",
+    "rows_scanned": 250000,
+    "found": 4
+  },
+  {
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-12-04.csv.gz",
+    "sha256": "2110579b4f4f7529970b06ca18cf54f4c795028dfb606c4287fa56d4be963c43",
+    "rows_scanned": 250000,
+    "found": 5
+  },
+  {
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-04.csv.gz",
+    "sha256": "3f251928d32ffea7e537bfcae4b2543cbb60c5738dbf35614a1c82391c49dd6d",
+    "rows_scanned": 231641,
+    "found": 19
+  },
+  {
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-03.csv.gz",
+    "sha256": "0e5bcf394e3aca326c8bfc031e5ac39cf16a5143f3901c69d7e125f0770c9a8c",
+    "rows_scanned": 1000000,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-04.csv.gz",
+    "sha256": "53e4acbf17e85487f9b1103cf004674b56645c4c28a0ab0b119c859b7bcba3a1",
+    "rows_scanned": 500000,
+    "found": 3
+  },
+  {
+    "raw_path": "research/market_archive_cache/SUIUSDT2026-12-04.csv.gz",
+    "sha256": "370c7798fa40495f8ae9c2833d42a9177dc06744d83ba281bf30da4aa3f92213",
+    "rows_scanned": 250000,
+    "found": 5
+  },
+  {
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-05.csv.gz",
+    "sha256": "cc5d469550998006fe35ce65f491ea9bf221999f3094765d88acfab49d610110",
+    "rows_scanned": 249615,
+    "found": 19
+  },
+  {
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-05.csv.gz",
+    "sha256": "0a642e850cb3be9e4eb34d827259bfe965a5592aa9333a465c256f28ddeb521d",
+    "rows_scanned": 794692,
+    "found": 21
+  },
+  {
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-03.csv.gz",
+    "sha256": "1c8ac889baf51ad83e10eda8d8c3e69f2723aa0f586363f81ff3adc7bbe9e89a",
+    "rows_scanned": 11250000,
+    "found": 43
+  },
+  {
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-05.csv.gz",
+    "sha256": "36754848c53cb534279773e5e7f6206b7afe52a14ed246299997f19114bbda14",
+    "rows_scanned": 524645,
+    "found": 5
+  },
+  {
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-04.csv.gz",
+    "sha256": "b61a1df015d55bb2d5a2015922091997b5295f8ae4f7e211c99989aa2271d65d",
+    "rows_scanned": 9500000,
+    "found": 80
+  },
+  {
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-05.csv.gz",
+    "sha256": "0295a406922ea2674d881745414a91a057e544abbb0023fd1f56269dc75e065e",
+    "rows_scanned": 358924,
+    "found": 14
+  },
+  {
+    "raw_path": "research/market_archive_cache/SUIUSDT2026-12-05.csv.gz",
+    "sha256": "608c1c65eba3ea2096c1461326852bfa6590304179d19bf8c850ccf3ecd15439",
+    "rows_scanned": 555187,
+    "found": 6
+  },
+  {
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-04.csv.gz",
+    "sha256": "89a59458e2e32b5123c7ba7c1b2cc37a1cc8de0795a261f569d561daa9dfd511",
+    "rows_scanned": 453906,
+    "found": 3
+  },
+  {
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-05.csv.gz",
+    "sha256": "85468e353f8c347154249186912cf527111fa6ea105a963a80cb5fba12d3bbc4",
+    "rows_scanned": 452192,
+    "found": 7
+  },
+  {
+    "raw_path": "research/market_archive_cache/AVAXUSDT2026-12-04.csv.gz",
+    "sha256": "7e78f77806c223b0628ff9435faac06da82be817ac4c98699f447bd0a0c36cf1",
+    "rows_scanned": 250000,
+    "found": 4
+  },
+  {
+    "raw_path": "research/market_archive_cache/LTCUSDT2026-12-04.csv.gz",
+    "sha256": "e07e9b79f8269903ad7b0460fbf3bbe28da1c1b4f024142778e9cccf9058b922",
+    "rows_scanned": 250000,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/AVAXUSDT2026-12-05.csv.gz",
+    "sha256": "1bbcc0b424a52427b6f7df0dcb823914310e014562657a059e9135bd6d8ae161",
+    "rows_scanned": 422593,
+    "found": 5
+  },
+  {
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-04.csv.gz",
+    "sha256": "75f57b8a0fbc28654c952b166d1388fd28b405c785e5958ed647fbd0da387f54",
+    "rows_scanned": 250000,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/LTCUSDT2026-12-05.csv.gz",
+    "sha256": "eb063adbcb2dbfe1bbcdfa68a230b61825548f78c042679d93ff9466db524177",
+    "rows_scanned": 321464,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-04.csv.gz",
+    "sha256": "c672c0f8f56a6bc286b82fa6ebcb41abb84faf1fdbdb53427d907432eadab6e7",
+    "rows_scanned": 250000,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-05.csv.gz",
+    "sha256": "0040ab68df021768ed9e2e6135d97162758e3838e4ad6716ed4510bc021d8091",
+    "rows_scanned": 906027,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/DOGEUSDT2026-12-04.csv.gz",
+    "sha256": "8ffefeb2fb6bfebad8a304c659ef6a71120b3c3ae9ec39b077f4ae732177ff12",
+    "rows_scanned": 250000,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/DOGEUSDT2026-12-05.csv.gz",
+    "sha256": "632e60d32a64ae82e2109409483c58b8795e3df5d920794e3832e44b040753a9",
+    "rows_scanned": 500000,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-05.csv.gz",
+    "sha256": "0c6aa4bc674d01e4df650c837e534d17018205b2d9fb600ea1a503fb4a788f71",
+    "rows_scanned": 1455886,
+    "found": 12
+  },
+  {
+    "raw_path": "research/market_archive_cache/DOTUSDT2026-12-05.csv.gz",
+    "sha256": "f4073c98aee94857a23c13de7c513667366ba8f7149805da32f3547b70e51809",
+    "rows_scanned": 250000,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/ADAUSDT2026-12-05.csv.gz",
+    "sha256": "5e8359455fdf4121413cdfae16eedf120e7b2dc602480f02ba8b25f634eb6771",
+    "rows_scanned": 250000,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-05.csv.gz",
+    "sha256": "b91dfc756007274f206a514e6239549c4844da3d27635274807a9cc9ba91fe3f",
+    "rows_scanned": 1540634,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-06.csv.gz",
+    "sha256": "c3be81b3b66ffd0835326bc0ce871da4e5c2b369a7474b06b4b37d9867c27346",
+    "rows_scanned": 250000,
+    "found": 8
+  },
+  {
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-06.csv.gz",
+    "sha256": "230b6694204a0f020cebf3a80ec7f11785d92d8bfbc4c23a9e3cbe034520e1c2",
+    "rows_scanned": 250000,
+    "found": 14
+  },
+  {
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-06.csv.gz",
+    "sha256": "cc746d52c4a349d38bd732535acb3971d9123385aa791cb392d1f48bcc52c001",
+    "rows_scanned": 250000,
+    "found": 21
+  },
+  {
+    "raw_path": "research/market_archive_cache/SUIUSDT2026-12-06.csv.gz",
+    "sha256": "9bcdbea97d5471ed43c5f9759d87d8edf43d1b748822c44386a08602bc3d6001",
+    "rows_scanned": 189806,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/DOGEUSDT2026-12-06.csv.gz",
+    "sha256": "7d2dce20a00eac022344c07740e4d14991aa6c6ead4a066a1e2af0ed67b629ea",
+    "rows_scanned": 250000,
+    "found": 3
+  },
+  {
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-06.csv.gz",
+    "sha256": "e1d9739f22ccc50261d42a3de095751a7c826d87dd1e3e781a282e725e960e27",
+    "rows_scanned": 186176,
+    "found": 11
+  },
+  {
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-06.csv.gz",
+    "sha256": "8a1da1649dc7e75ab4baf127f6cfe4aa2f4d40b663e536d410fd271f4a616477",
+    "rows_scanned": 207464,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/LTCUSDT2026-12-06.csv.gz",
+    "sha256": "6d2af4ae453a06b8daf827e33245323854327725a4fa6608d59126fdbdb7563d",
+    "rows_scanned": 130477,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-06.csv.gz",
+    "sha256": "d869b1404d520e62e7e6497093c87cdf116d7d95a3bc6fa631d701b81948c9d4",
+    "rows_scanned": 166024,
+    "found": 6
+  },
+  {
+    "raw_path": "research/market_archive_cache/AVAXUSDT2026-12-06.csv.gz",
+    "sha256": "6c3127be12b733f3341e342321a4388bcc975af1879d5991fc70c3477dda0bd5",
+    "rows_scanned": 147880,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-06.csv.gz",
+    "sha256": "8bfefedf62b31306ba7963a19ac793477e338c224f86b1d8b840a6184f858e49",
+    "rows_scanned": 3250000,
+    "found": 69
+  },
+  {
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-06.csv.gz",
+    "sha256": "af1795722a2be5bb01c06e7404685bd037536cf210ccc62765d508d74ea6e600",
+    "rows_scanned": 250000,
+    "found": 5
+  },
+  {
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-06.csv.gz",
+    "sha256": "a719c98f38bf064b82b173e676d6b931283770dff6e423b2ca1bcfe252694958",
+    "rows_scanned": 250000,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-07.csv.gz",
+    "sha256": "590624ac991ff482c84136eb322e3d3c63311582f3ff9a3e12ab30091179579a",
+    "rows_scanned": 116682,
+    "found": 3
+  },
+  {
+    "raw_path": "research/market_archive_cache/APTUSDT2026-12-07.csv.gz",
+    "sha256": "c3e3ed3d8ed16d43b5cd6b8d3e9a8cbea3d18ac1e4cf7962ebfdf1236eca7260",
+    "rows_scanned": 90844,
+    "found": 5
+  },
+  {
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-07.csv.gz",
+    "sha256": "e8553f22187d2ff179a4a97b1c2ad24be642783cce79e98088aef8c62f804c58",
+    "rows_scanned": 250000,
+    "found": 28
+  },
+  {
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-07.csv.gz",
+    "sha256": "514cba5c82d581c346f818a2114091805a35418f25f40a7e4fc8365c760e0805",
+    "rows_scanned": 250000,
+    "found": 4
+  },
+  {
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-07.csv.gz",
+    "sha256": "da4b73c77db0697942b5dfbad8c1e1101301b0ba9ed93c2053a480dbf667dc53",
+    "rows_scanned": 232796,
+    "found": 7
+  },
+  {
+    "raw_path": "research/market_archive_cache/DOGEUSDT2026-12-07.csv.gz",
+    "sha256": "ae119b952dbf5f5a6cdc51fb0d7c376123055524f485087e71ff62048036ccbf",
+    "rows_scanned": 250000,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/AVAXUSDT2026-12-07.csv.gz",
+    "sha256": "f03eee23aa371571060081d74725ad9d4fb59c3252c9114441d6f65d3250ffbc",
+    "rows_scanned": 120228,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-07.csv.gz",
+    "sha256": "b570414c36a4051ec2aa361717835183f1b16710f77f86b543d090eedb43714c",
+    "rows_scanned": 250000,
+    "found": 3
+  },
+  {
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-07.csv.gz",
+    "sha256": "6bb7793a4941ddb6097a6fb1fe6d5fe1446459ce3e29776b31c116055a9628f2",
+    "rows_scanned": 250000,
+    "found": 4
+  },
+  {
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-08.csv.gz",
+    "sha256": "4efd6740d917b714696605e9a2d9110dcc22eb646b5cb3188b419c7ca92d10fa",
+    "rows_scanned": 475467,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-07.csv.gz",
+    "sha256": "aa7a5c1891fa92c7eb465400edcf5343706c9896e61e6b2af7972e6ff8b35eb4",
+    "rows_scanned": 701350,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-07.csv.gz",
+    "sha256": "d8b92c4dbb51c8fc67539db8a5214d376ceee223903b74952747882685f823c1",
+    "rows_scanned": 181651,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-08.csv.gz",
+    "sha256": "8d8cdc201306acc5fea3f23a68b6e5a3080cec73d6196d2feb462079e62665a9",
+    "rows_scanned": 144625,
+    "found": 5
+  },
+  {
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-05.csv.gz",
+    "sha256": "f973a9d924a4dab1574f11013935a98bbd58bddfcf23d2f2e869576714bc20ba",
+    "rows_scanned": 15051655,
+    "found": 82
+  },
+  {
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-08.csv.gz",
+    "sha256": "dc64ef1dddd997ff37fbede84695faf4dc7fb0a8f9935df54bcbab21bb088147",
+    "rows_scanned": 250000,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-09.csv.gz",
+    "sha256": "8899f15d61371cb39429f3c4d8df019e2e7e5abd5fb2582211e1e7bbf64e2f4c",
+    "rows_scanned": 250000,
+    "found": 5
+  },
+  {
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-09.csv.gz",
+    "sha256": "50cea0cd12cf1c4b5b9541a994c755b0d0ba279a065256b3dae5fc2715c84b4b",
+    "rows_scanned": 218364,
+    "found": 5
+  },
+  {
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-08.csv.gz",
+    "sha256": "6e2d0875f3668bb78de75c492b723ff05739886fab68028530a3f994c14a47ec",
+    "rows_scanned": 185015,
+    "found": 4
+  },
+  {
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-09.csv.gz",
+    "sha256": "6a1ee7e75e22ec4788046dc755a9ece711c6115d8944b9d00218ef8c4ecad2d5",
+    "rows_scanned": 250000,
+    "found": 5
+  },
+  {
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-08.csv.gz",
+    "sha256": "cd7c8266ff010c69ebdeac162144f9257ed8f3732cbd4df5136978d1ca639499",
+    "rows_scanned": 119842,
+    "found": 4
+  },
+  {
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-09.csv.gz",
+    "sha256": "ad79d9549ec1f1fca69320a564aca04e1480182deb23000cccb3b76cf13f1adb",
+    "rows_scanned": 171545,
+    "found": 5
+  },
+  {
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-08.csv.gz",
+    "sha256": "2823ff69e008c6df4c5270a1f0ab18c4ab8f0d62da52e5800685ddb510871e0d",
+    "rows_scanned": 223359,
+    "found": 3
+  },
+  {
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-09.csv.gz",
+    "sha256": "d21245a47b61ae530369656d6442a6d95805f4ac661157ddc7ccd705f9cc08a7",
+    "rows_scanned": 238058,
+    "found": 3
+  },
+  {
+    "raw_path": "research/market_archive_cache/LTCUSDT2026-12-08.csv.gz",
+    "sha256": "f0e2018be44956de7641414accb3bb36fcfd940cda4ddd10337773b9399fee92",
+    "rows_scanned": 92596,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/LTCUSDT2026-12-09.csv.gz",
+    "sha256": "e3345327421d67d0293052e7cf1cfb8bb3856fcf85378d59d7d3f5ac9f0e1243",
+    "rows_scanned": 102600,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-09.csv.gz",
+    "sha256": "333c6eee4701b4e7102d18949f4a1426e7286c17ea4069adebbae8c818b15703",
+    "rows_scanned": 250000,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-08.csv.gz",
+    "sha256": "7fda64a1964e7c62413adad5b1c7d541bd7ff7a9409dd1794e9b0e34a14b4960",
+    "rows_scanned": 4619328,
+    "found": 14
+  },
+  {
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-10.csv.gz",
+    "sha256": "45cacf0d2f49f3d61368b27a83ca4361dfccf28ced42314ac49ed2e9103e4419",
+    "rows_scanned": 117498,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-10.csv.gz",
+    "sha256": "20d1569d51ecb4aa5593ac15b6d1965fbda2aaa7c629c110b13151b18576b4ab",
+    "rows_scanned": 161104,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-10.csv.gz",
+    "sha256": "84225f09a6f13ed67edee2e31a6232299e917cae2760619558d83b78eb7703f1",
+    "rows_scanned": 224872,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-10.csv.gz",
+    "sha256": "cf392eff275813a131d1a6265afe75427fbd8d02dcf09ad6c7518d5d93091c0a",
+    "rows_scanned": 1500000,
+    "found": 9
+  },
+  {
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-10.csv.gz",
+    "sha256": "3f35c8d3835828cc8ec9f809f08b8dfe47141e3970a13712033c0fd6d019fb99",
+    "rows_scanned": 250000,
+    "found": 4
+  },
+  {
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-10.csv.gz",
+    "sha256": "1d0ea553abfa04c2e4d2b259995d8b041199b859ef0c47230d6f9a385456ec1a",
+    "rows_scanned": 250000,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-11.csv.gz",
+    "sha256": "c85bb99ddb2c2800303f6074e9a28d215405994c08e4d39e14982eeb925f7144",
+    "rows_scanned": 250000,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-09.csv.gz",
+    "sha256": "2f2a79168f272a2b32eadf9d7c69a04e27796d981bdc2ef9c985e022ae770a30",
+    "rows_scanned": 5750000,
+    "found": 20
+  },
+  {
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-10.csv.gz",
+    "sha256": "476880234448fa31154e7caa67c9cbdb93bac99ecfde78002e16b1c053465f83",
+    "rows_scanned": 250000,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-11.csv.gz",
+    "sha256": "c44507ac9e4eea25a12b56c4e4f6301e91ffcfcf907eaa5d8225c23cc504d47e",
+    "rows_scanned": 216209,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-11.csv.gz",
+    "sha256": "7093b3ddf3e3226d79194e5a3b75487c13d9a41838fb656fedd69903165ad916",
+    "rows_scanned": 250000,
+    "found": 2
+  },
+  {
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-11.csv.gz",
+    "sha256": "9e5839186f26daedb673388eff719f9d95ce6ad58004e7363d28a850a746a62b",
+    "rows_scanned": 95002,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/SUIUSDT2026-12-10.csv.gz",
+    "sha256": "8578a21a9a7e9837f5edc95fa8fa76bbd34b0f3d69421f2f16c30f845e2ffc08",
+    "rows_scanned": 138211,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/SUIUSDT2026-12-11.csv.gz",
+    "sha256": "18ed99b804d41a8c9ade3f9b11e1ed6adbdfa3da45870a104be57067e7cb3192",
+    "rows_scanned": 117459,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/AVAXUSDT2026-12-11.csv.gz",
+    "sha256": "c542d1a4c780753fbf44ad89b1eeeeffe831a41a2c1b4f608a3016f4a1a58721",
+    "rows_scanned": 83013,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-11.csv.gz",
+    "sha256": "cf4007f495d8353d7d0d126a288ce727917b9a69debbb0cad70ddc0ac909d0c7",
+    "rows_scanned": 222947,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-11.csv.gz",
+    "sha256": "42b2a8fb519543ba8238389339111b0bae61ed85fb9765e9b626a6a9316a1f76",
+    "rows_scanned": 179410,
+    "found": 1
+  },
+  {
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-11.csv.gz",
+    "sha256": "6abd8228a0c57cca9c7397b0205362b7a58480159c0089d223cbd357668ef756",
+    "rows_scanned": 3500000,
+    "found": 8
+  }
+]

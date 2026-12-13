@@ -1,0 +1,58 @@
+{
+  "all_level_trades.csv": {
+    "bytes": 459338,
+    "sha256": "3e11330f7b18e569a398e0d50bcc685b0014984d23268509363817dcac441bbf"
+  },
+  "all_level_trades.json": {
+    "bytes": 937867,
+    "sha256": "6f4d6ab5b21d644fc43be48d3db8e4e8d48730553d02908408a443094384c68c"
+  },
+  "analysis_log.txt": {
+    "bytes": 575,
+    "sha256": "6af9edd45e40f21882eafe86ee77442c1dc4e0359d6f67b1a678e7babfb15e4e"
+  },
+  "analyze.py": {
+    "bytes": 14902,
+    "sha256": "037f1484c7bda3c33fbf92daa4b2f6d2129291ac913909e1b41b7a66d30c2575"
+  },
+  "eligible_trades.csv": {
+    "bytes": 310982,
+    "sha256": "fd2c4943479362465af0559e2c46dbcc09abd812b20ce73f82315e732b907d1a"
+  },
+  "eligible_trades.json": {
+    "bytes": 638221,
+    "sha256": "214f82c9eb7a36c3cfdbf3547b88b68117b32473d5f7ae8b35d48b52f81aa388"
+  },
+  "pair_counts.csv": {
+    "bytes": 1613,
+    "sha256": "cb779ef5665d992475ee3839bc979a7912dbc424f3e849baeef5497d25c14482"
+  },
+  "pair_counts.json": {
+    "bytes": 5632,
+    "sha256": "1fa3fa48487cc7f9322a0d03e1636d813f2e4fde3684c051f669e13f8f98fafa"
+  },
+  "report.html": {
+    "bytes": 6169,
+    "sha256": "ca93040ea6b63f47880865d89946c77aa2420290339415a6811fa0b4a7106642"
+  },
+  "summary.json": {
+    "bytes": 573,
+    "sha256": "49e3fd9bbea9f6085f6750ad90c6f35d3892d949751e293016480392a37d832c"
+  },
+  "summary_ru.txt": {
+    "bytes": 1724,
+    "sha256": "9a18d2548baa5cacacd7981915213b734de3c170b6ac0f0e89e7e0c2a42e2a05"
+  },
+  "test_results.txt": {
+    "bytes": 649,
+    "sha256": "bf65b8f49b05737a18d3079fbed7926280cb0c1f105bbff1424b8f680604ea7c"
+  },
+  "test_selection.py": {
+    "bytes": 2670,
+    "sha256": "0b99084fc8c651e6d44425697d7d12eff1bbf8fb26049ceb0fc84ed74ce53ae4"
+  },
+  "trades.html": {
+    "bytes": 232693,
+    "sha256": "257ab0d7427298858b7c39b3ac6221ec726285c963a770723cf4b0f6851e791b"
+  }
+}

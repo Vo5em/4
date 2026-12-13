@@ -1,0 +1,16 @@
+{
+  "symbol": "SUIUSDT",
+  "day": "2026-12-10",
+  "url": "https://public.bybit.com/trading/SUIUSDT/SUIUSDT2026-12-10.csv.gz",
+  "available": true,
+  "raw_path": "research/market_archive_cache/SUIUSDT2026-12-10.csv.gz",
+  "raw_bytes": 4714645,
+  "raw_sha256": "8578a21a9a7e9837f5edc95fa8fa76bbd34b0f3d69421f2f16c30f845e2ffc08",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 138211,
+  "first_us": 1796860800285200,
+  "last_us": 1796947198931700,
+  "trade_windows": 1,
+  "record_events": 304,
+  "records_sha256": "28b2c31404475d5029c314dafe7b8c1190cd895125efcf6d899ff0245d058a27"
+}

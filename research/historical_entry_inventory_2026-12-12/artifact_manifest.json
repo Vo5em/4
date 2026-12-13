@@ -1,0 +1,146 @@
+{
+  "audit.py": {
+    "bytes": 20805,
+    "sha256": "3bf4fdf25fc21b638680c4601231e7df6bf72978ca5dd06879df6dc4eb2f4295"
+  },
+  "audit_log.txt": {
+    "bytes": 9702,
+    "sha256": "bf00c118f4158cf11521b89c5ffc912968870cb73ee711bc9e4f1613d7b1d899"
+  },
+  "candle_inventory.json": {
+    "bytes": 12328,
+    "sha256": "ee4cd216b6669efeb8726f560fbf15e7e24f00c6096e765febf0f015cf3911cb"
+  },
+  "classification.json": {
+    "bytes": 4353473,
+    "sha256": "4f91f9be6ac5c57bf734cccbfd14db2407147a254137599c7cf4774cf337089a"
+  },
+  "classified_trades.csv": {
+    "bytes": 901198,
+    "sha256": "3b34f1f87ae2f4b97bb8ee797f43b4435d868964ffefa86af5774820cd369c24"
+  },
+  "closed_original_records.jsonl": {
+    "bytes": 4337567,
+    "sha256": "404b7b94c829094308c641bf99602fa08c24fce13570f8a34349ba648da3e86d"
+  },
+  "conditional_replay_candidates.json": {
+    "bytes": 207821,
+    "sha256": "31c7c92e7137020ac172e9f6c4d498281afa68156cb300a874ccb1de4f4f448b"
+  },
+  "current_readonly_snapshot.json": {
+    "bytes": 1587856,
+    "sha256": "fcda627b478715dee67666c3ce52a477338b4f71d779b390a2f3cf62000d1b11"
+  },
+  "current_source_provenance.json": {
+    "bytes": 3354,
+    "sha256": "8071bbd6ef0962ac4d2eac4fe288671d068473a9d00383b0969048c5c87039ae"
+  },
+  "eligible_trades.json": {
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "inventory.py": {
+    "bytes": 7644,
+    "sha256": "9a46009c3e0052da5b69b1c1983e8f1c931fae79697d529de9dd210c9644dbcf"
+  },
+  "inventory_log.txt": {
+    "bytes": 267,
+    "sha256": "7a9a262e879df50cc71b12616b2fc49c436aaf39312ca9a7651ac86c2720a231"
+  },
+  "inventory_summary.json": {
+    "bytes": 265,
+    "sha256": "dc982b0d8689c811756c57c536926002bce0b5dc1768603e145a804ddb9167b6"
+  },
+  "journal_inventory.json": {
+    "bytes": 5835,
+    "sha256": "d1241bb9185a7e21b004d32a74dbda1cbc8a0afce6a8590c977c578f82d88e78"
+  },
+  "journal_matches.json": {
+    "bytes": 251481,
+    "sha256": "7f282a28c270006a5e886f6dbccf4b3ccb1e61c3f0cd44fe1308da4232d8b622"
+  },
+  "pair_counts.csv": {
+    "bytes": 1975,
+    "sha256": "a2749ba5c955d61a5721e77249d8db305585b8d8824298d8cda274484fb531f2"
+  },
+  "pair_counts.json": {
+    "bytes": 8236,
+    "sha256": "7e49a1cdc841ede2e6f7222d57b09d4e177167d395e9aa10078df06de847556e"
+  },
+  "parameter_history.json": {
+    "bytes": 220959,
+    "sha256": "757dce55892b09af8b356d01083a087b4e17c64df3e6ed23ea2c2a12a5ba9913"
+  },
+  "report.html": {
+    "bytes": 36153,
+    "sha256": "89e3debcd4d638b2f81398e80bec8d81236c764074e7955954e3c8c12cafebc4"
+  },
+  "report.py": {
+    "bytes": 37476,
+    "sha256": "091637cc08e629357136a16be5e02fa41f0a7393baf5f094fc77285128bf2bea"
+  },
+  "report_preview.png": {
+    "bytes": 98499,
+    "sha256": "5817ee9a01bb81f8b57da1cc72e8b8d3304f7a3c4efdc20ea0a49217f4f66da5"
+  },
+  "sources.json": {
+    "bytes": 27966,
+    "sha256": "d674702870091c8e391696b7eb02ac1d2bb1bfc82cae2799349b181960db4fd5"
+  },
+  "summary.json": {
+    "bytes": 1462,
+    "sha256": "7eff56388dd467712e00ce43c6f89f1024941bdf6cf2a3c3a5e722d2a900d796"
+  },
+  "summary_ru.txt": {
+    "bytes": 3174,
+    "sha256": "2fa2d12a1ad8829d517a18a3b5cf43269f878449648fd6a2d02fc1469d2dc13d"
+  },
+  "tape_inventory.json": {
+    "bytes": 7755,
+    "sha256": "c0b428a73146942b3ea0f51d0e05f6f6ba748e95e65bec8638f28c2fcecf6200"
+  },
+  "test_inventory.py": {
+    "bytes": 3687,
+    "sha256": "df70c7f42880f8c066b4b5476dcb2d02a1aed87ad7b2c0d89d762c41c0744155"
+  },
+  "test_results.txt": {
+    "bytes": 969,
+    "sha256": "436b906db59c57b5ca62d1ffed1c8b66190f5ad84cc43240cfd01f83219c0974"
+  },
+  "trades.html": {
+    "bytes": 12702382,
+    "sha256": "a4af7c399a229eeb1f2afc088f9d0288c311e28f3f78b0e44425d50dd0bb161f"
+  },
+  "unique_trades.json": {
+    "bytes": 7122601,
+    "sha256": "446588f0be661a018a275ec9e7358e11e18b69ff4e26eb9a91d62993d5d1fbbc"
+  },
+  "extracted_dumps/clean_reset_20261212T012136Z_virtual_trades.sql": {
+    "bytes": 429245,
+    "sha256": "ac7891acdbd985562d251bfbc510f9fe07102192088040db9fe05fe4f92529f2"
+  },
+  "extracted_dumps/cryptobase_20261125T213644831382Z_virtual_trades.sql": {
+    "bytes": 67983,
+    "sha256": "c6309cc25f95c5c4c09c0ec0f6705665182ff224ef00b6d02d87821221530029"
+  },
+  "extracted_dumps/cryptobase_20261125T215149483143Z_virtual_trades.sql": {
+    "bytes": 68145,
+    "sha256": "41a850bbb23b20691d35a40602e5f74688c26b4ce9169d1ddfb03bc054bf858a"
+  },
+  "extracted_dumps/cryptobase_reset_20261205T142148Z_virtual_trades.sql": {
+    "bytes": 1302606,
+    "sha256": "14b4caf62415583611bc5a27aa0d30ea9c1d4ff1a51e4e82fec7fed6d76f36d1"
+  },
+  "extracted_dumps/cryptobase_reset_20261207T211544Z_virtual_trades.sql": {
+    "bytes": 254840,
+    "sha256": "3ff885e25072139e2126a8366891e07523608c13dec1a3ae9e8c723680990445"
+  },
+  "extracted_dumps/exit_experiment_20261212T000415Z_virtual_trades.sql": {
+    "bytes": 373496,
+    "sha256": "5a6519a458c07f3d0c43c3ee94a7634f1f9b19cdbfe0600e9737098bbd2a6193"
+  },
+  "__pycache__/inventory.cpython-314.pyc": {
+    "bytes": 19052,
+    "sha256": "09d027287a45a7d366c29f73780260617bba0edd7d5e756cdb67d940aab59260"
+  }
+}

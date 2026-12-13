@@ -20,6 +20,7 @@ def freeze_exit_policy(geometry):
     tp, sl = CONFIG['pairs'][geometry.symbol]
     value = dict(schema_version=1, symbol=geometry.symbol,
                  k_tp=tp, k_sl=sl, atr_price=str(geometry.atr_price),
+                 max_holding_seconds=CONFIG['max_holding_seconds'],
                  geometry_id=geometry.snapshot_id, config_sha256=_digest(CONFIG))
     return {**value, 'snapshot_sha256': _digest(value)}
 
@@ -38,6 +39,9 @@ def scenario_policy(scenario, geometry):
         value = Decimal(policy[key])
         if not value.is_finite() or value <= 0:
             raise ValueError('Invalid frozen ATR exit distance')
+    holding = policy.get('max_holding_seconds')
+    if holding is not None and (type(holding) is not int or holding <= 0):
+        raise ValueError('Invalid frozen maximum holding time')
     # Restoration uses the saved snapshot, never the currently selected policy.
     return policy
 

@@ -1,0 +1,31 @@
+test_OHLC_both_barriers_preserves_ambiguity (__main__.Replay30Tests.test_OHLC_both_barriers_preserves_ambiguity) ... ok
+test_additional_cost_only_for_timeout (__main__.Replay30Tests.test_additional_cost_only_for_timeout) ... ok
+test_after_deadline_barrier_is_not_exit (__main__.Replay30Tests.test_after_deadline_barrier_is_not_exit) ... ok
+test_all_entries_exported_unknowns_have_no_point_PnL (__main__.Replay30Tests.test_all_entries_exported_unknowns_have_no_point_PnL) ... C:\Users\Egor\PycharmProjects\vnaturetorgoviybot\research\atr_net_533_time30_2026-12-12\test_replay30.py:98: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\atr_net_533_time30_2026-12-12\\trade_outcomes.csv' mode='r' encoding='utf-8-sig'>
+  rows=list(csv.DictReader((OUT/'trade_outcomes.csv').open(encoding='utf-8-sig')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_best_is_max_of_all_explored_cells (__main__.Replay30Tests.test_best_is_max_of_all_explored_cells) ... ok
+test_confirmed_barrier_does_not_need_timeout_quote (__main__.Replay30Tests.test_confirmed_barrier_does_not_need_timeout_quote) ... ok
+test_exact_deadline_barrier_has_priority (__main__.Replay30Tests.test_exact_deadline_barrier_has_priority) ... ok
+test_fee_72_bps_and_no_extra_leverage (__main__.Replay30Tests.test_fee_72_bps_and_no_extra_leverage) ... ok
+test_input_identity_and_ATR_counts (__main__.Replay30Tests.test_input_identity_and_ATR_counts) ... ok
+test_last_partial_minute_extremes_not_used (__main__.Replay30Tests.test_last_partial_minute_extremes_not_used) ... ok
+test_last_partial_minute_open_is_known_before_deadline (__main__.Replay30Tests.test_last_partial_minute_open_is_known_before_deadline) ... ok
+test_long_TP_before_SL (__main__.Replay30Tests.test_long_TP_before_SL) ... ok
+test_missing_timeout_is_unknown_not_zero (__main__.Replay30Tests.test_missing_timeout_is_unknown_not_zero) ... ok
+test_pre_deadline_TP_ignores_later_partial_gap (__main__.Replay30Tests.test_pre_deadline_TP_ignores_later_partial_gap) ... ok
+test_raw_validation (__main__.Replay30Tests.test_raw_validation) ... ok
+test_risk_cap_includes_tick_and_fees (__main__.Replay30Tests.test_risk_cap_includes_tick_and_fees) ... ok
+test_selected_exit_horizons_and_point_control (__main__.Replay30Tests.test_selected_exit_horizons_and_point_control) ... ok
+test_short_SL_before_TP (__main__.Replay30Tests.test_short_SL_before_TP) ... ok
+test_tick_rounding (__main__.Replay30Tests.test_tick_rounding) ... ok
+test_timeout_first_price_not_later_favorable_price (__main__.Replay30Tests.test_timeout_first_price_not_later_favorable_price) ... ok
+test_timeout_quotes_after_boundary_and_preserved_current_config (__main__.Replay30Tests.test_timeout_quotes_after_boundary_and_preserved_current_config) ... ok
+test_timestamp_tie_ambiguous (__main__.Replay30Tests.test_timestamp_tie_ambiguous) ... ok
+test_training_horizons_do_not_overlap_late (__main__.Replay30Tests.test_training_horizons_do_not_overlap_late) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.147s
+
+OK

@@ -1,0 +1,33 @@
+{
+  "symbol": "AVAXUSDT",
+  "start_ms": 1795977360000,
+  "end_ms": 1797084480000,
+  "rows": 18452,
+  "missing": 0,
+  "API_batches": 4,
+  "existing_cache_sources": [
+    {
+      "path": "research/audit7d_2026-12-03/candles/AVAXUSDT_1m.json.gz",
+      "sha256": "3e303a03ff619627dcbcc6c40ba698712a1e4b18a921322854a5616a679886c9"
+    },
+    {
+      "path": "research/signal_quality_2026-12-06/candles/AVAXUSDT_1m.json.gz",
+      "sha256": "da9b3dd1716fb27a2be2e3653d70a78bb202d7ea77060e16e8fa1d952ca6abed"
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/AVAXUSDT_1m.json.gz",
+      "sha256": "aa8eb155a26b2fa3aeb073bb74a3271e7ffb364b5588da43b47ecccc31dd22fd"
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/AVAXUSDT_1m.json.gz",
+      "sha256": "2aa2a1d38a7505bfdb03c35754ace163df48a9ec03839d9e003ba7fca9288172"
+    },
+    {
+      "path": "research/atr_fee_net_2026-12-12/candles/AVAXUSDT_1m.json.gz",
+      "sha256": "6038a2fa674465ea24e21e53f81a5365f537975001eff3c2d276d1860af13a7b"
+    }
+  ],
+  "overlap_conflicts": 0,
+  "sha256": "3525c2d210176bbefa9108c5ec37785ad1ae2f3f2fd55775805ebb8f2a8ceac8",
+  "source": "https://api.bybit.com/v5/market/kline"
+}

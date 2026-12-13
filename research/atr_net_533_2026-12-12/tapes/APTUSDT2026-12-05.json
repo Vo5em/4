@@ -1,0 +1,16 @@
+{
+  "symbol": "APTUSDT",
+  "day": "2026-12-05",
+  "url": "https://public.bybit.com/trading/APTUSDT/APTUSDT2026-12-05.csv.gz",
+  "available": true,
+  "raw_path": "research/market_archive_cache/APTUSDT2026-12-05.csv.gz",
+  "raw_bytes": 10516676,
+  "raw_sha256": "cc5d469550998006fe35ce65f491ea9bf221999f3094765d88acfab49d610110",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 249615,
+  "first_us": 1796428800031100,
+  "last_us": 1796515199275600,
+  "trade_windows": 25,
+  "record_events": 9425,
+  "records_sha256": "dcfa875c780ed321d14e45e297c2980c7328373c4e51629660996786a1c7126a"
+}

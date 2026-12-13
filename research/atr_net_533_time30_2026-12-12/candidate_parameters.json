@@ -1,0 +1,319 @@
+{
+  "research_only": true,
+  "apply_automatically": false,
+  "hold_seconds": 1800,
+  "fee_bps": 7.2,
+  "objective": "Maximum conservative envelope, unknown outcomes remain intervals.",
+  "variants": {
+    "optimized": {
+      "1000PEPEUSDT": {
+        "k_tp": "2.75",
+        "k_sl": "2.5"
+      },
+      "ADAUSDT": {
+        "k_tp": "5.28",
+        "k_sl": "0.0064"
+      },
+      "APTUSDT": {
+        "k_tp": "6",
+        "k_sl": "0.825"
+      },
+      "ARBUSDT": {
+        "k_tp": "3.3",
+        "k_sl": "0.15"
+      },
+      "AVAXUSDT": {
+        "k_tp": "3.6",
+        "k_sl": "0.4"
+      },
+      "BTCUSDT": {
+        "k_tp": "10.8",
+        "k_sl": "1.2"
+      },
+      "DOGEUSDT": {
+        "k_tp": "3.6",
+        "k_sl": "2"
+      },
+      "DOTUSDT": {
+        "k_tp": "0.06",
+        "k_sl": "0.36"
+      },
+      "LINKUSDT": {
+        "k_tp": "1",
+        "k_sl": "0.75"
+      },
+      "LTCUSDT": {
+        "k_tp": "1",
+        "k_sl": "1.8"
+      },
+      "NEARUSDT": {
+        "k_tp": "0.75",
+        "k_sl": "2.25"
+      },
+      "OPUSDT": {
+        "k_tp": "2",
+        "k_sl": "1.65"
+      },
+      "SOLUSDT": {
+        "k_tp": "3",
+        "k_sl": "0.675"
+      },
+      "SUIUSDT": {
+        "k_tp": "2.25",
+        "k_sl": "0.5"
+      },
+      "XRPUSDT": {
+        "k_tp": "0.6",
+        "k_sl": "1"
+      }
+    },
+    "robust": {
+      "1000PEPEUSDT": {
+        "k_tp": "0.2",
+        "k_sl": "2.25"
+      },
+      "ADAUSDT": {
+        "k_tp": "0.18",
+        "k_sl": "1.2"
+      },
+      "APTUSDT": {
+        "k_tp": "1.8",
+        "k_sl": "0.825"
+      },
+      "ARBUSDT": {
+        "k_tp": "3",
+        "k_sl": "0.15"
+      },
+      "AVAXUSDT": {
+        "k_tp": "0.165",
+        "k_sl": "2.25"
+      },
+      "BTCUSDT": {
+        "k_tp": "0.4",
+        "k_sl": "1.5"
+      },
+      "DOGEUSDT": {
+        "k_tp": "0.165",
+        "k_sl": "2"
+      },
+      "DOTUSDT": {
+        "k_tp": "0.06",
+        "k_sl": "0.36"
+      },
+      "LINKUSDT": {
+        "k_tp": "0.9",
+        "k_sl": "0.75"
+      },
+      "LTCUSDT": {
+        "k_tp": "1",
+        "k_sl": "1.8"
+      },
+      "NEARUSDT": {
+        "k_tp": "0.75",
+        "k_sl": "2.25"
+      },
+      "OPUSDT": {
+        "k_tp": "2",
+        "k_sl": "1.65"
+      },
+      "SOLUSDT": {
+        "k_tp": "0.33",
+        "k_sl": "1.2"
+      },
+      "SUIUSDT": {
+        "k_tp": "0.825",
+        "k_sl": "0.45"
+      },
+      "XRPUSDT": {
+        "k_tp": "0.5",
+        "k_sl": "1"
+      }
+    },
+    "risk30": {
+      "1000PEPEUSDT": {
+        "k_tp": "2.75",
+        "k_sl": "2.5"
+      },
+      "ADAUSDT": {
+        "k_tp": "5.28",
+        "k_sl": "0.0064"
+      },
+      "APTUSDT": {
+        "k_tp": "6",
+        "k_sl": "0.825"
+      },
+      "ARBUSDT": {
+        "k_tp": "3.3",
+        "k_sl": "0.15"
+      },
+      "AVAXUSDT": {
+        "k_tp": "3.6",
+        "k_sl": "0.4"
+      },
+      "BTCUSDT": {
+        "k_tp": "10.8",
+        "k_sl": "1.2"
+      },
+      "DOGEUSDT": {
+        "k_tp": "3.6",
+        "k_sl": "2"
+      },
+      "DOTUSDT": {
+        "k_tp": "0.06",
+        "k_sl": "0.36"
+      },
+      "LINKUSDT": {
+        "k_tp": "1",
+        "k_sl": "0.75"
+      },
+      "LTCUSDT": {
+        "k_tp": "1",
+        "k_sl": "1.8"
+      },
+      "NEARUSDT": {
+        "k_tp": "0.75",
+        "k_sl": "2.25"
+      },
+      "OPUSDT": {
+        "k_tp": "2",
+        "k_sl": "1.65"
+      },
+      "SOLUSDT": {
+        "k_tp": "3",
+        "k_sl": "0.675"
+      },
+      "SUIUSDT": {
+        "k_tp": "2.25",
+        "k_sl": "0.5"
+      },
+      "XRPUSDT": {
+        "k_tp": "0.6",
+        "k_sl": "1"
+      }
+    },
+    "complete_only": {
+      "1000PEPEUSDT": {
+        "k_tp": "0.2",
+        "k_sl": "2.25"
+      },
+      "ADAUSDT": {
+        "k_tp": "5.28",
+        "k_sl": "0.0064"
+      },
+      "APTUSDT": {
+        "k_tp": "6",
+        "k_sl": "0.6"
+      },
+      "ARBUSDT": {
+        "k_tp": "3.3",
+        "k_sl": "0.15"
+      },
+      "AVAXUSDT": {
+        "k_tp": "3.6",
+        "k_sl": "0.4"
+      },
+      "BTCUSDT": {
+        "k_tp": "0.4",
+        "k_sl": "1.5"
+      },
+      "DOGEUSDT": {
+        "k_tp": "3.6",
+        "k_sl": "2"
+      },
+      "DOTUSDT": {
+        "k_tp": "0.06",
+        "k_sl": "0.36"
+      },
+      "LINKUSDT": {
+        "k_tp": "1",
+        "k_sl": "0.75"
+      },
+      "LTCUSDT": {
+        "k_tp": "1",
+        "k_sl": "1.8"
+      },
+      "NEARUSDT": {
+        "k_tp": "0.75",
+        "k_sl": "2.25"
+      },
+      "OPUSDT": {
+        "k_tp": "2",
+        "k_sl": "1.65"
+      },
+      "SOLUSDT": {
+        "k_tp": "3",
+        "k_sl": "0.675"
+      },
+      "SUIUSDT": {
+        "k_tp": "2.25",
+        "k_sl": "0.5"
+      },
+      "XRPUSDT": {
+        "k_tp": "0.6",
+        "k_sl": "1"
+      }
+    },
+    "point_only": {
+      "1000PEPEUSDT": {
+        "k_tp": "0.2",
+        "k_sl": "2.25"
+      },
+      "ADAUSDT": {
+        "k_tp": "5.28",
+        "k_sl": "0.0064"
+      },
+      "APTUSDT": {
+        "k_tp": "6",
+        "k_sl": "0.6"
+      },
+      "ARBUSDT": {
+        "k_tp": "3.3",
+        "k_sl": "0.15"
+      },
+      "AVAXUSDT": {
+        "k_tp": "3.6",
+        "k_sl": "0.4"
+      },
+      "BTCUSDT": {
+        "k_tp": "0.4",
+        "k_sl": "2.2"
+      },
+      "DOGEUSDT": {
+        "k_tp": "3.6",
+        "k_sl": "2"
+      },
+      "DOTUSDT": {
+        "k_tp": "0.06",
+        "k_sl": "0.36"
+      },
+      "LINKUSDT": {
+        "k_tp": "1",
+        "k_sl": "0.75"
+      },
+      "LTCUSDT": {
+        "k_tp": "1",
+        "k_sl": "1.8"
+      },
+      "NEARUSDT": {
+        "k_tp": "0.75",
+        "k_sl": "2.25"
+      },
+      "OPUSDT": {
+        "k_tp": "2",
+        "k_sl": "1.65"
+      },
+      "SOLUSDT": {
+        "k_tp": "3",
+        "k_sl": "0.675"
+      },
+      "SUIUSDT": {
+        "k_tp": "2.25",
+        "k_sl": "0.5"
+      },
+      "XRPUSDT": {
+        "k_tp": "0.6",
+        "k_sl": "1"
+      }
+    }
+  }
+}

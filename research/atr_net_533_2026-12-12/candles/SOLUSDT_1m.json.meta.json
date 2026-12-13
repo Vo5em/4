@@ -1,0 +1,33 @@
+{
+  "symbol": "SOLUSDT",
+  "start_ms": 1795994100000,
+  "end_ms": 1797040560000,
+  "rows": 17441,
+  "missing": 0,
+  "API_batches": 4,
+  "existing_cache_sources": [
+    {
+      "path": "research/audit7d_2026-12-03/candles/SOLUSDT_1m.json.gz",
+      "sha256": "1c4887550e86a2d9fe4cdabbf5b10d2ea4758e52621ed0292550de0699eb2367"
+    },
+    {
+      "path": "research/signal_quality_2026-12-06/candles/SOLUSDT_1m.json.gz",
+      "sha256": "07032ddc8cc4beffb71dc3aa38037513c1ad8e44ae63fb5f0ab0ad5d165ec268"
+    },
+    {
+      "path": "research/atr_live_audit_2026-12-09/candles/SOLUSDT_1m.json.gz",
+      "sha256": "a242b3a6bf90b15d381c52f494e7717a09904a6f8bcb6f8d98782bcfdb81c91d"
+    },
+    {
+      "path": "research/atr_profitability_2026-12-12/candles/SOLUSDT_1m.json.gz",
+      "sha256": "458444589409dbc6e4d472266b9e0dcf274850aa016c2d535949930d58ff6ee1"
+    },
+    {
+      "path": "research/atr_fee_net_2026-12-12/candles/SOLUSDT_1m.json.gz",
+      "sha256": "0b8a0235d0e9b3eb94cc7bcb79ebac6aeb46a9c7353e85c64b34ba22f44e2cfd"
+    }
+  ],
+  "overlap_conflicts": 0,
+  "sha256": "cf97c203ef02be4a524248d2a365d5d8e2e7e43a752acc6f7d1a176c32b8cadd",
+  "source": "https://api.bybit.com/v5/market/kline"
+}

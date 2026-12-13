@@ -1,0 +1,263 @@
+[
+  {
+    "symbol": "1000PEPEUSDT",
+    "day": "2026-12-08",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-08.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796688000014700,
+    "last_us": 1796774397851900
+  },
+  {
+    "symbol": "1000PEPEUSDT",
+    "day": "2026-12-09",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-09.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796774401045400,
+    "last_us": 1796860798138400
+  },
+  {
+    "symbol": "1000PEPEUSDT",
+    "day": "2026-12-10",
+    "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-12-10.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796860800730800,
+    "last_us": 1796947199183900
+  },
+  {
+    "symbol": "ARBUSDT",
+    "day": "2026-12-08",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-08.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796688000014200,
+    "last_us": 1796774389875000
+  },
+  {
+    "symbol": "ARBUSDT",
+    "day": "2026-12-09",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-09.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796774401282500,
+    "last_us": 1796860798465100
+  },
+  {
+    "symbol": "ARBUSDT",
+    "day": "2026-12-10",
+    "raw_path": "research/market_archive_cache/ARBUSDT2026-12-10.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796860800009300,
+    "last_us": 1796947198926200
+  },
+  {
+    "symbol": "BTCUSDT",
+    "day": "2026-12-07",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-07.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796601600204300,
+    "last_us": 1796687999990900
+  },
+  {
+    "symbol": "BTCUSDT",
+    "day": "2026-12-08",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-08.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796688000001300,
+    "last_us": 1796774399907300
+  },
+  {
+    "symbol": "BTCUSDT",
+    "day": "2026-12-09",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-09.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796774400049300,
+    "last_us": 1796860799847300
+  },
+  {
+    "symbol": "BTCUSDT",
+    "day": "2026-12-10",
+    "raw_path": "research/market_archive_cache/BTCUSDT2026-12-10.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796860800009000,
+    "last_us": 1796947199984100
+  },
+  {
+    "symbol": "LINKUSDT",
+    "day": "2026-12-07",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-07.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796601600800600,
+    "last_us": 1796687998169900
+  },
+  {
+    "symbol": "LINKUSDT",
+    "day": "2026-12-08",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-08.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796688000431500,
+    "last_us": 1796774397508500
+  },
+  {
+    "symbol": "LINKUSDT",
+    "day": "2026-12-09",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-09.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796774401446400,
+    "last_us": 1796860798394000
+  },
+  {
+    "symbol": "LINKUSDT",
+    "day": "2026-12-10",
+    "raw_path": "research/market_archive_cache/LINKUSDT2026-12-10.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796860800172400,
+    "last_us": 1796947199031200
+  },
+  {
+    "symbol": "LTCUSDT",
+    "day": "2026-12-08",
+    "raw_path": "research/market_archive_cache/LTCUSDT2026-12-08.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796688000101600,
+    "last_us": 1796774389582600
+  },
+  {
+    "symbol": "LTCUSDT",
+    "day": "2026-12-09",
+    "raw_path": "research/market_archive_cache/LTCUSDT2026-12-09.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796774401448500,
+    "last_us": 1796860798394200
+  },
+  {
+    "symbol": "LTCUSDT",
+    "day": "2026-12-10",
+    "raw_path": "research/market_archive_cache/LTCUSDT2026-12-10.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796860802178000,
+    "last_us": 1796947198915700
+  },
+  {
+    "symbol": "NEARUSDT",
+    "day": "2026-12-08",
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-08.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796688000439900,
+    "last_us": 1796774397476300
+  },
+  {
+    "symbol": "NEARUSDT",
+    "day": "2026-12-09",
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-09.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796774401121700,
+    "last_us": 1796860799630800
+  },
+  {
+    "symbol": "NEARUSDT",
+    "day": "2026-12-10",
+    "raw_path": "research/market_archive_cache/NEARUSDT2026-12-10.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796860800395000,
+    "last_us": 1796947198927600
+  },
+  {
+    "symbol": "OPUSDT",
+    "day": "2026-12-08",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-08.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796688000633000,
+    "last_us": 1796774392757700
+  },
+  {
+    "symbol": "OPUSDT",
+    "day": "2026-12-09",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-09.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796774400960000,
+    "last_us": 1796860781283000
+  },
+  {
+    "symbol": "OPUSDT",
+    "day": "2026-12-10",
+    "raw_path": "research/market_archive_cache/OPUSDT2026-12-10.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796860800503700,
+    "last_us": 1796947198924500
+  },
+  {
+    "symbol": "SOLUSDT",
+    "day": "2026-12-07",
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-07.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796601600803100,
+    "last_us": 1796687999648800
+  },
+  {
+    "symbol": "SOLUSDT",
+    "day": "2026-12-08",
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-08.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796688000014000,
+    "last_us": 1796774398026200
+  },
+  {
+    "symbol": "SOLUSDT",
+    "day": "2026-12-09",
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-09.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796774400025800,
+    "last_us": 1796860799798300
+  },
+  {
+    "symbol": "SOLUSDT",
+    "day": "2026-12-10",
+    "raw_path": "research/market_archive_cache/SOLUSDT2026-12-10.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796860800109000,
+    "last_us": 1796947199345300
+  },
+  {
+    "symbol": "SUIUSDT",
+    "day": "2026-12-10",
+    "raw_path": "research/market_archive_cache/SUIUSDT2026-12-10.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796860800285200,
+    "last_us": 1796947198931700
+  },
+  {
+    "symbol": "XRPUSDT",
+    "day": "2026-12-10",
+    "raw_path": "research/market_archive_cache/XRPUSDT2026-12-10.csv.gz",
+    "raw_sha_matches": true,
+    "npz_sha_matches": true,
+    "first_us": 1796860800078100,
+    "last_us": 1796947199740300
+  }
+]

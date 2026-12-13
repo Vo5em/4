@@ -414,16 +414,19 @@ class TradeManager:
     def on_price(
         self, symbol: str, price: float, *, process_entries: bool = True,
         process_open: bool = True, eligible_signal_ids: set[str] | None = None,
+        price_at: datetime | None = None,
     ) -> list[dict]:
         with self._create_lock:
             return self._on_price_unlocked(
                 symbol, price, process_entries=process_entries,
                 process_open=process_open, eligible_signal_ids=eligible_signal_ids,
+                price_at=price_at,
             )
 
     def _on_price_unlocked(
         self, symbol: str, price: float, *, process_entries: bool = True,
         process_open: bool = True, eligible_signal_ids: set[str] | None = None,
+        price_at: datetime | None = None,
     ) -> list[dict]:
         try:
             decimal_price = Decimal(str(price))
@@ -432,6 +435,9 @@ class TradeManager:
         if not decimal_price.is_finite() or decimal_price <= 0:
             raise ValueError("price must be a positive finite number")
         numeric_price = float(decimal_price)
+        observed_at = price_at or datetime.now(timezone.utc)
+        if observed_at.tzinfo is None:
+            observed_at = observed_at.replace(tzinfo=timezone.utc)
         symbol = symbol.upper()
         previous = self.last_prices.get(symbol)
         if process_entries:
@@ -637,6 +643,10 @@ class TradeManager:
         for trade in self.trades:
             if not process_open or trade["symbol"] != symbol or trade["status"] != "open":
                 continue
+            deadline = self._holding_deadline(trade)
+            if (deadline is not None
+                    and observed_at < deadline - timedelta(seconds=self._holding_seconds(trade))):
+                continue  # This quote predates the actual Entry.
             metadata = trade.setdefault("strategy_metadata", {})
             if metadata is not None:
                 direction = 1 if trade["side"] == "long" else -1
@@ -644,11 +654,24 @@ class TradeManager:
                 excursion_bps = (numeric_price - fill) / fill * direction * 10000
                 metadata["mfe_bps"] = max(float(metadata.get("mfe_bps", 0)), excursion_bps)
                 metadata["mae_bps"] = min(float(metadata.get("mae_bps", 0)), excursion_bps)
-            reason = self._exit_reason(trade, decimal_price)
+            # Use when this price became available, not a cached last price or
+            # an invented execution at the deadline. At equality TP/SL wins;
+            # a later quote cannot turn an already due TIME30 into a barrier exit.
+            reason = ("TIME30" if deadline is not None and observed_at > deadline
+                      else self._exit_reason(trade, decimal_price))
+            if reason is None and deadline is not None and observed_at >= deadline:
+                reason = "TIME30"
             if reason is not None:
                 # The ticker event that crossed the boundary is the virtual fill.
                 # Persist it as close_price even when it gaps past TP/SL.
                 event = self._close_trade(trade, numeric_price, reason)
+                if reason == "TIME30":
+                    trade['strategy_metadata'] = {
+                        **(trade.get('strategy_metadata') or {}),
+                        'time_exit': {'deadline_at': deadline.isoformat(),
+                                      'price_observed_at': observed_at.isoformat(),
+                                      'execution_delay_seconds': (trade['closed_at']-deadline).total_seconds()},
+                    }
                 event["trigger_price"] = numeric_price
                 event["close_price"] = numeric_price
                 event["price_source"] = "Bybit V5 linear ticker lastPrice"
@@ -1114,6 +1137,24 @@ class TradeManager:
         )
 
     @staticmethod
+    def _holding_seconds(trade: dict) -> int | None:
+        if trade.get('strategy_id') != 'false_breakout':
+            return None
+        policy = (((trade.get('strategy_metadata') or {}).get('scenario') or {}).get('exit_policy') or {})
+        seconds = policy.get('max_holding_seconds')
+        return seconds if type(seconds) is int and seconds > 0 else None
+
+    @classmethod
+    def _holding_deadline(cls, trade: dict) -> datetime | None:
+        seconds = cls._holding_seconds(trade)
+        opened_at = trade.get('opened_at')
+        if seconds is None or opened_at is None:
+            return None  # Existing OPEN/PENDING without a saved limit stays legacy.
+        if opened_at.tzinfo is None:
+            opened_at = opened_at.replace(tzinfo=timezone.utc)
+        return opened_at + timedelta(seconds=seconds)
+
+    @staticmethod
     def _exit_reason(trade: dict, price: float) -> str | None:
         market_price = Decimal(str(price))
         take_profit = Decimal(str(trade["take_profit"]))
@@ -1130,7 +1171,13 @@ class TradeManager:
                 return "TAKE_PROFIT"
         return None
 
-    def _close_trade(self, trade: dict, price: float, reason: str) -> dict:
+    def _close_trade(self, trade: dict, price: float, reason: str) -> dict | None:
+        with self._create_lock:
+            if trade.get('status') != 'open':
+                return None
+            return self._close_trade_unlocked(trade, price, reason)
+
+    def _close_trade_unlocked(self, trade: dict, price: float, reason: str) -> dict:
         direction = 1 if trade["side"] == "long" else -1
         notional = trade.get("position_notional_usdt") or trade["stake_usdt"]
         entry_fee = trade.get("entry_fee", trade.get("entry_fee_usdt") or 0.0)
@@ -1184,13 +1231,13 @@ class TradeManager:
                 )
                 events.append({"event": "ENTRY_CANCELLED", "trade": trade})
             elif trade["status"] == "open":
-                events.append(
-                    self._close_trade(
-                        trade,
-                        self.last_prices[trade["symbol"]],
-                        "ENGINE_STOPPED",
-                    )
+                event = self._close_trade(
+                    trade,
+                    self.last_prices[trade["symbol"]],
+                    "ENGINE_STOPPED",
                 )
+                if event is not None:
+                    events.append(event)
         return events
 
     def close_open_trades(self, reason: str = "ADMIN_CLOSED") -> list[dict]:
@@ -1206,8 +1253,9 @@ class TradeManager:
             )
 
         return [
-            self._close_trade(trade, self.last_prices[trade["symbol"]], reason)
+            event
             for trade in open_trades
+            if (event := self._close_trade(trade, self.last_prices[trade["symbol"]], reason)) is not None
         ]
 
     def get_pending_trades(self) -> list[dict]:

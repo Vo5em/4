@@ -1,0 +1,16 @@
+{
+  "symbol": "LINKUSDT",
+  "day": "2026-12-11",
+  "url": "https://public.bybit.com/trading/LINKUSDT/LINKUSDT2026-12-11.csv.gz",
+  "available": true,
+  "raw_path": "research/market_archive_cache/LINKUSDT2026-12-11.csv.gz",
+  "raw_bytes": 6453448,
+  "raw_sha256": "3311038496f17582194663cc2f128b38baecb91a4dea9a075147bd8161aafd89",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 172535,
+  "first_us": 1796947200410800,
+  "last_us": 1797033584852800,
+  "trade_windows": 1,
+  "record_events": 268,
+  "records_sha256": "977e5d2653363e594ecd4fc605f7407e911c14bc3757b51dac33b75178f73e86"
+}

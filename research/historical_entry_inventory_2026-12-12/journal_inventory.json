@@ -1,0 +1,152 @@
+[
+  {
+    "path": "backups/false_breakout_scenarios_pre_reset_2026-11-26.jsonl",
+    "sha256": "cb86b775c797ec3c0e19fa7304e87c256c1debb77bc01b1453c7588fbff3ca80",
+    "events": 351,
+    "matched_events": 0
+  },
+  {
+    "path": "research/atr_live_audit_2026-12-09/journals/false_breakout_scenarios.jsonl.1.gz",
+    "sha256": "e8c333de6136176ee7e50f2e98d11e7978cc7a74bbb6d4b92af3f8ce7a91ed8c",
+    "events": 757,
+    "matched_events": 4
+  },
+  {
+    "path": "research/atr_live_audit_2026-12-09/journals/false_breakout_scenarios.jsonl.2.gz",
+    "sha256": "810775dd27e20bfd486ce8d9a1e0e18035c1dc66edaa7f02e2395501b6a5bfbe",
+    "events": 465,
+    "matched_events": 2
+  },
+  {
+    "path": "research/atr_live_audit_2026-12-09/journals/false_breakout_scenarios.jsonl.3.gz",
+    "sha256": "0f9482554ec1df5dc786a6f2cb56bd6e5e78b9017e3d0d8d34242ace14d99727",
+    "events": 383,
+    "matched_events": 2
+  },
+  {
+    "path": "research/atr_live_audit_2026-12-09/journals/false_breakout_scenarios.jsonl.4.gz",
+    "sha256": "09bc438e26e3644e2b53c3aa67596d30b99dd75deff5b361ecbb1acd7e91e417",
+    "events": 469,
+    "matched_events": 1
+  },
+  {
+    "path": "research/atr_live_audit_2026-12-09/journals/false_breakout_scenarios.jsonl.5.gz",
+    "sha256": "23058770867a88f73916f1584e186e6d68fbb529557124629b3ebf6be4a43f17",
+    "events": 324,
+    "matched_events": 0
+  },
+  {
+    "path": "research/atr_live_audit_2026-12-09/journals/false_breakout_scenarios.jsonl.gz",
+    "sha256": "5487272e5fb15c59a99ae6777b1921d76ef7c3072cfb7a38fe528cc9cd935526",
+    "events": 415,
+    "matched_events": 1
+  },
+  {
+    "path": "research/atr_profitability_2026-12-12/journals/false_breakout_scenarios.jsonl.1.gz",
+    "sha256": "d731ed1ee0a8618e7996a55e9db62fefa8ce23c7de278606735dce4f52195364",
+    "events": 367,
+    "matched_events": 0
+  },
+  {
+    "path": "research/atr_profitability_2026-12-12/journals/false_breakout_scenarios.jsonl.2.gz",
+    "sha256": "fdcc4ec7ac2698378321fb793dc22af9b7a559de3f4e6346084e0293d6f00c44",
+    "events": 328,
+    "matched_events": 0
+  },
+  {
+    "path": "research/atr_profitability_2026-12-12/journals/false_breakout_scenarios.jsonl.3.gz",
+    "sha256": "5b253b3fdc7fb1094ddd999711982aa69d439d8473324674cbed4d6318c8154d",
+    "events": 423,
+    "matched_events": 0
+  },
+  {
+    "path": "research/atr_profitability_2026-12-12/journals/false_breakout_scenarios.jsonl.4.gz",
+    "sha256": "3edd7baaa037050e7d384ba5db85e7b076a3f1a86de29caadd2f121a837a3f7c",
+    "events": 443,
+    "matched_events": 0
+  },
+  {
+    "path": "research/atr_profitability_2026-12-12/journals/false_breakout_scenarios.jsonl.5.gz",
+    "sha256": "ff20eeae91a8669999f66d16c753527173a3e40193d8d6eee87c0a911103aec5",
+    "events": 502,
+    "matched_events": 0
+  },
+  {
+    "path": "research/atr_profitability_2026-12-12/journals/false_breakout_scenarios.jsonl.gz",
+    "sha256": "2830c4d3b895a45a691b7b8bb72a0f95796dde418a5b5c37adc33ce4fa84447f",
+    "events": 59,
+    "matched_events": 0
+  },
+  {
+    "path": "research/audit7d_2026-12-03/journals/false_breakout_scenarios.jsonl.1.gz",
+    "sha256": "899cccffe83ed4736f53bc86fffb0a20dcea8656e947da8bda96344718a51cd1",
+    "events": 2262,
+    "matched_events": 47
+  },
+  {
+    "path": "research/audit7d_2026-12-03/journals/false_breakout_scenarios.jsonl.2.gz",
+    "sha256": "8c6fea6b6a7bf00ce2976c60927e2af33257bd8357fd22be838c2630eef961fa",
+    "events": 952,
+    "matched_events": 5
+  },
+  {
+    "path": "research/audit7d_2026-12-03/journals/false_breakout_scenarios.jsonl.3.gz",
+    "sha256": "7e856f8a0f3c3ac5ab29af86652b20ebe7cb440fba37dd6ebe063cf814143176",
+    "events": 655,
+    "matched_events": 1
+  },
+  {
+    "path": "research/audit7d_2026-12-03/journals/false_breakout_scenarios.jsonl.4.gz",
+    "sha256": "56a1f580ef883f038d37bf091ec824ef4ac14ce64c6af03aee5aba7bc08a73a9",
+    "events": 1289,
+    "matched_events": 4
+  },
+  {
+    "path": "research/audit7d_2026-12-03/journals/false_breakout_scenarios.jsonl.5.gz",
+    "sha256": "0fb657fc0f28a52ca957e52254583ad9702dcf5659157a9786f00c7d971425c3",
+    "events": 1210,
+    "matched_events": 9
+  },
+  {
+    "path": "research/audit7d_2026-12-03/journals/false_breakout_scenarios.jsonl.gz",
+    "sha256": "f8827ef1a680bf52acc833443afd96deb20f279570948aa6c2e18e539ac229c0",
+    "events": 728,
+    "matched_events": 10
+  },
+  {
+    "path": "research/signal_quality_2026-12-06/journals/false_breakout_scenarios.jsonl.1.gz",
+    "sha256": "e8ba29046b35b29b1292a6496845107ccb2173f959a1b3bf919ca92ef2a1e75d",
+    "events": 712,
+    "matched_events": 28
+  },
+  {
+    "path": "research/signal_quality_2026-12-06/journals/false_breakout_scenarios.jsonl.2.gz",
+    "sha256": "a7637966063d739e1bca73ae1725b88fdf3234e32725e0e0a8c6a9630f7e8506",
+    "events": 674,
+    "matched_events": 31
+  },
+  {
+    "path": "research/signal_quality_2026-12-06/journals/false_breakout_scenarios.jsonl.3.gz",
+    "sha256": "987b679afe7d0d4d5294aca7ee3c6718a1e1822595785c98165fdf40fea4c91e",
+    "events": 806,
+    "matched_events": 26
+  },
+  {
+    "path": "research/signal_quality_2026-12-06/journals/false_breakout_scenarios.jsonl.4.gz",
+    "sha256": "67987aa9df2ec203ced47c30453810fe0c8c1a02444189274e1dc67ce3767fa1",
+    "events": 884,
+    "matched_events": 44
+  },
+  {
+    "path": "research/signal_quality_2026-12-06/journals/false_breakout_scenarios.jsonl.5.gz",
+    "sha256": "7535a0feeebfcd67fd23948d024dea6c8ac061cfb760ea594ff8073f85ca5f0e",
+    "events": 427,
+    "matched_events": 10
+  },
+  {
+    "path": "research/signal_quality_2026-12-06/journals/false_breakout_scenarios.jsonl.gz",
+    "sha256": "63b59aaef29f228812a2d7b7a65b1738dac481fec607356363214314e8029137",
+    "events": 300,
+    "matched_events": 7
+  }
+]

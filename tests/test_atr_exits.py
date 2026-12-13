@@ -50,14 +50,16 @@ class ATRExitTests(ExitHarness):
         self.assert_levels(p,g,sc['point_1'])
 
     def test_config_matches_all15_fee72_research_rows(self):
-        path = Path(__file__).resolve().parents[1]/'research/atr_fee_net_2026-12-12/pair_configuration.csv'
-        with path.open(encoding='utf-8-sig', newline='') as f:
-            rows = [r for r in csv.DictReader(f) if Decimal(r['fit_fee_bps']) == Decimal('7.2')]
+        path = Path(__file__).resolve().parents[1]/'research/atr_net_533_time30_2026-12-12/candidate_parameters.json'
+        research = json.loads(path.read_text())
+        rows = research['variants']['robust']
+        self.assertEqual(Decimal(str(research['fee_bps'])), Decimal('7.2'))
         self.assertEqual(len(rows), 15)
         self.assertEqual(set(CONFIG['pairs']), set(REFERENCE_PAIRS))
-        for r in rows:
-            self.assertEqual(tuple(map(Decimal,CONFIG['pairs'][r['symbol']])),
+        for symbol,r in rows.items():
+            self.assertEqual(tuple(map(Decimal,CONFIG['pairs'][symbol])),
                              (Decimal(r['k_tp']),Decimal(r['k_sl'])))
+        self.assertEqual(CONFIG['max_holding_seconds'],1800)
         self.assertNotIn('false_breakout_exit_experiment_id',vars(TradingSettings()))
 
     def test_all15_both_sides_pending_actual_fill_and_unchanged_other_geometry(self):
