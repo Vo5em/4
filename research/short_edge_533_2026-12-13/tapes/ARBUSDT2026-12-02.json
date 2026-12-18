@@ -1,0 +1,19 @@
+{
+  "symbol": "ARBUSDT",
+  "day": "2026-12-02",
+  "url": "https://public.bybit.com/trading/ARBUSDT/ARBUSDT2026-12-02.csv.gz",
+  "available": true,
+  "raw_path": "research/market_archive_cache/ARBUSDT2026-12-02.csv.gz",
+  "raw_bytes": 6584584,
+  "raw_sha256": "b8f66c76f8655c19d9161133e6f027909f022d717aafaabd548f826a4fb855eb",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 158699,
+  "first_us": 1796169601628200,
+  "last_us": 1796255994258900,
+  "trade_windows": 8,
+  "record_events": 3627,
+  "records_sha256": "d822e84b482366088a78c46d425973da95480549141021ea816cd3a73fc95128",
+  "extended_trade_windows": 10,
+  "extended_records_sha256": "a096ce535b0a660cfead8e093d9b7d8184c829b9e3bf656cfe102df9463afb2a",
+  "full_CRC_checked": true
+}

@@ -1,3 +1,4 @@
+from tests.exit_policy_fixtures import use_legacy_exit_policy
 """P1 clock, real strategy/execution paths, atomic persistence and restart.
 
 No network/production DB. Repository round trips use disposable SQLite JSON.
@@ -43,6 +44,7 @@ class Clock(datetime):
 
 class P1Harness(unittest.TestCase):
     def setUp(self):
+        use_legacy_exit_policy(self)
         Clock.fixed = T0
         for module in ("script.strategies", "script.trade_manager", "script.engine"):
             p = patch(module + ".datetime", Clock);p.start();self.addCleanup(p.stop)

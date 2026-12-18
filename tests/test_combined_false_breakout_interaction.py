@@ -1,3 +1,4 @@
+from tests.exit_policy_fixtures import use_legacy_exit_policy
 """Deterministic interaction checks using the production strategy/manager code."""
 
 import unittest
@@ -51,6 +52,9 @@ def create_wall_pending(manager, signal, pair_settings, reference_price):
 
 
 class CombinedFalseBreakoutInteractionTests(unittest.TestCase):
+    def setUp(self):
+        use_legacy_exit_policy(self)
+
     def test_ask_combined_breakout_pending_opens_at_pre_wall_entry_before_point_1(self):
         pair = settings()
         strategy = CombinedStrategy()

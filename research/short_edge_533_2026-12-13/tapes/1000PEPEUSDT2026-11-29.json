@@ -1,0 +1,19 @@
+{
+  "symbol": "1000PEPEUSDT",
+  "day": "2026-11-29",
+  "url": "https://public.bybit.com/trading/1000PEPEUSDT/1000PEPEUSDT2026-11-29.csv.gz",
+  "available": true,
+  "raw_path": "research/market_archive_cache/1000PEPEUSDT2026-11-29.csv.gz",
+  "raw_bytes": 7724721,
+  "raw_sha256": "6b0bade50469e5d3f2875364dd92eca7e9f7e190b661defabc94bc2fb6c62b32",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 198228,
+  "first_us": 1795910400015800,
+  "last_us": 1795996792811300,
+  "trade_windows": 5,
+  "record_events": 1094,
+  "records_sha256": "d62c0945f0ea35aa17b3958f9c913b143ff6164697b8d4d0fe87ef4624a29ad4",
+  "extended_trade_windows": 5,
+  "extended_records_sha256": "2968d511c688aa8f5d2cbab49f486114ed84c636af09e9b2709ec9ee2d1ce08a",
+  "full_CRC_checked": true
+}

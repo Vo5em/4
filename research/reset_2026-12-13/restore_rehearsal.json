@@ -1,0 +1,80 @@
+{
+  "passed": true,
+  "sha256": "66b0177f8078fa6673959e3365a1f86f6f9f16bd2b1b303ddbf73ea18ced7b1c",
+  "restore_database": "reset_20261213_6289099242ce48adb0991e8fb4c48481_test",
+  "endpoint": "127.0.0.1:65439",
+  "restore_exit": 0,
+  "archive_row_checks": {
+    "manual_plan_blocks": {
+      "rows": 0,
+      "canonical_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches_production_snapshot": true
+    },
+    "market_prices": {
+      "rows": 15,
+      "canonical_sha256": "7a1a1a43e68a8082ed8c7ba951aa36cc0dee5e4b298b5ff049ab7bb6c29fbe3b",
+      "matches_production_snapshot": true
+    },
+    "pair_strategy_configs": {
+      "rows": 15,
+      "canonical_sha256": "a34d57a1e5deb94a4f103aa78fd0327395e0041781c65f8b04551d9403dfb5b5",
+      "matches_production_snapshot": true
+    },
+    "runtime_state": {
+      "rows": 1,
+      "canonical_sha256": "4cd0beeb61a746e0f6227ae2026e3443d574c114b4175cf092346c85131c83ec",
+      "matches_production_snapshot": true
+    },
+    "strategy_change_events": {
+      "rows": 19,
+      "canonical_sha256": "0524673f9a32a8356484f4c96cfb1f83a16a5747b7b91c428f9fccfff8b30efd",
+      "matches_production_snapshot": true
+    },
+    "trading_pairs": {
+      "rows": 15,
+      "canonical_sha256": "d619e3fdb5ba10886550de9934b8d100f2fcaa67303da932f0a09c60623a4571",
+      "matches_production_snapshot": true
+    },
+    "virtual_trades": {
+      "rows": 199,
+      "canonical_sha256": "667bb5b4249471fca47b8f8a710fcf40164dfb7d418fbea7c0990e09d4433b25",
+      "matches_production_snapshot": true
+    }
+  },
+  "foreign_keys": [
+    {
+      "conname": "manual_plan_blocks_signal_id_fkey",
+      "table_name": "manual_plan_blocks",
+      "definition": "FOREIGN KEY (signal_id) REFERENCES virtual_trades(signal_id) ON DELETE CASCADE"
+    }
+  ],
+  "rollback_guard_preserved_data": true,
+  "schema_unchanged": true,
+  "settings15_unchanged": true,
+  "protected_tables_unchanged": true,
+  "after_counts": {
+    "manual_plan_blocks": 0,
+    "market_prices": 15,
+    "pair_strategy_configs": 15,
+    "runtime_state": 1,
+    "strategy_change_events": 19,
+    "trading_pairs": 15,
+    "virtual_trades": 0
+  },
+  "runtime_after": {
+    "id": 1,
+    "stake_usdt": 30.0,
+    "updated_at": "2026-12-13T17:55:15.320231+00:00",
+    "engine_mode": "stopped",
+    "initialized": true,
+    "balance_usdt": 1000.0,
+    "max_open_trades": 15,
+    "default_leverage": 25.0,
+    "initial_balance_usdt": 1000.0,
+    "cancelled_trade_count": 0,
+    "default_stop_loss_bps": 5.0,
+    "default_take_profit_bps": 5.0,
+    "last_cancelled_cleanup_at": null,
+    "last_cancelled_cleanup_deleted": 0
+  }
+}

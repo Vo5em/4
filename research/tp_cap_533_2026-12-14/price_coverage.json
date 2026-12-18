@@ -1,0 +1,107 @@
+{
+  "1000PEPEUSDT": {
+    "cut_us": 1797084480000000,
+    "cut_utc": "2026-12-12T14:08:00+00:00",
+    "archives": 15,
+    "minute_first_ms": 1795746540000,
+    "minute_last_ms": 1797084420000
+  },
+  "ADAUSDT": {
+    "cut_us": 1796601600000000,
+    "cut_utc": "2026-12-07T00:00:00+00:00",
+    "archives": 10,
+    "minute_first_ms": 1795789680000,
+    "minute_last_ms": 1796586420000
+  },
+  "APTUSDT": {
+    "cut_us": 1797084480000000,
+    "cut_utc": "2026-12-12T14:08:00+00:00",
+    "archives": 12,
+    "minute_first_ms": 1795745400000,
+    "minute_last_ms": 1797084420000
+  },
+  "ARBUSDT": {
+    "cut_us": 1797084480000000,
+    "cut_utc": "2026-12-12T14:08:00+00:00",
+    "archives": 15,
+    "minute_first_ms": 1795745460000,
+    "minute_last_ms": 1797084420000
+  },
+  "AVAXUSDT": {
+    "cut_us": 1797084480000000,
+    "cut_utc": "2026-12-12T14:08:00+00:00",
+    "archives": 11,
+    "minute_first_ms": 1795977360000,
+    "minute_last_ms": 1797084420000
+  },
+  "BTCUSDT": {
+    "cut_us": 1797084480000000,
+    "cut_utc": "2026-12-12T14:08:00+00:00",
+    "archives": 16,
+    "minute_first_ms": 1795709040000,
+    "minute_last_ms": 1797084420000
+  },
+  "DOGEUSDT": {
+    "cut_us": 1796774400000000,
+    "cut_utc": "2026-12-09T00:00:00+00:00",
+    "archives": 9,
+    "minute_first_ms": 1796052960000,
+    "minute_last_ms": 1796699460000
+  },
+  "DOTUSDT": {
+    "cut_us": 1797084480000000,
+    "cut_utc": "2026-12-12T14:08:00+00:00",
+    "archives": 10,
+    "minute_first_ms": 1795764660000,
+    "minute_last_ms": 1797084420000
+  },
+  "LINKUSDT": {
+    "cut_us": 1797033600000000,
+    "cut_utc": "2026-12-12T00:00:00+00:00",
+    "archives": 15,
+    "minute_first_ms": 1795789620000,
+    "minute_last_ms": 1796971800000
+  },
+  "LTCUSDT": {
+    "cut_us": 1797084480000000,
+    "cut_utc": "2026-12-12T14:08:00+00:00",
+    "archives": 12,
+    "minute_first_ms": 1795976340000,
+    "minute_last_ms": 1797084420000
+  },
+  "NEARUSDT": {
+    "cut_us": 1797046200000000,
+    "cut_utc": "2026-12-12T03:30:00+00:00",
+    "archives": 8,
+    "minute_first_ms": 1796349540000,
+    "minute_last_ms": 1797046140000
+  },
+  "OPUSDT": {
+    "cut_us": 1797061080000000,
+    "cut_utc": "2026-12-12T07:38:00+00:00",
+    "archives": 14,
+    "minute_first_ms": 1795845120000,
+    "minute_last_ms": 1797061020000
+  },
+  "SOLUSDT": {
+    "cut_us": 1797040560000000,
+    "cut_utc": "2026-12-12T01:56:00+00:00",
+    "archives": 13,
+    "minute_first_ms": 1795994100000,
+    "minute_last_ms": 1797040500000
+  },
+  "SUIUSDT": {
+    "cut_us": 1797084480000000,
+    "cut_utc": "2026-12-12T14:08:00+00:00",
+    "archives": 10,
+    "minute_first_ms": 1796002920000,
+    "minute_last_ms": 1797084420000
+  },
+  "XRPUSDT": {
+    "cut_us": 1797046260000000,
+    "cut_utc": "2026-12-12T03:31:00+00:00",
+    "archives": 12,
+    "minute_first_ms": 1795976340000,
+    "minute_last_ms": 1797046200000
+  }
+}

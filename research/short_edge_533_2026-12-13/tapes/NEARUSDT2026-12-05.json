@@ -1,0 +1,19 @@
+{
+  "symbol": "NEARUSDT",
+  "day": "2026-12-05",
+  "url": "https://public.bybit.com/trading/NEARUSDT/NEARUSDT2026-12-05.csv.gz",
+  "available": true,
+  "raw_path": "research/market_archive_cache/NEARUSDT2026-12-05.csv.gz",
+  "raw_bytes": 34334943,
+  "raw_sha256": "0040ab68df021768ed9e2e6135d97162758e3838e4ad6716ed4510bc021d8091",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 906027,
+  "first_us": 1796428800105200,
+  "last_us": 1796515199421600,
+  "trade_windows": 2,
+  "record_events": 550,
+  "records_sha256": "8e3f954847db0d2db419bb83ab438b1f5f158aca80be5bf109a093e47233c3c3",
+  "extended_trade_windows": 2,
+  "extended_records_sha256": "8e3f954847db0d2db419bb83ab438b1f5f158aca80be5bf109a093e47233c3c3",
+  "full_CRC_checked": true
+}

@@ -2,15 +2,19 @@ from datetime import datetime, timedelta, timezone
 from decimal import Decimal, InvalidOperation
 from math import isfinite
 from threading import RLock
+import logging
 
 from .settings import PairSettings, TradingSettings
 from .commission import LEGACY_SAVED_RATE, maker_maker_simulation
 from .false_breakout_timeout import p1_expiry_reason
 from .atr_geometry import validate_frozen_trade, restore_frozen_pending_bps, ATRGeometryError
-from .atr_exits import policy_levels, policy_bps
+from .atr_exits import policy_levels, policy_bps, validate_policy_risk, is_balanced, BalancedExitError, entry_rejection
 from .trade_levels import (
     FALSE_BREAKOUT_PENDING_TIMEOUT_SECONDS, calculate_levels_from_entry,
 )
+
+
+logger = logging.getLogger(__name__)
 
 
 class TradeManager:
@@ -222,6 +226,11 @@ class TradeManager:
         strategy_id = str(data["strategy_id"])
         metadata = data.get("strategy_metadata")
         if strategy_id == 'false_breakout':
+            reason = entry_rejection(symbol)
+            if reason:
+                self.last_create_rejection_reason = reason
+                logger.warning('%s false_breakout Entry rejected: %s', symbol, reason)
+                return None
             try:
                 validate_frozen_trade(data)
             except (ATRGeometryError, KeyError, TypeError):
@@ -273,6 +282,19 @@ class TradeManager:
         entry_price = float(entry_price)
         stop_loss = float(stop_loss)
         take_profit = float(take_profit)
+        policy = (((metadata or {}).get('scenario') or {}).get('exit_policy')
+                  if strategy_id == 'false_breakout' else None)
+        if is_balanced(policy):
+            try:
+                levels = policy_levels(policy, side=trade_side, entry_price=entry_price,
+                                       tick_size=data['tick_size'])
+                validate_policy_risk(policy, levels, side=trade_side,
+                    notional=position_notional, fee_rate=commission.applied_fee_rate)
+                take_profit, stop_loss = float(levels['take_profit']), float(levels['stop_loss'])
+            except (KeyError, TypeError, ValueError, ArithmeticError) as error:
+                self.last_create_rejection_reason = str(error)
+                logger.warning('%s false_breakout Entry rejected: %s', symbol, error)
+                return None
         if trade_side not in {"long", "short"} or not all(
             isfinite(float(value)) and float(value) > 0
             for value in (entry_price, stop_loss, take_profit)
@@ -583,11 +605,16 @@ class TradeManager:
                 continue
             if trade.get("strategy_id") == "false_breakout":
                 try:
+                    reason = entry_rejection(symbol)
+                    if reason:
+                        raise BalancedExitError(reason)
                     validate_frozen_trade(trade)
                     policy = ((trade.get('strategy_metadata') or {}).get('scenario') or {}).get('exit_policy')
                     if policy is not None:
                         actual_levels = policy_levels(policy, side=trade['side'],
                             entry_price=numeric_price, tick_size=trade['tick_size'])
+                        validate_policy_risk(policy, actual_levels, side=trade['side'],
+                            notional=trade['position_notional_usdt'], fee_rate=applied_fee_rate)
                     else:
                         actual_levels = calculate_levels_from_entry(
                             side=trade["side"], entry_price=numeric_price,
@@ -595,14 +622,16 @@ class TradeManager:
                             take_profit_bps=trade["take_profit_bps"],
                             stop_loss_bps=trade["stop_loss_bps"],
                         )
-                except (TypeError, ValueError, ArithmeticError):
+                except (TypeError, ValueError, ArithmeticError) as error:
+                    reason = str(error) if isinstance(error, BalancedExitError) else 'INVALID_TRADE_LEVELS'
+                    logger.warning('%s false_breakout Entry rejected: %s', symbol, error)
                     trade.update(
                         status="cancelled", closed_at=datetime.now(timezone.utc),
-                        close_reason="INVALID_TRADE_LEVELS", entry_armed=False,
+                        close_reason=reason, entry_armed=False,
                     )
                     events.append({
                         "event": "ENTRY_CANCELLED", "trade": trade,
-                        "reason": "INVALID_TRADE_LEVELS",
+                        "reason": reason,
                         "previous_price": trigger_previous,
                         "current_price": numeric_price,
                         "cross_direction": trade["entry_trigger_direction"],
@@ -644,8 +673,9 @@ class TradeManager:
             if not process_open or trade["symbol"] != symbol or trade["status"] != "open":
                 continue
             deadline = self._holding_deadline(trade)
-            if (deadline is not None
-                    and observed_at < deadline - timedelta(seconds=self._holding_seconds(trade))):
+            opened_at = trade.get('opened_at')
+            if opened_at is not None and observed_at < (
+                    opened_at if opened_at.tzinfo else opened_at.replace(tzinfo=timezone.utc)):
                 continue  # This quote predates the actual Entry.
             metadata = trade.setdefault("strategy_metadata", {})
             if metadata is not None:

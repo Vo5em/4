@@ -1,0 +1,19 @@
+{
+  "symbol": "AVAXUSDT",
+  "day": "2026-12-02",
+  "url": "https://public.bybit.com/trading/AVAXUSDT/AVAXUSDT2026-12-02.csv.gz",
+  "available": true,
+  "raw_path": "research/market_archive_cache/AVAXUSDT2026-12-02.csv.gz",
+  "raw_bytes": 3037256,
+  "raw_sha256": "aab5e0493e66164762b2101587b65a6677e33ed51641d0277a7ce31f7c44d0a6",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 79902,
+  "first_us": 1796169601607200,
+  "last_us": 1796255999273300,
+  "trade_windows": 4,
+  "record_events": 465,
+  "records_sha256": "8ccb0c08148097f2d7eb088c37a64eaf5fb06d4277d3271b00343ed21e19051d",
+  "extended_trade_windows": 6,
+  "extended_records_sha256": "c070ed1aacaf7a1f3731e4b1903b054c64ee8c66c4a1f95fe55814ceed8bbd42",
+  "full_CRC_checked": true
+}

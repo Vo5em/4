@@ -1,0 +1,22 @@
+{
+  "common_symbols": [
+    "1000PEPEUSDT",
+    "APTUSDT",
+    "ARBUSDT",
+    "AVAXUSDT",
+    "BTCUSDT",
+    "DOGEUSDT",
+    "LINKUSDT",
+    "LTCUSDT",
+    "NEARUSDT",
+    "OPUSDT",
+    "SOLUSDT",
+    "SUIUSDT",
+    "XRPUSDT"
+  ],
+  "early_mean": 2.2550810529901955,
+  "late_mean": -0.06937940612155868,
+  "delta": -2.324460459111754,
+  "mix_effect": 0.07879455321470202,
+  "within_pair_effect": -2.4032550123264564
+}

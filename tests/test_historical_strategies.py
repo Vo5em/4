@@ -1,3 +1,4 @@
+from tests.exit_policy_fixtures import use_legacy_exit_policy
 import asyncio
 from datetime import datetime, timedelta, timezone
 from types import SimpleNamespace
@@ -181,6 +182,9 @@ class HistoricalLevelAdapterTests(unittest.TestCase):
 
 
 class StrategyLevelFilterTests(unittest.TestCase):
+    def setUp(self):
+        use_legacy_exit_policy(self)
+
     def test_opt_in_filter_rejects_broken_and_unconfirmed_levels(self):
         settings = PairSettings(
             "ETHUSDT", max_wall_distance_bps=1000,
@@ -302,6 +306,9 @@ class StrategyLevelFilterTests(unittest.TestCase):
 
 
 class FalseBreakoutTests(unittest.TestCase):
+    def setUp(self):
+        use_legacy_exit_policy(self)
+
     def configured_settings(self):
         return PairSettings(
             "ETHUSDT", max_wall_distance_bps=1000,
@@ -486,6 +493,9 @@ class FalseBreakoutTests(unittest.TestCase):
 
 
 class FalseBreakoutTimeoutTests(unittest.TestCase):
+    def setUp(self):
+        use_legacy_exit_policy(self)
+
     def make_pending(self, created_at):
         # Isolate the unchanged 900-second PENDING TTL from the new,
         # independently configurable P1 budget.

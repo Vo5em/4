@@ -9,7 +9,7 @@ import logging
 from .settings import PairSettings
 from .atr_geometry import ATRGeometry, ATRGeometryError
 from .adaptive_exits import plan_adaptive_exit
-from .atr_exits import freeze_exit_policy, scenario_policy, policy_bps, policy_levels
+from .atr_exits import freeze_exit_policy, scenario_policy, policy_bps, policy_levels, admission_rejection
 from .trade_levels import (
     FALSE_BREAKOUT_PENDING_TIMEOUT_SECONDS,
     calculate_false_breakout_points, calculate_levels_from_entry,
@@ -405,9 +405,15 @@ class FalseBreakoutStrategy:
                     continue
                 if geometry is not None and level.get('atr_geometry_id') != geometry.snapshot_id:
                     continue
-                rejected.pop(wall_id, None)
                 if wall_id in scenarios:
                     continue
+                exit_rejection = admission_rejection(symbol, geometry)
+                if exit_rejection:
+                    if rejected.get(wall_id) != exit_rejection:
+                        logger.warning('%s false_breakout wall=%s rejected=%s', symbol, wall_id, exit_rejection)
+                        rejected[wall_id] = exit_rejection
+                    continue
+                rejected.pop(wall_id, None)
                 try:
                     point_1, point_2 = calculate_false_breakout_points(
                         wall_side=wall["side"], wall_price=wall["price"],
@@ -698,7 +704,8 @@ class FalseBreakoutStrategy:
                     side=side, entry_price=entry, tick_size=tick_size,
                     take_profit_bps=tp_bps, stop_loss_bps=sl_bps,
                 )
-        except (KeyError, TypeError, ValueError, ArithmeticError):
+        except (KeyError, TypeError, ValueError, ArithmeticError) as error:
+            logger.warning('%s false_breakout exit plan rejected: %s', context.symbol, error)
             return None
         trigger = "cross_down" if scenario["wall_side"] == "sell" else "cross_up"
         return TradeSignal(
@@ -715,6 +722,7 @@ class FalseBreakoutStrategy:
             tick_size=float(tick_size),
             strategy_metadata={
                 "strategy_version": scenario.get("strategy_version", "V1"),
+                "exit_strategy_version": policy.get('strategy_revision', 'legacy_unspecified') if policy else 'legacy_unspecified',
                 "adaptive_exit": adaptive,
                 "level_status": scenario.get("level_status"),
                 "phase_touch_count": scenario.get("level_phase_touch_count"),

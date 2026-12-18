@@ -1,0 +1,19 @@
+{
+  "symbol": "OPUSDT",
+  "day": "2026-11-29",
+  "url": "https://public.bybit.com/trading/OPUSDT/OPUSDT2026-11-29.csv.gz",
+  "available": true,
+  "raw_path": "research/market_archive_cache/OPUSDT2026-11-29.csv.gz",
+  "raw_bytes": 10729927,
+  "raw_sha256": "79f8f3a5d8a685ea0e1b0f7e2f8e7c681cb42732097acdafd53cc1d8a8f2cfc7",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 262063,
+  "first_us": 1795910400033700,
+  "last_us": 1795996799555500,
+  "trade_windows": 9,
+  "record_events": 5584,
+  "records_sha256": "690b44085149c7333c4838853228a4528a0adcd178e99df55df916498295800e",
+  "extended_trade_windows": 9,
+  "extended_records_sha256": "690b44085149c7333c4838853228a4528a0adcd178e99df55df916498295800e",
+  "full_CRC_checked": true
+}

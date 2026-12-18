@@ -1,0 +1,93 @@
+{
+  "service": "MainPID=0\nWorkingDirectory=/root/4\nActiveState=inactive\nFragmentPath=/etc/systemd/system/crypto-bot.service\n",
+  "files": {
+    "script/false_breakout_atr_exits.json": {
+      "sha256": "2756f71cb965388b106beecf468dbccf50980e383bc3c92683d531467bbd9a98",
+      "normalized_sha256": "2756f71cb965388b106beecf468dbccf50980e383bc3c92683d531467bbd9a98",
+      "matches_local": true
+    },
+    "script/atr_exits.py": {
+      "sha256": "f91fd67a141c802fcd5d396f8783e77f0f109ad950935cb9353ac37165e67807",
+      "normalized_sha256": "f91fd67a141c802fcd5d396f8783e77f0f109ad950935cb9353ac37165e67807",
+      "matches_local": true
+    },
+    "script/trade_manager.py": {
+      "sha256": "dbd58930d901780de5b84471f8f9a60a215677a93585fe05d1ea56e4cc686d67",
+      "normalized_sha256": "dbd58930d901780de5b84471f8f9a60a215677a93585fe05d1ea56e4cc686d67",
+      "matches_local": true
+    },
+    "script/engine.py": {
+      "sha256": "c866f0c845e3a1e1e3986ae3dda6d5fe20e2fa665bce83d03990368081bb191e",
+      "normalized_sha256": "c866f0c845e3a1e1e3986ae3dda6d5fe20e2fa665bce83d03990368081bb191e",
+      "matches_local": true
+    }
+  },
+  "exit_configuration": {
+    "fit_fee_bps": "7.2",
+    "pairs": {
+      "1000PEPEUSDT": [
+        "0.2",
+        "2.25"
+      ],
+      "ADAUSDT": [
+        "0.18",
+        "1.2"
+      ],
+      "APTUSDT": [
+        "1.8",
+        "0.825"
+      ],
+      "ARBUSDT": [
+        "3",
+        "0.15"
+      ],
+      "AVAXUSDT": [
+        "0.165",
+        "2.25"
+      ],
+      "BTCUSDT": [
+        "0.4",
+        "1.5"
+      ],
+      "DOGEUSDT": [
+        "0.165",
+        "2"
+      ],
+      "DOTUSDT": [
+        "0.06",
+        "0.36"
+      ],
+      "LINKUSDT": [
+        "0.9",
+        "0.75"
+      ],
+      "LTCUSDT": [
+        "1",
+        "1.8"
+      ],
+      "NEARUSDT": [
+        "0.75",
+        "2.25"
+      ],
+      "OPUSDT": [
+        "2",
+        "1.65"
+      ],
+      "SOLUSDT": [
+        "0.33",
+        "1.2"
+      ],
+      "SUIUSDT": [
+        "0.825",
+        "0.45"
+      ],
+      "XRPUSDT": [
+        "0.5",
+        "1"
+      ]
+    },
+    "source": "research/atr_net_533_time30_2026-12-12/candidate_parameters.json#variants.robust",
+    "source_sha256": "145a2eddfb5c60b8bf667d9e46d31fbb112966779e836959d5e1fbd70ceb2402",
+    "max_holding_seconds": 1800
+  }
+}

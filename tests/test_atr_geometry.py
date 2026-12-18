@@ -54,6 +54,13 @@ def candles(symbol='BTCUSDT',scale=1,now=T0,price=100):
 class ATRHarness(unittest.TestCase):
     def setUp(self):
         Clock.fixed=T0
+        # Existing lifecycle/geometry regressions explicitly exercise legacy;
+        # Balanced has its own integration harness with the shipped policy.
+        from script.atr_exits import CONFIG
+        legacy = deepcopy(CONFIG.get('legacy_time30', CONFIG))
+        legacy['mode'] = 'legacy_time30'
+        policy_patch = patch.dict(CONFIG, legacy, clear=True)
+        policy_patch.start();self.addCleanup(policy_patch.stop)
         for module in ['script.engine','script.strategies','script.trade_manager','script.market_data','script.historical_levels']:
             p=patch(module+'.datetime',Clock);p.start();self.addCleanup(p.stop)
         p=patch('script.strategies.record_scenario_event');p.start();self.addCleanup(p.stop)

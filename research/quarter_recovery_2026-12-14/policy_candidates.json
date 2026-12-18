@@ -1,0 +1,547 @@
+{
+  "research_only": true,
+  "apply_automatically": false,
+  "not_out_of_sample": true,
+  "without_TIME30": true,
+  "TP_cap_bps": 150,
+  "roundtrip_base_fee_bps": 7.2,
+  "cohort_original_n": 533,
+  "cohort_qualified_n": 508,
+  "policies": {
+    "baseline": [
+      {
+        "symbol": "1000PEPEUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.44040061",
+        "k_sl": "4.00000000",
+        "coefficient_TP_SL": 0.3601001525
+      },
+      {
+        "symbol": "ADAUSDT",
+        "status": "NO_ADMISSIBLE_CONFIG",
+        "k_tp": null,
+        "k_sl": null,
+        "coefficient_TP_SL": null
+      },
+      {
+        "symbol": "APTUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.75000000",
+        "k_sl": "1.50000000",
+        "coefficient_TP_SL": 1.1666666666666667
+      },
+      {
+        "symbol": "ARBUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.25000000",
+        "k_sl": "2.75000000",
+        "coefficient_TP_SL": 0.45454545454545453
+      },
+      {
+        "symbol": "AVAXUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "3.69054914",
+        "k_sl": "1.80000000",
+        "coefficient_TP_SL": 2.050305077777778
+      },
+      {
+        "symbol": "BTCUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "3.30000000",
+        "k_sl": "2.47500000",
+        "coefficient_TP_SL": 1.3333333333333333
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.25000000",
+        "k_sl": "2.00000000",
+        "coefficient_TP_SL": 0.625
+      },
+      {
+        "symbol": "DOTUSDT",
+        "status": "NO_ADMISSIBLE_CONFIG",
+        "k_tp": null,
+        "k_sl": null,
+        "coefficient_TP_SL": null
+      },
+      {
+        "symbol": "LINKUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "4.64022450",
+        "k_sl": "3.96000000",
+        "coefficient_TP_SL": 1.1717738636363637
+      },
+      {
+        "symbol": "LTCUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.02055858",
+        "k_sl": "3.52000000",
+        "coefficient_TP_SL": 0.2899314147727273
+      },
+      {
+        "symbol": "NEARUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "0.39790387",
+        "k_sl": "2.88000000",
+        "coefficient_TP_SL": 0.13816106597222222
+      },
+      {
+        "symbol": "OPUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "3.24000000",
+        "k_sl": "1.65000000",
+        "coefficient_TP_SL": 1.9636363636363638
+      },
+      {
+        "symbol": "SOLUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "2.85500857",
+        "k_sl": "4.00000000",
+        "coefficient_TP_SL": 0.7137521425
+      },
+      {
+        "symbol": "SUIUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "3.45535837",
+        "k_sl": "1.32000000",
+        "coefficient_TP_SL": 2.6176957348484846
+      },
+      {
+        "symbol": "XRPUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "7.98826764",
+        "k_sl": "4.00000000",
+        "coefficient_TP_SL": 1.99706691
+      }
+    ],
+    "all_positive": [
+      {
+        "symbol": "1000PEPEUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.44040061",
+        "k_sl": "4.00000000",
+        "coefficient_TP_SL": 0.3601001525
+      },
+      {
+        "symbol": "ADAUSDT",
+        "status": "NO_ADMISSIBLE_CONFIG",
+        "k_tp": null,
+        "k_sl": null,
+        "coefficient_TP_SL": null
+      },
+      {
+        "symbol": "APTUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.75000000",
+        "k_sl": "1.48500000",
+        "coefficient_TP_SL": 1.1784511784511784
+      },
+      {
+        "symbol": "ARBUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.25000000",
+        "k_sl": "2.75000000",
+        "coefficient_TP_SL": 0.45454545454545453
+      },
+      {
+        "symbol": "AVAXUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "3.69054914",
+        "k_sl": "1.80000000",
+        "coefficient_TP_SL": 2.050305077777778
+      },
+      {
+        "symbol": "BTCUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "3.30000000",
+        "k_sl": "2.47500000",
+        "coefficient_TP_SL": 1.3333333333333333
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.25000000",
+        "k_sl": "2.00000000",
+        "coefficient_TP_SL": 0.625
+      },
+      {
+        "symbol": "DOTUSDT",
+        "status": "NO_ADMISSIBLE_CONFIG",
+        "k_tp": null,
+        "k_sl": null,
+        "coefficient_TP_SL": null
+      },
+      {
+        "symbol": "LINKUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "4.64022450",
+        "k_sl": "3.96000000",
+        "coefficient_TP_SL": 1.1717738636363637
+      },
+      {
+        "symbol": "LTCUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.02055858",
+        "k_sl": "4.48000000",
+        "coefficient_TP_SL": 0.2278032544642857
+      },
+      {
+        "symbol": "NEARUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "0.39790387",
+        "k_sl": "4.20000000",
+        "coefficient_TP_SL": 0.09473901666666666
+      },
+      {
+        "symbol": "OPUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "3.24000000",
+        "k_sl": "1.65000000",
+        "coefficient_TP_SL": 1.9636363636363638
+      },
+      {
+        "symbol": "SOLUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "2.85500857",
+        "k_sl": "4.00000000",
+        "coefficient_TP_SL": 0.7137521425
+      },
+      {
+        "symbol": "SUIUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "3.45535837",
+        "k_sl": "1.32000000",
+        "coefficient_TP_SL": 2.6176957348484846
+      },
+      {
+        "symbol": "XRPUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "2.57719391",
+        "k_sl": "4.00000000",
+        "coefficient_TP_SL": 0.6442984775
+      }
+    ],
+    "balanced": [
+      {
+        "symbol": "1000PEPEUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "4.67039818",
+        "k_sl": "3.85000000",
+        "coefficient_TP_SL": 1.2130904363636363
+      },
+      {
+        "symbol": "ADAUSDT",
+        "status": "NO_ADMISSIBLE_CONFIG",
+        "k_tp": null,
+        "k_sl": null,
+        "coefficient_TP_SL": null
+      },
+      {
+        "symbol": "APTUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.83177077",
+        "k_sl": "1.50000000",
+        "coefficient_TP_SL": 1.2211805133333333
+      },
+      {
+        "symbol": "ARBUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.25000000",
+        "k_sl": "2.75000000",
+        "coefficient_TP_SL": 0.45454545454545453
+      },
+      {
+        "symbol": "AVAXUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "4.59235166",
+        "k_sl": "1.80000000",
+        "coefficient_TP_SL": 2.551306477777778
+      },
+      {
+        "symbol": "BTCUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.21518920",
+        "k_sl": "2.25000000",
+        "coefficient_TP_SL": 0.5400840888888889
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "0.60000000",
+        "k_sl": "3.15000000",
+        "coefficient_TP_SL": 0.19047619047619047
+      },
+      {
+        "symbol": "DOTUSDT",
+        "status": "NO_ADMISSIBLE_CONFIG",
+        "k_tp": null,
+        "k_sl": null,
+        "coefficient_TP_SL": null
+      },
+      {
+        "symbol": "LINKUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "2.68349445",
+        "k_sl": "4.00000000",
+        "coefficient_TP_SL": 0.6708736125
+      },
+      {
+        "symbol": "LTCUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.02055858",
+        "k_sl": "4.48000000",
+        "coefficient_TP_SL": 0.2278032544642857
+      },
+      {
+        "symbol": "NEARUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "0.39790387",
+        "k_sl": "4.20000000",
+        "coefficient_TP_SL": 0.09473901666666666
+      },
+      {
+        "symbol": "OPUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.38561373",
+        "k_sl": "1.00000000",
+        "coefficient_TP_SL": 1.38561373
+      },
+      {
+        "symbol": "SOLUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "2.85500857",
+        "k_sl": "4.00000000",
+        "coefficient_TP_SL": 0.7137521425
+      },
+      {
+        "symbol": "SUIUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.25000000",
+        "k_sl": "0.45000000",
+        "coefficient_TP_SL": 2.7777777777777777
+      },
+      {
+        "symbol": "XRPUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "2.57719391",
+        "k_sl": "4.00000000",
+        "coefficient_TP_SL": 0.6442984775
+      }
+    ],
+    "late4": [
+      {
+        "symbol": "1000PEPEUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "4.67039818",
+        "k_sl": "3.50000000",
+        "coefficient_TP_SL": 1.33439948
+      },
+      {
+        "symbol": "ADAUSDT",
+        "status": "NO_ADMISSIBLE_CONFIG",
+        "k_tp": null,
+        "k_sl": null,
+        "coefficient_TP_SL": null
+      },
+      {
+        "symbol": "APTUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.83177077",
+        "k_sl": "1.50000000",
+        "coefficient_TP_SL": 1.2211805133333333
+      },
+      {
+        "symbol": "ARBUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.32370187",
+        "k_sl": "2.75000000",
+        "coefficient_TP_SL": 0.48134613454545455
+      },
+      {
+        "symbol": "AVAXUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "4.59235166",
+        "k_sl": "1.80000000",
+        "coefficient_TP_SL": 2.551306477777778
+      },
+      {
+        "symbol": "BTCUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.21518920",
+        "k_sl": "2.25000000",
+        "coefficient_TP_SL": 0.5400840888888889
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "0.60000000",
+        "k_sl": "3.15000000",
+        "coefficient_TP_SL": 0.19047619047619047
+      },
+      {
+        "symbol": "DOTUSDT",
+        "status": "NO_ADMISSIBLE_CONFIG",
+        "k_tp": null,
+        "k_sl": null,
+        "coefficient_TP_SL": null
+      },
+      {
+        "symbol": "LINKUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "2.68349445",
+        "k_sl": "1.80000000",
+        "coefficient_TP_SL": 1.49083025
+      },
+      {
+        "symbol": "LTCUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.54400964",
+        "k_sl": "1.65000000",
+        "coefficient_TP_SL": 0.9357634181818183
+      },
+      {
+        "symbol": "NEARUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "0.39790387",
+        "k_sl": "4.20000000",
+        "coefficient_TP_SL": 0.09473901666666666
+      },
+      {
+        "symbol": "OPUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "0.56354086",
+        "k_sl": "1.65000000",
+        "coefficient_TP_SL": 0.3415399151515152
+      },
+      {
+        "symbol": "SOLUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "2.85500857",
+        "k_sl": "4.00000000",
+        "coefficient_TP_SL": 0.7137521425
+      },
+      {
+        "symbol": "SUIUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.24445001",
+        "k_sl": "0.63000000",
+        "coefficient_TP_SL": 1.9753174761904762
+      },
+      {
+        "symbol": "XRPUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "2.57719391",
+        "k_sl": "4.80000000",
+        "coefficient_TP_SL": 0.5369153979166668
+      }
+    ],
+    "late2_balanced": [
+      {
+        "symbol": "1000PEPEUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "4.67039818",
+        "k_sl": "3.85000000",
+        "coefficient_TP_SL": 1.2130904363636363
+      },
+      {
+        "symbol": "ADAUSDT",
+        "status": "NO_ADMISSIBLE_CONFIG",
+        "k_tp": null,
+        "k_sl": null,
+        "coefficient_TP_SL": null
+      },
+      {
+        "symbol": "APTUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.75000000",
+        "k_sl": "1.35000000",
+        "coefficient_TP_SL": 1.2962962962962963
+      },
+      {
+        "symbol": "ARBUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.25000000",
+        "k_sl": "2.75000000",
+        "coefficient_TP_SL": 0.45454545454545453
+      },
+      {
+        "symbol": "AVAXUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "4.59235166",
+        "k_sl": "1.80000000",
+        "coefficient_TP_SL": 2.551306477777778
+      },
+      {
+        "symbol": "BTCUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.21518920",
+        "k_sl": "2.25000000",
+        "coefficient_TP_SL": 0.5400840888888889
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "0.60000000",
+        "k_sl": "3.15000000",
+        "coefficient_TP_SL": 0.19047619047619047
+      },
+      {
+        "symbol": "DOTUSDT",
+        "status": "NO_ADMISSIBLE_CONFIG",
+        "k_tp": null,
+        "k_sl": null,
+        "coefficient_TP_SL": null
+      },
+      {
+        "symbol": "LINKUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "2.68349445",
+        "k_sl": "4.00000000",
+        "coefficient_TP_SL": 0.6708736125
+      },
+      {
+        "symbol": "LTCUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.54400964",
+        "k_sl": "1.05000000",
+        "coefficient_TP_SL": 1.4704853714285715
+      },
+      {
+        "symbol": "NEARUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "0.39790387",
+        "k_sl": "4.20000000",
+        "coefficient_TP_SL": 0.09473901666666666
+      },
+      {
+        "symbol": "OPUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "1.38561373",
+        "k_sl": "1.00000000",
+        "coefficient_TP_SL": 1.38561373
+      },
+      {
+        "symbol": "SOLUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "2.85500857",
+        "k_sl": "4.00000000",
+        "coefficient_TP_SL": 0.7137521425
+      },
+      {
+        "symbol": "SUIUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "0.87111501",
+        "k_sl": "0.45000000",
+        "coefficient_TP_SL": 1.9358111333333334
+      },
+      {
+        "symbol": "XRPUSDT",
+        "status": "RESEARCH_CANDIDATE",
+        "k_tp": "2.57719391",
+        "k_sl": "4.00000000",
+        "coefficient_TP_SL": 0.6442984775
+      }
+    ]
+  }
+}

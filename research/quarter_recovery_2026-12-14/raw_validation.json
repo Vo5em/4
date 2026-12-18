@@ -1,0 +1,1149 @@
+{
+  "passed": true,
+  "n_cases": 19,
+  "pairs": 13,
+  "n_B_cases": 13,
+  "errors": [],
+  "cases": [
+    {
+      "model": "balanced",
+      "row": {
+        "id": 65226,
+        "signal_id": "plan:false_breakout:8f14d56f1efa401a34437257f125f0f7",
+        "symbol": "1000PEPEUSDT",
+        "side": "short",
+        "fill": 0.003471,
+        "tick": 1e-06,
+        "notional": 750.0,
+        "stake": 30.0,
+        "leverage": 25.0,
+        "opened_at": "2026-12-02 08:03:48.997818+00",
+        "closed_at": "2026-12-02 09:45:27.79335+00",
+        "open_ms": 1796198628997,
+        "close_ms": 1796204727793,
+        "scenario_at": "2026-12-02T07:44:36.690708+00:00",
+        "atr_price": 1.0681594240645192e-05,
+        "atr_source": "reconstructed_at_Entry_499_closed",
+        "atr_candle_end": 1796198400000,
+        "scenario_atr_price": 1.0848854183979034e-05,
+        "actual_exit": 0.003429,
+        "actual_net": 8.53846154,
+        "actual_tp": 0.003429,
+        "actual_sl": 0.003492,
+        "p1_to_entry_seconds": 173.063069,
+        "source": "backups/cryptobase_reset_20261205T142148Z/cryptobase.dump",
+        "source_locator": "COPY-line:116"
+      },
+      "TP": 0.003421,
+      "SL": 0.003513,
+      "expected": {
+        "reason": "TP",
+        "price": 0.003421,
+        "net": 10.267692307692304,
+        "event": {
+          "possible": {
+            "lo": 1796236612031200,
+            "hi": 1796236612031200,
+            "source": "public_print",
+            "print_price": 0.003421,
+            "at_open": false
+          },
+          "definite": {
+            "lo": 1796236612031200,
+            "hi": 1796236612031200,
+            "source": "public_print",
+            "print_price": 0.003421,
+            "at_open": false
+          }
+        },
+        "first_print_net": 10.267692307692304
+      },
+      "expected_us": 1796236612031200,
+      "actual": {
+        "at_us": 1796236612031200,
+        "price": 0.003421,
+        "reason": "TP"
+      }
+    },
+    {
+      "model": "balanced",
+      "row": {
+        "id": 70939,
+        "signal_id": "plan:false_breakout:ec9af6f71ae0ea1800befdb2c2fac1a8",
+        "symbol": "APTUSDT",
+        "side": "long",
+        "fill": 0.3663,
+        "tick": 0.0001,
+        "notional": 750.0,
+        "stake": 30.0,
+        "leverage": 25.0,
+        "opened_at": "2026-12-04 15:27:52.392482+00",
+        "closed_at": "2026-12-04 16:17:16.797282+00",
+        "open_ms": 1796398072392,
+        "close_ms": 1796401036797,
+        "scenario_at": "2026-12-04T15:22:42.867563+00:00",
+        "atr_price": 0.0025149229893828323,
+        "atr_source": "reconstructed_at_Entry_499_closed",
+        "atr_candle_end": 1796397900000,
+        "scenario_atr_price": 0.0024006862962584344,
+        "actual_exit": 0.3696,
+        "actual_net": 6.21432432,
+        "actual_tp": 0.3696,
+        "actual_sl": 0.3646,
+        "p1_to_entry_seconds": 167.821341,
+        "source": "backups/cryptobase_reset_20261205T142148Z/cryptobase.dump",
+        "source_locator": "COPY-line:548"
+      },
+      "TP": 0.371,
+      "SL": 0.3625,
+      "expected": {
+        "reason": "TP",
+        "price": 0.371,
+        "net": 9.079795249795177,
+        "event": {
+          "possible": {
+            "lo": 1796403247950600,
+            "hi": 1796403247950600,
+            "source": "public_print",
+            "print_price": 0.371,
+            "at_open": false
+          },
+          "definite": {
+            "lo": 1796403247950600,
+            "hi": 1796403247950600,
+            "source": "public_print",
+            "print_price": 0.371,
+            "at_open": false
+          }
+        },
+        "first_print_net": 9.079795249795177
+      },
+      "expected_us": 1796403247950600,
+      "actual": {
+        "at_us": 1796403247950600,
+        "price": 0.371,
+        "reason": "TP"
+      }
+    },
+    {
+      "model": "balanced",
+      "row": {
+        "id": 71563,
+        "signal_id": "plan:false_breakout:c176afe6205caab10ee24137e91c15e9",
+        "symbol": "ARBUSDT",
+        "side": "long",
+        "fill": 0.09984,
+        "tick": 1e-05,
+        "notional": 750.0,
+        "stake": 30.0,
+        "leverage": 25.0,
+        "opened_at": "2026-12-05 18:28:45.992665+00",
+        "closed_at": "2026-12-05 18:30:44.033149+00",
+        "open_ms": 1796495325992,
+        "close_ms": 1796495444033,
+        "scenario_at": "2026-12-05T18:21:34.342723+00:00",
+        "atr_price": 0.0011877596947275746,
+        "atr_source": "reconstructed_at_Entry_499_closed",
+        "atr_candle_end": 1796495100000,
+        "scenario_atr_price": 0.0012045104404758496,
+        "actual_exit": 0.09937,
+        "actual_net": -4.069378,
+        "actual_tp": 0.10069,
+        "actual_sl": 0.09942,
+        "p1_to_entry_seconds": 291.076665,
+        "source": "backups/cryptobase_reset_20261207T211544Z/cryptobase.dump",
+        "source_locator": "COPY-line:67"
+      },
+      "TP": 0.10133,
+      "SL": 0.09657,
+      "expected": {
+        "reason": "TP",
+        "price": 0.10133,
+        "net": 10.648879206730761,
+        "event": {
+          "possible": {
+            "lo": 1796506034426500,
+            "hi": 1796506034426500,
+            "source": "public_print",
+            "print_price": 0.10133,
+            "at_open": false
+          },
+          "definite": {
+            "lo": 1796506034426500,
+            "hi": 1796506034426500,
+            "source": "public_print",
+            "print_price": 0.10133,
+            "at_open": false
+          }
+        },
+        "first_print_net": 10.648879206730761
+      },
+      "expected_us": 1796506034426500,
+      "actual": {
+        "at_us": 1796506034426500,
+        "price": 0.10133,
+        "reason": "TP"
+      }
+    },
+    {
+      "model": "balanced",
+      "row": {
+        "id": 54880,
+        "signal_id": "plan:false_breakout:4afe3d9d17b7bcb9fa7edc79459fb5bc",
+        "symbol": "AVAXUSDT",
+        "side": "short",
+        "fill": 6.512,
+        "tick": 0.001,
+        "notional": 750.0,
+        "stake": 30.0,
+        "leverage": 25.0,
+        "opened_at": "2026-11-29 18:36:06.989292+00",
+        "closed_at": "2026-11-29 20:20:28.614662+00",
+        "open_ms": 1795977366989,
+        "close_ms": 1795983628614,
+        "scenario_at": "2026-11-29T18:26:34.987873+00:00",
+        "atr_price": 0.02332244583287201,
+        "atr_source": "reconstructed_at_Entry_499_closed",
+        "atr_candle_end": 1795977300000,
+        "scenario_atr_price": 0.01864615019670362,
+        "actual_exit": 6.456,
+        "actual_net": 5.91195332,
+        "actual_tp": 6.459,
+        "actual_sl": 6.539,
+        "p1_to_entry_seconds": 397.202859,
+        "source": "backups/cryptobase_reset_20261205T142148Z/cryptobase.dump",
+        "source_locator": "COPY-line:145"
+      },
+      "TP": 6.415,
+      "SL": 6.554,
+      "expected": {
+        "reason": "TP",
+        "price": 6.415,
+        "net": 10.635704852579812,
+        "event": {
+          "possible": {
+            "lo": 1795986082541200,
+            "hi": 1795986082541200,
+            "source": "public_print",
+            "print_price": 6.415,
+            "at_open": false
+          },
+          "definite": {
+            "lo": 1795986082541200,
+            "hi": 1795986082541200,
+            "source": "public_print",
+            "print_price": 6.415,
+            "at_open": false
+          }
+        },
+        "first_print_net": 10.635704852579812
+      },
+      "expected_us": 1795986082541200,
+      "actual": {
+        "at_us": 1795986082541200,
+        "price": 6.415,
+        "reason": "TP"
+      }
+    },
+    {
+      "model": "balanced",
+      "row": {
+        "id": 71128,
+        "signal_id": "plan:false_breakout:de25d1d8fa86dc2574b1d2d7bbddc4cb",
+        "symbol": "BTCUSDT",
+        "side": "short",
+        "fill": 44622.7,
+        "tick": 0.1,
+        "notional": 750.0,
+        "stake": 30.0,
+        "leverage": 25.0,
+        "opened_at": "2026-12-05 04:32:24.192112+00",
+        "closed_at": "2026-12-05 04:34:15.670734+00",
+        "open_ms": 1796445144192,
+        "close_ms": 1796445255670,
+        "scenario_at": "2026-12-05T04:23:16.787578+00:00",
+        "atr_price": 404.5115113914473,
+        "atr_source": "reconstructed_at_Entry_499_closed",
+        "atr_candle_end": 1796445000000,
+        "scenario_atr_price": 414.40861676167805,
+        "actual_exit": 44756.6,
+        "actual_net": -2.79134636,
+        "actual_tp": 44399.5,
+        "actual_sl": 44756.6,
+        "p1_to_entry_seconds": 397.390982,
+        "source": "backups/cryptobase_reset_20261205T142148Z/cryptobase.dump",
+        "source_locator": "COPY-line:574"
+      },
+      "TP": 44131.1,
+      "SL": 45532.9,
+      "expected": {
+        "reason": "TP",
+        "price": 44131.1,
+        "net": 7.7255852738628,
+        "event": {
+          "possible": {
+            "lo": 1796466540640800,
+            "hi": 1796466540640800,
+            "source": "public_print",
+            "print_price": 44130.9,
+            "at_open": false
+          },
+          "definite": {
+            "lo": 1796466540640800,
+            "hi": 1796466540640800,
+            "source": "public_print",
+            "print_price": 44130.9,
+            "at_open": false
+          }
+        },
+        "first_print_net": 7.728948001801659
+      },
+      "expected_us": 1796466540640800,
+      "actual": {
+        "at_us": 1796466540640800,
+        "price": 44130.9,
+        "reason": "TP"
+      }
+    },
+    {
+      "model": "late4",
+      "row": {
+        "id": 71128,
+        "signal_id": "plan:false_breakout:de25d1d8fa86dc2574b1d2d7bbddc4cb",
+        "symbol": "BTCUSDT",
+        "side": "short",
+        "fill": 44622.7,
+        "tick": 0.1,
+        "notional": 750.0,
+        "stake": 30.0,
+        "leverage": 25.0,
+        "opened_at": "2026-12-05 04:32:24.192112+00",
+        "closed_at": "2026-12-05 04:34:15.670734+00",
+        "open_ms": 1796445144192,
+        "close_ms": 1796445255670,
+        "scenario_at": "2026-12-05T04:23:16.787578+00:00",
+        "atr_price": 404.5115113914473,
+        "atr_source": "reconstructed_at_Entry_499_closed",
+        "atr_candle_end": 1796445000000,
+        "scenario_atr_price": 414.40861676167805,
+        "actual_exit": 44756.6,
+        "actual_net": -2.79134636,
+        "actual_tp": 44399.5,
+        "actual_sl": 44756.6,
+        "p1_to_entry_seconds": 397.390982,
+        "source": "backups/cryptobase_reset_20261205T142148Z/cryptobase.dump",
+        "source_locator": "COPY-line:574"
+      },
+      "TP": 44131.1,
+      "SL": 45532.9,
+      "expected": {
+        "reason": "TP",
+        "price": 44131.1,
+        "net": 7.7255852738628,
+        "event": {
+          "possible": {
+            "lo": 1796466540640800,
+            "hi": 1796466540640800,
+            "source": "public_print",
+            "print_price": 44130.9,
+            "at_open": false
+          },
+          "definite": {
+            "lo": 1796466540640800,
+            "hi": 1796466540640800,
+            "source": "public_print",
+            "print_price": 44130.9,
+            "at_open": false
+          }
+        },
+        "first_print_net": 7.728948001801659
+      },
+      "expected_us": 1796466540640800,
+      "actual": {
+        "at_us": 1796466540640800,
+        "price": 44130.9,
+        "reason": "TP"
+      }
+    },
+    {
+      "model": "late2_balanced",
+      "row": {
+        "id": 71128,
+        "signal_id": "plan:false_breakout:de25d1d8fa86dc2574b1d2d7bbddc4cb",
+        "symbol": "BTCUSDT",
+        "side": "short",
+        "fill": 44622.7,
+        "tick": 0.1,
+        "notional": 750.0,
+        "stake": 30.0,
+        "leverage": 25.0,
+        "opened_at": "2026-12-05 04:32:24.192112+00",
+        "closed_at": "2026-12-05 04:34:15.670734+00",
+        "open_ms": 1796445144192,
+        "close_ms": 1796445255670,
+        "scenario_at": "2026-12-05T04:23:16.787578+00:00",
+        "atr_price": 404.5115113914473,
+        "atr_source": "reconstructed_at_Entry_499_closed",
+        "atr_candle_end": 1796445000000,
+        "scenario_atr_price": 414.40861676167805,
+        "actual_exit": 44756.6,
+        "actual_net": -2.79134636,
+        "actual_tp": 44399.5,
+        "actual_sl": 44756.6,
+        "p1_to_entry_seconds": 397.390982,
+        "source": "backups/cryptobase_reset_20261205T142148Z/cryptobase.dump",
+        "source_locator": "COPY-line:574"
+      },
+      "TP": 44131.1,
+      "SL": 45532.9,
+      "expected": {
+        "reason": "TP",
+        "price": 44131.1,
+        "net": 7.7255852738628,
+        "event": {
+          "possible": {
+            "lo": 1796466540640800,
+            "hi": 1796466540640800,
+            "source": "public_print",
+            "print_price": 44130.9,
+            "at_open": false
+          },
+          "definite": {
+            "lo": 1796466540640800,
+            "hi": 1796466540640800,
+            "source": "public_print",
+            "print_price": 44130.9,
+            "at_open": false
+          }
+        },
+        "first_print_net": 7.728948001801659
+      },
+      "expected_us": 1796466540640800,
+      "actual": {
+        "at_us": 1796466540640800,
+        "price": 44130.9,
+        "reason": "TP"
+      }
+    },
+    {
+      "model": "all_positive",
+      "row": {
+        "id": 50956,
+        "signal_id": "plan:false_breakout:66462acb70e1abc008b45bfea92e7251",
+        "symbol": "BTCUSDT",
+        "side": "short",
+        "fill": 59770.9,
+        "tick": 0.1,
+        "notional": 750.0,
+        "stake": 30.0,
+        "leverage": 25.0,
+        "opened_at": "2026-11-27 15:34:04.926042+00",
+        "closed_at": "2026-11-27 15:35:37.168974+00",
+        "open_ms": 1795793644926,
+        "close_ms": 1795793737168,
+        "scenario_at": "2026-11-27T15:23:18.746497+00:00",
+        "atr_price": 333.54783857135146,
+        "atr_source": "reconstructed_at_Entry_499_closed",
+        "atr_candle_end": 1795793400000,
+        "scenario_atr_price": 334.79039266263203,
+        "actual_exit": 59950.4,
+        "actual_net": -2.79316107,
+        "actual_tp": 59472.0,
+        "actual_sl": 59950.3,
+        "p1_to_entry_seconds": 581.154468,
+        "source": "backups/cryptobase_reset_20261205T142148Z/cryptobase.dump",
+        "source_locator": "COPY-line:272"
+      },
+      "TP": 58874.4,
+      "SL": 60596.5,
+      "expected": {
+        "reason": "TP",
+        "price": 58874.4,
+        "net": 10.713252920735695,
+        "event": {
+          "possible": {
+            "lo": 1795940548519500,
+            "hi": 1795940548519500,
+            "source": "public_print",
+            "print_price": 58874.4,
+            "at_open": false
+          },
+          "definite": {
+            "lo": 1795940548519500,
+            "hi": 1795940548519500,
+            "source": "public_print",
+            "print_price": 58874.4,
+            "at_open": false
+          }
+        },
+        "first_print_net": 10.713252920735695
+      },
+      "expected_us": 1795940548519500,
+      "actual": {
+        "at_us": 1795940548519500,
+        "price": 58874.4,
+        "reason": "TP"
+      }
+    },
+    {
+      "model": "balanced",
+      "row": {
+        "id": 71976,
+        "signal_id": "plan:false_breakout:07870481b178fd6c2acc05637a054ebd",
+        "symbol": "DOGEUSDT",
+        "side": "short",
+        "fill": 0.04503,
+        "tick": 1e-05,
+        "notional": 750.0,
+        "stake": 30.0,
+        "leverage": 25.0,
+        "opened_at": "2026-12-06 01:19:36.286413+00",
+        "closed_at": "2026-12-06 01:32:27.74675+00",
+        "open_ms": 1796519976286,
+        "close_ms": 1796520747746,
+        "scenario_at": "2026-12-06T00:55:00.017007+00:00",
+        "atr_price": 0.00021693730352974629,
+        "atr_source": "reconstructed_at_Entry_499_closed",
+        "atr_candle_end": 1796519700000,
+        "scenario_atr_price": 0.00022305008411465722,
+        "actual_exit": 0.04527,
+        "actual_net": -4.53877415,
+        "actual_tp": 0.04457,
+        "actual_sl": 0.04526,
+        "p1_to_entry_seconds": 137.271413,
+        "source": "backups/cryptobase_reset_20261207T211544Z/cryptobase.dump",
+        "source_locator": "COPY-line:37"
+      },
+      "TP": 0.04489,
+      "SL": 0.04572,
+      "expected": {
+        "reason": "TP",
+        "price": 0.04489,
+        "net": 1.7926182544970262,
+        "event": {
+          "possible": {
+            "lo": 1796524406119800,
+            "hi": 1796524406119800,
+            "source": "public_print",
+            "print_price": 0.04489,
+            "at_open": false
+          },
+          "definite": {
+            "lo": 1796524406119800,
+            "hi": 1796524406119800,
+            "source": "public_print",
+            "print_price": 0.04489,
+            "at_open": false
+          }
+        },
+        "first_print_net": 1.7926182544970262
+      },
+      "expected_us": 1796524406119800,
+      "actual": {
+        "at_us": 1796524406119800,
+        "price": 0.04489,
+        "reason": "TP"
+      }
+    },
+    {
+      "model": "balanced",
+      "row": {
+        "id": 61641,
+        "signal_id": "plan:false_breakout:1b9675f75e3a2f6955094ca7fd148ac1",
+        "symbol": "LINKUSDT",
+        "side": "long",
+        "fill": 9.364,
+        "tick": 0.001,
+        "notional": 750.0,
+        "stake": 30.0,
+        "leverage": 25.0,
+        "opened_at": "2026-12-01 04:27:18.964194+00",
+        "closed_at": "2026-12-01 06:22:49.782264+00",
+        "open_ms": 1796099238964,
+        "close_ms": 1796106169782,
+        "scenario_at": "2026-12-01T04:06:50.396844+00:00",
+        "atr_price": 0.02885836499047457,
+        "atr_source": "reconstructed_at_Entry_499_closed",
+        "atr_candle_end": 1796099100000,
+        "scenario_atr_price": 0.031240395976123807,
+        "actual_exit": 9.327,
+        "actual_net": -3.50241029,
+        "actual_tp": 9.43,
+        "actual_sl": 9.33,
+        "p1_to_entry_seconds": 540.28948,
+        "source": "backups/cryptobase_reset_20261205T142148Z/cryptobase.dump",
+        "source_locator": "COPY-line:149"
+      },
+      "TP": 9.442,
+      "SL": 9.248,
+      "expected": {
+        "reason": "SL",
+        "price": 9.248,
+        "net": -9.827556599743783,
+        "event": {
+          "possible": {
+            "lo": 1796131086179200,
+            "hi": 1796131086179200,
+            "source": "public_print",
+            "print_price": 9.248,
+            "at_open": false
+          },
+          "definite": {
+            "lo": 1796131086179200,
+            "hi": 1796131086179200,
+            "source": "public_print",
+            "print_price": 9.248,
+            "at_open": false
+          }
+        },
+        "first_print_net": -9.827556599743783
+      },
+      "expected_us": 1796131086179200,
+      "actual": {
+        "at_us": 1796131086179200,
+        "price": 9.248,
+        "reason": "SL"
+      }
+    },
+    {
+      "model": "balanced",
+      "row": {
+        "id": 65630,
+        "signal_id": "plan:false_breakout:cbbcbb0bb2d4eaf3243c23b1f533433a",
+        "symbol": "LTCUSDT",
+        "side": "short",
+        "fill": 42.55,
+        "tick": 0.01,
+        "notional": 750.0,
+        "stake": 30.0,
+        "leverage": 25.0,
+        "opened_at": "2026-12-02 12:28:41.261421+00",
+        "closed_at": "2026-12-02 12:31:18.491063+00",
+        "open_ms": 1796214521261,
+        "close_ms": 1796214678491,
+        "scenario_at": "2026-12-02T12:13:39.177362+00:00",
+        "atr_price": 0.08603824182862976,
+        "atr_source": "reconstructed_at_Entry_499_closed",
+        "atr_candle_end": 1796214300000,
+        "scenario_atr_price": 0.06853388055428306,
+        "actual_exit": 42.7,
+        "actual_net": -3.18490012,
+        "actual_tp": 42.27,
+        "actual_sl": 42.7,
+        "p1_to_entry_seconds": 484.183835,
+        "source": "backups/cryptobase_reset_20261205T142148Z/cryptobase.dump",
+        "source_locator": "COPY-line:211"
+      },
+      "TP": 42.46,
+      "SL": 42.94,
+      "expected": {
+        "reason": "TP",
+        "price": 42.46,
+        "net": 1.0469400705052427,
+        "event": {
+          "possible": {
+            "lo": 1796220718201200,
+            "hi": 1796220718201200,
+            "source": "public_print",
+            "print_price": 42.46,
+            "at_open": false
+          },
+          "definite": {
+            "lo": 1796220718201200,
+            "hi": 1796220718201200,
+            "source": "public_print",
+            "print_price": 42.46,
+            "at_open": false
+          }
+        },
+        "first_print_net": 1.0469400705052427
+      },
+      "expected_us": 1796220718201200,
+      "actual": {
+        "at_us": 1796220718201200,
+        "price": 42.46,
+        "reason": "TP"
+      }
+    },
+    {
+      "model": "balanced",
+      "row": {
+        "id": 71732,
+        "signal_id": "plan:false_breakout:2be11ca1b8471e123fd023d2d651d264",
+        "symbol": "NEARUSDT",
+        "side": "long",
+        "fill": 2.84,
+        "tick": 0.001,
+        "notional": 750.0,
+        "stake": 30.0,
+        "leverage": 25.0,
+        "opened_at": "2026-12-05 22:25:34.149366+00",
+        "closed_at": "2026-12-05 22:27:28.880191+00",
+        "open_ms": 1796509534149,
+        "close_ms": 1796509648880,
+        "scenario_at": "2026-12-05T22:09:41.873169+00:00",
+        "atr_price": 0.025434444958273277,
+        "atr_source": "reconstructed_at_Entry_499_closed",
+        "atr_candle_end": 1796509500000,
+        "scenario_atr_price": 0.027845545937363082,
+        "actual_exit": 2.828,
+        "actual_net": -3.70787324,
+        "actual_tp": 2.863,
+        "actual_sl": 2.828,
+        "p1_to_entry_seconds": 513.264366,
+        "source": "backups/cryptobase_reset_20261207T211544Z/cryptobase.dump",
+        "source_locator": "COPY-line:34"
+      },
+      "TP": 2.851,
+      "SL": 2.733,
+      "expected": {
+        "reason": "TP",
+        "price": 2.851,
+        "net": 2.363883802816856,
+        "event": {
+          "possible": {
+            "lo": 1796519935328800,
+            "hi": 1796519935328800,
+            "source": "public_print",
+            "print_price": 2.851,
+            "at_open": false
+          },
+          "definite": {
+            "lo": 1796519935328800,
+            "hi": 1796519935328800,
+            "source": "public_print",
+            "print_price": 2.851,
+            "at_open": false
+          }
+        },
+        "first_print_net": 2.363883802816856
+      },
+      "expected_us": 1796519935328800,
+      "actual": {
+        "at_us": 1796519935328800,
+        "price": 2.851,
+        "reason": "TP"
+      }
+    },
+    {
+      "model": "balanced",
+      "row": {
+        "id": 52898,
+        "signal_id": "plan:false_breakout:ac3ca4493cd2b4f70c89b03304140e6c",
+        "symbol": "OPUSDT",
+        "side": "long",
+        "fill": 0.06705,
+        "tick": 1e-05,
+        "notional": 750.0,
+        "stake": 30.0,
+        "leverage": 25.0,
+        "opened_at": "2026-11-29 00:20:15.5405+00",
+        "closed_at": "2026-11-29 00:28:16.439376+00",
+        "open_ms": 1795911615540,
+        "close_ms": 1795912096439,
+        "scenario_at": "2026-11-29T00:12:35.782521+00:00",
+        "atr_price": 0.0010708726274066655,
+        "atr_source": "reconstructed_at_Entry_499_closed",
+        "atr_candle_end": 1795911600000,
+        "scenario_atr_price": 0.0011500061240929378,
+        "actual_exit": 0.06676,
+        "actual_net": -3.78268009,
+        "actual_tp": 0.06762,
+        "actual_sl": 0.06676,
+        "p1_to_entry_seconds": 211.058506,
+        "source": "backups/cryptobase_reset_20261205T142148Z/cryptobase.dump",
+        "source_locator": "COPY-line:103"
+      },
+      "TP": 0.06805,
+      "SL": 0.06597,
+      "expected": {
+        "reason": "TP",
+        "price": 0.06805,
+        "net": 10.641655480984287,
+        "event": {
+          "possible": {
+            "lo": 1795922116366100,
+            "hi": 1795922116366100,
+            "source": "public_print",
+            "print_price": 0.06805,
+            "at_open": false
+          },
+          "definite": {
+            "lo": 1795922116366100,
+            "hi": 1795922116366100,
+            "source": "public_print",
+            "print_price": 0.06805,
+            "at_open": false
+          }
+        },
+        "first_print_net": 10.641655480984287
+      },
+      "expected_us": 1795922116366100,
+      "actual": {
+        "at_us": 1795922116366100,
+        "price": 0.06805,
+        "reason": "TP"
+      }
+    },
+    {
+      "model": "late4",
+      "row": {
+        "id": 52898,
+        "signal_id": "plan:false_breakout:ac3ca4493cd2b4f70c89b03304140e6c",
+        "symbol": "OPUSDT",
+        "side": "long",
+        "fill": 0.06705,
+        "tick": 1e-05,
+        "notional": 750.0,
+        "stake": 30.0,
+        "leverage": 25.0,
+        "opened_at": "2026-11-29 00:20:15.5405+00",
+        "closed_at": "2026-11-29 00:28:16.439376+00",
+        "open_ms": 1795911615540,
+        "close_ms": 1795912096439,
+        "scenario_at": "2026-11-29T00:12:35.782521+00:00",
+        "atr_price": 0.0010708726274066655,
+        "atr_source": "reconstructed_at_Entry_499_closed",
+        "atr_candle_end": 1795911600000,
+        "scenario_atr_price": 0.0011500061240929378,
+        "actual_exit": 0.06676,
+        "actual_net": -3.78268009,
+        "actual_tp": 0.06762,
+        "actual_sl": 0.06676,
+        "p1_to_entry_seconds": 211.058506,
+        "source": "backups/cryptobase_reset_20261205T142148Z/cryptobase.dump",
+        "source_locator": "COPY-line:103"
+      },
+      "TP": 0.06766,
+      "SL": 0.06528,
+      "expected": {
+        "reason": "TP",
+        "price": 0.06766,
+        "net": 6.2808098434003625,
+        "event": {
+          "possible": {
+            "lo": 1795921580835500,
+            "hi": 1795921580835500,
+            "source": "public_print",
+            "print_price": 0.06766,
+            "at_open": false
+          },
+          "definite": {
+            "lo": 1795921580835500,
+            "hi": 1795921580835500,
+            "source": "public_print",
+            "print_price": 0.06766,
+            "at_open": false
+          }
+        },
+        "first_print_net": 6.2808098434003625
+      },
+      "expected_us": 1795921580835500,
+      "actual": {
+        "at_us": 1795921580835500,
+        "price": 0.06766,
+        "reason": "TP"
+      }
+    },
+    {
+      "model": "late2_balanced",
+      "row": {
+        "id": 52898,
+        "signal_id": "plan:false_breakout:ac3ca4493cd2b4f70c89b03304140e6c",
+        "symbol": "OPUSDT",
+        "side": "long",
+        "fill": 0.06705,
+        "tick": 1e-05,
+        "notional": 750.0,
+        "stake": 30.0,
+        "leverage": 25.0,
+        "opened_at": "2026-11-29 00:20:15.5405+00",
+        "closed_at": "2026-11-29 00:28:16.439376+00",
+        "open_ms": 1795911615540,
+        "close_ms": 1795912096439,
+        "scenario_at": "2026-11-29T00:12:35.782521+00:00",
+        "atr_price": 0.0010708726274066655,
+        "atr_source": "reconstructed_at_Entry_499_closed",
+        "atr_candle_end": 1795911600000,
+        "scenario_atr_price": 0.0011500061240929378,
+        "actual_exit": 0.06676,
+        "actual_net": -3.78268009,
+        "actual_tp": 0.06762,
+        "actual_sl": 0.06676,
+        "p1_to_entry_seconds": 211.058506,
+        "source": "backups/cryptobase_reset_20261205T142148Z/cryptobase.dump",
+        "source_locator": "COPY-line:103"
+      },
+      "TP": 0.06805,
+      "SL": 0.06597,
+      "expected": {
+        "reason": "TP",
+        "price": 0.06805,
+        "net": 10.641655480984287,
+        "event": {
+          "possible": {
+            "lo": 1795922116366100,
+            "hi": 1795922116366100,
+            "source": "public_print",
+            "print_price": 0.06805,
+            "at_open": false
+          },
+          "definite": {
+            "lo": 1795922116366100,
+            "hi": 1795922116366100,
+            "source": "public_print",
+            "print_price": 0.06805,
+            "at_open": false
+          }
+        },
+        "first_print_net": 10.641655480984287
+      },
+      "expected_us": 1795922116366100,
+      "actual": {
+        "at_us": 1795922116366100,
+        "price": 0.06805,
+        "reason": "TP"
+      }
+    },
+    {
+      "model": "all_positive",
+      "row": {
+        "id": 52898,
+        "signal_id": "plan:false_breakout:ac3ca4493cd2b4f70c89b03304140e6c",
+        "symbol": "OPUSDT",
+        "side": "long",
+        "fill": 0.06705,
+        "tick": 1e-05,
+        "notional": 750.0,
+        "stake": 30.0,
+        "leverage": 25.0,
+        "opened_at": "2026-11-29 00:20:15.5405+00",
+        "closed_at": "2026-11-29 00:28:16.439376+00",
+        "open_ms": 1795911615540,
+        "close_ms": 1795912096439,
+        "scenario_at": "2026-11-29T00:12:35.782521+00:00",
+        "atr_price": 0.0010708726274066655,
+        "atr_source": "reconstructed_at_Entry_499_closed",
+        "atr_candle_end": 1795911600000,
+        "scenario_atr_price": 0.0011500061240929378,
+        "actual_exit": 0.06676,
+        "actual_net": -3.78268009,
+        "actual_tp": 0.06762,
+        "actual_sl": 0.06676,
+        "p1_to_entry_seconds": 211.058506,
+        "source": "backups/cryptobase_reset_20261205T142148Z/cryptobase.dump",
+        "source_locator": "COPY-line:103"
+      },
+      "TP": 0.06805,
+      "SL": 0.06528,
+      "expected": {
+        "reason": "TP",
+        "price": 0.06805,
+        "net": 10.641655480984287,
+        "event": {
+          "possible": {
+            "lo": 1795922116366100,
+            "hi": 1795922116366100,
+            "source": "public_print",
+            "print_price": 0.06805,
+            "at_open": false
+          },
+          "definite": {
+            "lo": 1795922116366100,
+            "hi": 1795922116366100,
+            "source": "public_print",
+            "print_price": 0.06805,
+            "at_open": false
+          }
+        },
+        "first_print_net": 10.641655480984287
+      },
+      "expected_us": 1795922116366100,
+      "actual": {
+        "at_us": 1795922116366100,
+        "price": 0.06805,
+        "reason": "TP"
+      }
+    },
+    {
+      "model": "balanced",
+      "row": {
+        "id": 73780,
+        "signal_id": "plan:false_breakout:05968d1c1edd8b744710e27700686629",
+        "symbol": "SOLUSDT",
+        "side": "long",
+        "fill": 59.33,
+        "tick": 0.01,
+        "notional": 750.0,
+        "stake": 30.0,
+        "leverage": 25.0,
+        "opened_at": "2026-12-08 14:50:56.192007+00",
+        "closed_at": "2026-12-08 14:58:43.009359+00",
+        "open_ms": 1796741456192,
+        "close_ms": 1796741923009,
+        "scenario_at": "2026-12-08T14:40:46.223982+00:00",
+        "atr_price": 0.20878946185425687,
+        "atr_source": "saved_scenario_frozen",
+        "atr_candle_end": "2026-12-08T14:40:00+00:00",
+        "scenario_atr_price": 0.20878946185425687,
+        "actual_exit": 59.03,
+        "actual_net": -4.33098264,
+        "actual_tp": 59.88,
+        "actual_sl": 59.03,
+        "p1_to_entry_seconds": 317.391007,
+        "source": "backups/clean_reset_20261212T012136Z/cryptobase.dump",
+        "source_locator": "COPY-line:92"
+      },
+      "TP": 59.93,
+      "SL": 58.49,
+      "expected": {
+        "reason": "TP",
+        "price": 59.93,
+        "net": 7.041965278948338,
+        "event": {
+          "possible": {
+            "lo": 1796752310785400,
+            "hi": 1796752310785400,
+            "source": "public_print",
+            "print_price": 59.93,
+            "at_open": false
+          },
+          "definite": {
+            "lo": 1796752310785400,
+            "hi": 1796752310785400,
+            "source": "public_print",
+            "print_price": 59.93,
+            "at_open": false
+          }
+        },
+        "first_print_net": 7.041965278948338
+      },
+      "expected_us": 1796752310785400,
+      "actual": {
+        "at_us": 1796752310785400,
+        "price": 59.93,
+        "reason": "TP"
+      }
+    },
+    {
+      "model": "balanced",
+      "row": {
+        "id": 59073,
+        "signal_id": "plan:false_breakout:49379e747b3328d1b73e6ed507f550cf",
+        "symbol": "SUIUSDT",
+        "side": "long",
+        "fill": 0.6424,
+        "tick": 0.0001,
+        "notional": 750.0,
+        "stake": 30.0,
+        "leverage": 25.0,
+        "opened_at": "2026-11-30 15:36:00.200299+00",
+        "closed_at": "2026-11-30 16:18:33.602915+00",
+        "open_ms": 1796052960200,
+        "close_ms": 1796055513602,
+        "scenario_at": "2026-11-30T15:05:33.568962+00:00",
+        "atr_price": 0.0027850821877256913,
+        "atr_source": "reconstructed_at_Entry_499_closed",
+        "atr_candle_end": 1796052900000,
+        "scenario_atr_price": 0.0025303016123984414,
+        "actual_exit": 0.6491,
+        "actual_net": 7.27941314,
+        "actual_tp": 0.6486,
+        "actual_sl": 0.6393,
+        "p1_to_entry_seconds": 388.870908,
+        "source": "backups/cryptobase_reset_20261205T142148Z/cryptobase.dump",
+        "source_locator": "COPY-line:630"
+      },
+      "TP": 0.6459,
+      "SL": 0.6411,
+      "expected": {
+        "reason": "TP",
+        "price": 0.6459,
+        "net": 3.5447680572853213,
+        "event": {
+          "possible": {
+            "lo": 1796055071069200,
+            "hi": 1796055071069200,
+            "source": "public_print",
+            "print_price": 0.6459,
+            "at_open": false
+          },
+          "definite": {
+            "lo": 1796055071069200,
+            "hi": 1796055071069200,
+            "source": "public_print",
+            "print_price": 0.6459,
+            "at_open": false
+          }
+        },
+        "first_print_net": 3.5447680572853213
+      },
+      "expected_us": 1796055071069200,
+      "actual": {
+        "at_us": 1796055071069200,
+        "price": 0.6459,
+        "reason": "TP"
+      }
+    },
+    {
+      "model": "balanced",
+      "row": {
+        "id": 71557,
+        "signal_id": "plan:false_breakout:d0f879a4c84e4f14de66359d117bd4f2",
+        "symbol": "XRPUSDT",
+        "side": "long",
+        "fill": 0.7397,
+        "tick": 0.0001,
+        "notional": 750.0,
+        "stake": 30.0,
+        "leverage": 25.0,
+        "opened_at": "2026-12-05 18:19:26.404664+00",
+        "closed_at": "2026-12-05 18:31:33.47553+00",
+        "open_ms": 1796494766404,
+        "close_ms": 1796495493475,
+        "scenario_at": "2026-12-05T17:59:11.473624+00:00",
+        "atr_price": 0.005672877908661183,
+        "atr_source": "reconstructed_at_Entry_499_closed",
+        "atr_candle_end": 1796494500000,
+        "scenario_atr_price": 0.006447704132877975,
+        "actual_exit": 0.7365,
+        "actual_net": -3.78339056,
+        "actual_tp": 0.7446,
+        "actual_sl": 0.7371,
+        "p1_to_entry_seconds": 359.434664,
+        "source": "backups/cryptobase_reset_20261207T211544Z/cryptobase.dump",
+        "source_locator": "COPY-line:78"
+      },
+      "TP": 0.7507,
+      "SL": 0.717,
+      "expected": {
+        "reason": "TP",
+        "price": 0.7507,
+        "net": 10.60915506286332,
+        "event": {
+          "possible": {
+            "lo": 1796544130519000,
+            "hi": 1796544130519000,
+            "source": "public_print",
+            "print_price": 0.7507,
+            "at_open": false
+          },
+          "definite": {
+            "lo": 1796544130519000,
+            "hi": 1796544130519000,
+            "source": "public_print",
+            "print_price": 0.7507,
+            "at_open": false
+          }
+        },
+        "first_print_net": 10.60915506286332
+      },
+      "expected_us": 1796544130519000,
+      "actual": {
+        "at_us": 1796544130519000,
+        "price": 0.7507,
+        "reason": "TP"
+      }
+    }
+  ]
+}

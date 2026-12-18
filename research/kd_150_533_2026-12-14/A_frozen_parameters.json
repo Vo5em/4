@@ -1,0 +1,62 @@
+{
+  "1000PEPEUSDT": {
+    "k_tp": 1.44040061,
+    "k_sl": 4
+  },
+  "ADAUSDT": {
+    "k_tp": 0.3,
+    "k_sl": 0.36
+  },
+  "APTUSDT": {
+    "k_tp": 1.72731626,
+    "k_sl": 0.825
+  },
+  "ARBUSDT": {
+    "k_tp": 4.5724169,
+    "k_sl": 0.75
+  },
+  "AVAXUSDT": {
+    "k_tp": 3.6212775,
+    "k_sl": 1.8
+  },
+  "BTCUSDT": {
+    "k_tp": 3.3,
+    "k_sl": 2.25
+  },
+  "DOGEUSDT": {
+    "k_tp": 0.6,
+    "k_sl": 2.25
+  },
+  "DOTUSDT": {
+    "k_tp": 0.3,
+    "k_sl": 0.008
+  },
+  "LINKUSDT": {
+    "k_tp": 4.6402245,
+    "k_sl": 4
+  },
+  "LTCUSDT": {
+    "k_tp": 1.02055858,
+    "k_sl": 3.6
+  },
+  "NEARUSDT": {
+    "k_tp": 0.39790387,
+    "k_sl": 3
+  },
+  "OPUSDT": {
+    "k_tp": 3,
+    "k_sl": 1.65
+  },
+  "SOLUSDT": {
+    "k_tp": 2.85500857,
+    "k_sl": 4
+  },
+  "SUIUSDT": {
+    "k_tp": 3.45535837,
+    "k_sl": 1.35
+  },
+  "XRPUSDT": {
+    "k_tp": 0.76151824,
+    "k_sl": 3
+  }
+}

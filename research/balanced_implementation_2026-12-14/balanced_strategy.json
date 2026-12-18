@@ -1,0 +1,135 @@
+{
+  "mode": "balanced_atr_150",
+  "fit_fee_bps": "7.2",
+  "pairs": {
+    "1000PEPEUSDT": [
+      "4.67039818",
+      "3.85000000"
+    ],
+    "APTUSDT": [
+      "1.83177077",
+      "1.50000000"
+    ],
+    "ARBUSDT": [
+      "1.25000000",
+      "2.75000000"
+    ],
+    "AVAXUSDT": [
+      "4.59235166",
+      "1.80000000"
+    ],
+    "BTCUSDT": [
+      "1.21518920",
+      "2.25000000"
+    ],
+    "DOGEUSDT": [
+      "0.60000000",
+      "3.15000000"
+    ],
+    "LINKUSDT": [
+      "2.68349445",
+      "4.00000000"
+    ],
+    "LTCUSDT": [
+      "1.02055858",
+      "4.48000000"
+    ],
+    "NEARUSDT": [
+      "0.39790387",
+      "4.20000000"
+    ],
+    "OPUSDT": [
+      "1.38561373",
+      "1.00000000"
+    ],
+    "SOLUSDT": [
+      "2.85500857",
+      "4.00000000"
+    ],
+    "SUIUSDT": [
+      "1.25000000",
+      "0.45000000"
+    ],
+    "XRPUSDT": [
+      "2.57719391",
+      "4.00000000"
+    ]
+  },
+  "disabled_pairs": [
+    "ADAUSDT",
+    "DOTUSDT"
+  ],
+  "tp_cap_bps": "150",
+  "max_planned_sl_loss_usdt": "30",
+  "max_holding_seconds": null,
+  "source": "research/quarter_recovery_2026-12-14/balanced_parameters.csv",
+  "source_sha256": "1ad3d823bbfc12cd595d60f6d5d2099e37445f18fe971f30b6b2c0ca81a58544",
+  "legacy_time30": {
+    "fit_fee_bps": "7.2",
+    "pairs": {
+      "1000PEPEUSDT": [
+        "0.2",
+        "2.25"
+      ],
+      "ADAUSDT": [
+        "0.18",
+        "1.2"
+      ],
+      "APTUSDT": [
+        "1.8",
+        "0.825"
+      ],
+      "ARBUSDT": [
+        "3",
+        "0.15"
+      ],
+      "AVAXUSDT": [
+        "0.165",
+        "2.25"
+      ],
+      "BTCUSDT": [
+        "0.4",
+        "1.5"
+      ],
+      "DOGEUSDT": [
+        "0.165",
+        "2"
+      ],
+      "DOTUSDT": [
+        "0.06",
+        "0.36"
+      ],
+      "LINKUSDT": [
+        "0.9",
+        "0.75"
+      ],
+      "LTCUSDT": [
+        "1",
+        "1.8"
+      ],
+      "NEARUSDT": [
+        "0.75",
+        "2.25"
+      ],
+      "OPUSDT": [
+        "2",
+        "1.65"
+      ],
+      "SOLUSDT": [
+        "0.33",
+        "1.2"
+      ],
+      "SUIUSDT": [
+        "0.825",
+        "0.45"
+      ],
+      "XRPUSDT": [
+        "0.5",
+        "1"
+      ]
+    },
+    "source": "research/atr_net_533_time30_2026-12-12/candidate_parameters.json#variants.robust",
+    "source_sha256": "145a2eddfb5c60b8bf667d9e46d31fbb112966779e836959d5e1fbd70ceb2402",
+    "max_holding_seconds": 1800
+  }
+}

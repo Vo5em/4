@@ -1,0 +1,171 @@
+[
+  {
+    "symbol": "1000PEPEUSDT",
+    "N": 28,
+    "quarter_counts": [
+      11,
+      2,
+      6,
+      9
+    ],
+    "all_observed_quarters_positive_cells": 39,
+    "max_Q4": 19.535723730408286,
+    "baseline_Q4": 1.0192297309025107
+  },
+  {
+    "symbol": "APTUSDT",
+    "N": 36,
+    "quarter_counts": [
+      5,
+      13,
+      14,
+      4
+    ],
+    "all_observed_quarters_positive_cells": 0,
+    "max_Q4": 6.214368925306414,
+    "baseline_Q4": 5.316092812016979
+  },
+  {
+    "symbol": "ARBUSDT",
+    "N": 61,
+    "quarter_counts": [
+      10,
+      20,
+      17,
+      14
+    ],
+    "all_observed_quarters_positive_cells": 0,
+    "max_Q4": 18.14887593561522,
+    "baseline_Q4": 15.154615905995291
+  },
+  {
+    "symbol": "AVAXUSDT",
+    "N": 14,
+    "quarter_counts": [
+      6,
+      4,
+      1,
+      3
+    ],
+    "all_observed_quarters_positive_cells": 0,
+    "max_Q4": 16.345904339952067,
+    "baseline_Q4": 14.603281418443022
+  },
+  {
+    "symbol": "BTCUSDT",
+    "N": 222,
+    "quarter_counts": [
+      34,
+      63,
+      61,
+      64
+    ],
+    "all_observed_quarters_positive_cells": 0,
+    "max_Q4": -6.241363235650765,
+    "baseline_Q4": -53.56020984097972
+  },
+  {
+    "symbol": "DOGEUSDT",
+    "N": 6,
+    "quarter_counts": [
+      2,
+      1,
+      1,
+      2
+    ],
+    "all_observed_quarters_positive_cells": 126,
+    "max_Q4": 3.565207422264555,
+    "baseline_Q4": -3.620722666615028
+  },
+  {
+    "symbol": "LINKUSDT",
+    "N": 34,
+    "quarter_counts": [
+      22,
+      4,
+      2,
+      6
+    ],
+    "all_observed_quarters_positive_cells": 105,
+    "max_Q4": 18.004592010112965,
+    "baseline_Q4": 0.09474072097126562
+  },
+  {
+    "symbol": "LTCUSDT",
+    "N": 6,
+    "quarter_counts": [
+      2,
+      1,
+      1,
+      2
+    ],
+    "all_observed_quarters_positive_cells": 176,
+    "max_Q4": 6.357253467810969,
+    "baseline_Q4": 3.938144502335487
+  },
+  {
+    "symbol": "NEARUSDT",
+    "N": 12,
+    "quarter_counts": [
+      0,
+      1,
+      1,
+      10
+    ],
+    "all_observed_quarters_positive_cells": 104,
+    "max_Q4": 12.283398328046534,
+    "baseline_Q4": 12.283398328046534
+  },
+  {
+    "symbol": "OPUSDT",
+    "N": 43,
+    "quarter_counts": [
+      14,
+      9,
+      12,
+      8
+    ],
+    "all_observed_quarters_positive_cells": 0,
+    "max_Q4": -6.075637590709597,
+    "baseline_Q4": -25.269899011382453
+  },
+  {
+    "symbol": "SOLUSDT",
+    "N": 11,
+    "quarter_counts": [
+      2,
+      3,
+      1,
+      5
+    ],
+    "all_observed_quarters_positive_cells": 180,
+    "max_Q4": 18.642575684709875,
+    "baseline_Q4": 18.642575684709875
+  },
+  {
+    "symbol": "SUIUSDT",
+    "N": 12,
+    "quarter_counts": [
+      4,
+      4,
+      3,
+      1
+    ],
+    "all_observed_quarters_positive_cells": 139,
+    "max_Q4": 3.1135321794656976,
+    "baseline_Q4": -4.4454999159804816
+  },
+  {
+    "symbol": "XRPUSDT",
+    "N": 23,
+    "quarter_counts": [
+      6,
+      1,
+      11,
+      5
+    ],
+    "all_observed_quarters_positive_cells": 100,
+    "max_Q4": 30.54659695912104,
+    "baseline_Q4": 6.61679131736941
+  }
+]

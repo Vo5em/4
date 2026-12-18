@@ -1,0 +1,190 @@
+{
+  "cohort_n": 533,
+  "inputs_sha256": "637ea8491e509cd76bd2c5bd8d12682b6ab24586f1e3e90f5cd44c5d8ec5366d",
+  "cohort_sha256": "214f82c9eb7a36c3cfdbf3547b88b68117b32473d5f7ae8b35d48b52f81aa388",
+  "windows_minutes": [
+    5,
+    10,
+    15,
+    20,
+    30,
+    45,
+    60,
+    120
+  ],
+  "movement_levels_ATR": [
+    0.25,
+    0.5,
+    0.75,
+    1,
+    1.5,
+    2,
+    3
+  ],
+  "ATR_sources": {
+    "saved_scenario_frozen": 85,
+    "Entry_reconstructed_499_closed5m_RMA14": 448
+  },
+  "primary_edge_test": "Symmetric1ATR favorable-first minus adverse-first per all Entries at30min;45min secondary. Day sign-flip p-values and day-block bootstrap; BH across15pairs x2windows. Min30Entries and6UTC Entry-days for an evidence label.",
+  "seed": 5331312,
+  "bootstrap_repetitions": 10000,
+  "sign_flip_repetitions": 20000,
+  "coefficients": [
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.75,
+    1,
+    1.5,
+    2,
+    2.5,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16,
+    24
+  ],
+  "refinement_multipliers": [
+    0.8,
+    0.9,
+    1,
+    1.1,
+    1.2
+  ],
+  "optimization_A": "Max SUM conservative Net among configurations with every fitted Entry resolved; uncapped risk, control only.",
+  "optimization_B": "Require all fitted outcomes resolved, full Net>0 and Net after removing top3 positive trades>0; maximize that trimmed Net; planned SL net loss<=30.",
+  "optimization_C": "Require all fitted outcomes resolved, full Net>0, planned SL net loss<=30; maximize definite profitable TP-first by30 / ALL Entries, tie45, tie trimmed Net.",
+  "risk_control": "A_RISK30 independently maximizes Net with planned SL loss including tick rounding and both fees<=30; not liquidation.",
+  "all_variants": "Require tick-rounded TP Net>0 for every fitted Entry. Independent axes, no imposed RR. No entry removal by results. Unknown is never assigned zero.",
+  "validation": "70/30 chronological within pair, purge fixed120min overlap; train price cutoff strictly before first late Entry, require train exits before cutoff; train-only local refinement. Reused historical periods, not fresh independent validation.",
+  "horizon": "NO TIMEOUT, NO48h limit; follow until first TP/SL or pair-specific continuous cached-data cutoff. No forced end exit.",
+  "costs": "750USDT notional,30margin,25x; Maker3.6bps on entry and3.6bps on exit notional. Sensitivities+1/+2bps each side, first public print on matched subset. No invented funding/queue/liquidation.",
+  "production_files_before": {
+    "script/false_breakout_atr_exits.json": "f8a83f4211d4bfd27141ea1702bd258b38375f9e919f4db229ea931fc25e2e74",
+    "script/atr_exits.py": "f91fd67a141c802fcd5d396f8783e77f0f109ad950935cb9353ac37165e67807",
+    "script/trade_manager.py": "f188f067a4b8221d3c273b3627e432a2c62865cf034ce5285d1bc52991b414c6",
+    "script/engine.py": "41d89e3c484e5ceb4d3710a59d16c1cf388a62c303351b96f5b0d4444985a65f",
+    "script/strategies.py": "3525fff210583ff459db59bcc594f84a15987691c7336af442c3809f68eecc46",
+    "script/atr_geometry.py": "2480954e3776a84912ec0e65544240aff078a1eb1cf45a9f79989d2685190b51",
+    "script/wall_tracker.py": "9235a0f34585b1e9602dc802e4d83b90acdf84dfa2485819154a0b78f0ed1967",
+    "database/request.py": "d3dbfcc2ac8de826f927024050a2b4ee51a646f23090c8429854cce314ff2aca",
+    "database/models.py": "1faa618724374ce17f41e8bf51cd1b805d5740dd887142adb6e7a268a4451359"
+  },
+  "production_modified": false,
+  "network_downloads": 0,
+  "coverage": {
+    "1000PEPEUSDT": {
+      "cut_us": 1797084480000000,
+      "cut_utc": "2026-12-12T14:08:00+00:00",
+      "archives": 15,
+      "minute_first_ms": 1795746540000,
+      "minute_last_ms": 1797084420000
+    },
+    "ADAUSDT": {
+      "cut_us": 1796601600000000,
+      "cut_utc": "2026-12-07T00:00:00+00:00",
+      "archives": 10,
+      "minute_first_ms": 1795789680000,
+      "minute_last_ms": 1796586420000
+    },
+    "APTUSDT": {
+      "cut_us": 1797084480000000,
+      "cut_utc": "2026-12-12T14:08:00+00:00",
+      "archives": 12,
+      "minute_first_ms": 1795745400000,
+      "minute_last_ms": 1797084420000
+    },
+    "ARBUSDT": {
+      "cut_us": 1797084480000000,
+      "cut_utc": "2026-12-12T14:08:00+00:00",
+      "archives": 15,
+      "minute_first_ms": 1795745460000,
+      "minute_last_ms": 1797084420000
+    },
+    "AVAXUSDT": {
+      "cut_us": 1797084480000000,
+      "cut_utc": "2026-12-12T14:08:00+00:00",
+      "archives": 11,
+      "minute_first_ms": 1795977360000,
+      "minute_last_ms": 1797084420000
+    },
+    "BTCUSDT": {
+      "cut_us": 1797084480000000,
+      "cut_utc": "2026-12-12T14:08:00+00:00",
+      "archives": 16,
+      "minute_first_ms": 1795709040000,
+      "minute_last_ms": 1797084420000
+    },
+    "DOGEUSDT": {
+      "cut_us": 1796774400000000,
+      "cut_utc": "2026-12-09T00:00:00+00:00",
+      "archives": 9,
+      "minute_first_ms": 1796052960000,
+      "minute_last_ms": 1796699460000
+    },
+    "DOTUSDT": {
+      "cut_us": 1797084480000000,
+      "cut_utc": "2026-12-12T14:08:00+00:00",
+      "archives": 10,
+      "minute_first_ms": 1795764660000,
+      "minute_last_ms": 1797084420000
+    },
+    "LINKUSDT": {
+      "cut_us": 1797033600000000,
+      "cut_utc": "2026-12-12T00:00:00+00:00",
+      "archives": 15,
+      "minute_first_ms": 1795789620000,
+      "minute_last_ms": 1796971800000
+    },
+    "LTCUSDT": {
+      "cut_us": 1797084480000000,
+      "cut_utc": "2026-12-12T14:08:00+00:00",
+      "archives": 12,
+      "minute_first_ms": 1795976340000,
+      "minute_last_ms": 1797084420000
+    },
+    "NEARUSDT": {
+      "cut_us": 1797046200000000,
+      "cut_utc": "2026-12-12T03:30:00+00:00",
+      "archives": 8,
+      "minute_first_ms": 1796349540000,
+      "minute_last_ms": 1797046140000
+    },
+    "OPUSDT": {
+      "cut_us": 1797061080000000,
+      "cut_utc": "2026-12-12T07:38:00+00:00",
+      "archives": 14,
+      "minute_first_ms": 1795845120000,
+      "minute_last_ms": 1797061020000
+    },
+    "SOLUSDT": {
+      "cut_us": 1797040560000000,
+      "cut_utc": "2026-12-12T01:56:00+00:00",
+      "archives": 13,
+      "minute_first_ms": 1795994100000,
+      "minute_last_ms": 1797040500000
+    },
+    "SUIUSDT": {
+      "cut_us": 1797084480000000,
+      "cut_utc": "2026-12-12T14:08:00+00:00",
+      "archives": 10,
+      "minute_first_ms": 1796002920000,
+      "minute_last_ms": 1797084420000
+    },
+    "XRPUSDT": {
+      "cut_us": 1797046260000000,
+      "cut_utc": "2026-12-12T03:31:00+00:00",
+      "archives": 12,
+      "minute_first_ms": 1795976340000,
+      "minute_last_ms": 1797046200000
+    }
+  }
+}

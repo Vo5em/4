@@ -1,0 +1,6 @@
+{
+  "script/false_breakout_atr_exits.json": "c8c9e3dde7a92ef6842bd6b81874098a1f479908731cbaf6c3e7292f0b25c878",
+  "script/atr_exits.py": "6c6e6dc3b00fe91bf89c213887d84b2af9652f2b2fd9580ccab599c6207e1c5a",
+  "script/strategies.py": "878b586a59f767189835a1724338541d1ea61410d64e02eff5db35e8bf8da8f1",
+  "script/trade_manager.py": "ac1d04abd46f9d147add958b3209289a310b19de8e40f6171c2d0cb46c6e0b66"
+}

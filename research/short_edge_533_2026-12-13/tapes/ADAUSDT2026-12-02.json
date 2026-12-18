@@ -1,0 +1,19 @@
+{
+  "symbol": "ADAUSDT",
+  "day": "2026-12-02",
+  "url": "https://public.bybit.com/trading/ADAUSDT/ADAUSDT2026-12-02.csv.gz",
+  "available": true,
+  "raw_path": "research/market_archive_cache/ADAUSDT2026-12-02.csv.gz",
+  "raw_bytes": 2964523,
+  "raw_sha256": "4f95838e357ce72e26e15880d3d06d785865a1cf3fffde03a9a227bfd0994707",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 78055,
+  "first_us": 1796169600601000,
+  "last_us": 1796255999270100,
+  "trade_windows": 1,
+  "record_events": 82,
+  "records_sha256": "ae467c8f90795084f7de6312cb1ee3bad7377c101be8f505d62c18ef46874beb",
+  "extended_trade_windows": 6,
+  "extended_records_sha256": "95c2f06a1d0fea02da3be8bf702b6a382dc70f98619b089672f0bceb2edd158a",
+  "full_CRC_checked": true
+}

@@ -1,0 +1,1019 @@
+{
+  "checks": [
+    {
+      "id": 73451,
+      "symbol": "1000PEPEUSDT",
+      "saved_ATR_price": 1.589129298678845e-05,
+      "candle_end_ms": 1796719800000,
+      "reconstructed_from_complete_1m_price": 1.589129298678845e-05,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73642,
+      "symbol": "1000PEPEUSDT",
+      "saved_ATR_price": 1.5045156901722953e-05,
+      "candle_end_ms": 1796731500000,
+      "reconstructed_from_complete_1m_price": 1.5045156901722953e-05,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73808,
+      "symbol": "1000PEPEUSDT",
+      "saved_ATR_price": 1.9681344300451265e-05,
+      "candle_end_ms": 1796750700000,
+      "reconstructed_from_complete_1m_price": 1.9681344300451265e-05,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 75627,
+      "symbol": "1000PEPEUSDT",
+      "saved_ATR_price": 1.1919830696833683e-05,
+      "candle_end_ms": 1796943300000,
+      "reconstructed_from_complete_1m_price": 1.1919830696833683e-05,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76506,
+      "symbol": "1000PEPEUSDT",
+      "saved_ATR_price": 1.2929747142032454e-05,
+      "candle_end_ms": 1797051600000,
+      "reconstructed_from_complete_1m_price": 1.2929747142032454e-05,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76632,
+      "symbol": "1000PEPEUSDT",
+      "saved_ATR_price": 8.909342084045326e-06,
+      "candle_end_ms": 1797072900000,
+      "reconstructed_from_complete_1m_price": 8.909342084045326e-06,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76509,
+      "symbol": "APTUSDT",
+      "saved_ATR_price": 0.0008450166839141529,
+      "candle_end_ms": 1797054300000,
+      "reconstructed_from_complete_1m_price": 0.0008450166839141529,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73113,
+      "symbol": "ARBUSDT",
+      "saved_ATR_price": 0.0003541804758468802,
+      "candle_end_ms": 1796695500000,
+      "reconstructed_from_complete_1m_price": 0.0003541804758468802,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73264,
+      "symbol": "ARBUSDT",
+      "saved_ATR_price": 0.00038309154903661143,
+      "candle_end_ms": 1796707800000,
+      "reconstructed_from_complete_1m_price": 0.00038309154903661143,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73572,
+      "symbol": "ARBUSDT",
+      "saved_ATR_price": 0.0003738131898906655,
+      "candle_end_ms": 1796730900000,
+      "reconstructed_from_complete_1m_price": 0.0003738131898906655,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73737,
+      "symbol": "ARBUSDT",
+      "saved_ATR_price": 0.0003434218409273863,
+      "candle_end_ms": 1796739900000,
+      "reconstructed_from_complete_1m_price": 0.0003434218409273863,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 74550,
+      "symbol": "ARBUSDT",
+      "saved_ATR_price": 0.0003509375788238998,
+      "candle_end_ms": 1796819400000,
+      "reconstructed_from_complete_1m_price": 0.0003509375788238998,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76253,
+      "symbol": "ARBUSDT",
+      "saved_ATR_price": 0.0004257645319738798,
+      "candle_end_ms": 1797000600000,
+      "reconstructed_from_complete_1m_price": 0.0004257645319738798,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76441,
+      "symbol": "ARBUSDT",
+      "saved_ATR_price": 0.0002921485573636034,
+      "candle_end_ms": 1797042000000,
+      "reconstructed_from_complete_1m_price": 0.0002921485573636034,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76462,
+      "symbol": "ARBUSDT",
+      "saved_ATR_price": 0.00040438990553020486,
+      "candle_end_ms": 1797048000000,
+      "reconstructed_from_complete_1m_price": 0.00040438990553020486,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 75711,
+      "symbol": "AVAXUSDT",
+      "saved_ATR_price": 0.014480368865069315,
+      "candle_end_ms": 1796957100000,
+      "reconstructed_from_complete_1m_price": 0.014480368865069315,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76416,
+      "symbol": "AVAXUSDT",
+      "saved_ATR_price": 0.009290991446784108,
+      "candle_end_ms": 1797033600000,
+      "reconstructed_from_complete_1m_price": 0.009290991446784108,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73023,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 172.42757258619676,
+      "candle_end_ms": 1796686500000,
+      "reconstructed_from_complete_1m_price": 172.42757258619676,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73110,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 162.97618726507775,
+      "candle_end_ms": 1796695500000,
+      "reconstructed_from_complete_1m_price": 162.97618726507775,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73253,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 129.07212034363337,
+      "candle_end_ms": 1796708400000,
+      "reconstructed_from_complete_1m_price": 129.07212034363337,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73349,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 109.01231497684594,
+      "candle_end_ms": 1796713200000,
+      "reconstructed_from_complete_1m_price": 109.01231497684594,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73359,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 123.13918752742899,
+      "candle_end_ms": 1796714400000,
+      "reconstructed_from_complete_1m_price": 123.13918752742899,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73362,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 123.4409415848263,
+      "candle_end_ms": 1796717400000,
+      "reconstructed_from_complete_1m_price": 123.4409415848263,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73442,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 136.4193698269574,
+      "candle_end_ms": 1796719500000,
+      "reconstructed_from_complete_1m_price": 136.4193698269574,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73564,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 127.18077645413454,
+      "candle_end_ms": 1796726100000,
+      "reconstructed_from_complete_1m_price": 127.18077645413454,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73568,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 139.52322300950635,
+      "candle_end_ms": 1796728200000,
+      "reconstructed_from_complete_1m_price": 139.52322300950635,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73597,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 126.6974685816262,
+      "candle_end_ms": 1796731500000,
+      "reconstructed_from_complete_1m_price": 126.6974685816262,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73633,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 126.53336368293871,
+      "candle_end_ms": 1796731800000,
+      "reconstructed_from_complete_1m_price": 126.53336368293871,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73683,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 150.77232893322108,
+      "candle_end_ms": 1796739900000,
+      "reconstructed_from_complete_1m_price": 150.77232893322108,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73792,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 220.73398640338053,
+      "candle_end_ms": 1796745300000,
+      "reconstructed_from_complete_1m_price": 220.73398640338053,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 74037,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 103.26381798492754,
+      "candle_end_ms": 1796768400000,
+      "reconstructed_from_complete_1m_price": 103.26381798492754,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 74122,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 106.19505227224124,
+      "candle_end_ms": 1796773200000,
+      "reconstructed_from_complete_1m_price": 106.19505227224124,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 74220,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 118.7558591387333,
+      "candle_end_ms": 1796780100000,
+      "reconstructed_from_complete_1m_price": 118.7558591387333,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 74325,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 132.75429598527631,
+      "candle_end_ms": 1796782800000,
+      "reconstructed_from_complete_1m_price": 132.75429598527631,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 74342,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 133.1644096316935,
+      "candle_end_ms": 1796786400000,
+      "reconstructed_from_complete_1m_price": 133.1644096316935,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 74434,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 90.87842185930943,
+      "candle_end_ms": 1796798400000,
+      "reconstructed_from_complete_1m_price": 90.87842185930943,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 74797,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 313.7725744843211,
+      "candle_end_ms": 1796846400000,
+      "reconstructed_from_complete_1m_price": 313.7725744843211,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 75082,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 131.13629751070215,
+      "candle_end_ms": 1796878500000,
+      "reconstructed_from_complete_1m_price": 131.13629751070215,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 75193,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 123.44841629350987,
+      "candle_end_ms": 1796886600000,
+      "reconstructed_from_complete_1m_price": 123.44841629350987,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 75242,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 127.0474437876428,
+      "candle_end_ms": 1796889900000,
+      "reconstructed_from_complete_1m_price": 127.0474437876428,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76033,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 120.12555921187965,
+      "candle_end_ms": 1796982600000,
+      "reconstructed_from_complete_1m_price": 120.12555921187965,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76166,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 113.06329877455444,
+      "candle_end_ms": 1796996700000,
+      "reconstructed_from_complete_1m_price": 113.06329877455444,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76255,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 200.10112244258892,
+      "candle_end_ms": 1797002400000,
+      "reconstructed_from_complete_1m_price": 200.10112244258892,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76281,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 218.43652712676996,
+      "candle_end_ms": 1797004200000,
+      "reconstructed_from_complete_1m_price": 218.43652712676996,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76358,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 117.96835885995097,
+      "candle_end_ms": 1797016500000,
+      "reconstructed_from_complete_1m_price": 117.96835885995097,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76413,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 94.3891571480114,
+      "candle_end_ms": 1797033300000,
+      "reconstructed_from_complete_1m_price": 94.3891571480114,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76436,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 126.08541643980394,
+      "candle_end_ms": 1797040200000,
+      "reconstructed_from_complete_1m_price": 126.08541643980394,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76491,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 78.13126306482697,
+      "candle_end_ms": 1797049500000,
+      "reconstructed_from_complete_1m_price": 78.13126306482697,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76490,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 78.13126306482697,
+      "candle_end_ms": 1797049500000,
+      "reconstructed_from_complete_1m_price": 78.13126306482697,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76546,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 70.72702574951114,
+      "candle_end_ms": 1797059100000,
+      "reconstructed_from_complete_1m_price": 70.72702574951114,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76531,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 70.72702574951114,
+      "candle_end_ms": 1797059100000,
+      "reconstructed_from_complete_1m_price": 70.72702574951114,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76556,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 79.35245436952269,
+      "candle_end_ms": 1797062700000,
+      "reconstructed_from_complete_1m_price": 79.35245436952269,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76555,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 79.35245436952269,
+      "candle_end_ms": 1797062700000,
+      "reconstructed_from_complete_1m_price": 79.35245436952269,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76623,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 75.28611677050117,
+      "candle_end_ms": 1797065400000,
+      "reconstructed_from_complete_1m_price": 75.28611677050117,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76674,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 57.05255696535466,
+      "candle_end_ms": 1797077700000,
+      "reconstructed_from_complete_1m_price": 57.05255696535466,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76667,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 57.05255696535466,
+      "candle_end_ms": 1797077700000,
+      "reconstructed_from_complete_1m_price": 57.05255696535466,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76652,
+      "symbol": "BTCUSDT",
+      "saved_ATR_price": 56.75155526708625,
+      "candle_end_ms": 1797078600000,
+      "reconstructed_from_complete_1m_price": 56.75155526708625,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76464,
+      "symbol": "DOTUSDT",
+      "saved_ATR_price": 0.0012224925492083244,
+      "candle_end_ms": 1797046800000,
+      "reconstructed_from_complete_1m_price": 0.0012224925492083244,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 72955,
+      "symbol": "LINKUSDT",
+      "saved_ATR_price": 0.017628187713866605,
+      "candle_end_ms": 1796683500000,
+      "reconstructed_from_complete_1m_price": 0.017628187713866605,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73060,
+      "symbol": "LINKUSDT",
+      "saved_ATR_price": 0.021041407837178776,
+      "candle_end_ms": 1796690100000,
+      "reconstructed_from_complete_1m_price": 0.021041407837178776,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73145,
+      "symbol": "LINKUSDT",
+      "saved_ATR_price": 0.01862659061251917,
+      "candle_end_ms": 1796705400000,
+      "reconstructed_from_complete_1m_price": 0.01862659061251917,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73625,
+      "symbol": "LINKUSDT",
+      "saved_ATR_price": 0.017944432641965682,
+      "candle_end_ms": 1796730900000,
+      "reconstructed_from_complete_1m_price": 0.017944432641965682,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 74050,
+      "symbol": "LINKUSDT",
+      "saved_ATR_price": 0.01771653286804947,
+      "candle_end_ms": 1796769600000,
+      "reconstructed_from_complete_1m_price": 0.01771653286804947,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 74389,
+      "symbol": "LINKUSDT",
+      "saved_ATR_price": 0.01395779343788493,
+      "candle_end_ms": 1796797800000,
+      "reconstructed_from_complete_1m_price": 0.01395779343788493,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73636,
+      "symbol": "LTCUSDT",
+      "saved_ATR_price": 0.10492054321535164,
+      "candle_end_ms": 1796730600000,
+      "reconstructed_from_complete_1m_price": 0.10492054321535164,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 76505,
+      "symbol": "LTCUSDT",
+      "saved_ATR_price": 0.1289487413861164,
+      "candle_end_ms": 1797051300000,
+      "reconstructed_from_complete_1m_price": 0.1289487413861164,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73062,
+      "symbol": "NEARUSDT",
+      "saved_ATR_price": 0.016796510065879944,
+      "candle_end_ms": 1796691300000,
+      "reconstructed_from_complete_1m_price": 0.016796510065879944,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73245,
+      "symbol": "NEARUSDT",
+      "saved_ATR_price": 0.015207495594756185,
+      "candle_end_ms": 1796708100000,
+      "reconstructed_from_complete_1m_price": 0.015207495594756185,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 74570,
+      "symbol": "NEARUSDT",
+      "saved_ATR_price": 0.017077262625069523,
+      "candle_end_ms": 1796823000000,
+      "reconstructed_from_complete_1m_price": 0.017077262625069523,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 74614,
+      "symbol": "NEARUSDT",
+      "saved_ATR_price": 0.02076976800719584,
+      "candle_end_ms": 1796827200000,
+      "reconstructed_from_complete_1m_price": 0.02076976800719584,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 74627,
+      "symbol": "NEARUSDT",
+      "saved_ATR_price": 0.017284437363962325,
+      "candle_end_ms": 1796835300000,
+      "reconstructed_from_complete_1m_price": 0.017284437363962325,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 75060,
+      "symbol": "NEARUSDT",
+      "saved_ATR_price": 0.013854605352256986,
+      "candle_end_ms": 1796872500000,
+      "reconstructed_from_complete_1m_price": 0.013854605352256986,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73144,
+      "symbol": "OPUSDT",
+      "saved_ATR_price": 0.00017124890658879512,
+      "candle_end_ms": 1796705100000,
+      "reconstructed_from_complete_1m_price": 0.00017124890658879512,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73263,
+      "symbol": "OPUSDT",
+      "saved_ATR_price": 0.00018643797315772288,
+      "candle_end_ms": 1796708100000,
+      "reconstructed_from_complete_1m_price": 0.00018643797315772288,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73363,
+      "symbol": "OPUSDT",
+      "saved_ATR_price": 0.00018920203615110508,
+      "candle_end_ms": 1796718900000,
+      "reconstructed_from_complete_1m_price": 0.00018920203615110508,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73656,
+      "symbol": "OPUSDT",
+      "saved_ATR_price": 0.0003034019864991802,
+      "candle_end_ms": 1796736000000,
+      "reconstructed_from_complete_1m_price": 0.0003034019864991802,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 74131,
+      "symbol": "OPUSDT",
+      "saved_ATR_price": 0.00016880047388348804,
+      "candle_end_ms": 1796777400000,
+      "reconstructed_from_complete_1m_price": 0.00016880047388348804,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 75200,
+      "symbol": "OPUSDT",
+      "saved_ATR_price": 0.0002580694776749399,
+      "candle_end_ms": 1796887500000,
+      "reconstructed_from_complete_1m_price": 0.0002580694776749399,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 72957,
+      "symbol": "SOLUSDT",
+      "saved_ATR_price": 0.18499784590149032,
+      "candle_end_ms": 1796683500000,
+      "reconstructed_from_complete_1m_price": 0.18499784590149032,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 73780,
+      "symbol": "SOLUSDT",
+      "saved_ATR_price": 0.20878946185425687,
+      "candle_end_ms": 1796740800000,
+      "reconstructed_from_complete_1m_price": 0.20878946185425687,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 74930,
+      "symbol": "SOLUSDT",
+      "saved_ATR_price": 0.1693749460220301,
+      "candle_end_ms": 1796865000000,
+      "reconstructed_from_complete_1m_price": 0.1693749460220301,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 75051,
+      "symbol": "SOLUSDT",
+      "saved_ATR_price": 0.1861569297010668,
+      "candle_end_ms": 1796866800000,
+      "reconstructed_from_complete_1m_price": 0.1861569297010668,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 75568,
+      "symbol": "SUIUSDT",
+      "saved_ATR_price": 0.0022791809341938226,
+      "candle_end_ms": 1796913900000,
+      "reconstructed_from_complete_1m_price": 0.0022791809341938226,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 75044,
+      "symbol": "XRPUSDT",
+      "saved_ATR_price": 0.001987134129643299,
+      "candle_end_ms": 1796866500000,
+      "reconstructed_from_complete_1m_price": 0.001987134129643299,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    },
+    {
+      "id": 75061,
+      "symbol": "XRPUSDT",
+      "saved_ATR_price": 0.002366104226207082,
+      "candle_end_ms": 1796872200000,
+      "reconstructed_from_complete_1m_price": 0.002366104226207082,
+      "relative_difference_pct": 0.0,
+      "method": "RMA14_last499_complete5m_aggregated_from_verified1m",
+      "available_bars": 499,
+      "used_in_replay": false
+    }
+  ],
+  "sources": [
+    {
+      "symbol": "1000PEPEUSDT",
+      "minute_file_sha256": "c71de54208e6564ce9a006228fb20b2ef5c6e35e8765ce2c90af9219219f8101",
+      "complete_5m_bars": 4459
+    },
+    {
+      "symbol": "ADAUSDT",
+      "minute_file_sha256": "4c2e11f18f1d0f53d53aaef8075aaf756fe70e84e384b1c12c9db235d3fb2c4e",
+      "complete_5m_bars": 2655
+    },
+    {
+      "symbol": "APTUSDT",
+      "minute_file_sha256": "d3ed709f8ef1fae0227db90764ff86278b1cab12ae4c51029533d10c49b7fde8",
+      "complete_5m_bars": 4463
+    },
+    {
+      "symbol": "ARBUSDT",
+      "minute_file_sha256": "0900270550fac785c69da887c823b71a957911bd376b3fbe635a3eb355cd22a1",
+      "complete_5m_bars": 4462
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "minute_file_sha256": "3525c2d210176bbefa9108c5ec37785ad1ae2f3f2fd55775805ebb8f2a8ceac8",
+      "complete_5m_bars": 3689
+    },
+    {
+      "symbol": "BTCUSDT",
+      "minute_file_sha256": "95d1a537020d74a1d2a00ac6a2c9f22893aa5fb49ed98cf96ad5cc28c2be8181",
+      "complete_5m_bars": 4584
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "minute_file_sha256": "c6e3cd64183aa1727771ce58a8a4fb1e3f5b464c74a770c4b243126aeb986c20",
+      "complete_5m_bars": 2154
+    },
+    {
+      "symbol": "DOTUSDT",
+      "minute_file_sha256": "d6f62209bfd9806686bf2f16b7f60aadd5e6ccd75185a5386ef8a6abd9bdd67b",
+      "complete_5m_bars": 4398
+    },
+    {
+      "symbol": "LINKUSDT",
+      "minute_file_sha256": "53b5aa4137a7417990ab074cb580b089da7a3d0fcf85cab57dc5d13180234144",
+      "complete_5m_bars": 3940
+    },
+    {
+      "symbol": "LTCUSDT",
+      "minute_file_sha256": "fd0950360a6ea18a285df8b9c9f97af27634ba787bae6e52ca5449509b4e99e4",
+      "complete_5m_bars": 3693
+    },
+    {
+      "symbol": "NEARUSDT",
+      "minute_file_sha256": "03dc4c151dc7497f8331a926d53c043edb9ba74c404f30f2bd3878c49ee8b026",
+      "complete_5m_bars": 2322
+    },
+    {
+      "symbol": "OPUSDT",
+      "minute_file_sha256": "96e5d7a971ae024725a0b77b11dc045766a368ead363009a8008979c2679e66b",
+      "complete_5m_bars": 4052
+    },
+    {
+      "symbol": "SOLUSDT",
+      "minute_file_sha256": "cf97c203ef02be4a524248d2a365d5d8e2e7e43a752acc6f7d1a176c32b8cadd",
+      "complete_5m_bars": 3488
+    },
+    {
+      "symbol": "SUIUSDT",
+      "minute_file_sha256": "0c459fda647b7623e2683a3ac9378c18bbe9a5a32dfdf618bdbde7e861f51810",
+      "complete_5m_bars": 3604
+    },
+    {
+      "symbol": "XRPUSDT",
+      "minute_file_sha256": "59014f3ecb63363e6a788d1d077e6f95f631e06b980e4a7251400c4050ad429b",
+      "complete_5m_bars": 3566
+    }
+  ],
+  "n_saved": 85,
+  "n_available": 85,
+  "max_abs_diff_pct": 0.0
+}

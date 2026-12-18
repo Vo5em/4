@@ -1,0 +1,44 @@
+{
+  "research_only": true,
+  "production_unchanged": {
+    "script/false_breakout_atr_exits.json": "f8a83f4211d4bfd27141ea1702bd258b38375f9e919f4db229ea931fc25e2e74",
+    "script/atr_exits.py": "f91fd67a141c802fcd5d396f8783e77f0f109ad950935cb9353ac37165e67807",
+    "script/trade_manager.py": "f188f067a4b8221d3c273b3627e432a2c62865cf034ce5285d1bc52991b414c6",
+    "script/engine.py": "41d89e3c484e5ceb4d3710a59d16c1cf388a62c303351b96f5b0d4444985a65f",
+    "script/strategies.py": "3525fff210583ff459db59bcc594f84a15987691c7336af442c3809f68eecc46",
+    "script/atr_geometry.py": "2480954e3776a84912ec0e65544240aff078a1eb1cf45a9f79989d2685190b51",
+    "script/wall_tracker.py": "9235a0f34585b1e9602dc802e4d83b90acdf84dfa2485819154a0b78f0ed1967",
+    "database/request.py": "d3dbfcc2ac8de826f927024050a2b4ee51a646f23090c8429854cce314ff2aca",
+    "database/models.py": "1faa618724374ce17f41e8bf51cd1b805d5740dd887142adb6e7a268a4451359"
+  },
+  "source_inputs_sha256": "637ea8491e509cd76bd2c5bd8d12682b6ab24586f1e3e90f5cd44c5d8ec5366d",
+  "source_pool_sha256": "aa766090b45273282c738234c83b733a338eeca942cb15292b2751d894fdcaa9",
+  "candidate_count": 4646,
+  "original_533": 533,
+  "matched_n": 508,
+  "excluded_NO_CONFIG": {
+    "ADAUSDT": 10,
+    "DOTUSDT": 15
+  },
+  "quarter_original_counts": [
+    133,
+    133,
+    133,
+    134
+  ],
+  "quarter_matched_counts": [
+    118,
+    126,
+    131,
+    133
+  ],
+  "objectives": {
+    "all_positive": "Max total Net with portfolio Q1..Q4 each >=0.01USDT",
+    "balanced": "Max minimum portfolio mean Net per Entry over Q1..Q4; then max total",
+    "late4": "Max Q4 Net",
+    "late2_balanced": "Max min portfolio mean Net per Entry in Q3,Q4; then max total"
+  },
+  "hard_constraints": "Same as prior: full per-pair KD>1, WR>.5, Net>0, TP positive after fee, TP<=150bps after tick, planned SL net loss<=30, all outcomes resolved. Applies to eligible13, NOT every pair in every quarter.",
+  "search_scope": "Exact discrete optimization over previous eligible pool plus independent TP/SL multipliers 0.6..1.4 step0.1 around three per-pair centers: maxQ4, maximinQ1..4 and maximinQ3..4. Additional explored cells saved. Not continuous global optimum. All objectives fitted retrospectively; NOT out-of-sample.",
+  "costs": "Maker3.6+3.6bps,750notional,30margin,25x; no TIME30/45; fixed historical Entries, not regenerated signals."
+}

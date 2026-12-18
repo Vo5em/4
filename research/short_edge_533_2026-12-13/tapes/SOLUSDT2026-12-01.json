@@ -1,0 +1,19 @@
+{
+  "symbol": "SOLUSDT",
+  "day": "2026-12-01",
+  "url": "https://public.bybit.com/trading/SOLUSDT/SOLUSDT2026-12-01.csv.gz",
+  "available": true,
+  "raw_path": "research/market_archive_cache/SOLUSDT2026-12-01.csv.gz",
+  "raw_bytes": 13144141,
+  "raw_sha256": "413b92137ad77a657a2f2e7872087721e0cee6fef3ce584d668328c46240edb1",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 377576,
+  "first_us": 1796083200033600,
+  "last_us": 1796169598541500,
+  "trade_windows": 2,
+  "record_events": 462,
+  "records_sha256": "fee552acf71ccdacd607f456fedf315461e1a501cc348bbedf5b467dad247811",
+  "extended_trade_windows": 2,
+  "extended_records_sha256": "3df32e12aab20174b5adc728d03684d18cd6eb9406c2cbb3ac50ec6683e1aa59",
+  "full_CRC_checked": true
+}

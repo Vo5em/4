@@ -1,0 +1,71 @@
+{
+  "inputs_sha256": "637ea8491e509cd76bd2c5bd8d12682b6ab24586f1e3e90f5cd44c5d8ec5366d",
+  "cohort_n": 533,
+  "source": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\research\\short_edge_533_2026-12-13",
+  "caps_bps": [
+    25,
+    50,
+    75,
+    100,
+    150
+  ],
+  "primary_cap_bps": 100,
+  "models": [
+    "dynamic",
+    "fixed"
+  ],
+  "coefficients": [
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.75,
+    1,
+    1.5,
+    2,
+    2.5,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16,
+    24
+  ],
+  "refinement_multipliers": [
+    0.8,
+    0.9,
+    1,
+    1.1,
+    1.2
+  ],
+  "TP_axis_anchors": "For each fit sample and cap add cap/ATR_bps at min,p10,p25,median,p75,p90,max, and maximum fixed feasible multiplier (8decimals floored). Sample-specific anchors use training only in validation.",
+  "rounding": "Original outward ATR TP/SL ticks. Dynamic cap alone clips rounded TP to floor(long cap price)/ceil(short cap price), i.e. inside the cap. Fixed never clips; reject any fit Entry above cap after outward rounding.",
+  "selection": "Max lower Net after subtracting top3 positive trade Nets per pair; all fitted outcomes resolved, every TP net>0, every planned SL loss including basefees<=30. Mark stable only if full lower Net>0 and trimmed lower Net>0. If none stable, diagnostic best admissible still reported and counted as FAILED, not recommended.",
+  "no_admissible": "Explicit NO_FEASIBLE_CONFIG, no zero PnL. Compare caps on same configured Entry sets; dynamic diagnostic all15 where possible includes failed pairs, does not drop losses.",
+  "validation": "70/30 chronological within pair, same fixed120min boundary purge as preceding study, training prices cut strictly before first late Entry. Numerical parameters and cap ranking use training only. Late fixed-cap or SL-risk violations reported without clipping or refitting.",
+  "horizon": "No TIME30/45/48h limit; same cached-data cutoffs per pair as preceding full-history study; unknown not closed or assigned0.",
+  "costs": "N750,margin30,25x,entry Maker3.6bps + exit Maker3.6bps on exit notional. Sensitivities+1/+2bps each side.",
+  "research_only": true,
+  "production_files_before": {
+    "script/false_breakout_atr_exits.json": "f8a83f4211d4bfd27141ea1702bd258b38375f9e919f4db229ea931fc25e2e74",
+    "script/atr_exits.py": "f91fd67a141c802fcd5d396f8783e77f0f109ad950935cb9353ac37165e67807",
+    "script/trade_manager.py": "f188f067a4b8221d3c273b3627e432a2c62865cf034ce5285d1bc52991b414c6",
+    "script/engine.py": "41d89e3c484e5ceb4d3710a59d16c1cf388a62c303351b96f5b0d4444985a65f",
+    "script/strategies.py": "3525fff210583ff459db59bcc594f84a15987691c7336af442c3809f68eecc46",
+    "script/atr_geometry.py": "2480954e3776a84912ec0e65544240aff078a1eb1cf45a9f79989d2685190b51",
+    "script/wall_tracker.py": "9235a0f34585b1e9602dc802e4d83b90acdf84dfa2485819154a0b78f0ed1967",
+    "database/request.py": "d3dbfcc2ac8de826f927024050a2b4ee51a646f23090c8429854cce314ff2aca",
+    "database/models.py": "1faa618724374ce17f41e8bf51cd1b805d5740dd887142adb6e7a268a4451359"
+  },
+  "audit_source_sha256": "3bf4fdf25fc21b638680c4601231e7df6bf72978ca5dd06879df6dc4eb2f4295",
+  "ATR_Entry_vs_saved": "Saved85 vs reconstructed same saved candle endpoint isolates reconstruction; Entry reconstruction vs saved mixes real ATR drift and method. Reconstructed448 reproduce original Entry ATR; not independent validation.",
+  "source_manifest_sha256": "ba4346dcd9bf0b3e528f7ba2f64d2be18e36d915eba9b9ace36ae939d058b2bc",
+  "source_coverage_sha256": "ccefe2f3289837bebab13db727029c79dc9c14e4786b49c97e3281420349d460",
+  "source_record_cache_reused_without_download": true
+}

@@ -1,3 +1,4 @@
+from tests.exit_policy_fixtures import use_legacy_exit_policy
 """Chosen Trendln snapshot survives real strategy/execution/repository paths.
 
 SQLite is disposable and in memory; no application startup or network is used.
@@ -65,6 +66,7 @@ class LocalSession:
 
 class FalseBreakoutLevelSnapshotTests(unittest.TestCase):
     def setUp(self):
+        use_legacy_exit_policy(self)
         self.engine = create_engine("sqlite:///:memory:")
         for table in (VirtualTrade.__table__, RuntimeState.__table__, PairStrategyConfig.__table__, MarketPrice.__table__):
             table.create(self.engine)
@@ -302,6 +304,9 @@ class FalseBreakoutLevelSnapshotTests(unittest.TestCase):
     "Requires explicitly enabled disposable localhost *_test PostgreSQL",
 )
 class PostgreSQLLevelSnapshotColumnTests(unittest.TestCase):
+    def setUp(self):
+        use_legacy_exit_policy(self)
+
     def test_nullable_physical_columns_and_idempotent_migration(self):
         url = make_url(os.environ["DATABASE_URL"])
         self.assertEqual(url.drivername, "postgresql+asyncpg")

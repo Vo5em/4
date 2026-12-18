@@ -1,0 +1,69 @@
+{
+  "research_only": true,
+  "apply_automatically": false,
+  "TP_CAP_BPS": 150,
+  "TIME30": false,
+  "fee_bps": 7.2,
+  "B_parameters_sha256": "7acc6f9c19ca924f5858b31d98b08154d7eb38be5a194a39d447ccf59467aff7",
+  "pairs": {
+    "1000PEPEUSDT": {
+      "k_tp": "1.44040061",
+      "k_sl": "4.0"
+    },
+    "ADAUSDT": null,
+    "APTUSDT": {
+      "k_tp": "1.75",
+      "k_sl": "1.5"
+    },
+    "ARBUSDT": {
+      "k_tp": "1.25",
+      "k_sl": "2.75"
+    },
+    "AVAXUSDT": {
+      "k_tp": "3.69054914",
+      "k_sl": "1.8"
+    },
+    "BTCUSDT": {
+      "k_tp": "3.3",
+      "k_sl": "2.475"
+    },
+    "DOGEUSDT": {
+      "k_tp": "1.25",
+      "k_sl": "2.0"
+    },
+    "DOTUSDT": null,
+    "LINKUSDT": {
+      "k_tp": "4.6402245",
+      "k_sl": "3.96"
+    },
+    "LTCUSDT": {
+      "k_tp": "1.02055858",
+      "k_sl": "3.52"
+    },
+    "NEARUSDT": {
+      "k_tp": "0.39790387",
+      "k_sl": "2.88"
+    },
+    "OPUSDT": {
+      "k_tp": "3.24",
+      "k_sl": "1.65"
+    },
+    "SOLUSDT": {
+      "k_tp": "2.85500857",
+      "k_sl": "4.0"
+    },
+    "SUIUSDT": {
+      "k_tp": "3.45535837",
+      "k_sl": "1.32"
+    },
+    "XRPUSDT": {
+      "k_tp": "7.98826764",
+      "k_sl": "4.0"
+    }
+  },
+  "eligible_pairs": 13,
+  "no_configuration_pairs": [
+    "ADAUSDT",
+    "DOTUSDT"
+  ]
+}

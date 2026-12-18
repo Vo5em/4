@@ -1,0 +1,54 @@
+{
+  "completed": true,
+  "bot_started": false,
+  "service_state": {
+    "MainPID": "0",
+    "Result": "success",
+    "ControlGroup": "",
+    "ActiveState": "inactive",
+    "SubState": "dead"
+  },
+  "runtime": {
+    "id": 1,
+    "stake_usdt": 30.0,
+    "updated_at": "2026-12-13T17:55:45.966156+00:00",
+    "engine_mode": "stopped",
+    "initialized": true,
+    "balance_usdt": 1000.0,
+    "max_open_trades": 15,
+    "default_leverage": 25.0,
+    "initial_balance_usdt": 1000.0,
+    "cancelled_trade_count": 0,
+    "default_stop_loss_bps": 5.0,
+    "default_take_profit_bps": 5.0,
+    "last_cancelled_cleanup_at": null,
+    "last_cancelled_cleanup_deleted": 0
+  },
+  "statistics": {
+    "total": 0,
+    "closed": 0,
+    "open": 0,
+    "pending": 0,
+    "cancelled": 0,
+    "net_pnl": "0",
+    "entry_fees": "0",
+    "exit_fees": "0",
+    "wins": 0,
+    "losses": 0
+  },
+  "scenarios": 0,
+  "pairs15_and_settings_preserved": true,
+  "schema_preserved": true,
+  "protected_market_prices_rows": 15,
+  "protected_strategy_change_events_rows": 19,
+  "backup": {
+    "path": "C:\\Users\\Egor\\PycharmProjects\\vnaturetorgoviybot\\backups\\cryptobase_reset_20261213T175402638636Z\\cryptobase.dump",
+    "bytes": 406774,
+    "sha256": "66b0177f8078fa6673959e3365a1f86f6f9f16bd2b1b303ddbf73ea18ced7b1c",
+    "download_hash_match": true,
+    "remote_archive": "/root/cryptobase_backups/reset_20261213T175402638636Z/cryptobase.dump",
+    "restored_test_database": "reset_20261213_6289099242ce48adb0991e8fb4c48481_test",
+    "all_seven_tables_restored_identically": true
+  },
+  "checked_at_utc": "2026-12-13 17:56:20.790673+00:00"
+}

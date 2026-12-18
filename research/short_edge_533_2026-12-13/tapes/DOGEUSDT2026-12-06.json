@@ -1,0 +1,19 @@
+{
+  "symbol": "DOGEUSDT",
+  "day": "2026-12-06",
+  "url": "https://public.bybit.com/trading/DOGEUSDT/DOGEUSDT2026-12-06.csv.gz",
+  "available": true,
+  "raw_path": "research/market_archive_cache/DOGEUSDT2026-12-06.csv.gz",
+  "raw_bytes": 16745869,
+  "raw_sha256": "7d2dce20a00eac022344c07740e4d14991aa6c6ead4a066a1e2af0ed67b629ea",
+  "gzip_CRC_EOF": true,
+  "raw_rows": 428662,
+  "first_us": 1796515200060200,
+  "last_us": 1796601599316500,
+  "trade_windows": 4,
+  "record_events": 1677,
+  "records_sha256": "a0f55deceae975358233420a28d193a98157673167a8e80012e649888ad2f67e",
+  "extended_trade_windows": 6,
+  "extended_records_sha256": "f8be39d7f74fc4d905630305539f3fb03f7ada0c39282b09f3d61cf4e093b011",
+  "full_CRC_checked": true
+}
